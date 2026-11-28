@@ -753,3 +753,56 @@ PROGRAMS += [
     (r"^Yard Locks$", YARD_LOCKS),
     (r"^Yard Taxiway$", YARD_TAXIWAY),
 ]
+
+
+# ================================================================== P7-06 Deck Teleport Hall (Jordan, 28 Nov 2026)
+# Jordan, on the Deck-Transfer Lifts: "Make them into Teleportation pads to other decks". A canon exception to
+# deck-to-deck travel only in the Spine Atrium, like the cargo pads to Deck 8 (errata D13). Footprint and map code kept.
+# People only; one pad room for each other deck. Pad count per room is a placeholder (TUNE).
+
+_DECKS = [(1, "Solenne"), (2, "Halcyon"), (3, "Meridian"), (4, "Bastion"), (6, "Machina"), (7, "Claustra"), (8, "Ferrum")]
+
+DECK_TELEPORT_HALL = {
+    "mode": "hall",
+    "floors": [("Pad floor", 12.0, 1), ("Gallery floor", 6.0, 1)],
+    "support": 40,
+    "halls": [{"name": "Teleport pad rooms", "span": "all",
+               "about": "The pad rooms, one for each other deck of the ship.",
+               "bays": {"name": "Teleport pads", "count": len(_DECKS),
+                        "names": ["Teleport pads to Deck %d (%s)" % d for d in _DECKS],
+                        "about": "Teleport pads for people going to and coming from one other deck. Travellers step onto a "
+                                 "pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off "
+                                 "and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE)."}}],
+    "rooms": [
+        [R("Departures concourse", 2400, "Travellers from the Keelway Port Station and the Interchange Hall walk in, check the boards and go to the pad room for their deck."),
+         R("Arrivals concourse", 1600, "People arriving from the other decks walk out from the pad rooms to the station, pods and taxis."),
+         R("Departure boards hall", 600, "Boards showing every pad room, the deck it goes to, and when its pads are next clear."),
+         R("Travel desk", 200, "Staff help travellers find the right pad room and book help for anyone who needs it."),
+         R("Pad safety check", 400, "Walk-through scanners and staff make sure nothing dangerous goes onto a pad."),
+         R("Assisted travel room", 150, "Help for travellers with a wheelchair, a guide or small children before they use a pad."),
+         R("Waiting lounge", 800, "Seats for people waiting for a friend arriving from another deck."),
+         SECURITY, FIRST_AID, WC, WC, LOCKERS, CLEAN,
+         R("Kiosk", 40, "Coffee, water and snacks for travellers.", 4),
+         F("Concourse seating", 300, "Seats along the concourse where travellers wait for their pad room to be called.")],
+        [R("Teleport control room", 400, "Operators line up each send and receive with the other decks and stop a pad if anything is wrong."),
+         R("Pad power room", 600, "The converters that feed each pad its burst of power."),
+         R("Engineers' workshop", 250, "Engineers test and repair the pads and their power."),
+         R("Hall management office", 200, "The managers who run the Deck Teleport Hall day to day."),
+         R("Viewing gallery", 400, "A gallery where visitors watch the pad rooms below."),
+         KITCHENETTE, WC_STAFF, PLANT, COMMS,
+         R("Staff office", 40, "Desks for the hall's operators, guides and engineers.", 4),
+         F("Pad operators' office", 300, "Open offices for the operators and planners who run each pad room's sends and arrivals.")],
+    ],
+    "structure": "Steel portal hall with a long-span roof over the pad rooms; reinforced pad bases; concrete concourse and gallery wing.",
+    "look": "A long, tall hall in gunmetal panels with a band of pale blue light round its top, glowing round pads in each pad "
+            "room, and a glazed gallery over the concourse. " + PORT_STYLE,
+    "entrances": "Main entrance from the station side onto the departures concourse; exit from the arrivals concourse; staff door "
+                 "to the gallery wing.",
+    "capacity": "Seven pad rooms, one for each other deck; about {people} travellers at a time at its busiest.",
+    "services": "Teleport pads for people to every other deck; safety scanners before the pads; pad power converters; departure boards.",
+    "m2_per_person": 20,
+}
+
+PROGRAMS += [
+    (r"^Deck Teleport Hall$", DECK_TELEPORT_HALL),
+]

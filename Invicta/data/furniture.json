@@ -327,6 +327,11 @@
       "size_text": "46 ft across (14 m), fits a 40 ft container, with a 3 ft 6 in safety rail",
       "parts": [["c", 14.0, 14.0, 0.3, 0, 0, 0, "pad"], ["c", 15.5, 15.5, 0.05, 0, 0, 0, "yellow"]]
     },
+    "people_pad": {
+      "name": "Teleport pad (people)",
+      "size_text": "20 ft across (6 m) with a 3 ft 6 in safety rail; placeholder size (TUNE)",
+      "parts": [["c", 6.0, 6.0, 0.2, 0, 0, 0, "pad"], ["c", 7.0, 7.0, 0.05, 0, 0, 0, "yellow"]]
+    },
     "scanner": {
       "name": "Walk-through scanner",
       "size_text": "3 ft wide inside, 7 ft high (0.91 m, 2.13 m)",
@@ -521,12 +526,29 @@
       "size": [16.0, 16.0],
       "members": [["teleport_pad", 0, 0, 0]]
     },
+    "people_pad": {
+      "size": [8.0, 8.0],
+      "members": [["people_pad", 0, 0, 0]]
+    },
     "bench_in": {
       "size": [2.2, 1.0],
       "members": [["bench", 0, 0, 0]]
     }
   },
   "rules": [
+    {
+      "match": "^teleport pads to deck",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "people_pad",
+          "spacing": [24.0, 24.0],
+          "clear": 12.0,
+          "max": 12
+        }
+      ],
+      "note": "Deck Teleport Hall (Jordan, 28 Nov 2026): pads for people in each pad room, with wide clear floor round them; count is a placeholder (TUNE)"
+    },
     {
       "match": "teleport pad",
       "fill": [

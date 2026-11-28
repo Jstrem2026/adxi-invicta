@@ -1,0 +1,3110 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-port-of-arrivals-P7-06",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  880.0,
+  640.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. Canon.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Pad floor",
+   "z_m": 0.0,
+   "height_m": 12.0,
+   "status": "canon"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Gallery floor",
+   "z_m": 12.0,
+   "height_m": 6.0,
+   "status": "canon"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Teleport pads to Deck 1 (Solenne)",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     600.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     125.7,
+     0.0
+    ],
+    [
+     125.7,
+     600.0
+    ]
+   ],
+   "about": "Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE).",
+   "full_height": true,
+   "status": "canon"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Teleport pads to Deck 2 (Halcyon)",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     125.7,
+     600.0
+    ],
+    [
+     125.7,
+     0.0
+    ],
+    [
+     251.4,
+     0.0
+    ],
+    [
+     251.4,
+     600.0
+    ]
+   ],
+   "about": "Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE).",
+   "full_height": true,
+   "status": "canon"
+  },
+  {
+   "id": "E003",
+   "type": "room",
+   "name": "Teleport pads to Deck 3 (Meridian)",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     251.4,
+     600.0
+    ],
+    [
+     251.4,
+     0.0
+    ],
+    [
+     377.1,
+     0.0
+    ],
+    [
+     377.1,
+     600.0
+    ]
+   ],
+   "about": "Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE).",
+   "full_height": true,
+   "status": "canon"
+  },
+  {
+   "id": "E004",
+   "type": "room",
+   "name": "Teleport pads to Deck 4 (Bastion)",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     377.1,
+     600.0
+    ],
+    [
+     377.1,
+     0.0
+    ],
+    [
+     502.9,
+     0.0
+    ],
+    [
+     502.9,
+     600.0
+    ]
+   ],
+   "about": "Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE).",
+   "full_height": true,
+   "status": "canon"
+  },
+  {
+   "id": "E005",
+   "type": "room",
+   "name": "Teleport pads to Deck 6 (Machina)",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     502.9,
+     600.0
+    ],
+    [
+     502.9,
+     0.0
+    ],
+    [
+     628.6,
+     0.0
+    ],
+    [
+     628.6,
+     600.0
+    ]
+   ],
+   "about": "Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE).",
+   "full_height": true,
+   "status": "canon"
+  },
+  {
+   "id": "E006",
+   "type": "room",
+   "name": "Teleport pads to Deck 7 (Claustra)",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     628.6,
+     600.0
+    ],
+    [
+     628.6,
+     0.0
+    ],
+    [
+     754.3,
+     0.0
+    ],
+    [
+     754.3,
+     600.0
+    ]
+   ],
+   "about": "Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE).",
+   "full_height": true,
+   "status": "canon"
+  },
+  {
+   "id": "E007",
+   "type": "room",
+   "name": "Teleport pads to Deck 8 (Ferrum)",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     754.3,
+     600.0
+    ],
+    [
+     754.3,
+     0.0
+    ],
+    [
+     880.0,
+     0.0
+    ],
+    [
+     880.0,
+     600.0
+    ]
+   ],
+   "about": "Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE).",
+   "full_height": true,
+   "status": "canon"
+  },
+  {
+   "id": "E008",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     861.0,
+     640.0
+    ],
+    [
+     853.0,
+     640.0
+    ],
+    [
+     853.0,
+     621.5
+    ],
+    [
+     861.0,
+     621.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E009",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     790.3,
+     640.0
+    ],
+    [
+     782.3,
+     640.0
+    ],
+    [
+     782.3,
+     621.5
+    ],
+    [
+     790.3,
+     621.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E010",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     719.7,
+     640.0
+    ],
+    [
+     711.7,
+     640.0
+    ],
+    [
+     711.7,
+     621.5
+    ],
+    [
+     719.7,
+     621.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E011",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     649.0,
+     640.0
+    ],
+    [
+     641.0,
+     640.0
+    ],
+    [
+     641.0,
+     621.5
+    ],
+    [
+     649.0,
+     621.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E012",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     578.4,
+     640.0
+    ],
+    [
+     570.4,
+     640.0
+    ],
+    [
+     570.4,
+     621.5
+    ],
+    [
+     578.4,
+     621.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E013",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     507.7,
+     640.0
+    ],
+    [
+     499.7,
+     640.0
+    ],
+    [
+     499.7,
+     621.5
+    ],
+    [
+     507.7,
+     621.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E014",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     437.1,
+     640.0
+    ],
+    [
+     429.1,
+     640.0
+    ],
+    [
+     429.1,
+     621.5
+    ],
+    [
+     437.1,
+     621.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E015",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     366.5,
+     640.0
+    ],
+    [
+     358.5,
+     640.0
+    ],
+    [
+     358.5,
+     621.5
+    ],
+    [
+     366.5,
+     621.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E016",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     295.8,
+     640.0
+    ],
+    [
+     287.8,
+     640.0
+    ],
+    [
+     287.8,
+     621.5
+    ],
+    [
+     295.8,
+     621.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E017",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     225.2,
+     640.0
+    ],
+    [
+     217.2,
+     640.0
+    ],
+    [
+     217.2,
+     621.5
+    ],
+    [
+     225.2,
+     621.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E018",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     154.5,
+     640.0
+    ],
+    [
+     146.5,
+     640.0
+    ],
+    [
+     146.5,
+     621.5
+    ],
+    [
+     154.5,
+     621.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E019",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     83.9,
+     640.0
+    ],
+    [
+     75.9,
+     640.0
+    ],
+    [
+     75.9,
+     621.5
+    ],
+    [
+     83.9,
+     621.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E020",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     9.9,
+     626.8
+    ],
+    [
+     9.2,
+     626.1
+    ],
+    [
+     9.2,
+     621.5
+    ],
+    [
+     13.2,
+     621.5
+    ],
+    [
+     13.2,
+     626.8
+    ],
+    [
+     18.5,
+     626.8
+    ],
+    [
+     18.5,
+     630.8
+    ],
+    [
+     13.9,
+     630.8
+    ],
+    [
+     13.2,
+     630.1
+    ],
+    [
+     13.2,
+     640.0
+    ],
+    [
+     0.0,
+     640.0
+    ],
+    [
+     0.0,
+     626.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E021",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     54.4,
+     600.0
+    ],
+    [
+     62.4,
+     600.0
+    ],
+    [
+     62.4,
+     618.5
+    ],
+    [
+     54.4,
+     618.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E022",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     125.0,
+     600.0
+    ],
+    [
+     133.0,
+     600.0
+    ],
+    [
+     133.0,
+     618.5
+    ],
+    [
+     125.0,
+     618.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E023",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     195.6,
+     600.0
+    ],
+    [
+     203.6,
+     600.0
+    ],
+    [
+     203.6,
+     618.5
+    ],
+    [
+     195.6,
+     618.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E024",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     266.3,
+     600.0
+    ],
+    [
+     274.3,
+     600.0
+    ],
+    [
+     274.3,
+     618.5
+    ],
+    [
+     266.3,
+     618.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E025",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     336.9,
+     600.0
+    ],
+    [
+     344.9,
+     600.0
+    ],
+    [
+     344.9,
+     618.5
+    ],
+    [
+     336.9,
+     618.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E026",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     407.6,
+     600.0
+    ],
+    [
+     415.6,
+     600.0
+    ],
+    [
+     415.6,
+     618.5
+    ],
+    [
+     407.6,
+     618.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E027",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     478.2,
+     600.0
+    ],
+    [
+     486.2,
+     600.0
+    ],
+    [
+     486.2,
+     618.5
+    ],
+    [
+     478.2,
+     618.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E028",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     548.9,
+     600.0
+    ],
+    [
+     556.9,
+     600.0
+    ],
+    [
+     556.9,
+     618.5
+    ],
+    [
+     548.9,
+     618.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E029",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     619.5,
+     600.0
+    ],
+    [
+     627.5,
+     600.0
+    ],
+    [
+     627.5,
+     618.5
+    ],
+    [
+     619.5,
+     618.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E030",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     690.2,
+     600.0
+    ],
+    [
+     698.2,
+     600.0
+    ],
+    [
+     698.2,
+     618.5
+    ],
+    [
+     690.2,
+     618.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E031",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     760.8,
+     600.0
+    ],
+    [
+     768.8,
+     600.0
+    ],
+    [
+     768.8,
+     618.5
+    ],
+    [
+     760.8,
+     618.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E032",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     831.4,
+     600.0
+    ],
+    [
+     839.4,
+     600.0
+    ],
+    [
+     839.4,
+     618.5
+    ],
+    [
+     831.4,
+     618.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E033",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     861.5,
+     621.5
+    ],
+    [
+     18.5,
+     621.5
+    ],
+    [
+     18.5,
+     618.5
+    ],
+    [
+     861.5,
+     618.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Departures concourse",
+   "level": "L1",
+   "outline_m": [
+    [
+     880.0,
+     640.0
+    ],
+    [
+     861.0,
+     640.0
+    ],
+    [
+     861.0,
+     621.5
+    ],
+    [
+     861.5,
+     621.5
+    ],
+    [
+     861.5,
+     618.5
+    ],
+    [
+     861.5,
+     609.2
+    ],
+    [
+     880.0,
+     609.2
+    ]
+   ],
+   "about": "Travellers from the Keelway Port Station and the Interchange Hall walk in, check the boards and go to the pad room for their deck.",
+   "status": "canon"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Arrivals concourse",
+   "level": "L1",
+   "outline_m": [
+    [
+     853.0,
+     640.0
+    ],
+    [
+     790.3,
+     640.0
+    ],
+    [
+     790.3,
+     621.5
+    ],
+    [
+     853.0,
+     621.5
+    ]
+   ],
+   "about": "People arriving from the other decks walk out from the pad rooms to the station, pods and taxis.",
+   "status": "canon"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Departure boards hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     782.3,
+     640.0
+    ],
+    [
+     749.8,
+     640.0
+    ],
+    [
+     749.8,
+     621.5
+    ],
+    [
+     782.3,
+     621.5
+    ]
+   ],
+   "about": "Boards showing every pad room, the deck it goes to, and when its pads are next clear.",
+   "status": "canon"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Travel desk",
+   "level": "L1",
+   "outline_m": [
+    [
+     749.8,
+     640.0
+    ],
+    [
+     739.0,
+     640.0
+    ],
+    [
+     739.0,
+     621.5
+    ],
+    [
+     749.8,
+     621.5
+    ]
+   ],
+   "about": "Staff help travellers find the right pad room and book help for anyone who needs it.",
+   "status": "canon"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Pad safety check",
+   "level": "L1",
+   "outline_m": [
+    [
+     739.0,
+     640.0
+    ],
+    [
+     719.7,
+     640.0
+    ],
+    [
+     719.7,
+     621.5
+    ],
+    [
+     739.0,
+     621.5
+    ]
+   ],
+   "about": "Walk-through scanners and staff make sure nothing dangerous goes onto a pad.",
+   "status": "canon"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Assisted travel room",
+   "level": "L1",
+   "outline_m": [
+    [
+     711.7,
+     640.0
+    ],
+    [
+     703.6,
+     640.0
+    ],
+    [
+     703.6,
+     621.5
+    ],
+    [
+     711.7,
+     621.5
+    ]
+   ],
+   "about": "Help for travellers with a wheelchair, a guide or small children before they use a pad.",
+   "status": "canon"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Waiting lounge",
+   "level": "L1",
+   "outline_m": [
+    [
+     703.6,
+     640.0
+    ],
+    [
+     660.3,
+     640.0
+    ],
+    [
+     660.3,
+     621.5
+    ],
+    [
+     703.6,
+     621.5
+    ]
+   ],
+   "about": "Seats for people waiting for a friend arriving from another deck.",
+   "status": "canon"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Security desk",
+   "level": "L1",
+   "outline_m": [
+    [
+     660.3,
+     640.0
+    ],
+    [
+     653.8,
+     640.0
+    ],
+    [
+     653.8,
+     621.5
+    ],
+    [
+     660.3,
+     621.5
+    ]
+   ],
+   "about": "Guards watch the cameras and the doors from here.",
+   "status": "canon"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "First-aid room",
+   "level": "L1",
+   "outline_m": [
+    [
+     653.8,
+     640.0
+    ],
+    [
+     649.0,
+     640.0
+    ],
+    [
+     649.0,
+     621.5
+    ],
+    [
+     653.8,
+     621.5
+    ]
+   ],
+   "about": "A couch, first-aid kit and defibrillator for anyone taken ill.",
+   "status": "canon"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     641.0,
+     640.0
+    ],
+    [
+     634.6,
+     640.0
+    ],
+    [
+     634.6,
+     621.5
+    ],
+    [
+     641.0,
+     621.5
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "canon"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     634.6,
+     640.0
+    ],
+    [
+     628.1,
+     640.0
+    ],
+    [
+     628.1,
+     621.5
+    ],
+    [
+     634.6,
+     621.5
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "canon"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Locker room",
+   "level": "L1",
+   "outline_m": [
+    [
+     628.1,
+     640.0
+    ],
+    [
+     621.6,
+     640.0
+    ],
+    [
+     621.6,
+     621.5
+    ],
+    [
+     628.1,
+     621.5
+    ]
+   ],
+   "about": "Lockers and changing benches for staff arriving for their shift.",
+   "status": "canon"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Cleaners' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     621.6,
+     640.0
+    ],
+    [
+     615.2,
+     640.0
+    ],
+    [
+     615.2,
+     621.5
+    ],
+    [
+     621.6,
+     621.5
+    ]
+   ],
+   "about": "Cleaning machines, supplies and a sink for the building's cleaning crew.",
+   "status": "canon"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     615.2,
+     640.0
+    ],
+    [
+     608.7,
+     640.0
+    ],
+    [
+     608.7,
+     621.5
+    ],
+    [
+     615.2,
+     621.5
+    ]
+   ],
+   "about": "Coffee, water and snacks for travellers.",
+   "status": "canon"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     608.7,
+     640.0
+    ],
+    [
+     602.2,
+     640.0
+    ],
+    [
+     602.2,
+     621.5
+    ],
+    [
+     608.7,
+     621.5
+    ]
+   ],
+   "about": "Coffee, water and snacks for travellers.",
+   "status": "canon"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     602.2,
+     640.0
+    ],
+    [
+     595.8,
+     640.0
+    ],
+    [
+     595.8,
+     621.5
+    ],
+    [
+     602.2,
+     621.5
+    ]
+   ],
+   "about": "Coffee, water and snacks for travellers.",
+   "status": "canon"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     595.8,
+     640.0
+    ],
+    [
+     578.4,
+     640.0
+    ],
+    [
+     578.4,
+     621.5
+    ],
+    [
+     595.8,
+     621.5
+    ]
+   ],
+   "about": "Coffee, water and snacks for travellers.",
+   "status": "canon"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     570.4,
+     640.0
+    ],
+    [
+     507.7,
+     640.0
+    ],
+    [
+     507.7,
+     621.5
+    ],
+    [
+     570.4,
+     621.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     499.7,
+     640.0
+    ],
+    [
+     437.1,
+     640.0
+    ],
+    [
+     437.1,
+     621.5
+    ],
+    [
+     499.7,
+     621.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     429.1,
+     640.0
+    ],
+    [
+     366.5,
+     640.0
+    ],
+    [
+     366.5,
+     621.5
+    ],
+    [
+     429.1,
+     621.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     358.5,
+     640.0
+    ],
+    [
+     295.8,
+     640.0
+    ],
+    [
+     295.8,
+     621.5
+    ],
+    [
+     358.5,
+     621.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     287.8,
+     640.0
+    ],
+    [
+     225.2,
+     640.0
+    ],
+    [
+     225.2,
+     621.5
+    ],
+    [
+     287.8,
+     621.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     217.2,
+     640.0
+    ],
+    [
+     154.5,
+     640.0
+    ],
+    [
+     154.5,
+     621.5
+    ],
+    [
+     217.2,
+     621.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     146.5,
+     640.0
+    ],
+    [
+     83.9,
+     640.0
+    ],
+    [
+     83.9,
+     621.5
+    ],
+    [
+     146.5,
+     621.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     75.9,
+     640.0
+    ],
+    [
+     13.2,
+     640.0
+    ],
+    [
+     13.2,
+     630.1
+    ],
+    [
+     13.9,
+     630.8
+    ],
+    [
+     18.5,
+     630.8
+    ],
+    [
+     18.5,
+     626.8
+    ],
+    [
+     18.5,
+     621.5
+    ],
+    [
+     75.9,
+     621.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     18.5,
+     618.5
+    ],
+    [
+     18.5,
+     621.5
+    ],
+    [
+     18.5,
+     626.8
+    ],
+    [
+     13.2,
+     626.8
+    ],
+    [
+     13.2,
+     621.5
+    ],
+    [
+     9.2,
+     621.5
+    ],
+    [
+     9.2,
+     626.1
+    ],
+    [
+     9.9,
+     626.8
+    ],
+    [
+     0.0,
+     626.8
+    ],
+    [
+     0.0,
+     600.0
+    ],
+    [
+     54.4,
+     600.0
+    ],
+    [
+     54.4,
+     618.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     62.4,
+     600.0
+    ],
+    [
+     125.0,
+     600.0
+    ],
+    [
+     125.0,
+     618.5
+    ],
+    [
+     62.4,
+     618.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     133.0,
+     600.0
+    ],
+    [
+     195.6,
+     600.0
+    ],
+    [
+     195.6,
+     618.5
+    ],
+    [
+     133.0,
+     618.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     203.6,
+     600.0
+    ],
+    [
+     266.3,
+     600.0
+    ],
+    [
+     266.3,
+     618.5
+    ],
+    [
+     203.6,
+     618.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     274.3,
+     600.0
+    ],
+    [
+     336.9,
+     600.0
+    ],
+    [
+     336.9,
+     618.5
+    ],
+    [
+     274.3,
+     618.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E064",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     344.9,
+     600.0
+    ],
+    [
+     407.6,
+     600.0
+    ],
+    [
+     407.6,
+     618.5
+    ],
+    [
+     344.9,
+     618.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E065",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     415.6,
+     600.0
+    ],
+    [
+     478.2,
+     600.0
+    ],
+    [
+     478.2,
+     618.5
+    ],
+    [
+     415.6,
+     618.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E066",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     486.2,
+     600.0
+    ],
+    [
+     548.9,
+     600.0
+    ],
+    [
+     548.9,
+     618.5
+    ],
+    [
+     486.2,
+     618.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E067",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     556.9,
+     600.0
+    ],
+    [
+     619.5,
+     600.0
+    ],
+    [
+     619.5,
+     618.5
+    ],
+    [
+     556.9,
+     618.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E068",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     627.5,
+     600.0
+    ],
+    [
+     690.2,
+     600.0
+    ],
+    [
+     690.2,
+     618.5
+    ],
+    [
+     627.5,
+     618.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E069",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     698.2,
+     600.0
+    ],
+    [
+     760.8,
+     600.0
+    ],
+    [
+     760.8,
+     618.5
+    ],
+    [
+     698.2,
+     618.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E070",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     768.8,
+     600.0
+    ],
+    [
+     831.4,
+     600.0
+    ],
+    [
+     831.4,
+     618.5
+    ],
+    [
+     768.8,
+     618.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E071",
+   "type": "room",
+   "name": "Concourse seating",
+   "level": "L1",
+   "outline_m": [
+    [
+     839.4,
+     600.0
+    ],
+    [
+     870.8,
+     600.0
+    ],
+    [
+     870.8,
+     609.2
+    ],
+    [
+     861.5,
+     609.2
+    ],
+    [
+     861.5,
+     618.5
+    ],
+    [
+     839.4,
+     618.5
+    ]
+   ],
+   "about": "Seats along the concourse where travellers wait for their pad room to be called.",
+   "status": "canon"
+  },
+  {
+   "id": "E072",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     861.5,
+     621.5
+    ],
+    [
+     18.5,
+     621.5
+    ],
+    [
+     18.5,
+     618.5
+    ],
+    [
+     861.5,
+     618.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E073",
+   "type": "room",
+   "name": "Teleport control room",
+   "level": "L2",
+   "outline_m": [
+    [
+     880.0,
+     640.0
+    ],
+    [
+     861.0,
+     640.0
+    ],
+    [
+     861.0,
+     621.5
+    ],
+    [
+     861.5,
+     621.5
+    ],
+    [
+     861.5,
+     618.5
+    ],
+    [
+     861.5,
+     609.2
+    ],
+    [
+     880.0,
+     609.2
+    ]
+   ],
+   "about": "Operators line up each send and receive with the other decks and stop a pad if anything is wrong.",
+   "status": "canon"
+  },
+  {
+   "id": "E074",
+   "type": "room",
+   "name": "Pad power room",
+   "level": "L2",
+   "outline_m": [
+    [
+     853.0,
+     640.0
+    ],
+    [
+     820.5,
+     640.0
+    ],
+    [
+     820.5,
+     621.5
+    ],
+    [
+     853.0,
+     621.5
+    ]
+   ],
+   "about": "The converters that feed each pad its burst of power.",
+   "status": "canon"
+  },
+  {
+   "id": "E075",
+   "type": "room",
+   "name": "Engineers' workshop",
+   "level": "L2",
+   "outline_m": [
+    [
+     820.5,
+     640.0
+    ],
+    [
+     807.0,
+     640.0
+    ],
+    [
+     807.0,
+     621.5
+    ],
+    [
+     820.5,
+     621.5
+    ]
+   ],
+   "about": "Engineers test and repair the pads and their power.",
+   "status": "canon"
+  },
+  {
+   "id": "E076",
+   "type": "room",
+   "name": "Hall management office",
+   "level": "L2",
+   "outline_m": [
+    [
+     807.0,
+     640.0
+    ],
+    [
+     790.3,
+     640.0
+    ],
+    [
+     790.3,
+     621.5
+    ],
+    [
+     807.0,
+     621.5
+    ]
+   ],
+   "about": "The managers who run the Deck Teleport Hall day to day.",
+   "status": "canon"
+  },
+  {
+   "id": "E077",
+   "type": "room",
+   "name": "Viewing gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     782.3,
+     640.0
+    ],
+    [
+     760.7,
+     640.0
+    ],
+    [
+     760.7,
+     621.5
+    ],
+    [
+     782.3,
+     621.5
+    ]
+   ],
+   "about": "A gallery where visitors watch the pad rooms below.",
+   "status": "canon"
+  },
+  {
+   "id": "E078",
+   "type": "room",
+   "name": "Tea point",
+   "level": "L2",
+   "outline_m": [
+    [
+     760.7,
+     640.0
+    ],
+    [
+     754.2,
+     640.0
+    ],
+    [
+     754.2,
+     621.5
+    ],
+    [
+     760.7,
+     621.5
+    ]
+   ],
+   "about": "A small kitchen with a sink, fridge and drinks machine for staff on this floor.",
+   "status": "canon"
+  },
+  {
+   "id": "E079",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "level": "L2",
+   "outline_m": [
+    [
+     754.2,
+     640.0
+    ],
+    [
+     747.7,
+     640.0
+    ],
+    [
+     747.7,
+     621.5
+    ],
+    [
+     754.2,
+     621.5
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E080",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L2",
+   "outline_m": [
+    [
+     747.7,
+     640.0
+    ],
+    [
+     741.2,
+     640.0
+    ],
+    [
+     741.2,
+     621.5
+    ],
+    [
+     747.7,
+     621.5
+    ]
+   ],
+   "about": "Air handling units, pumps and electrical boards that keep this floor running.",
+   "status": "canon"
+  },
+  {
+   "id": "E081",
+   "type": "room",
+   "name": "Comms room",
+   "level": "L2",
+   "outline_m": [
+    [
+     741.2,
+     640.0
+    ],
+    [
+     734.8,
+     640.0
+    ],
+    [
+     734.8,
+     621.5
+    ],
+    [
+     741.2,
+     621.5
+    ]
+   ],
+   "about": "Network switches and the building's data and radio links.",
+   "status": "canon"
+  },
+  {
+   "id": "E082",
+   "type": "room",
+   "name": "Staff office",
+   "level": "L2",
+   "outline_m": [
+    [
+     734.8,
+     640.0
+    ],
+    [
+     728.3,
+     640.0
+    ],
+    [
+     728.3,
+     621.5
+    ],
+    [
+     734.8,
+     621.5
+    ]
+   ],
+   "about": "Desks for the hall's operators, guides and engineers.",
+   "status": "canon"
+  },
+  {
+   "id": "E083",
+   "type": "room",
+   "name": "Staff office",
+   "level": "L2",
+   "outline_m": [
+    [
+     728.3,
+     640.0
+    ],
+    [
+     719.7,
+     640.0
+    ],
+    [
+     719.7,
+     621.5
+    ],
+    [
+     728.3,
+     621.5
+    ]
+   ],
+   "about": "Desks for the hall's operators, guides and engineers.",
+   "status": "canon"
+  },
+  {
+   "id": "E084",
+   "type": "room",
+   "name": "Staff office",
+   "level": "L2",
+   "outline_m": [
+    [
+     711.7,
+     640.0
+    ],
+    [
+     705.2,
+     640.0
+    ],
+    [
+     705.2,
+     621.5
+    ],
+    [
+     711.7,
+     621.5
+    ]
+   ],
+   "about": "Desks for the hall's operators, guides and engineers.",
+   "status": "canon"
+  },
+  {
+   "id": "E085",
+   "type": "room",
+   "name": "Staff office",
+   "level": "L2",
+   "outline_m": [
+    [
+     705.2,
+     640.0
+    ],
+    [
+     698.7,
+     640.0
+    ],
+    [
+     698.7,
+     621.5
+    ],
+    [
+     705.2,
+     621.5
+    ]
+   ],
+   "about": "Desks for the hall's operators, guides and engineers.",
+   "status": "canon"
+  },
+  {
+   "id": "E086",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     698.7,
+     640.0
+    ],
+    [
+     649.0,
+     640.0
+    ],
+    [
+     649.0,
+     621.5
+    ],
+    [
+     698.7,
+     621.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E087",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     641.0,
+     640.0
+    ],
+    [
+     578.4,
+     640.0
+    ],
+    [
+     578.4,
+     621.5
+    ],
+    [
+     641.0,
+     621.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E088",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     570.4,
+     640.0
+    ],
+    [
+     507.7,
+     640.0
+    ],
+    [
+     507.7,
+     621.5
+    ],
+    [
+     570.4,
+     621.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E089",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     499.7,
+     640.0
+    ],
+    [
+     437.1,
+     640.0
+    ],
+    [
+     437.1,
+     621.5
+    ],
+    [
+     499.7,
+     621.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E090",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     429.1,
+     640.0
+    ],
+    [
+     366.5,
+     640.0
+    ],
+    [
+     366.5,
+     621.5
+    ],
+    [
+     429.1,
+     621.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E091",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     358.5,
+     640.0
+    ],
+    [
+     295.8,
+     640.0
+    ],
+    [
+     295.8,
+     621.5
+    ],
+    [
+     358.5,
+     621.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E092",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     287.8,
+     640.0
+    ],
+    [
+     225.2,
+     640.0
+    ],
+    [
+     225.2,
+     621.5
+    ],
+    [
+     287.8,
+     621.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E093",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     217.2,
+     640.0
+    ],
+    [
+     154.5,
+     640.0
+    ],
+    [
+     154.5,
+     621.5
+    ],
+    [
+     217.2,
+     621.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E094",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     146.5,
+     640.0
+    ],
+    [
+     83.9,
+     640.0
+    ],
+    [
+     83.9,
+     621.5
+    ],
+    [
+     146.5,
+     621.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E095",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     75.9,
+     640.0
+    ],
+    [
+     13.2,
+     640.0
+    ],
+    [
+     13.2,
+     630.1
+    ],
+    [
+     13.9,
+     630.8
+    ],
+    [
+     18.5,
+     630.8
+    ],
+    [
+     18.5,
+     626.8
+    ],
+    [
+     18.5,
+     621.5
+    ],
+    [
+     75.9,
+     621.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E096",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     18.5,
+     618.5
+    ],
+    [
+     18.5,
+     621.5
+    ],
+    [
+     18.5,
+     626.8
+    ],
+    [
+     13.2,
+     626.8
+    ],
+    [
+     13.2,
+     621.5
+    ],
+    [
+     9.2,
+     621.5
+    ],
+    [
+     9.2,
+     626.1
+    ],
+    [
+     9.9,
+     626.8
+    ],
+    [
+     0.0,
+     626.8
+    ],
+    [
+     0.0,
+     600.0
+    ],
+    [
+     54.4,
+     600.0
+    ],
+    [
+     54.4,
+     618.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E097",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     62.4,
+     600.0
+    ],
+    [
+     125.0,
+     600.0
+    ],
+    [
+     125.0,
+     618.5
+    ],
+    [
+     62.4,
+     618.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E098",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     133.0,
+     600.0
+    ],
+    [
+     195.6,
+     600.0
+    ],
+    [
+     195.6,
+     618.5
+    ],
+    [
+     133.0,
+     618.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E099",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     203.6,
+     600.0
+    ],
+    [
+     266.3,
+     600.0
+    ],
+    [
+     266.3,
+     618.5
+    ],
+    [
+     203.6,
+     618.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E100",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     274.3,
+     600.0
+    ],
+    [
+     336.9,
+     600.0
+    ],
+    [
+     336.9,
+     618.5
+    ],
+    [
+     274.3,
+     618.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E101",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     344.9,
+     600.0
+    ],
+    [
+     407.6,
+     600.0
+    ],
+    [
+     407.6,
+     618.5
+    ],
+    [
+     344.9,
+     618.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E102",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     415.6,
+     600.0
+    ],
+    [
+     478.2,
+     600.0
+    ],
+    [
+     478.2,
+     618.5
+    ],
+    [
+     415.6,
+     618.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E103",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     486.2,
+     600.0
+    ],
+    [
+     548.9,
+     600.0
+    ],
+    [
+     548.9,
+     618.5
+    ],
+    [
+     486.2,
+     618.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E104",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     556.9,
+     600.0
+    ],
+    [
+     619.5,
+     600.0
+    ],
+    [
+     619.5,
+     618.5
+    ],
+    [
+     556.9,
+     618.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E105",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     627.5,
+     600.0
+    ],
+    [
+     690.2,
+     600.0
+    ],
+    [
+     690.2,
+     618.5
+    ],
+    [
+     627.5,
+     618.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E106",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     698.2,
+     600.0
+    ],
+    [
+     760.8,
+     600.0
+    ],
+    [
+     760.8,
+     618.5
+    ],
+    [
+     698.2,
+     618.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E107",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     768.8,
+     600.0
+    ],
+    [
+     831.4,
+     600.0
+    ],
+    [
+     831.4,
+     618.5
+    ],
+    [
+     768.8,
+     618.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  },
+  {
+   "id": "E108",
+   "type": "room",
+   "name": "Pad operators' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     839.4,
+     600.0
+    ],
+    [
+     870.8,
+     600.0
+    ],
+    [
+     870.8,
+     609.2
+    ],
+    [
+     861.5,
+     609.2
+    ],
+    [
+     861.5,
+     618.5
+    ],
+    [
+     839.4,
+     618.5
+    ]
+   ],
+   "about": "Open offices for the operators and planners who run each pad room's sends and arrivals.",
+   "status": "canon"
+  }
+ ],
+ "updated": "2026-11-28"
+}
