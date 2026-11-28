@@ -106,7 +106,9 @@ def main():
     n = 0
     for p in data["precincts"]:
         for b in p["buildings"]:
-            if b["kind"] == "transport" or (only and b["id"] not in only):
+            # roads and lanes have no render; a transport building with a room plan (a depot, a station, a lock) does
+            has_plan = os.path.isfile(os.path.join(DATA, "models", "%s-%s.json" % (did, b["id"])))
+            if (b["kind"] == "transport" and not has_plan) or (only and b["id"] not in only):
                 continue
             s = scene(data, p, b, did)
             with open(os.path.join(outdir, s["uid"] + ".json"), "w", encoding="utf-8") as f:

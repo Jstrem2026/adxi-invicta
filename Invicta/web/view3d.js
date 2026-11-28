@@ -14,6 +14,7 @@
   const len = (m) => isMetric() ? `${Math.round(m * 10) / 10} m` : `${Math.round(m * FT).toLocaleString()} ft (${Math.round(m)} m)`;
   let THREE = null, Orbit = null;
   let T = null;   // the look in use (web/look3d.js): Realistic, Balanced or Simple
+  let FURN = false;   // furnish the rooms (web/furnish3d.js): one building at a time, so precinct views stay light
   const LOOK = () => window.adxiLook;
 
   async function lib() {
@@ -319,6 +320,11 @@
       for (const e of list) rg.add(prism(e.outline_m, l.z_m + l.height_m, 0.4, matRoof, null));
       info.levels.find((x) => x.userData.id === id).add(rg);
     }
+    // Furniture in every room (Jordan, 28 Nov 2026), worked out by atlaslib/furnish.py, drawn by web/furnish3d.js.
+    if (FURN && window.adxiFurnish && model.furniture_catalog) {
+      info.furniture = window.adxiFurnish.build(THREE, model, info.levels);
+      for (const fg of info.furniture.groups) fg.visible = window.adxiFurnish.on();
+    }
     // Lights the look text names (the Harbourmaster's "green and red navigation lights"), on the top level so the
     // level cut hides them with it.
     if (LOOK() && info.levels.length) {
@@ -360,6 +366,7 @@
     document.body.append(ov);
     ov.querySelector(".v3d-x").onclick = close;
     T = LOOK() ? LOOK().tier(LOOK().current()) : { simple: true };
+    FURN = sc.kind === "building";
     if (LOOK()) ov.querySelector(".v3d-x").before(LOOK().picker(() => open()));   // a new look rebuilds the view
     state = { ov, keys: {}, stop: false, speed: 1 };
     try { await lib(); } catch (e) { ov.querySelector(".v3d-msg").textContent = "Couldn't load the 3D library. Check the connection and try again."; return; }
@@ -444,6 +451,23 @@
       };
     }
 
+    // Furniture button: show or hide every room's furniture (remembered on this device).
+    const furn = built.filter((x) => x.info.furniture && x.info.furniture.items);
+    if (furn.length && window.adxiFurnish) {
+      const fb = document.createElement("button");
+      fb.className = "v3d-furn" + (window.adxiFurnish.on() ? " on" : "");
+      const n = furn.reduce((k, x) => k + x.info.furniture.items, 0);
+      fb.textContent = "Furniture";
+      fb.title = `Show or hide the furniture in every room (${n.toLocaleString()} pieces, set out by the rules in data/furniture.json)`;
+      fb.onclick = () => {
+        const v = !window.adxiFurnish.on();
+        window.adxiFurnish.set(v);
+        fb.classList.toggle("on", v);
+        for (const x of furn) for (const g of x.info.furniture.groups) g.visible = v;
+      };
+      ov.querySelector(".v3d-x").before(fb);
+    }
+
     // Key: what the colours mean, and what is missing.
     const designed = built.filter((x) => x.info.designed), notDesigned = built.filter((x) => !x.info.designed);
     const f = built[0] ? built[0].info.finishes : null;
@@ -471,7 +495,7 @@
     state.scene = scene; state.camera = camera;   // for tests and screenshots
     const hud = ov.querySelector(".v3d-hud");
     const startWalk = () => {
-      if (!walker && window.adxiWalk) walker = window.adxiWalk.make(built.map((x) => ({ b: x.b, model: x.model, gx: x.group.position.x, gz: x.group.position.z })));
+      if (!walker && window.adxiWalk) walker = window.adxiWalk.make(built.map((x) => ({ b: x.b, model: x.model, gx: x.group.position.x, gz: x.group.position.z, furniture: !!x.info.furniture })));
       if (!walker) return;
       walker.start([-8, Wm / 2, Math.PI / 2]);
       camera.near = 0.05; camera.updateProjectionMatrix();   // close up to a wall without seeing through it

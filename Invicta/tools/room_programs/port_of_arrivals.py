@@ -273,3 +273,324 @@ PROGRAMS = [
     (r"^Atrium Edge Park$", ATRIUM_EDGE_PARK),
     (r"^Bow Garden / Stern Garden$", FORECOURT_GARDENS),
 ]
+
+
+# ================================================================== completing the port (Jordan, 28 Nov 2026)
+# "I want you to complete every inch of Port of Arrivals." The city planner's buildings and the Freight Gate had
+# footprints only; these programs give them their floors and rooms. No new buildings: each fills its own lot.
+
+from .common import STORE, RECEPTION, LOCKERS as _LOCKERS  # noqa: E402
+
+AIRLOCK_FIX = [
+    {"name": "Outer door (hull)", "at": (0.3, 0.02, 0.4, 0.08),
+     "about": "The airlock's outer door in the hull, 6 × 7 ft (1.83 × 2.13 m), the standard double door. It opens only when the chamber is empty of air."},
+    {"name": "Inner door", "at": (0.3, 0.9, 0.4, 0.08),
+     "about": "The inner door back into the ship, 6 × 7 ft (1.83 × 2.13 m). It stays locked while the outer door is open."},
+    {"name": "Suit lockers and bench", "at": (0.04, 0.25, 0.14, 0.5),
+     "about": "Lockers holding spare suits, helmets and tethers, and a bench where crews check each other's seals."},
+    {"name": "Pressure control panel", "at": (0.82, 0.4, 0.14, 0.2),
+     "about": "Pumps the air out and back in, shows the pressure on both sides and calls Port Security Command."},
+]
+
+
+def airlocks(where, n):
+    return {
+        "mode": "hall", "per_bay": True, "support": 12,
+        "floors": [("Airlock floor", 4.0, 1)],
+        "halls": [{"name": "{bay}", "span": "all",
+                   "about": "A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at %s, with a door at each end. Crews, "
+                            "inspectors and suited workers step outside or come back in here without opening a ship-sized door." % where,
+                   "inside": AIRLOCK_FIX}],
+        "rooms": [[]],
+        "floors_text": "1 (single chamber each)",
+        "structure": "Void-ore pressure shell set into the hull, with two sealed doors and air pumps; each airlock sits in its own pressure zone.",
+        "look": "A small gunmetal chamber in the hull wall with yellow-and-black striped door frames and a red and green light over each door. " + PORT_STYLE,
+        "entrances": "Inner door from the dock walkway; outer door in the hull.",
+        "capacity": "%d airlocks; up to 4 suited crew in each at a time." % n,
+        "services": "Air pumps, pressure sensors, suit charging points and a direct line to Port Security Command.",
+        "m2_per_person": 20,
+    }
+
+
+GUARD_HUT = [{"size": (14, 8), "rooms": [
+    ("Berth guard booth", 2, "Guards check papers and passengers of every ship at the berth and call Port Security Command."),
+    ("Search room", 1, "A private room where the guard searches people or bags taken off a ship.")]}]
+
+
+def guard_berth(end):
+    return {
+        "mode": "yard", "per_bay": True, "floors": [("Berth floor", 4.0, 1)], "height_extra": 0.0,
+        "zones": [("{bay}", 3, "A secure open berth at the %s end of the port for the port guard's patrol cutters, military "
+                               "transports and official arrivals, with mooring arms and shore connections." % end, [],
+                   BERTH_FIX),
+                  ("Guard apron", 1, "A fenced apron behind the berth where arrivals are met by the guard and cleared on the spot.",
+                   GUARD_HUT)],
+        "floors_text": "Open berth (no roof); one guard booth",
+        "structure": "Reinforced deck with mooring-arm foundations; shore lines in trenches; blast-rated guard booth.",
+        "look": "An open floodlit berth along the hull, striped in police blue, with yellow mooring arms and a fenced apron "
+                "with a small blue-lit guard booth.",
+        "entrances": "From space through its own hull door; a guarded gate from the Dock Concourse.",
+        "capacity": "One patrol cutter, military transport or official ship.",
+        "services": "Shore power, water, air and data; cameras and door locks watched by Port Security Command.",
+        "m2_per_person": 2000,
+    }
+
+
+CARGO_FIX = BERTH_FIX + [
+    ("Cargo crane (bow)", "A gantry crane that lifts containers out of the freighter's holds onto the apron.", (0.12, 0.74, 0.2, 0.1)),
+    ("Cargo crane (stern)", "A second gantry crane, so a freighter is worked from both ends at once.", (0.68, 0.74, 0.2, 0.1))]
+
+FREIGHT_GATE = {
+    "mode": "yard", "per_bay": True, "floors": [("Berth floor", 4.0, 1)], "height_extra": 0.0,
+    "zones": [("{bay}", 1, "An open cargo berth, 1,312 × 492 ft (400 × 150 m), for one freighter, with its own 919 ft (280 m) "
+                           "door in the hull, mooring arms, shore connections and two gantry cranes.", [], CARGO_FIX)],
+    "floors_text": "Open berths (no roof)",
+    "structure": "Reinforced deck with mooring-arm and crane foundations; fuel, power and water lines in trenches.",
+    "look": "Three open floodlit berths stepping along the tapering hull, striped at the edges, with yellow mooring arms and tall "
+            "gantry cranes over each.",
+    "entrances": "From space through each berth's own hull door; the Freight Apron behind.",
+    "capacity": "Three freighters.",
+    "services": "Shore power, water, air and data at every berth; gantry cranes.",
+    "m2_per_person": 4000,
+}
+
+APRON_HUT = [{"size": (16, 10), "rooms": [
+    ("Apron control booth", 2, "The apron foreman plans which truck takes which load and keeps the cranes and tugs moving."),
+    ("Drivers' shelter", 1, "Truck and tug drivers wait here, out of the way, while they are loaded.")]}]
+
+FREIGHT_APRON = {
+    "mode": "yard", "per_bay": True, "split": "y", "floors": [("Apron", 4.0, 1)], "height_extra": 0.0,
+    "zones": [("Unloading strip", 2, "Where the gantry cranes set loads down from the freighter at {bay}."),
+              ("Container stacks", 3, "Containers and crates stacked in numbered rows, waiting to be checked and moved on.", [],
+               [("Container rows", "Numbered rows of containers stacked up to three high.", (0.08, 0.15, 0.84, 0.7))]),
+              ("Truck lanes", 2, "Lanes where trucks and tugs pick up loads and drive off to the Freight Road.", APRON_HUT)],
+    "floors_text": "Open apron (no roof); one control booth",
+    "structure": "Heavy-duty deck paving rated for loaded container trucks; drainage and power for lights underneath.",
+    "look": "Wide floodlit aprons of grey paving with yellow lane lines, rows of stacked containers and a small lit booth.",
+    "entrances": "From the cargo berths on the hull side; the Freight Road at the back.",
+    "capacity": "About 600 containers waiting at once across the three aprons.",
+    "services": "Floodlights, power points for refrigerated containers, weighbridges.",
+    "m2_per_person": 3000,
+}
+
+SKIFF_LOCK = {
+    "mode": "yard", "split": "y", "floors": [("Lock floor", 10.0, 1)], "height_extra": 0.0,
+    "zones": [("Outer lock gate", 6, "The lock's outer gate: the 131 ft (40 m) hull door skiffs fly in and out through.", [], [],
+               {"covered": True}),
+              ("Lock chamber", 60, "A sealed chamber, 131 × 197 ft (40 × 60 m), that holds two skiffs while the air is pumped "
+                                   "out or back in.", [], [], {"covered": True}),
+              ("Inner lock gate", 6, "The inner gate between the lock chamber and the channel to the marina.", [], [],
+               {"covered": True}),
+              ("Skiff channel", 179, "The channel skiffs taxi along from the lock to the Skiff Marina basin.", [],
+               [("Lock control booth", "Lock keepers open and close the gates and pump the chamber from here.", (0.05, 0.4, 0.3, 0.06))])],
+    "floors_text": "1 (lock chamber, 33 ft (10 m) clear) and an open channel",
+    "structure": "Void-ore lock chamber set into the hull with two pressure gates; reinforced deck channel behind.",
+    "look": "A gunmetal lock box in the hull with yellow-and-black striped gates and red and green lights, and a floodlit channel "
+            "with blue edge lights up to the marina. " + PORT_STYLE,
+    "entrances": "Outer gate from space; inner gate to the channel; crew door to the lock control booth.",
+    "capacity": "Two skiffs at a time in the lock.",
+    "services": "Air pumps, pressure sensors and gate controls watched by Port Security Command.",
+    "m2_per_person": 2000,
+}
+
+PORT_SECURITY_COMMAND = {
+    "mode": "ring",
+    "floors": [("Ground floor", 5.0, 1), ("Command floor", 6.0, 1), ("Office floor", 4.2, 1), ("Secure basement", 4.5, 1, "below")],
+    "wing": 24, "hall_max_m2": 2600,
+    "halls": [{"name": "Port command room", "span": 2,
+               "about": "The one room that watches every hull door of the port: every gate, berth, lock and airlock. From here the "
+                        "duty commander can lock them all down at once.",
+               "inside": [{"name": "Hull door wall", "at": (0.05, 0.05, 0.9, 0.08),
+                           "about": "A wall of screens showing every hull door of the port, its camera and whether it is open, closed or locked."},
+                          {"name": "Commander's platform", "at": (0.4, 0.72, 0.2, 0.14),
+                           "about": "The duty commander's raised desk, with the port-wide lockdown switch."},
+                          {"name": "Watch desks", "at": (0.12, 0.35, 0.76, 0.22),
+                           "about": "Rows of desks where watch officers each mind one stretch of the hull front."}]}],
+    "court": {"name": "Secure courtyard", "outdoor": True, "about": "A walled courtyard inside the building, with no way in from the street."},
+    "rooms": [
+        [R("Entrance and screening", 120, "Everyone passes a guard desk and a scanner before going any further."),
+         R("Guard room", 80, "The guards who protect the building itself."),
+         R("Armoury", 60, "Locked store for the port guard's weapons and armour."),
+         R("Duty officer's office", 30, "The duty officer runs the shift and answers to the commander."),
+         R("Briefing room", 90, "Each watch is briefed here before it takes over the command room."),
+         R("Lockdown drill room", 120, "A copy of the command desks where watch officers practise lockdowns and breaches."),
+         _LOCKERS, WC_STAFF, F("Guard offices", 30, "Offices for the port guard's officers and planners.")],
+        [R("Liaison room", 80, "Officers from Customs & Border Hq, the harbourmasters and Gate Operations sit here beside the guard."),
+         R("Crisis room", 70, "A closed room where the commander and the liaisons decide what to do in a serious incident."),
+         R("Communications room", 60, "Radio, phone and data links to every guard post, berth, harbourmaster and the ship's command."),
+         R("Quiet room", 25, "A dark room where a watch officer can step away for a few minutes.", 2),
+         KITCHENETTE, WC_STAFF, F("Watch offices", 30, "Offices for watch officers writing up their logs.")],
+        [R("Commander's office", 60, "The office of the Port Security commander."),
+         R("Intelligence room", 90, "Analysts study ship lists, warnings and patterns to spot trouble before it arrives."),
+         R("Records room", 60, "Logs of every door opening, lockdown and incident, kept for inquiries."),
+         R("Training room", 90, "Classes for new watch officers and the port guard."),
+         R("Mess", 120, "Meals for the staff of every watch."),
+         WC_STAFF, F("Offices", 30, "Offices for the port security staff.")],
+        [R("Backup command room", 300, "A second command room below deck that takes over if the main one is lost."),
+         R("Server room", 200, "The computers and recorders behind every camera, lock and screen in the port."),
+         R("Battery room", 160, "Batteries that keep the command room and every door lock working if the power fails."),
+         F("Secure store", 120, "Locked stores for spares, radios and emergency kit.")],
+    ],
+    "structure": "Hardened reinforced concrete frame with blast-resistant glazing; raised floors for cables; duplicate power and data feeds.",
+    "look": "A low, solid command block in charcoal panels with a blue light band and narrow tinted windows, with radio masts on "
+            "its roof and a walled courtyard. " + PORT_STYLE,
+    "entrances": "One guarded entrance with screening from the street; a vehicle gate to the secure courtyard.",
+    "capacity": "About {people} staff over three watches; the command room seats about 40 watch officers.",
+    "services": "Sees and can lock every hull door of the port; duplicate power, data and radio links; battery back-up.",
+    "m2_per_person": 25,
+}
+
+PORT_GUARD_STATION = {
+    "mode": "ring",
+    "floors": [("Ground floor", 5.0, 1), ("Upper floor", 4.2, 2)],
+    "wing": 24, "hall_max_m2": 3000,
+    "halls": [{"name": "Patrol vehicle garage", "span": 1,
+               "about": "Garage for the port guard's patrol cars and vans, each parked facing the doors, ready to go.",
+               "bays": {"name": "Patrol bay", "width": 8, "max": 24,
+                        "about": "One parking bay for a patrol car or van, with a charger and kit locker."}}],
+    "court": {"name": "Drill yard", "outdoor": True, "about": "An open yard for parade, drills and vehicle checks."},
+    "rooms": [
+        [R("Front desk", 80, "Where the public and ship crews report trouble and ask for the guard."),
+         R("Guard room", 120, "Guards on duty wait here for calls from Port Security Command."),
+         R("Cutter crews' ready room", 120, "The crews of the patrol cutters at the Bow Guard Berth wait here in their kit."),
+         R("Armoury", 80, "Locked store for the guard's weapons, armour and ammunition."),
+         R("Holding cells", 120, "Short-stay cells for people held by the guard until police or customs take over."),
+         R("Interview rooms", 30, "Rooms where the guard talks to people it has stopped.", 2),
+         _LOCKERS, WC_STAFF, F("Guard offices", 30, "Offices for sergeants and the station's staff.")],
+        [R("Bunk rooms", 30, "Rooms with bunks where guards on long shifts sleep between calls.", (8, 12)),
+         R("Mess", 150, "Hot meals at any hour for guards and cutter crews."),
+         R("Kitchen", 80, "Cooks for the mess."),
+         R("Gym", 150, "Weights and machines to keep the guard fit."),
+         R("Briefing room", 90, "Each shift is briefed here on ships arriving and any warnings."),
+         R("Shower room", 30, "Showers and changing space.", 2),
+         WC_STAFF, F("Offices", 30, "Offices for the guard's officers, training and planning.")],
+    ],
+    "structure": "Reinforced concrete frame with a hardened ground floor and a steel-roofed garage.",
+    "look": "A three-storey guard station in charcoal panels with a blue light band, a row of garage doors onto the street and a "
+            "walled drill yard behind. " + PORT_STYLE,
+    "entrances": "Public front desk door; garage doors for the patrol vehicles; a gate to the Bow Guard Berth.",
+    "capacity": "About {people} guards and cutter crew over three shifts.",
+    "services": "Radio links to Port Security Command and the Bow Guard Berth, vehicle chargers, holding cells.",
+    "m2_per_person": 40,
+}
+
+BORDER_POST = {
+    "mode": "ring",
+    "floors": [("Clearance floor", 5.0, 1), ("Office floor", 4.2, 1)],
+    "wing": 24, "hall_max_m2": 3500,
+    "halls": [{"name": "Passport control hall", "span": 1,
+               "about": "Crews and passengers from the bow berths queue here to show their papers and be cleared into the ship.",
+               "inside": [{"name": "Passport desks", "at": (0.1, 0.4, 0.8, 0.12),
+                           "about": "A row of booths where border officers check papers and faces."},
+                          {"name": "Queue lanes", "at": (0.1, 0.1, 0.8, 0.25),
+                           "about": "Railed lanes that keep the queue in order."},
+                          {"name": "Scan gates", "at": (0.1, 0.62, 0.8, 0.1),
+                           "about": "Walk-through scanners everyone passes after the desks."}]}],
+    "court": {"name": "Light court", "outdoor": True,
+              "about": "An open court in the middle of the building that brings light and air to the inner rooms."},
+    "rooms": [
+        [R("Customs counters", 200, "Crews and travellers declare goods and pay any duty."),
+         R("Baggage search room", 150, "Customs officers open and search bags picked out by the scanners."),
+         R("Health check room", 80, "Port Health staff check anyone who looks unwell and send them on to Port Health if needed."),
+         R("Interview rooms", 30, "Private rooms where officers question travellers.", 3),
+         R("Holding room", 60, "A secure room where people refused entry wait for the guard or a ship back."),
+         R("Red and green channels", 200, "The way out: green with nothing to declare, red to see a customs officer."),
+         SECURITY, WC, WC_STAFF, F("Officers' room", 40, "Desks and lockers for the border and customs officers on duty.")],
+        [R("Chief officer's office", 40, "The officer in charge of the post."),
+         R("Records room", 60, "Papers and logs of everyone cleared here."),
+         R("Training room", 80, "Classes for border and customs officers."),
+         R("Mess", 100, "Meals and a rest area for the officers."),
+         KITCHENETTE, WC_STAFF, F("Offices", 30, "Offices for the border and customs staff.")],
+    ],
+    "structure": "Reinforced concrete frame on a 9 m grid; a column-free clearance hall under a steel roof.",
+    "look": "A long two-storey clearance building in graphite panels with a lit glass front onto the dock road and a slim blue light "
+            "band. " + PORT_STYLE,
+    "entrances": "Arrivals door from the bow berths; exit door to the street after the channels; staff door at the back.",
+    "capacity": "About 800 crew and travellers an hour; {people} staff.",
+    "services": "Passport desks and scanners linked to Customs & Border Hq; baggage scanners; holding room.",
+    "m2_per_person": 30,
+}
+
+
+def first_aid_post(where):
+    return {
+        "mode": "ring",
+        "floors": [("Ground floor", 4.5, 1), ("Upper floor", 4.0, 1)],
+        "wing": 20, "hall_max_m2": 1500,
+        "halls": [{"name": "Ambulance bay", "span": 1,
+                   "about": "A covered bay where ambulances wait, ready to go to any berth or airlock at %s." % where,
+                   "bays": {"name": "Ambulance stall", "width": 6, "max": 6,
+                            "about": "One parking stall for an ambulance or rescue cart, with a charger and kit locker."}}],
+        "court": {"name": "Garden court", "outdoor": True, "about": "A small garden where staff and patients get some air."},
+        "rooms": [
+            [R("Triage desk and waiting", 120, "Patients are checked here and seen in order of need."),
+             R("Treatment bays", 30, "Curtained bays with a trolley, oxygen and monitors.", 6),
+             R("Resuscitation room", 60, "For the most serious cases: a ventilator, defibrillator and full emergency kit."),
+             R("Decontamination room", 50, "Showers and kit to clean off fuel, chemicals or vacuum frost before treatment."),
+             R("Pharmacy store", 30, "Locked store of medicines and dressings."),
+             R("Nurses' station", 30, "Nurses watch every bay from here."),
+             WC, CLEAN, F("Treatment room", 25, "A private room with a couch and equipment for stitching, burns and minor injuries.")],
+            [R("Crew rest room", 60, "Paramedics and nurses rest here between calls."),
+             R("Bunk rooms", 20, "Rooms with bunks for crews on night shifts.", 4),
+             R("Training room", 60, "Classes in first aid, rescue and suited-casualty care."),
+             R("Manager's office", 25, "The post's manager plans rotas and supplies."),
+             KITCHENETTE, WC_STAFF, F("Medical store", 30, "Spare stretchers, oxygen, dressings and suits.")],
+        ],
+        "structure": "Concrete frame on an 8 m grid; covered ambulance bay under a steel canopy.",
+        "look": "A small two-storey post in white panels with a red edge band and a red-lit ambulance bay door. " + PORT_STYLE,
+        "entrances": "Patient entrance at the front; ambulance doors on the street; staff door at the back.",
+        "capacity": "6 treatment bays and a resuscitation room; {people} staff over three shifts.",
+        "services": "Oxygen, emergency power, decontamination showers, a direct line to Port Health and the Medical Centre.",
+        "m2_per_person": 40,
+    }
+
+
+CARGO_TELEPORT_HALL = {
+    "mode": "hall",
+    "floors": [("Pad floor", 12.0, 1), ("Control gallery", 5.0, 1)],
+    "support": 30,
+    "halls": [{"name": "Teleport pad hall", "span": "all",
+               "about": "The hall of cargo teleport pads. Loads are set on a pad and sent straight down to Deck 8; ore, parts and "
+                        "stores come back up the same way. Cargo only: no person ever stands on a pad when it is live.",
+               "bays": {"name": "Cargo teleport pad", "count": 6,
+                        "about": "One cargo teleport pad, ringed by a safety rail, sized for a full container. Sends cargo to Deck 8 and "
+                                 "receives cargo from it."}}],
+    "rooms": [
+        [R("Load reception dock", 600, "Trucks and tugs from the Freight Gate, the bonded warehouses and Cargo Customs drop their loads here."),
+         R("Customs seal check", 200, "Customs officers check the seal and papers of every load before it may be sent."),
+         R("Load scanners", 200, "Scanners look inside every load, so nothing living and nothing forbidden goes on a pad."),
+         R("Load staging", 800, "Loads wait in numbered lanes for their turn on a pad."),
+         R("Received cargo hall", 600, "Cargo arriving from Deck 8 is checked and handed to trucks here."),
+         _LOCKERS, WC_STAFF, F("Store", 60, "Spare straps, pallets and pad parts.")],
+        [R("Teleport control room", 250, "Operators line up each send and receive with Deck 8 and stop a pad if anything is wrong."),
+         R("Pad power room", 300, "The converters that feed each pad its burst of power."),
+         R("Customs liaison office", 60, "The customs officer who signs off every load sent."),
+         R("Engineers' workshop", 150, "Engineers test and repair the pads and their power."),
+         KITCHENETTE, WC_STAFF, F("Offices", 30, "Offices for the hall's planners and managers.")],
+    ],
+    "structure": "Steel portal hall with a long-span roof over the pads; heavy reinforced pad bases; concrete control wing.",
+    "look": "A tall windowless hall in gunmetal panels with a band of pale blue light round its top, six round pads glowing faintly "
+            "inside, and a glazed control gallery overlooking them. " + PORT_STYLE,
+    "entrances": "Wide truck doors to the load reception dock and the received cargo hall; a staff door to the control wing. No "
+                 "public entrance.",
+    "capacity": "Six cargo teleport pads; {people} staff over three shifts.",
+    "services": "Cargo-only teleport pads to Deck 8; load scanners and seals checked by customs before every send; pad power converters.",
+    "m2_per_person": 120,
+}
+
+PROGRAMS += [
+    (r"^Arrivals Crew Airlocks$", airlocks("the Arrivals hull front", 5)),
+    (r"^Bow Docks Crew Airlocks$", airlocks("the Bow Docks hull front", 5)),
+    (r"^Stern Docks Crew Airlocks$", airlocks("the Stern Docks hull front", 10)),
+    (r"^Bow Guard Berth$", guard_berth("bow")),
+    (r"^Stern Guard Berth$", guard_berth("stern")),
+    (r"^Freight Gate$", FREIGHT_GATE),
+    (r"^Freight Apron$", FREIGHT_APRON),
+    (r"^Skiff Lock$", SKIFF_LOCK),
+    (r"^Port Security Command$", PORT_SECURITY_COMMAND),
+    (r"^Port Guard Station$", PORT_GUARD_STATION),
+    (r"^Bow Docks Border Post$", BORDER_POST),
+    (r"^Bow Docks First Aid Post$", first_aid_post("the Bow Docks")),
+    (r"^Stern Docks First Aid Post$", first_aid_post("the Stern Docks")),
+    (r"^Cargo Teleport Hall$", CARGO_TELEPORT_HALL),
+]

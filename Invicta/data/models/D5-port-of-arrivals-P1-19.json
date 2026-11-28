@@ -1,0 +1,156 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-port-of-arrivals-P1-19",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  40.0,
+  251.2
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. Canon.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Lock floor",
+   "z_m": 0.0,
+   "height_m": 10.0,
+   "status": "canon"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Outer lock gate",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     6.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0
+    ],
+    [
+     40.0,
+     6.0
+    ]
+   ],
+   "about": "The lock's outer gate: the 131 ft (40 m) hull door skiffs fly in and out through.",
+   "status": "canon"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Lock chamber",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     6.0
+    ],
+    [
+     40.0,
+     6.0
+    ],
+    [
+     40.0,
+     66.1
+    ],
+    [
+     0.0,
+     66.1
+    ]
+   ],
+   "about": "A sealed chamber, 131 × 197 ft (40 × 60 m), that holds two skiffs while the air is pumped out or back in.",
+   "status": "canon"
+  },
+  {
+   "id": "E003",
+   "type": "room",
+   "name": "Inner lock gate",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     66.1
+    ],
+    [
+     40.0,
+     66.1
+    ],
+    [
+     40.0,
+     72.1
+    ],
+    [
+     0.0,
+     72.1
+    ]
+   ],
+   "about": "The inner gate between the lock chamber and the channel to the marina.",
+   "status": "canon"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Skiff channel",
+   "level": "L1",
+   "outline_m": [
+    [
+     40.0,
+     72.1
+    ],
+    [
+     40.0,
+     251.2
+    ],
+    [
+     0.0,
+     251.2
+    ],
+    [
+     0.0,
+     72.1
+    ]
+   ],
+   "about": "The channel skiffs taxi along from the lock to the Skiff Marina basin.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E005",
+   "type": "fixture",
+   "name": "Lock control booth",
+   "level": "L1",
+   "outline_m": [
+    [
+     2.0,
+     143.7
+    ],
+    [
+     14.0,
+     143.7
+    ],
+    [
+     14.0,
+     154.5
+    ],
+    [
+     2.0,
+     154.5
+    ]
+   ],
+   "about": "Lock keepers open and close the gates and pump the chamber from here.",
+   "parent": "E004",
+   "status": "canon"
+  }
+ ],
+ "updated": "2026-11-28"
+}

@@ -1,0 +1,10603 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-port-of-arrivals-P1-20",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  200.0,
+  300.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. Canon.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Clearance floor",
+   "z_m": 0.0,
+   "height_m": 5.0,
+   "status": "canon"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Office floor",
+   "z_m": 5.0,
+   "height_m": 4.2,
+   "status": "canon"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Passport control hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     47.0
+    ],
+    [
+     24.0,
+     24.0
+    ],
+    [
+     176.0,
+     24.0
+    ],
+    [
+     176.0,
+     47.0
+    ]
+   ],
+   "about": "Crews and passengers from the bow berths queue here to show their papers and be cleared into the ship.",
+   "status": "canon"
+  },
+  {
+   "id": "E002",
+   "type": "fixture",
+   "name": "Passport desks",
+   "level": "L1",
+   "outline_m": [
+    [
+     39.2,
+     33.2
+    ],
+    [
+     160.8,
+     33.2
+    ],
+    [
+     160.8,
+     36.0
+    ],
+    [
+     39.2,
+     36.0
+    ]
+   ],
+   "about": "A row of booths where border officers check papers and faces.",
+   "parent": "E001",
+   "status": "canon"
+  },
+  {
+   "id": "E003",
+   "type": "fixture",
+   "name": "Queue lanes",
+   "level": "L1",
+   "outline_m": [
+    [
+     39.2,
+     26.3
+    ],
+    [
+     160.8,
+     26.3
+    ],
+    [
+     160.8,
+     32.1
+    ],
+    [
+     39.2,
+     32.1
+    ]
+   ],
+   "about": "Railed lanes that keep the queue in order.",
+   "parent": "E001",
+   "status": "canon"
+  },
+  {
+   "id": "E004",
+   "type": "fixture",
+   "name": "Scan gates",
+   "level": "L1",
+   "outline_m": [
+    [
+     39.2,
+     38.3
+    ],
+    [
+     160.8,
+     38.3
+    ],
+    [
+     160.8,
+     40.6
+    ],
+    [
+     39.2,
+     40.6
+    ]
+   ],
+   "about": "Walk-through scanners everyone passes after the desks.",
+   "parent": "E001",
+   "status": "canon"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Light court",
+   "level": "L1",
+   "outline_m": [
+    [
+     176.0,
+     47.0
+    ],
+    [
+     176.0,
+     276.0
+    ],
+    [
+     24.0,
+     276.0
+    ],
+    [
+     24.0,
+     47.0
+    ]
+   ],
+   "about": "An open court in the middle of the building that brings light and air to the inner rooms.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E006",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.0,
+     10.5
+    ],
+    [
+     132.0,
+     13.5
+    ],
+    [
+     13.6,
+     13.5
+    ],
+    [
+     13.6,
+     12.0
+    ],
+    [
+     12.0,
+     12.0
+    ],
+    [
+     12.0,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E007",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     189.5,
+     10.5
+    ],
+    [
+     189.5,
+     76.0
+    ],
+    [
+     186.5,
+     76.0
+    ],
+    [
+     186.5,
+     13.5
+    ],
+    [
+     132.0,
+     13.5
+    ],
+    [
+     132.0,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E008",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     189.5,
+     76.0
+    ],
+    [
+     189.5,
+     196.0
+    ],
+    [
+     186.5,
+     196.0
+    ],
+    [
+     186.5,
+     76.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E009",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     189.5,
+     289.5
+    ],
+    [
+     160.0,
+     289.5
+    ],
+    [
+     160.0,
+     286.5
+    ],
+    [
+     186.5,
+     286.5
+    ],
+    [
+     186.5,
+     196.0
+    ],
+    [
+     189.5,
+     196.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E010",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     160.0,
+     289.5
+    ],
+    [
+     40.0,
+     289.5
+    ],
+    [
+     40.0,
+     286.5
+    ],
+    [
+     160.0,
+     286.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E011",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     289.5
+    ],
+    [
+     10.5,
+     196.0
+    ],
+    [
+     13.5,
+     196.0
+    ],
+    [
+     13.5,
+     286.5
+    ],
+    [
+     40.0,
+     286.5
+    ],
+    [
+     40.0,
+     289.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E012",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     196.0
+    ],
+    [
+     10.5,
+     76.0
+    ],
+    [
+     13.5,
+     76.0
+    ],
+    [
+     13.5,
+     196.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E013",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     76.0
+    ],
+    [
+     10.5,
+     12.0
+    ],
+    [
+     13.6,
+     12.0
+    ],
+    [
+     13.6,
+     13.5
+    ],
+    [
+     13.5,
+     13.5
+    ],
+    [
+     13.5,
+     76.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E014",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     50.2,
+     13.5
+    ],
+    [
+     58.2,
+     13.5
+    ],
+    [
+     58.2,
+     24.0
+    ],
+    [
+     50.2,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E015",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     121.0,
+     13.5
+    ],
+    [
+     129.0,
+     13.5
+    ],
+    [
+     129.0,
+     24.0
+    ],
+    [
+     121.0,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E016",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     186.5,
+     29.3
+    ],
+    [
+     186.5,
+     37.3
+    ],
+    [
+     176.0,
+     37.3
+    ],
+    [
+     176.0,
+     29.3
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E017",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     186.5,
+     100.2
+    ],
+    [
+     186.5,
+     108.2
+    ],
+    [
+     176.0,
+     108.2
+    ],
+    [
+     176.0,
+     100.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E018",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     186.5,
+     171.0
+    ],
+    [
+     186.5,
+     179.0
+    ],
+    [
+     176.0,
+     179.0
+    ],
+    [
+     176.0,
+     171.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E019",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     186.5,
+     241.8
+    ],
+    [
+     186.5,
+     249.8
+    ],
+    [
+     176.0,
+     249.8
+    ],
+    [
+     176.0,
+     241.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E020",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     149.8,
+     286.5
+    ],
+    [
+     141.8,
+     286.5
+    ],
+    [
+     141.8,
+     276.0
+    ],
+    [
+     149.8,
+     276.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E021",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     79.0,
+     286.5
+    ],
+    [
+     71.0,
+     286.5
+    ],
+    [
+     71.0,
+     276.0
+    ],
+    [
+     79.0,
+     276.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E022",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     270.7
+    ],
+    [
+     13.5,
+     262.7
+    ],
+    [
+     24.0,
+     262.7
+    ],
+    [
+     24.0,
+     270.7
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E023",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     199.8
+    ],
+    [
+     13.5,
+     191.8
+    ],
+    [
+     24.0,
+     191.8
+    ],
+    [
+     24.0,
+     199.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E024",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     129.0
+    ],
+    [
+     13.5,
+     121.0
+    ],
+    [
+     24.0,
+     121.0
+    ],
+    [
+     24.0,
+     129.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E025",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     58.2
+    ],
+    [
+     13.5,
+     50.2
+    ],
+    [
+     24.0,
+     50.2
+    ],
+    [
+     24.0,
+     58.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Customs counters",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.3,
+     0.0
+    ],
+    [
+     24.3,
+     10.5
+    ],
+    [
+     10.6,
+     10.5
+    ],
+    [
+     10.6,
+     5.3
+    ],
+    [
+     5.2,
+     5.3
+    ],
+    [
+     5.2,
+     0.0
+    ]
+   ],
+   "about": "Crews and travellers declare goods and pay any duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Baggage search room",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.3,
+     0.0
+    ],
+    [
+     38.6,
+     0.0
+    ],
+    [
+     38.6,
+     10.5
+    ],
+    [
+     24.3,
+     10.5
+    ]
+   ],
+   "about": "Customs officers open and search bags picked out by the scanners.",
+   "status": "canon"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Health check room",
+   "level": "L1",
+   "outline_m": [
+    [
+     38.6,
+     0.0
+    ],
+    [
+     46.2,
+     0.0
+    ],
+    [
+     46.2,
+     10.5
+    ],
+    [
+     38.6,
+     10.5
+    ]
+   ],
+   "about": "Port Health staff check anyone who looks unwell and send them on to Port Health if needed.",
+   "status": "canon"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Interview rooms",
+   "level": "L1",
+   "outline_m": [
+    [
+     46.2,
+     0.0
+    ],
+    [
+     49.9,
+     0.0
+    ],
+    [
+     49.9,
+     10.5
+    ],
+    [
+     46.2,
+     10.5
+    ]
+   ],
+   "about": "Private rooms where officers question travellers.",
+   "status": "canon"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Interview rooms",
+   "level": "L1",
+   "outline_m": [
+    [
+     49.9,
+     0.0
+    ],
+    [
+     53.6,
+     0.0
+    ],
+    [
+     53.6,
+     10.5
+    ],
+    [
+     49.9,
+     10.5
+    ]
+   ],
+   "about": "Private rooms where officers question travellers.",
+   "status": "canon"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Interview rooms",
+   "level": "L1",
+   "outline_m": [
+    [
+     53.6,
+     0.0
+    ],
+    [
+     57.2,
+     0.0
+    ],
+    [
+     57.2,
+     10.5
+    ],
+    [
+     53.6,
+     10.5
+    ]
+   ],
+   "about": "Private rooms where officers question travellers.",
+   "status": "canon"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Holding room",
+   "level": "L1",
+   "outline_m": [
+    [
+     57.2,
+     0.0
+    ],
+    [
+     62.9,
+     0.0
+    ],
+    [
+     62.9,
+     10.5
+    ],
+    [
+     57.2,
+     10.5
+    ]
+   ],
+   "about": "A secure room where people refused entry wait for the guard or a ship back.",
+   "status": "canon"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Red and green channels",
+   "level": "L1",
+   "outline_m": [
+    [
+     62.9,
+     0.0
+    ],
+    [
+     82.0,
+     0.0
+    ],
+    [
+     82.0,
+     10.5
+    ],
+    [
+     62.9,
+     10.5
+    ]
+   ],
+   "about": "The way out: green with nothing to declare, red to see a customs officer.",
+   "status": "canon"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Security desk",
+   "level": "L1",
+   "outline_m": [
+    [
+     82.0,
+     0.0
+    ],
+    [
+     85.8,
+     0.0
+    ],
+    [
+     85.8,
+     10.5
+    ],
+    [
+     82.0,
+     10.5
+    ]
+   ],
+   "about": "Guards watch the cameras and the doors from here.",
+   "status": "canon"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     85.8,
+     0.0
+    ],
+    [
+     91.5,
+     0.0
+    ],
+    [
+     91.5,
+     10.5
+    ],
+    [
+     85.8,
+     10.5
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "canon"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "level": "L1",
+   "outline_m": [
+    [
+     91.5,
+     0.0
+    ],
+    [
+     98.2,
+     0.0
+    ],
+    [
+     98.2,
+     10.5
+    ],
+    [
+     91.5,
+     10.5
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     98.2,
+     0.0
+    ],
+    [
+     109.6,
+     0.0
+    ],
+    [
+     109.6,
+     10.5
+    ],
+    [
+     98.2,
+     10.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     109.6,
+     0.0
+    ],
+    [
+     121.0,
+     0.0
+    ],
+    [
+     121.0,
+     10.5
+    ],
+    [
+     109.6,
+     10.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     121.0,
+     0.0
+    ],
+    [
+     132.5,
+     0.0
+    ],
+    [
+     132.5,
+     10.5
+    ],
+    [
+     121.0,
+     10.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.5,
+     0.0
+    ],
+    [
+     143.9,
+     0.0
+    ],
+    [
+     143.9,
+     10.5
+    ],
+    [
+     132.5,
+     10.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     143.9,
+     0.0
+    ],
+    [
+     155.3,
+     0.0
+    ],
+    [
+     155.3,
+     10.5
+    ],
+    [
+     143.9,
+     10.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     155.3,
+     0.0
+    ],
+    [
+     166.8,
+     0.0
+    ],
+    [
+     166.8,
+     10.5
+    ],
+    [
+     155.3,
+     10.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     166.8,
+     0.0
+    ],
+    [
+     178.2,
+     0.0
+    ],
+    [
+     178.2,
+     10.5
+    ],
+    [
+     166.8,
+     10.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     178.2,
+     0.0
+    ],
+    [
+     189.6,
+     0.0
+    ],
+    [
+     189.6,
+     10.6
+    ],
+    [
+     189.5,
+     10.6
+    ],
+    [
+     189.5,
+     10.5
+    ],
+    [
+     178.2,
+     10.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     189.6,
+     10.6
+    ],
+    [
+     189.6,
+     5.3
+    ],
+    [
+     189.6,
+     0.0
+    ],
+    [
+     200.0,
+     0.0
+    ],
+    [
+     200.0,
+     11.5
+    ],
+    [
+     189.5,
+     11.5
+    ],
+    [
+     189.5,
+     10.6
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     11.5
+    ],
+    [
+     200.0,
+     23.0
+    ],
+    [
+     189.5,
+     23.0
+    ],
+    [
+     189.5,
+     11.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     23.0
+    ],
+    [
+     200.0,
+     34.4
+    ],
+    [
+     189.5,
+     34.4
+    ],
+    [
+     189.5,
+     23.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     34.4
+    ],
+    [
+     200.0,
+     45.8
+    ],
+    [
+     189.5,
+     45.8
+    ],
+    [
+     189.5,
+     34.4
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     45.8
+    ],
+    [
+     200.0,
+     57.3
+    ],
+    [
+     189.5,
+     57.3
+    ],
+    [
+     189.5,
+     45.8
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     57.3
+    ],
+    [
+     200.0,
+     68.7
+    ],
+    [
+     189.5,
+     68.7
+    ],
+    [
+     189.5,
+     57.3
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     68.7
+    ],
+    [
+     200.0,
+     80.1
+    ],
+    [
+     189.5,
+     80.1
+    ],
+    [
+     189.5,
+     68.7
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     80.1
+    ],
+    [
+     200.0,
+     91.5
+    ],
+    [
+     189.5,
+     91.5
+    ],
+    [
+     189.5,
+     80.1
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     91.5
+    ],
+    [
+     200.0,
+     103.0
+    ],
+    [
+     189.5,
+     103.0
+    ],
+    [
+     189.5,
+     91.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     103.0
+    ],
+    [
+     200.0,
+     114.4
+    ],
+    [
+     189.5,
+     114.4
+    ],
+    [
+     189.5,
+     103.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     114.4
+    ],
+    [
+     200.0,
+     125.8
+    ],
+    [
+     189.5,
+     125.8
+    ],
+    [
+     189.5,
+     114.4
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     125.8
+    ],
+    [
+     200.0,
+     137.3
+    ],
+    [
+     189.5,
+     137.3
+    ],
+    [
+     189.5,
+     125.8
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     137.3
+    ],
+    [
+     200.0,
+     148.7
+    ],
+    [
+     189.5,
+     148.7
+    ],
+    [
+     189.5,
+     137.3
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     148.7
+    ],
+    [
+     200.0,
+     160.1
+    ],
+    [
+     189.5,
+     160.1
+    ],
+    [
+     189.5,
+     148.7
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     160.1
+    ],
+    [
+     200.0,
+     171.5
+    ],
+    [
+     189.5,
+     171.5
+    ],
+    [
+     189.5,
+     160.1
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     171.5
+    ],
+    [
+     200.0,
+     183.0
+    ],
+    [
+     189.5,
+     183.0
+    ],
+    [
+     189.5,
+     171.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     183.0
+    ],
+    [
+     200.0,
+     194.4
+    ],
+    [
+     189.5,
+     194.4
+    ],
+    [
+     189.5,
+     183.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     194.4
+    ],
+    [
+     200.0,
+     205.8
+    ],
+    [
+     189.5,
+     205.8
+    ],
+    [
+     189.5,
+     194.4
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     205.8
+    ],
+    [
+     200.0,
+     217.3
+    ],
+    [
+     189.5,
+     217.3
+    ],
+    [
+     189.5,
+     205.8
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E064",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     217.3
+    ],
+    [
+     200.0,
+     228.7
+    ],
+    [
+     189.5,
+     228.7
+    ],
+    [
+     189.5,
+     217.3
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E065",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     228.7
+    ],
+    [
+     200.0,
+     240.1
+    ],
+    [
+     189.5,
+     240.1
+    ],
+    [
+     189.5,
+     228.7
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E066",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     240.1
+    ],
+    [
+     200.0,
+     251.5
+    ],
+    [
+     189.5,
+     251.5
+    ],
+    [
+     189.5,
+     240.1
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E067",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     251.5
+    ],
+    [
+     200.0,
+     263.0
+    ],
+    [
+     189.5,
+     263.0
+    ],
+    [
+     189.5,
+     251.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E068",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     263.0
+    ],
+    [
+     200.0,
+     274.4
+    ],
+    [
+     189.5,
+     274.4
+    ],
+    [
+     189.5,
+     263.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E069",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     274.4
+    ],
+    [
+     200.0,
+     285.8
+    ],
+    [
+     189.5,
+     285.8
+    ],
+    [
+     189.5,
+     274.4
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E070",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.0,
+     285.8
+    ],
+    [
+     200.0,
+     300.0
+    ],
+    [
+     192.2,
+     300.0
+    ],
+    [
+     192.2,
+     294.6
+    ],
+    [
+     192.2,
+     289.4
+    ],
+    [
+     189.5,
+     289.4
+    ],
+    [
+     189.5,
+     285.8
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E071",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     192.2,
+     300.0
+    ],
+    [
+     180.8,
+     300.0
+    ],
+    [
+     180.8,
+     289.5
+    ],
+    [
+     189.5,
+     289.5
+    ],
+    [
+     189.5,
+     289.4
+    ],
+    [
+     192.2,
+     289.4
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E072",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.8,
+     300.0
+    ],
+    [
+     169.4,
+     300.0
+    ],
+    [
+     169.4,
+     289.5
+    ],
+    [
+     180.8,
+     289.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E073",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     169.4,
+     300.0
+    ],
+    [
+     158.0,
+     300.0
+    ],
+    [
+     158.0,
+     289.5
+    ],
+    [
+     169.4,
+     289.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E074",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     158.0,
+     300.0
+    ],
+    [
+     146.5,
+     300.0
+    ],
+    [
+     146.5,
+     289.5
+    ],
+    [
+     158.0,
+     289.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E075",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     146.5,
+     300.0
+    ],
+    [
+     135.1,
+     300.0
+    ],
+    [
+     135.1,
+     289.5
+    ],
+    [
+     146.5,
+     289.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E076",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     135.1,
+     300.0
+    ],
+    [
+     123.7,
+     300.0
+    ],
+    [
+     123.7,
+     289.5
+    ],
+    [
+     135.1,
+     289.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E077",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     123.7,
+     300.0
+    ],
+    [
+     112.2,
+     300.0
+    ],
+    [
+     112.2,
+     289.5
+    ],
+    [
+     123.7,
+     289.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E078",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     112.2,
+     300.0
+    ],
+    [
+     100.8,
+     300.0
+    ],
+    [
+     100.8,
+     289.5
+    ],
+    [
+     112.2,
+     289.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E079",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     100.8,
+     300.0
+    ],
+    [
+     89.4,
+     300.0
+    ],
+    [
+     89.4,
+     289.5
+    ],
+    [
+     100.8,
+     289.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E080",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     89.4,
+     300.0
+    ],
+    [
+     78.0,
+     300.0
+    ],
+    [
+     78.0,
+     289.5
+    ],
+    [
+     89.4,
+     289.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E081",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     78.0,
+     300.0
+    ],
+    [
+     66.5,
+     300.0
+    ],
+    [
+     66.5,
+     289.5
+    ],
+    [
+     78.0,
+     289.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E082",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     66.5,
+     300.0
+    ],
+    [
+     55.1,
+     300.0
+    ],
+    [
+     55.1,
+     289.5
+    ],
+    [
+     66.5,
+     289.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E083",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     55.1,
+     300.0
+    ],
+    [
+     43.7,
+     300.0
+    ],
+    [
+     43.7,
+     289.5
+    ],
+    [
+     55.1,
+     289.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E084",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     43.7,
+     300.0
+    ],
+    [
+     32.2,
+     300.0
+    ],
+    [
+     32.2,
+     289.5
+    ],
+    [
+     43.7,
+     289.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E085",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     32.2,
+     300.0
+    ],
+    [
+     20.8,
+     300.0
+    ],
+    [
+     20.8,
+     289.5
+    ],
+    [
+     32.2,
+     289.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E086",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     20.8,
+     300.0
+    ],
+    [
+     9.4,
+     300.0
+    ],
+    [
+     9.4,
+     289.4
+    ],
+    [
+     10.5,
+     289.4
+    ],
+    [
+     10.5,
+     289.5
+    ],
+    [
+     20.8,
+     289.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E087",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     9.4,
+     289.4
+    ],
+    [
+     9.4,
+     294.7
+    ],
+    [
+     9.4,
+     300.0
+    ],
+    [
+     0.0,
+     300.0
+    ],
+    [
+     0.0,
+     287.5
+    ],
+    [
+     10.5,
+     287.5
+    ],
+    [
+     10.5,
+     289.4
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E088",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     287.5
+    ],
+    [
+     0.0,
+     276.0
+    ],
+    [
+     10.5,
+     276.0
+    ],
+    [
+     10.5,
+     287.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E089",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     276.0
+    ],
+    [
+     0.0,
+     264.6
+    ],
+    [
+     10.5,
+     264.6
+    ],
+    [
+     10.5,
+     276.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E090",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     264.6
+    ],
+    [
+     0.0,
+     253.2
+    ],
+    [
+     10.5,
+     253.2
+    ],
+    [
+     10.5,
+     264.6
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E091",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     253.2
+    ],
+    [
+     0.0,
+     241.7
+    ],
+    [
+     10.5,
+     241.7
+    ],
+    [
+     10.5,
+     253.2
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E092",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     241.7
+    ],
+    [
+     0.0,
+     230.3
+    ],
+    [
+     10.5,
+     230.3
+    ],
+    [
+     10.5,
+     241.7
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E093",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     230.3
+    ],
+    [
+     0.0,
+     218.9
+    ],
+    [
+     10.5,
+     218.9
+    ],
+    [
+     10.5,
+     230.3
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E094",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     218.9
+    ],
+    [
+     0.0,
+     207.5
+    ],
+    [
+     10.5,
+     207.5
+    ],
+    [
+     10.5,
+     218.9
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E095",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     207.5
+    ],
+    [
+     0.0,
+     196.0
+    ],
+    [
+     10.5,
+     196.0
+    ],
+    [
+     10.5,
+     207.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E096",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     196.0
+    ],
+    [
+     0.0,
+     184.6
+    ],
+    [
+     10.5,
+     184.6
+    ],
+    [
+     10.5,
+     196.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E097",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     184.6
+    ],
+    [
+     0.0,
+     173.2
+    ],
+    [
+     10.5,
+     173.2
+    ],
+    [
+     10.5,
+     184.6
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E098",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     173.2
+    ],
+    [
+     0.0,
+     161.7
+    ],
+    [
+     10.5,
+     161.7
+    ],
+    [
+     10.5,
+     173.2
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E099",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     161.7
+    ],
+    [
+     0.0,
+     150.3
+    ],
+    [
+     10.5,
+     150.3
+    ],
+    [
+     10.5,
+     161.7
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E100",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     150.3
+    ],
+    [
+     0.0,
+     138.9
+    ],
+    [
+     10.5,
+     138.9
+    ],
+    [
+     10.5,
+     150.3
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E101",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     138.9
+    ],
+    [
+     0.0,
+     127.5
+    ],
+    [
+     10.5,
+     127.5
+    ],
+    [
+     10.5,
+     138.9
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E102",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     127.5
+    ],
+    [
+     0.0,
+     116.0
+    ],
+    [
+     10.5,
+     116.0
+    ],
+    [
+     10.5,
+     127.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E103",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     116.0
+    ],
+    [
+     0.0,
+     104.6
+    ],
+    [
+     10.5,
+     104.6
+    ],
+    [
+     10.5,
+     116.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E104",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     104.6
+    ],
+    [
+     0.0,
+     93.2
+    ],
+    [
+     10.5,
+     93.2
+    ],
+    [
+     10.5,
+     104.6
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E105",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     93.2
+    ],
+    [
+     0.0,
+     81.7
+    ],
+    [
+     10.5,
+     81.7
+    ],
+    [
+     10.5,
+     93.2
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E106",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     81.7
+    ],
+    [
+     0.0,
+     70.3
+    ],
+    [
+     10.5,
+     70.3
+    ],
+    [
+     10.5,
+     81.7
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E107",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     70.3
+    ],
+    [
+     0.0,
+     58.9
+    ],
+    [
+     10.5,
+     58.9
+    ],
+    [
+     10.5,
+     70.3
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E108",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     58.9
+    ],
+    [
+     0.0,
+     47.5
+    ],
+    [
+     10.5,
+     47.5
+    ],
+    [
+     10.5,
+     58.9
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E109",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     47.5
+    ],
+    [
+     0.0,
+     36.0
+    ],
+    [
+     10.5,
+     36.0
+    ],
+    [
+     10.5,
+     47.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E110",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     24.6
+    ],
+    [
+     10.5,
+     24.6
+    ],
+    [
+     10.5,
+     36.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E111",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     24.6
+    ],
+    [
+     0.0,
+     13.2
+    ],
+    [
+     10.5,
+     13.2
+    ],
+    [
+     10.5,
+     24.6
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E112",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     13.2
+    ],
+    [
+     0.0,
+     5.3
+    ],
+    [
+     10.6,
+     5.3
+    ],
+    [
+     10.6,
+     10.5
+    ],
+    [
+     10.5,
+     10.5
+    ],
+    [
+     10.5,
+     13.2
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E113",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     30.2,
+     13.5
+    ],
+    [
+     30.2,
+     24.0
+    ],
+    [
+     24.1,
+     24.0
+    ],
+    [
+     24.1,
+     18.8
+    ],
+    [
+     18.8,
+     18.8
+    ],
+    [
+     18.8,
+     13.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E114",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     30.2,
+     13.5
+    ],
+    [
+     41.6,
+     13.5
+    ],
+    [
+     41.6,
+     24.0
+    ],
+    [
+     30.2,
+     24.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E115",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     41.6,
+     13.5
+    ],
+    [
+     50.2,
+     13.5
+    ],
+    [
+     50.2,
+     24.0
+    ],
+    [
+     41.6,
+     24.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E116",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     58.2,
+     13.5
+    ],
+    [
+     69.6,
+     13.5
+    ],
+    [
+     69.6,
+     24.0
+    ],
+    [
+     58.2,
+     24.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E117",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     69.6,
+     13.5
+    ],
+    [
+     81.0,
+     13.5
+    ],
+    [
+     81.0,
+     24.0
+    ],
+    [
+     69.6,
+     24.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E118",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     81.0,
+     13.5
+    ],
+    [
+     92.5,
+     13.5
+    ],
+    [
+     92.5,
+     24.0
+    ],
+    [
+     81.0,
+     24.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E119",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     92.5,
+     13.5
+    ],
+    [
+     103.9,
+     13.5
+    ],
+    [
+     103.9,
+     24.0
+    ],
+    [
+     92.5,
+     24.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E120",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     103.9,
+     13.5
+    ],
+    [
+     115.3,
+     13.5
+    ],
+    [
+     115.3,
+     24.0
+    ],
+    [
+     103.9,
+     24.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E121",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     115.3,
+     13.5
+    ],
+    [
+     121.0,
+     13.5
+    ],
+    [
+     121.0,
+     24.0
+    ],
+    [
+     115.3,
+     24.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E122",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     129.0,
+     13.5
+    ],
+    [
+     140.4,
+     13.5
+    ],
+    [
+     140.4,
+     24.0
+    ],
+    [
+     129.0,
+     24.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E123",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     140.4,
+     13.5
+    ],
+    [
+     151.9,
+     13.5
+    ],
+    [
+     151.9,
+     24.0
+    ],
+    [
+     140.4,
+     24.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E124",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     151.9,
+     13.5
+    ],
+    [
+     163.3,
+     13.5
+    ],
+    [
+     163.3,
+     24.0
+    ],
+    [
+     151.9,
+     24.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E125",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     163.3,
+     13.5
+    ],
+    [
+     174.7,
+     13.5
+    ],
+    [
+     174.7,
+     24.0
+    ],
+    [
+     163.3,
+     24.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E126",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     13.5
+    ],
+    [
+     186.5,
+     23.6
+    ],
+    [
+     181.2,
+     23.6
+    ],
+    [
+     175.9,
+     23.6
+    ],
+    [
+     175.9,
+     24.0
+    ],
+    [
+     174.7,
+     24.0
+    ],
+    [
+     174.7,
+     13.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E127",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     23.6
+    ],
+    [
+     186.5,
+     29.3
+    ],
+    [
+     176.0,
+     29.3
+    ],
+    [
+     176.0,
+     24.0
+    ],
+    [
+     175.9,
+     24.0
+    ],
+    [
+     175.9,
+     23.6
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E128",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     37.3
+    ],
+    [
+     186.5,
+     48.8
+    ],
+    [
+     176.0,
+     48.8
+    ],
+    [
+     176.0,
+     37.3
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E129",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     48.8
+    ],
+    [
+     186.5,
+     60.2
+    ],
+    [
+     176.0,
+     60.2
+    ],
+    [
+     176.0,
+     48.8
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E130",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     60.2
+    ],
+    [
+     186.5,
+     71.6
+    ],
+    [
+     176.0,
+     71.6
+    ],
+    [
+     176.0,
+     60.2
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E131",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     71.6
+    ],
+    [
+     186.5,
+     83.0
+    ],
+    [
+     176.0,
+     83.0
+    ],
+    [
+     176.0,
+     71.6
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E132",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     83.0
+    ],
+    [
+     186.5,
+     94.5
+    ],
+    [
+     176.0,
+     94.5
+    ],
+    [
+     176.0,
+     83.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E133",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     94.5
+    ],
+    [
+     186.5,
+     100.2
+    ],
+    [
+     176.0,
+     100.2
+    ],
+    [
+     176.0,
+     94.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E134",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     108.2
+    ],
+    [
+     186.5,
+     119.6
+    ],
+    [
+     176.0,
+     119.6
+    ],
+    [
+     176.0,
+     108.2
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E135",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     119.6
+    ],
+    [
+     186.5,
+     131.0
+    ],
+    [
+     176.0,
+     131.0
+    ],
+    [
+     176.0,
+     119.6
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E136",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     131.0
+    ],
+    [
+     186.5,
+     142.5
+    ],
+    [
+     176.0,
+     142.5
+    ],
+    [
+     176.0,
+     131.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E137",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     142.5
+    ],
+    [
+     186.5,
+     153.9
+    ],
+    [
+     176.0,
+     153.9
+    ],
+    [
+     176.0,
+     142.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E138",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     153.9
+    ],
+    [
+     186.5,
+     165.3
+    ],
+    [
+     176.0,
+     165.3
+    ],
+    [
+     176.0,
+     153.9
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E139",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     165.3
+    ],
+    [
+     186.5,
+     171.0
+    ],
+    [
+     176.0,
+     171.0
+    ],
+    [
+     176.0,
+     165.3
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E140",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     179.0
+    ],
+    [
+     186.5,
+     190.4
+    ],
+    [
+     176.0,
+     190.4
+    ],
+    [
+     176.0,
+     179.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E141",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     190.4
+    ],
+    [
+     186.5,
+     201.9
+    ],
+    [
+     176.0,
+     201.9
+    ],
+    [
+     176.0,
+     190.4
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E142",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     201.9
+    ],
+    [
+     186.5,
+     213.3
+    ],
+    [
+     176.0,
+     213.3
+    ],
+    [
+     176.0,
+     201.9
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E143",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     213.3
+    ],
+    [
+     186.5,
+     224.7
+    ],
+    [
+     176.0,
+     224.7
+    ],
+    [
+     176.0,
+     213.3
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E144",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     224.7
+    ],
+    [
+     186.5,
+     236.1
+    ],
+    [
+     176.0,
+     236.1
+    ],
+    [
+     176.0,
+     224.7
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E145",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     236.1
+    ],
+    [
+     186.5,
+     241.8
+    ],
+    [
+     176.0,
+     241.8
+    ],
+    [
+     176.0,
+     236.1
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E146",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     249.8
+    ],
+    [
+     186.5,
+     261.3
+    ],
+    [
+     176.0,
+     261.3
+    ],
+    [
+     176.0,
+     249.8
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E147",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     261.3
+    ],
+    [
+     186.5,
+     272.7
+    ],
+    [
+     176.0,
+     272.7
+    ],
+    [
+     176.0,
+     261.3
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E148",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     272.7
+    ],
+    [
+     186.5,
+     286.5
+    ],
+    [
+     178.4,
+     286.5
+    ],
+    [
+     178.4,
+     281.2
+    ],
+    [
+     178.4,
+     275.9
+    ],
+    [
+     176.0,
+     275.9
+    ],
+    [
+     176.0,
+     272.7
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E149",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     178.4,
+     286.5
+    ],
+    [
+     167.0,
+     286.5
+    ],
+    [
+     167.0,
+     276.0
+    ],
+    [
+     176.0,
+     276.0
+    ],
+    [
+     176.0,
+     275.9
+    ],
+    [
+     178.4,
+     275.9
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E150",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     167.0,
+     286.5
+    ],
+    [
+     155.5,
+     286.5
+    ],
+    [
+     155.5,
+     276.0
+    ],
+    [
+     167.0,
+     276.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E151",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     155.5,
+     286.5
+    ],
+    [
+     149.8,
+     286.5
+    ],
+    [
+     149.8,
+     276.0
+    ],
+    [
+     155.5,
+     276.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E152",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     141.8,
+     286.5
+    ],
+    [
+     130.4,
+     286.5
+    ],
+    [
+     130.4,
+     276.0
+    ],
+    [
+     141.8,
+     276.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E153",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     130.4,
+     286.5
+    ],
+    [
+     119.0,
+     286.5
+    ],
+    [
+     119.0,
+     276.0
+    ],
+    [
+     130.4,
+     276.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E154",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     119.0,
+     286.5
+    ],
+    [
+     107.5,
+     286.5
+    ],
+    [
+     107.5,
+     276.0
+    ],
+    [
+     119.0,
+     276.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E155",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     107.5,
+     286.5
+    ],
+    [
+     96.1,
+     286.5
+    ],
+    [
+     96.1,
+     276.0
+    ],
+    [
+     107.5,
+     276.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E156",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     96.1,
+     286.5
+    ],
+    [
+     84.7,
+     286.5
+    ],
+    [
+     84.7,
+     276.0
+    ],
+    [
+     96.1,
+     276.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E157",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     84.7,
+     286.5
+    ],
+    [
+     79.0,
+     286.5
+    ],
+    [
+     79.0,
+     276.0
+    ],
+    [
+     84.7,
+     276.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E158",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     71.0,
+     286.5
+    ],
+    [
+     59.6,
+     286.5
+    ],
+    [
+     59.6,
+     276.0
+    ],
+    [
+     71.0,
+     276.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E159",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     59.6,
+     286.5
+    ],
+    [
+     48.1,
+     286.5
+    ],
+    [
+     48.1,
+     276.0
+    ],
+    [
+     59.6,
+     276.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E160",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     48.1,
+     286.5
+    ],
+    [
+     36.7,
+     286.5
+    ],
+    [
+     36.7,
+     276.0
+    ],
+    [
+     48.1,
+     276.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E161",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     36.7,
+     286.5
+    ],
+    [
+     25.3,
+     286.5
+    ],
+    [
+     25.3,
+     276.0
+    ],
+    [
+     36.7,
+     276.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E162",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     25.3,
+     286.5
+    ],
+    [
+     13.5,
+     286.5
+    ],
+    [
+     13.5,
+     276.4
+    ],
+    [
+     18.8,
+     276.4
+    ],
+    [
+     24.1,
+     276.4
+    ],
+    [
+     24.1,
+     276.0
+    ],
+    [
+     25.3,
+     276.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E163",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     276.4
+    ],
+    [
+     13.5,
+     270.7
+    ],
+    [
+     24.0,
+     270.7
+    ],
+    [
+     24.0,
+     276.0
+    ],
+    [
+     24.1,
+     276.0
+    ],
+    [
+     24.1,
+     276.4
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E164",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     262.7
+    ],
+    [
+     13.5,
+     251.2
+    ],
+    [
+     24.0,
+     251.2
+    ],
+    [
+     24.0,
+     262.7
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E165",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     251.2
+    ],
+    [
+     13.5,
+     239.8
+    ],
+    [
+     24.0,
+     239.8
+    ],
+    [
+     24.0,
+     251.2
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E166",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     239.8
+    ],
+    [
+     13.5,
+     228.4
+    ],
+    [
+     24.0,
+     228.4
+    ],
+    [
+     24.0,
+     239.8
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E167",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     228.4
+    ],
+    [
+     13.5,
+     217.0
+    ],
+    [
+     24.0,
+     217.0
+    ],
+    [
+     24.0,
+     228.4
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E168",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     217.0
+    ],
+    [
+     13.5,
+     205.5
+    ],
+    [
+     24.0,
+     205.5
+    ],
+    [
+     24.0,
+     217.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E169",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     205.5
+    ],
+    [
+     13.5,
+     199.8
+    ],
+    [
+     24.0,
+     199.8
+    ],
+    [
+     24.0,
+     205.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E170",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     191.8
+    ],
+    [
+     13.5,
+     180.4
+    ],
+    [
+     24.0,
+     180.4
+    ],
+    [
+     24.0,
+     191.8
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E171",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     180.4
+    ],
+    [
+     13.5,
+     169.0
+    ],
+    [
+     24.0,
+     169.0
+    ],
+    [
+     24.0,
+     180.4
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E172",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     169.0
+    ],
+    [
+     13.5,
+     157.5
+    ],
+    [
+     24.0,
+     157.5
+    ],
+    [
+     24.0,
+     169.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E173",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     157.5
+    ],
+    [
+     13.5,
+     146.1
+    ],
+    [
+     24.0,
+     146.1
+    ],
+    [
+     24.0,
+     157.5
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E174",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     146.1
+    ],
+    [
+     13.5,
+     134.7
+    ],
+    [
+     24.0,
+     134.7
+    ],
+    [
+     24.0,
+     146.1
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E175",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     134.7
+    ],
+    [
+     13.5,
+     129.0
+    ],
+    [
+     24.0,
+     129.0
+    ],
+    [
+     24.0,
+     134.7
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E176",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     121.0
+    ],
+    [
+     13.5,
+     109.6
+    ],
+    [
+     24.0,
+     109.6
+    ],
+    [
+     24.0,
+     121.0
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E177",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     109.6
+    ],
+    [
+     13.5,
+     98.1
+    ],
+    [
+     24.0,
+     98.1
+    ],
+    [
+     24.0,
+     109.6
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E178",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     98.1
+    ],
+    [
+     13.5,
+     86.7
+    ],
+    [
+     24.0,
+     86.7
+    ],
+    [
+     24.0,
+     98.1
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E179",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     86.7
+    ],
+    [
+     13.5,
+     75.3
+    ],
+    [
+     24.0,
+     75.3
+    ],
+    [
+     24.0,
+     86.7
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E180",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     75.3
+    ],
+    [
+     13.5,
+     63.9
+    ],
+    [
+     24.0,
+     63.9
+    ],
+    [
+     24.0,
+     75.3
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E181",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     63.9
+    ],
+    [
+     13.5,
+     58.2
+    ],
+    [
+     24.0,
+     58.2
+    ],
+    [
+     24.0,
+     63.9
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E182",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     50.2
+    ],
+    [
+     13.5,
+     38.7
+    ],
+    [
+     24.0,
+     38.7
+    ],
+    [
+     24.0,
+     50.2
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E183",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     38.7
+    ],
+    [
+     13.5,
+     27.3
+    ],
+    [
+     24.0,
+     27.3
+    ],
+    [
+     24.0,
+     38.7
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E184",
+   "type": "room",
+   "name": "Officers' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     27.3
+    ],
+    [
+     13.5,
+     18.8
+    ],
+    [
+     24.1,
+     18.8
+    ],
+    [
+     24.1,
+     24.0
+    ],
+    [
+     24.0,
+     24.0
+    ],
+    [
+     24.0,
+     27.3
+    ]
+   ],
+   "about": "Desks and lockers for the border and customs officers on duty.",
+   "status": "canon"
+  },
+  {
+   "id": "E185",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.0,
+     10.5
+    ],
+    [
+     132.0,
+     13.5
+    ],
+    [
+     13.6,
+     13.5
+    ],
+    [
+     13.6,
+     12.0
+    ],
+    [
+     12.0,
+     12.0
+    ],
+    [
+     12.0,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E186",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     189.5,
+     10.5
+    ],
+    [
+     189.5,
+     76.0
+    ],
+    [
+     186.5,
+     76.0
+    ],
+    [
+     186.5,
+     13.5
+    ],
+    [
+     132.0,
+     13.5
+    ],
+    [
+     132.0,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E187",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     189.5,
+     76.0
+    ],
+    [
+     189.5,
+     196.0
+    ],
+    [
+     186.5,
+     196.0
+    ],
+    [
+     186.5,
+     76.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E188",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     189.5,
+     289.5
+    ],
+    [
+     160.0,
+     289.5
+    ],
+    [
+     160.0,
+     286.5
+    ],
+    [
+     186.5,
+     286.5
+    ],
+    [
+     186.5,
+     196.0
+    ],
+    [
+     189.5,
+     196.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E189",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     160.0,
+     289.5
+    ],
+    [
+     40.0,
+     289.5
+    ],
+    [
+     40.0,
+     286.5
+    ],
+    [
+     160.0,
+     286.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E190",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     10.5,
+     289.5
+    ],
+    [
+     10.5,
+     196.0
+    ],
+    [
+     13.5,
+     196.0
+    ],
+    [
+     13.5,
+     286.5
+    ],
+    [
+     40.0,
+     286.5
+    ],
+    [
+     40.0,
+     289.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E191",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     10.5,
+     196.0
+    ],
+    [
+     10.5,
+     76.0
+    ],
+    [
+     13.5,
+     76.0
+    ],
+    [
+     13.5,
+     196.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E192",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     10.5,
+     76.0
+    ],
+    [
+     10.5,
+     12.0
+    ],
+    [
+     13.6,
+     12.0
+    ],
+    [
+     13.6,
+     13.5
+    ],
+    [
+     13.5,
+     13.5
+    ],
+    [
+     13.5,
+     76.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E193",
+   "type": "room",
+   "name": "Chief officer's office",
+   "level": "L2",
+   "outline_m": [
+    [
+     5.2,
+     0.0
+    ],
+    [
+     9.1,
+     0.0
+    ],
+    [
+     9.1,
+     10.6
+    ],
+    [
+     5.2,
+     10.6
+    ]
+   ],
+   "about": "The officer in charge of the post.",
+   "status": "canon"
+  },
+  {
+   "id": "E194",
+   "type": "room",
+   "name": "Records room",
+   "level": "L2",
+   "outline_m": [
+    [
+     9.1,
+     0.0
+    ],
+    [
+     14.8,
+     0.0
+    ],
+    [
+     14.8,
+     10.5
+    ],
+    [
+     10.5,
+     10.5
+    ],
+    [
+     10.5,
+     10.6
+    ],
+    [
+     9.1,
+     10.6
+    ]
+   ],
+   "about": "Papers and logs of everyone cleared here.",
+   "status": "canon"
+  },
+  {
+   "id": "E195",
+   "type": "room",
+   "name": "Training room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.8,
+     0.0
+    ],
+    [
+     22.4,
+     0.0
+    ],
+    [
+     22.4,
+     10.5
+    ],
+    [
+     14.8,
+     10.5
+    ]
+   ],
+   "about": "Classes for border and customs officers.",
+   "status": "canon"
+  },
+  {
+   "id": "E196",
+   "type": "room",
+   "name": "Mess",
+   "level": "L2",
+   "outline_m": [
+    [
+     22.4,
+     0.0
+    ],
+    [
+     31.9,
+     0.0
+    ],
+    [
+     31.9,
+     10.5
+    ],
+    [
+     22.4,
+     10.5
+    ]
+   ],
+   "about": "Meals and a rest area for the officers.",
+   "status": "canon"
+  },
+  {
+   "id": "E197",
+   "type": "room",
+   "name": "Tea point",
+   "level": "L2",
+   "outline_m": [
+    [
+     31.9,
+     0.0
+    ],
+    [
+     35.6,
+     0.0
+    ],
+    [
+     35.6,
+     10.5
+    ],
+    [
+     31.9,
+     10.5
+    ]
+   ],
+   "about": "A small kitchen with a sink, fridge and drinks machine for staff on this floor.",
+   "status": "canon"
+  },
+  {
+   "id": "E198",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "level": "L2",
+   "outline_m": [
+    [
+     35.6,
+     0.0
+    ],
+    [
+     42.3,
+     0.0
+    ],
+    [
+     42.3,
+     10.5
+    ],
+    [
+     35.6,
+     10.5
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E199",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     42.3,
+     0.0
+    ],
+    [
+     50.8,
+     0.0
+    ],
+    [
+     50.8,
+     10.5
+    ],
+    [
+     42.3,
+     10.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E200",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     50.8,
+     0.0
+    ],
+    [
+     59.4,
+     0.0
+    ],
+    [
+     59.4,
+     10.5
+    ],
+    [
+     50.8,
+     10.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E201",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     59.4,
+     0.0
+    ],
+    [
+     68.0,
+     0.0
+    ],
+    [
+     68.0,
+     10.5
+    ],
+    [
+     59.4,
+     10.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E202",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     68.0,
+     0.0
+    ],
+    [
+     76.5,
+     0.0
+    ],
+    [
+     76.5,
+     10.5
+    ],
+    [
+     68.0,
+     10.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E203",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     76.5,
+     0.0
+    ],
+    [
+     85.1,
+     0.0
+    ],
+    [
+     85.1,
+     10.5
+    ],
+    [
+     76.5,
+     10.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E204",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     85.1,
+     0.0
+    ],
+    [
+     93.7,
+     0.0
+    ],
+    [
+     93.7,
+     10.5
+    ],
+    [
+     85.1,
+     10.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E205",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     93.7,
+     0.0
+    ],
+    [
+     102.3,
+     0.0
+    ],
+    [
+     102.3,
+     10.5
+    ],
+    [
+     93.7,
+     10.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E206",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     102.3,
+     0.0
+    ],
+    [
+     110.8,
+     0.0
+    ],
+    [
+     110.8,
+     10.5
+    ],
+    [
+     102.3,
+     10.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E207",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     110.8,
+     0.0
+    ],
+    [
+     119.4,
+     0.0
+    ],
+    [
+     119.4,
+     10.5
+    ],
+    [
+     110.8,
+     10.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E208",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     119.4,
+     0.0
+    ],
+    [
+     128.0,
+     0.0
+    ],
+    [
+     128.0,
+     10.5
+    ],
+    [
+     119.4,
+     10.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E209",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     128.0,
+     0.0
+    ],
+    [
+     136.5,
+     0.0
+    ],
+    [
+     136.5,
+     10.5
+    ],
+    [
+     128.0,
+     10.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E210",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     136.5,
+     0.0
+    ],
+    [
+     145.1,
+     0.0
+    ],
+    [
+     145.1,
+     10.5
+    ],
+    [
+     136.5,
+     10.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E211",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     0.0
+    ],
+    [
+     153.7,
+     0.0
+    ],
+    [
+     153.7,
+     10.5
+    ],
+    [
+     145.1,
+     10.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E212",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     153.7,
+     0.0
+    ],
+    [
+     162.3,
+     0.0
+    ],
+    [
+     162.3,
+     10.5
+    ],
+    [
+     153.7,
+     10.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E213",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     162.3,
+     0.0
+    ],
+    [
+     170.8,
+     0.0
+    ],
+    [
+     170.8,
+     10.5
+    ],
+    [
+     162.3,
+     10.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E214",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     170.8,
+     0.0
+    ],
+    [
+     179.4,
+     0.0
+    ],
+    [
+     179.4,
+     10.5
+    ],
+    [
+     170.8,
+     10.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E215",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     179.4,
+     0.0
+    ],
+    [
+     188.0,
+     0.0
+    ],
+    [
+     188.0,
+     10.5
+    ],
+    [
+     179.4,
+     10.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E216",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     0.0
+    ],
+    [
+     200.0,
+     7.0
+    ],
+    [
+     193.9,
+     7.0
+    ],
+    [
+     189.4,
+     7.0
+    ],
+    [
+     189.4,
+     10.5
+    ],
+    [
+     188.0,
+     10.5
+    ],
+    [
+     188.0,
+     0.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E217",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     7.0
+    ],
+    [
+     200.0,
+     15.6
+    ],
+    [
+     189.5,
+     15.6
+    ],
+    [
+     189.5,
+     10.5
+    ],
+    [
+     189.4,
+     10.5
+    ],
+    [
+     189.4,
+     7.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E218",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     15.6
+    ],
+    [
+     200.0,
+     24.2
+    ],
+    [
+     189.5,
+     24.2
+    ],
+    [
+     189.5,
+     15.6
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E219",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     24.2
+    ],
+    [
+     200.0,
+     32.8
+    ],
+    [
+     189.5,
+     32.8
+    ],
+    [
+     189.5,
+     24.2
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E220",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     32.8
+    ],
+    [
+     200.0,
+     41.3
+    ],
+    [
+     189.5,
+     41.3
+    ],
+    [
+     189.5,
+     32.8
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E221",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     41.3
+    ],
+    [
+     200.0,
+     49.9
+    ],
+    [
+     189.5,
+     49.9
+    ],
+    [
+     189.5,
+     41.3
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E222",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     49.9
+    ],
+    [
+     200.0,
+     58.5
+    ],
+    [
+     189.5,
+     58.5
+    ],
+    [
+     189.5,
+     49.9
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E223",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     58.5
+    ],
+    [
+     200.0,
+     67.0
+    ],
+    [
+     189.5,
+     67.0
+    ],
+    [
+     189.5,
+     58.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E224",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     67.0
+    ],
+    [
+     200.0,
+     75.6
+    ],
+    [
+     189.5,
+     75.6
+    ],
+    [
+     189.5,
+     67.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E225",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     75.6
+    ],
+    [
+     200.0,
+     84.2
+    ],
+    [
+     189.5,
+     84.2
+    ],
+    [
+     189.5,
+     75.6
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E226",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     84.2
+    ],
+    [
+     200.0,
+     92.8
+    ],
+    [
+     189.5,
+     92.8
+    ],
+    [
+     189.5,
+     84.2
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E227",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     92.8
+    ],
+    [
+     200.0,
+     101.3
+    ],
+    [
+     189.5,
+     101.3
+    ],
+    [
+     189.5,
+     92.8
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E228",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     101.3
+    ],
+    [
+     200.0,
+     109.9
+    ],
+    [
+     189.5,
+     109.9
+    ],
+    [
+     189.5,
+     101.3
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E229",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     109.9
+    ],
+    [
+     200.0,
+     118.5
+    ],
+    [
+     189.5,
+     118.5
+    ],
+    [
+     189.5,
+     109.9
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E230",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     118.5
+    ],
+    [
+     200.0,
+     127.0
+    ],
+    [
+     189.5,
+     127.0
+    ],
+    [
+     189.5,
+     118.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E231",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     127.0
+    ],
+    [
+     200.0,
+     135.6
+    ],
+    [
+     189.5,
+     135.6
+    ],
+    [
+     189.5,
+     127.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E232",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     135.6
+    ],
+    [
+     200.0,
+     144.2
+    ],
+    [
+     189.5,
+     144.2
+    ],
+    [
+     189.5,
+     135.6
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E233",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     144.2
+    ],
+    [
+     200.0,
+     152.8
+    ],
+    [
+     189.5,
+     152.8
+    ],
+    [
+     189.5,
+     144.2
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E234",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     152.8
+    ],
+    [
+     200.0,
+     161.3
+    ],
+    [
+     189.5,
+     161.3
+    ],
+    [
+     189.5,
+     152.8
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E235",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     161.3
+    ],
+    [
+     200.0,
+     169.9
+    ],
+    [
+     189.5,
+     169.9
+    ],
+    [
+     189.5,
+     161.3
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E236",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     169.9
+    ],
+    [
+     200.0,
+     178.5
+    ],
+    [
+     189.5,
+     178.5
+    ],
+    [
+     189.5,
+     169.9
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E237",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     178.5
+    ],
+    [
+     200.0,
+     187.0
+    ],
+    [
+     189.5,
+     187.0
+    ],
+    [
+     189.5,
+     178.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E238",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     187.0
+    ],
+    [
+     200.0,
+     195.6
+    ],
+    [
+     189.5,
+     195.6
+    ],
+    [
+     189.5,
+     187.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E239",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     195.6
+    ],
+    [
+     200.0,
+     204.2
+    ],
+    [
+     189.5,
+     204.2
+    ],
+    [
+     189.5,
+     195.6
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E240",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     204.2
+    ],
+    [
+     200.0,
+     212.8
+    ],
+    [
+     189.5,
+     212.8
+    ],
+    [
+     189.5,
+     204.2
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E241",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     212.8
+    ],
+    [
+     200.0,
+     221.3
+    ],
+    [
+     189.5,
+     221.3
+    ],
+    [
+     189.5,
+     212.8
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E242",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     221.3
+    ],
+    [
+     200.0,
+     229.9
+    ],
+    [
+     189.5,
+     229.9
+    ],
+    [
+     189.5,
+     221.3
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E243",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     229.9
+    ],
+    [
+     200.0,
+     238.5
+    ],
+    [
+     189.5,
+     238.5
+    ],
+    [
+     189.5,
+     229.9
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E244",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     238.5
+    ],
+    [
+     200.0,
+     247.0
+    ],
+    [
+     189.5,
+     247.0
+    ],
+    [
+     189.5,
+     238.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E245",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     247.0
+    ],
+    [
+     200.0,
+     255.6
+    ],
+    [
+     189.5,
+     255.6
+    ],
+    [
+     189.5,
+     247.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E246",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     255.6
+    ],
+    [
+     200.0,
+     264.2
+    ],
+    [
+     189.5,
+     264.2
+    ],
+    [
+     189.5,
+     255.6
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E247",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     264.2
+    ],
+    [
+     200.0,
+     272.8
+    ],
+    [
+     189.5,
+     272.8
+    ],
+    [
+     189.5,
+     264.2
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E248",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     272.8
+    ],
+    [
+     200.0,
+     281.3
+    ],
+    [
+     189.5,
+     281.3
+    ],
+    [
+     189.5,
+     272.8
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E249",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     281.3
+    ],
+    [
+     200.0,
+     289.9
+    ],
+    [
+     191.0,
+     289.9
+    ],
+    [
+     191.0,
+     289.4
+    ],
+    [
+     189.5,
+     289.4
+    ],
+    [
+     189.5,
+     281.3
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E250",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     191.0,
+     289.9
+    ],
+    [
+     194.7,
+     289.9
+    ],
+    [
+     200.0,
+     289.9
+    ],
+    [
+     200.0,
+     300.0
+    ],
+    [
+     191.0,
+     300.0
+    ],
+    [
+     191.0,
+     294.7
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E251",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     191.0,
+     300.0
+    ],
+    [
+     182.5,
+     300.0
+    ],
+    [
+     182.5,
+     289.5
+    ],
+    [
+     189.5,
+     289.5
+    ],
+    [
+     189.5,
+     289.4
+    ],
+    [
+     191.0,
+     289.4
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E252",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     182.5,
+     300.0
+    ],
+    [
+     173.9,
+     300.0
+    ],
+    [
+     173.9,
+     289.5
+    ],
+    [
+     182.5,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E253",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     173.9,
+     300.0
+    ],
+    [
+     165.3,
+     300.0
+    ],
+    [
+     165.3,
+     289.5
+    ],
+    [
+     173.9,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E254",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     165.3,
+     300.0
+    ],
+    [
+     156.7,
+     300.0
+    ],
+    [
+     156.7,
+     289.5
+    ],
+    [
+     165.3,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E255",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     156.7,
+     300.0
+    ],
+    [
+     148.2,
+     300.0
+    ],
+    [
+     148.2,
+     289.5
+    ],
+    [
+     156.7,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E256",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     148.2,
+     300.0
+    ],
+    [
+     139.6,
+     300.0
+    ],
+    [
+     139.6,
+     289.5
+    ],
+    [
+     148.2,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E257",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     139.6,
+     300.0
+    ],
+    [
+     131.0,
+     300.0
+    ],
+    [
+     131.0,
+     289.5
+    ],
+    [
+     139.6,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E258",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.0,
+     300.0
+    ],
+    [
+     122.5,
+     300.0
+    ],
+    [
+     122.5,
+     289.5
+    ],
+    [
+     131.0,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E259",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     122.5,
+     300.0
+    ],
+    [
+     113.9,
+     300.0
+    ],
+    [
+     113.9,
+     289.5
+    ],
+    [
+     122.5,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E260",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     113.9,
+     300.0
+    ],
+    [
+     105.3,
+     300.0
+    ],
+    [
+     105.3,
+     289.5
+    ],
+    [
+     113.9,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E261",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     105.3,
+     300.0
+    ],
+    [
+     96.7,
+     300.0
+    ],
+    [
+     96.7,
+     289.5
+    ],
+    [
+     105.3,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E262",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     96.7,
+     300.0
+    ],
+    [
+     88.2,
+     300.0
+    ],
+    [
+     88.2,
+     289.5
+    ],
+    [
+     96.7,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E263",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     88.2,
+     300.0
+    ],
+    [
+     79.6,
+     300.0
+    ],
+    [
+     79.6,
+     289.5
+    ],
+    [
+     88.2,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E264",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     79.6,
+     300.0
+    ],
+    [
+     71.0,
+     300.0
+    ],
+    [
+     71.0,
+     289.5
+    ],
+    [
+     79.6,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E265",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     71.0,
+     300.0
+    ],
+    [
+     62.5,
+     300.0
+    ],
+    [
+     62.5,
+     289.5
+    ],
+    [
+     71.0,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E266",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     62.5,
+     300.0
+    ],
+    [
+     53.9,
+     300.0
+    ],
+    [
+     53.9,
+     289.5
+    ],
+    [
+     62.5,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E267",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     53.9,
+     300.0
+    ],
+    [
+     45.3,
+     300.0
+    ],
+    [
+     45.3,
+     289.5
+    ],
+    [
+     53.9,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E268",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     45.3,
+     300.0
+    ],
+    [
+     36.7,
+     300.0
+    ],
+    [
+     36.7,
+     289.5
+    ],
+    [
+     45.3,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E269",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     36.7,
+     300.0
+    ],
+    [
+     28.2,
+     300.0
+    ],
+    [
+     28.2,
+     289.5
+    ],
+    [
+     36.7,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E270",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     28.2,
+     300.0
+    ],
+    [
+     19.6,
+     300.0
+    ],
+    [
+     19.6,
+     289.5
+    ],
+    [
+     28.2,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E271",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     19.6,
+     300.0
+    ],
+    [
+     11.0,
+     300.0
+    ],
+    [
+     11.0,
+     289.5
+    ],
+    [
+     19.6,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E272",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     11.0,
+     300.0
+    ],
+    [
+     0.0,
+     300.0
+    ],
+    [
+     0.0,
+     292.0
+    ],
+    [
+     5.2,
+     292.0
+    ],
+    [
+     10.6,
+     292.0
+    ],
+    [
+     10.6,
+     289.5
+    ],
+    [
+     11.0,
+     289.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E273",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     292.0
+    ],
+    [
+     0.0,
+     283.4
+    ],
+    [
+     10.5,
+     283.4
+    ],
+    [
+     10.5,
+     289.5
+    ],
+    [
+     10.6,
+     289.5
+    ],
+    [
+     10.6,
+     292.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E274",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     283.4
+    ],
+    [
+     0.0,
+     274.8
+    ],
+    [
+     10.5,
+     274.8
+    ],
+    [
+     10.5,
+     283.4
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E275",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     274.8
+    ],
+    [
+     0.0,
+     266.2
+    ],
+    [
+     10.5,
+     266.2
+    ],
+    [
+     10.5,
+     274.8
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E276",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     266.2
+    ],
+    [
+     0.0,
+     257.7
+    ],
+    [
+     10.5,
+     257.7
+    ],
+    [
+     10.5,
+     266.2
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E277",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     257.7
+    ],
+    [
+     0.0,
+     249.1
+    ],
+    [
+     10.5,
+     249.1
+    ],
+    [
+     10.5,
+     257.7
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E278",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     249.1
+    ],
+    [
+     0.0,
+     240.5
+    ],
+    [
+     10.5,
+     240.5
+    ],
+    [
+     10.5,
+     249.1
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E279",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     240.5
+    ],
+    [
+     0.0,
+     232.0
+    ],
+    [
+     10.5,
+     232.0
+    ],
+    [
+     10.5,
+     240.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E280",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     232.0
+    ],
+    [
+     0.0,
+     223.4
+    ],
+    [
+     10.5,
+     223.4
+    ],
+    [
+     10.5,
+     232.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E281",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     223.4
+    ],
+    [
+     0.0,
+     214.8
+    ],
+    [
+     10.5,
+     214.8
+    ],
+    [
+     10.5,
+     223.4
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E282",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     214.8
+    ],
+    [
+     0.0,
+     206.2
+    ],
+    [
+     10.5,
+     206.2
+    ],
+    [
+     10.5,
+     214.8
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E283",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     206.2
+    ],
+    [
+     0.0,
+     197.7
+    ],
+    [
+     10.5,
+     197.7
+    ],
+    [
+     10.5,
+     206.2
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E284",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     197.7
+    ],
+    [
+     0.0,
+     189.1
+    ],
+    [
+     10.5,
+     189.1
+    ],
+    [
+     10.5,
+     197.7
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E285",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     189.1
+    ],
+    [
+     0.0,
+     180.5
+    ],
+    [
+     10.5,
+     180.5
+    ],
+    [
+     10.5,
+     189.1
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E286",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     180.5
+    ],
+    [
+     0.0,
+     172.0
+    ],
+    [
+     10.5,
+     172.0
+    ],
+    [
+     10.5,
+     180.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E287",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     172.0
+    ],
+    [
+     0.0,
+     163.4
+    ],
+    [
+     10.5,
+     163.4
+    ],
+    [
+     10.5,
+     172.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E288",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     163.4
+    ],
+    [
+     0.0,
+     154.8
+    ],
+    [
+     10.5,
+     154.8
+    ],
+    [
+     10.5,
+     163.4
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E289",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     154.8
+    ],
+    [
+     0.0,
+     146.2
+    ],
+    [
+     10.5,
+     146.2
+    ],
+    [
+     10.5,
+     154.8
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E290",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     146.2
+    ],
+    [
+     0.0,
+     137.7
+    ],
+    [
+     10.5,
+     137.7
+    ],
+    [
+     10.5,
+     146.2
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E291",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     137.7
+    ],
+    [
+     0.0,
+     129.1
+    ],
+    [
+     10.5,
+     129.1
+    ],
+    [
+     10.5,
+     137.7
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E292",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     129.1
+    ],
+    [
+     0.0,
+     120.5
+    ],
+    [
+     10.5,
+     120.5
+    ],
+    [
+     10.5,
+     129.1
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E293",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     120.5
+    ],
+    [
+     0.0,
+     112.0
+    ],
+    [
+     10.5,
+     112.0
+    ],
+    [
+     10.5,
+     120.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E294",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     112.0
+    ],
+    [
+     0.0,
+     103.4
+    ],
+    [
+     10.5,
+     103.4
+    ],
+    [
+     10.5,
+     112.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E295",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     103.4
+    ],
+    [
+     0.0,
+     94.8
+    ],
+    [
+     10.5,
+     94.8
+    ],
+    [
+     10.5,
+     103.4
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E296",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     94.8
+    ],
+    [
+     0.0,
+     86.2
+    ],
+    [
+     10.5,
+     86.2
+    ],
+    [
+     10.5,
+     94.8
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E297",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     86.2
+    ],
+    [
+     0.0,
+     77.7
+    ],
+    [
+     10.5,
+     77.7
+    ],
+    [
+     10.5,
+     86.2
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E298",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     77.7
+    ],
+    [
+     0.0,
+     69.1
+    ],
+    [
+     10.5,
+     69.1
+    ],
+    [
+     10.5,
+     77.7
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E299",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     69.1
+    ],
+    [
+     0.0,
+     60.5
+    ],
+    [
+     10.5,
+     60.5
+    ],
+    [
+     10.5,
+     69.1
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E300",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     60.5
+    ],
+    [
+     0.0,
+     52.0
+    ],
+    [
+     10.5,
+     52.0
+    ],
+    [
+     10.5,
+     60.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E301",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     52.0
+    ],
+    [
+     0.0,
+     43.4
+    ],
+    [
+     10.5,
+     43.4
+    ],
+    [
+     10.5,
+     52.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E302",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     43.4
+    ],
+    [
+     0.0,
+     34.8
+    ],
+    [
+     10.5,
+     34.8
+    ],
+    [
+     10.5,
+     43.4
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E303",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     34.8
+    ],
+    [
+     0.0,
+     26.2
+    ],
+    [
+     10.5,
+     26.2
+    ],
+    [
+     10.5,
+     34.8
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E304",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     26.2
+    ],
+    [
+     0.0,
+     17.7
+    ],
+    [
+     10.5,
+     17.7
+    ],
+    [
+     10.5,
+     26.2
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E305",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     17.7
+    ],
+    [
+     0.0,
+     5.3
+    ],
+    [
+     5.2,
+     5.3
+    ],
+    [
+     5.2,
+     10.6
+    ],
+    [
+     9.1,
+     10.6
+    ],
+    [
+     10.5,
+     10.6
+    ],
+    [
+     10.5,
+     17.7
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E306",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     27.3,
+     13.5
+    ],
+    [
+     27.3,
+     24.0
+    ],
+    [
+     24.1,
+     24.0
+    ],
+    [
+     24.1,
+     18.8
+    ],
+    [
+     18.8,
+     18.8
+    ],
+    [
+     18.8,
+     13.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E307",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     27.3,
+     13.5
+    ],
+    [
+     35.9,
+     13.5
+    ],
+    [
+     35.9,
+     24.0
+    ],
+    [
+     27.3,
+     24.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E308",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     35.9,
+     13.5
+    ],
+    [
+     44.5,
+     13.5
+    ],
+    [
+     44.5,
+     24.0
+    ],
+    [
+     35.9,
+     24.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E309",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     44.5,
+     13.5
+    ],
+    [
+     50.2,
+     13.5
+    ],
+    [
+     50.2,
+     24.0
+    ],
+    [
+     44.5,
+     24.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E310",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     58.2,
+     13.5
+    ],
+    [
+     66.7,
+     13.5
+    ],
+    [
+     66.7,
+     24.0
+    ],
+    [
+     58.2,
+     24.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E311",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     66.7,
+     13.5
+    ],
+    [
+     75.3,
+     13.5
+    ],
+    [
+     75.3,
+     24.0
+    ],
+    [
+     66.7,
+     24.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E312",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     75.3,
+     13.5
+    ],
+    [
+     83.9,
+     13.5
+    ],
+    [
+     83.9,
+     24.0
+    ],
+    [
+     75.3,
+     24.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E313",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     83.9,
+     13.5
+    ],
+    [
+     92.5,
+     13.5
+    ],
+    [
+     92.5,
+     24.0
+    ],
+    [
+     83.9,
+     24.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E314",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     92.5,
+     13.5
+    ],
+    [
+     101.0,
+     13.5
+    ],
+    [
+     101.0,
+     24.0
+    ],
+    [
+     92.5,
+     24.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E315",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     101.0,
+     13.5
+    ],
+    [
+     109.6,
+     13.5
+    ],
+    [
+     109.6,
+     24.0
+    ],
+    [
+     101.0,
+     24.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E316",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     109.6,
+     13.5
+    ],
+    [
+     121.0,
+     13.5
+    ],
+    [
+     121.0,
+     24.0
+    ],
+    [
+     109.6,
+     24.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E317",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     129.0,
+     13.5
+    ],
+    [
+     137.6,
+     13.5
+    ],
+    [
+     137.6,
+     24.0
+    ],
+    [
+     129.0,
+     24.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E318",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     137.6,
+     13.5
+    ],
+    [
+     146.1,
+     13.5
+    ],
+    [
+     146.1,
+     24.0
+    ],
+    [
+     137.6,
+     24.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E319",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     146.1,
+     13.5
+    ],
+    [
+     154.7,
+     13.5
+    ],
+    [
+     154.7,
+     24.0
+    ],
+    [
+     146.1,
+     24.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E320",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     154.7,
+     13.5
+    ],
+    [
+     163.3,
+     13.5
+    ],
+    [
+     163.3,
+     24.0
+    ],
+    [
+     154.7,
+     24.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E321",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.3,
+     13.5
+    ],
+    [
+     171.9,
+     13.5
+    ],
+    [
+     171.9,
+     24.0
+    ],
+    [
+     163.3,
+     24.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E322",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     171.9,
+     13.5
+    ],
+    [
+     180.4,
+     13.5
+    ],
+    [
+     180.4,
+     24.1
+    ],
+    [
+     176.0,
+     24.1
+    ],
+    [
+     176.0,
+     24.0
+    ],
+    [
+     171.9,
+     24.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E323",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.4,
+     24.1
+    ],
+    [
+     180.4,
+     20.6
+    ],
+    [
+     180.4,
+     13.5
+    ],
+    [
+     186.5,
+     13.5
+    ],
+    [
+     186.5,
+     29.3
+    ],
+    [
+     176.0,
+     29.3
+    ],
+    [
+     176.0,
+     24.1
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E324",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     37.3
+    ],
+    [
+     186.5,
+     45.9
+    ],
+    [
+     176.0,
+     45.9
+    ],
+    [
+     176.0,
+     37.3
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E325",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     45.9
+    ],
+    [
+     186.5,
+     54.5
+    ],
+    [
+     176.0,
+     54.5
+    ],
+    [
+     176.0,
+     45.9
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E326",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     54.5
+    ],
+    [
+     186.5,
+     63.0
+    ],
+    [
+     176.0,
+     63.0
+    ],
+    [
+     176.0,
+     54.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E327",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     63.0
+    ],
+    [
+     186.5,
+     71.6
+    ],
+    [
+     176.0,
+     71.6
+    ],
+    [
+     176.0,
+     63.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E328",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     71.6
+    ],
+    [
+     186.5,
+     80.2
+    ],
+    [
+     176.0,
+     80.2
+    ],
+    [
+     176.0,
+     71.6
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E329",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     80.2
+    ],
+    [
+     186.5,
+     88.8
+    ],
+    [
+     176.0,
+     88.8
+    ],
+    [
+     176.0,
+     80.2
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E330",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     88.8
+    ],
+    [
+     186.5,
+     100.2
+    ],
+    [
+     176.0,
+     100.2
+    ],
+    [
+     176.0,
+     88.8
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E331",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     108.2
+    ],
+    [
+     186.5,
+     116.7
+    ],
+    [
+     176.0,
+     116.7
+    ],
+    [
+     176.0,
+     108.2
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E332",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     116.7
+    ],
+    [
+     186.5,
+     125.3
+    ],
+    [
+     176.0,
+     125.3
+    ],
+    [
+     176.0,
+     116.7
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E333",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     125.3
+    ],
+    [
+     186.5,
+     133.9
+    ],
+    [
+     176.0,
+     133.9
+    ],
+    [
+     176.0,
+     125.3
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E334",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     133.9
+    ],
+    [
+     186.5,
+     142.5
+    ],
+    [
+     176.0,
+     142.5
+    ],
+    [
+     176.0,
+     133.9
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E335",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     142.5
+    ],
+    [
+     186.5,
+     151.0
+    ],
+    [
+     176.0,
+     151.0
+    ],
+    [
+     176.0,
+     142.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E336",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     151.0
+    ],
+    [
+     186.5,
+     159.6
+    ],
+    [
+     176.0,
+     159.6
+    ],
+    [
+     176.0,
+     151.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E337",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     159.6
+    ],
+    [
+     186.5,
+     171.0
+    ],
+    [
+     176.0,
+     171.0
+    ],
+    [
+     176.0,
+     159.6
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E338",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     179.0
+    ],
+    [
+     186.5,
+     187.6
+    ],
+    [
+     176.0,
+     187.6
+    ],
+    [
+     176.0,
+     179.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E339",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     187.6
+    ],
+    [
+     186.5,
+     196.1
+    ],
+    [
+     176.0,
+     196.1
+    ],
+    [
+     176.0,
+     187.6
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E340",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     196.1
+    ],
+    [
+     186.5,
+     204.7
+    ],
+    [
+     176.0,
+     204.7
+    ],
+    [
+     176.0,
+     196.1
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E341",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     204.7
+    ],
+    [
+     186.5,
+     213.3
+    ],
+    [
+     176.0,
+     213.3
+    ],
+    [
+     176.0,
+     204.7
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E342",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     213.3
+    ],
+    [
+     186.5,
+     221.9
+    ],
+    [
+     176.0,
+     221.9
+    ],
+    [
+     176.0,
+     213.3
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E343",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     221.9
+    ],
+    [
+     186.5,
+     230.4
+    ],
+    [
+     176.0,
+     230.4
+    ],
+    [
+     176.0,
+     221.9
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E344",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     230.4
+    ],
+    [
+     186.5,
+     241.8
+    ],
+    [
+     176.0,
+     241.8
+    ],
+    [
+     176.0,
+     230.4
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E345",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     249.8
+    ],
+    [
+     186.5,
+     258.4
+    ],
+    [
+     176.0,
+     258.4
+    ],
+    [
+     176.0,
+     249.8
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E346",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     258.4
+    ],
+    [
+     186.5,
+     267.0
+    ],
+    [
+     176.0,
+     267.0
+    ],
+    [
+     176.0,
+     258.4
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E347",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     267.0
+    ],
+    [
+     186.5,
+     275.5
+    ],
+    [
+     176.0,
+     275.5
+    ],
+    [
+     176.0,
+     267.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E348",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.5,
+     275.5
+    ],
+    [
+     186.5,
+     286.5
+    ],
+    [
+     178.4,
+     286.5
+    ],
+    [
+     178.4,
+     281.2
+    ],
+    [
+     178.4,
+     275.9
+    ],
+    [
+     176.0,
+     275.9
+    ],
+    [
+     176.0,
+     275.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E349",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     178.4,
+     286.5
+    ],
+    [
+     169.8,
+     286.5
+    ],
+    [
+     169.8,
+     276.0
+    ],
+    [
+     176.0,
+     276.0
+    ],
+    [
+     176.0,
+     275.9
+    ],
+    [
+     178.4,
+     275.9
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E350",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     169.8,
+     286.5
+    ],
+    [
+     161.2,
+     286.5
+    ],
+    [
+     161.2,
+     276.0
+    ],
+    [
+     169.8,
+     276.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E351",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     161.2,
+     286.5
+    ],
+    [
+     149.8,
+     286.5
+    ],
+    [
+     149.8,
+     276.0
+    ],
+    [
+     161.2,
+     276.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E352",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     141.8,
+     286.5
+    ],
+    [
+     133.3,
+     286.5
+    ],
+    [
+     133.3,
+     276.0
+    ],
+    [
+     141.8,
+     276.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E353",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     133.3,
+     286.5
+    ],
+    [
+     124.7,
+     286.5
+    ],
+    [
+     124.7,
+     276.0
+    ],
+    [
+     133.3,
+     276.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E354",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     124.7,
+     286.5
+    ],
+    [
+     116.1,
+     286.5
+    ],
+    [
+     116.1,
+     276.0
+    ],
+    [
+     124.7,
+     276.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E355",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     116.1,
+     286.5
+    ],
+    [
+     107.5,
+     286.5
+    ],
+    [
+     107.5,
+     276.0
+    ],
+    [
+     116.1,
+     276.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E356",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     107.5,
+     286.5
+    ],
+    [
+     99.0,
+     286.5
+    ],
+    [
+     99.0,
+     276.0
+    ],
+    [
+     107.5,
+     276.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E357",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     99.0,
+     286.5
+    ],
+    [
+     90.4,
+     286.5
+    ],
+    [
+     90.4,
+     276.0
+    ],
+    [
+     99.0,
+     276.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E358",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     90.4,
+     286.5
+    ],
+    [
+     79.0,
+     286.5
+    ],
+    [
+     79.0,
+     276.0
+    ],
+    [
+     90.4,
+     276.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E359",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     71.0,
+     286.5
+    ],
+    [
+     62.4,
+     286.5
+    ],
+    [
+     62.4,
+     276.0
+    ],
+    [
+     71.0,
+     276.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E360",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     62.4,
+     286.5
+    ],
+    [
+     53.9,
+     286.5
+    ],
+    [
+     53.9,
+     276.0
+    ],
+    [
+     62.4,
+     276.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E361",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     53.9,
+     286.5
+    ],
+    [
+     45.3,
+     286.5
+    ],
+    [
+     45.3,
+     276.0
+    ],
+    [
+     53.9,
+     276.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E362",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     45.3,
+     286.5
+    ],
+    [
+     36.7,
+     286.5
+    ],
+    [
+     36.7,
+     276.0
+    ],
+    [
+     45.3,
+     276.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E363",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     36.7,
+     286.5
+    ],
+    [
+     28.1,
+     286.5
+    ],
+    [
+     28.1,
+     276.0
+    ],
+    [
+     36.7,
+     276.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E364",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     28.1,
+     286.5
+    ],
+    [
+     19.6,
+     286.5
+    ],
+    [
+     19.6,
+     275.9
+    ],
+    [
+     24.0,
+     275.9
+    ],
+    [
+     24.0,
+     276.0
+    ],
+    [
+     28.1,
+     276.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E365",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     19.6,
+     275.9
+    ],
+    [
+     19.6,
+     279.4
+    ],
+    [
+     19.6,
+     286.5
+    ],
+    [
+     13.5,
+     286.5
+    ],
+    [
+     13.5,
+     270.7
+    ],
+    [
+     24.0,
+     270.7
+    ],
+    [
+     24.0,
+     275.9
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E366",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     262.7
+    ],
+    [
+     13.5,
+     254.1
+    ],
+    [
+     24.0,
+     254.1
+    ],
+    [
+     24.0,
+     262.7
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E367",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     254.1
+    ],
+    [
+     13.5,
+     245.5
+    ],
+    [
+     24.0,
+     245.5
+    ],
+    [
+     24.0,
+     254.1
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E368",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     245.5
+    ],
+    [
+     13.5,
+     237.0
+    ],
+    [
+     24.0,
+     237.0
+    ],
+    [
+     24.0,
+     245.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E369",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     237.0
+    ],
+    [
+     13.5,
+     228.4
+    ],
+    [
+     24.0,
+     228.4
+    ],
+    [
+     24.0,
+     237.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E370",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     228.4
+    ],
+    [
+     13.5,
+     219.8
+    ],
+    [
+     24.0,
+     219.8
+    ],
+    [
+     24.0,
+     228.4
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E371",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     219.8
+    ],
+    [
+     13.5,
+     211.2
+    ],
+    [
+     24.0,
+     211.2
+    ],
+    [
+     24.0,
+     219.8
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E372",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     211.2
+    ],
+    [
+     13.5,
+     199.8
+    ],
+    [
+     24.0,
+     199.8
+    ],
+    [
+     24.0,
+     211.2
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E373",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     191.8
+    ],
+    [
+     13.5,
+     183.3
+    ],
+    [
+     24.0,
+     183.3
+    ],
+    [
+     24.0,
+     191.8
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E374",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     183.3
+    ],
+    [
+     13.5,
+     174.7
+    ],
+    [
+     24.0,
+     174.7
+    ],
+    [
+     24.0,
+     183.3
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E375",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     174.7
+    ],
+    [
+     13.5,
+     166.1
+    ],
+    [
+     24.0,
+     166.1
+    ],
+    [
+     24.0,
+     174.7
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E376",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     166.1
+    ],
+    [
+     13.5,
+     157.5
+    ],
+    [
+     24.0,
+     157.5
+    ],
+    [
+     24.0,
+     166.1
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E377",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     157.5
+    ],
+    [
+     13.5,
+     149.0
+    ],
+    [
+     24.0,
+     149.0
+    ],
+    [
+     24.0,
+     157.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E378",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     149.0
+    ],
+    [
+     13.5,
+     140.4
+    ],
+    [
+     24.0,
+     140.4
+    ],
+    [
+     24.0,
+     149.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E379",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     140.4
+    ],
+    [
+     13.5,
+     129.0
+    ],
+    [
+     24.0,
+     129.0
+    ],
+    [
+     24.0,
+     140.4
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E380",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     121.0
+    ],
+    [
+     13.5,
+     112.4
+    ],
+    [
+     24.0,
+     112.4
+    ],
+    [
+     24.0,
+     121.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E381",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     112.4
+    ],
+    [
+     13.5,
+     103.9
+    ],
+    [
+     24.0,
+     103.9
+    ],
+    [
+     24.0,
+     112.4
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E382",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     103.9
+    ],
+    [
+     13.5,
+     95.3
+    ],
+    [
+     24.0,
+     95.3
+    ],
+    [
+     24.0,
+     103.9
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E383",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     95.3
+    ],
+    [
+     13.5,
+     86.7
+    ],
+    [
+     24.0,
+     86.7
+    ],
+    [
+     24.0,
+     95.3
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E384",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     86.7
+    ],
+    [
+     13.5,
+     78.1
+    ],
+    [
+     24.0,
+     78.1
+    ],
+    [
+     24.0,
+     86.7
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E385",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     78.1
+    ],
+    [
+     13.5,
+     69.6
+    ],
+    [
+     24.0,
+     69.6
+    ],
+    [
+     24.0,
+     78.1
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E386",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     69.6
+    ],
+    [
+     13.5,
+     58.2
+    ],
+    [
+     24.0,
+     58.2
+    ],
+    [
+     24.0,
+     69.6
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E387",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     50.2
+    ],
+    [
+     13.5,
+     41.6
+    ],
+    [
+     24.0,
+     41.6
+    ],
+    [
+     24.0,
+     50.2
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E388",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     41.6
+    ],
+    [
+     13.5,
+     33.0
+    ],
+    [
+     24.0,
+     33.0
+    ],
+    [
+     24.0,
+     41.6
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E389",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     33.0
+    ],
+    [
+     13.5,
+     24.5
+    ],
+    [
+     24.0,
+     24.5
+    ],
+    [
+     24.0,
+     33.0
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E390",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     24.5
+    ],
+    [
+     13.5,
+     18.8
+    ],
+    [
+     24.1,
+     18.8
+    ],
+    [
+     24.1,
+     24.0
+    ],
+    [
+     24.0,
+     24.0
+    ],
+    [
+     24.0,
+     24.5
+    ]
+   ],
+   "about": "Offices for the border and customs staff.",
+   "status": "canon"
+  }
+ ],
+ "updated": "2026-11-28"
+}

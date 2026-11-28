@@ -2,9 +2,9 @@
 
 Started 26 Nov 2026. One true-scale blueprint per precinct of the Port of Arrivals (Deck 5, Aerion). The precinct split and the design rule (Aerion is the Hangar Deck first; the district's 40,000 people are its workforce) are in `Invicta_Ship_Reference.md` §5. Everything here is a proposal unless marked canon. All plans are true top views: **bow right, port up**, matching the game.
 
-Common sizes (proposed): main roads 131 ft (40 m), streets 98 ft (30 m), Arrivals Boulevard 197 ft (60 m). Shuttle gates copy the canon arrival hangar: 262 × 197 × 49 ft (80 × 60 × 15 m) with a 131 × 33 ft (40 × 10 m) dock door.
+Common sizes (canon 28 Nov 2026): main roads 131 ft (40 m), streets 98 ft (30 m), Arrivals Boulevard 197 ft (60 m). Shuttle gates copy the canon arrival hangar: 262 × 197 × 49 ft (80 × 60 × 15 m) with a 131 × 33 ft (40 × 10 m) dock door.
 
-Building shapes (27 Nov 2026, proposed): on the map and in 3D, a building that has a building plan is drawn with that plan's real outline (its wings, halls and towers, with yards and gardens left open), inside its lot. Buildings without a plan get a shape that suits their use (rounded corners for pavilions and squares). The sizes below are the lots and did not change. Map colours show what each building is used for (legend on the map).
+Building shapes (27 Nov 2026, canon 28 Nov 2026): on the map and in 3D, a building that has a building plan is drawn with that plan's real outline (its wings, halls and towers, with yards and gardens left open), inside its lot. Buildings without a plan get a shape that suits their use (rounded corners for pavilions and squares). The sizes below are the lots and did not change. Map colours show what each building is used for (legend on the map).
 
 Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P6 Concourse › P7 Station › P1 Bow Docks › P3 Stern Docks › P4 Freight › P8 Shuttle Yards.
 
@@ -39,8 +39,8 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 | Service Shaft 1 | 328 × 1,476 ft (100 × 450 m) | Access to the 60 m service layer (bow shaft) | D5F3P2B2A3 |
 | Service Shaft 2 | 591 × 1,640 ft (180 × 500 m) | Access to the 60 m service layer (stern shaft) | D5F3P2B5A3 |
 | Bow Garden / Stern Garden | 56 and 44 acres | Forecourt parks | D5F3P2B3A6 |
-| Arrivals Crew Airlocks | 5 airlocks, each 33 × 26 ft (10 × 8 m) | **Proposed** by the city planner · Planner, 28 Nov 2026: one per pressure zone; outer door 6 x 7 ft (1.83 x 2.13 m), the standard double door | D5F3P2B1A6 |
-| Port Security Command | 820 × 656 ft (250 × 200 m) | **Proposed** by the city planner · Planner, 28 Nov 2026: one command room for every hull door of the port | D5F3P2B5A4 |
+| Arrivals Crew Airlocks | 5 airlocks, each 33 × 26 ft (10 × 8 m) | **Canon** (Jordan, 28 Nov 2026) · added by the city planner · Planner, 28 Nov 2026: one per pressure zone; outer door 6 x 7 ft (1.83 x 2.13 m), the standard double door | D5F3P2B1A6 |
+| Port Security Command | 820 × 656 ft (250 × 200 m) | **Canon** (Jordan, 28 Nov 2026) · added by the city planner · Planner, 28 Nov 2026: one command room for every hull door of the port | D5F3P2B5A4 |
 
 **Crew Lodge (P2-19) architecture, proposed 26 Nov 2026, canon 28 Nov 2026:** height 125 ft (38 m) at the tower tops and 79 ft (24 m) for the main block. Floors: Level −1 below deck, Levels 1–3 in the main block, Levels 4–5 in the towers. Capacity: 640 cabins (480 standard + 160 tower quarters), rated for 1,280 crew on rotating shifts. Entrances: Prow Entrance; Starboard Service Access; none on the stern side. Structure: steel frame on a 39 × 39 ft (12 × 12 m) grid, composite slabs, bearing on the deck plating. Main block (Levels 1–3) covers the full footprint at 26 ft (8 m) floor to floor. Four corner towers, each about 262 × 197 ft (80 × 60 m), add Levels 4–5 at 23 ft (7 m) to 125 ft (38 m). Stair and lift cores about every 328 ft (100 m), plus one core per tower from Level −1 to the roof. Level −1, the Crew Undercroft, is 20 ft (6 m) deep in the top of the 197 ft (60 m) service layer, clear of the gravity plates, with plant, laundry, stores and a crew-only tunnel door into the service-layer tunnels. Sits wholly within one pressure zone (F45–F46). Look, services and interior are not designed yet.
 
@@ -60,6 +60,11 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 - **Arrivals Utility Plant** (D5F3P2B5A2): 46 ft (14 m) tall, 2 above deck. Concrete plant house; steel chiller enclosures. A plant house with transformer bays, switch room and water pumps below, air handling above, and three chillers alongside. Capacity Power, water and cooling for P2; about 20 staff per shift..
 - **Service Shaft 1** (D5F3P2B2A3): 43 ft (13 m) tall, 2 above deck, 1 below. Concrete shaft walls down to the 60 m (197 ft) service layer; steel head house. A control house and a shaft hall with a vehicle lift and a goods lift down to the service layer. Capacity One vehicle lift and one goods lift..
 - **Service Shaft 2** (D5F3P2B5A3): 43 ft (13 m) tall, 2 above deck, 1 below. Concrete shaft walls down to the 60 m (197 ft) service layer; steel head house with crane rails. A control house with shaft control and fans, and a shaft hall with two vehicle lifts and a goods lift down to the service layer. Capacity Two vehicle lifts and one goods lift..
+
+**Completed 28 Nov 2026 (Jordan: "complete every inch of Port of Arrivals", canon):**
+
+- **Arrivals Crew Airlocks** (D5F3P2B1A6): 13 ft (4 m) tall, 1 (single chamber each). Void-ore pressure shell set into the hull, with two sealed doors and air pumps; each airlock sits in its own pressure zone. Airlock floor (L1): Airlock F41, airlock F42, airlock F43, airlock F44, airlock F45. Capacity: 5 airlocks; up to 4 suited crew in each at a time.
+- **Port Security Command** (D5F3P2B5A4): 50 ft (15.2 m) tall, 3 above deck, 1 below. Hardened reinforced concrete frame with blast-resistant glazing; raised floors for cables; duplicate power and data feeds. Secure basement (LB1): Backup command room, server room, battery room, secure store. Ground floor (L1): Port command room, secure courtyard, entrance and screening, guard room, armoury, duty officer's office, briefing room, lockdown drill room, locker room and 2 more rooms. Command floor (L2): Port command room, liaison room, crisis room, communications room, quiet room, tea point, staff toilets and showers, watch offices. Office floor (L3): Commander's office, intelligence room, records room, training room, mess, staff toilets and showers, offices. Capacity: About 3,970 staff over three watches; the command room seats about 40 watch officers.
 
 <!-- designs P2 end -->
 
@@ -192,7 +197,7 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 
 ![P1 Bow Docks](art/blueprints/precincts/p1-bow-docks.png)
 
-11,743 × 4,341 ft (3.58 × 1.32 km). Flank berths for civilian and private ships (04 §7.3). Medium berths M1–M15 along the straight hull; at the bow end (F34 to F36), the Freight Gate's three cargo berths step along the tapering hull, and a 25-slip skiff marina sits inland behind its own Skiff Lock (proposed, Jordan, 28 Nov 2026).
+11,743 × 4,341 ft (3.58 × 1.32 km). Flank berths for civilian and private ships (04 §7.3). Medium berths M1–M15 along the straight hull; at the bow end (F34 to F36), the Freight Gate's three cargo berths step along the tapering hull, and a 25-slip skiff marina sits inland behind its own Skiff Lock (Jordan, 28 Nov 2026, canon).
 
 | Item | Size | Notes | Code |
 |---|---|---|---|
@@ -207,16 +212,16 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 | Bow Docks Service Shaft | 394 × 591 ft (120 × 180 m) |  | D5F3P1B7A4 |
 | Marina Park | 3,445 × 1,575 ft (1050 × 480 m) | pocket park · 125 acres | D5F3P1B3A1 |
 | Medium Berths | 15 bays, each 394 × 262 ft (120 × 80 m) |  | D5F3P1B4A1 |
-| Skiff Marina | 25 slips, each 131 × 131 ft (40 × 40 m) | **Proposed** · moved inland 28 Nov 2026 (Jordan chose an inland basin behind the Skiff Lock) to make room for the Freight Gate | D5F3P1B4A2 |
-| Bow Guard Berth | 1 bay, 394 × 262 ft (120 × 80 m) | **Proposed** by the city planner · Planner, 28 Nov 2026: military and government door at the bow end of the port's hull front | D5F3P1B9A2 |
-| Port Guard Station | 820 × 656 ft (250 × 200 m) | **Proposed** by the city planner · Planner, 28 Nov 2026: beside the Bow Guard Berth | D5F3P1B4A3 |
-| Bow Docks Crew Airlocks | 5 airlocks, each 33 × 26 ft (10 × 8 m) | **Proposed** by the city planner · Planner, 28 Nov 2026: one per pressure zone; outer door 6 x 7 ft (1.83 x 2.13 m), the standard double door | D5F3P1B4A4 |
-| Bow Docks Border Post | 984 × 656 ft (300 × 200 m) | **Proposed** by the city planner · Planner, 28 Nov 2026: border clearance for 11 hull doors more than 1.24 mi (2.00 km) from one | D5F3P1B3A3 |
-| Bow Docks First Aid Post | 492 × 328 ft (150 × 100 m) | **Proposed** by the city planner · Planner, 28 Nov 2026: 3 hull doors were more than 1.55 mi (2.50 km) from medical | D5F3P1B3A4 |
-| Freight Gate | 3 berths, each 1,312 × 492 ft (400 × 150 m) | **Proposed** · Jordan, 28 Nov 2026: the Port's freight gate at F34 to F36, 919 ft (280 m) hull doors; cargo goes on to Deck 8 by the Cargo Teleport Hall (P4) | D5F3P1B1A1 |
-| Freight Apron | 3 aprons behind the cargo berths | **Proposed** · where freight is unloaded and staged | D5F3P1B1A2 |
-| Freight Road | 131 ft (40 m) wide | **Proposed** · trucks between the Freight Apron and the Freight precinct | D5F3P1B3A2 |
-| Skiff Lock | 131 ft (40 m) wide | **Proposed** · one lock in the hull beside Medium Berth 1; skiffs taxi up its channel to the Skiff Marina basin | D5F3P1B4A7 |
+| Skiff Marina | 25 slips, each 131 × 131 ft (40 × 40 m) | **Canon** (Jordan, 28 Nov 2026) · moved inland 28 Nov 2026 (Jordan chose an inland basin behind the Skiff Lock) to make room for the Freight Gate | D5F3P1B4A2 |
+| Bow Guard Berth | 1 bay, 394 × 262 ft (120 × 80 m) | **Canon** (Jordan, 28 Nov 2026) · added by the city planner · Planner, 28 Nov 2026: military and government door at the bow end of the port's hull front | D5F3P1B9A2 |
+| Port Guard Station | 820 × 656 ft (250 × 200 m) | **Canon** (Jordan, 28 Nov 2026) · added by the city planner · Planner, 28 Nov 2026: beside the Bow Guard Berth | D5F3P1B4A3 |
+| Bow Docks Crew Airlocks | 5 airlocks, each 33 × 26 ft (10 × 8 m) | **Canon** (Jordan, 28 Nov 2026) · added by the city planner · Planner, 28 Nov 2026: one per pressure zone; outer door 6 x 7 ft (1.83 x 2.13 m), the standard double door | D5F3P1B4A4 |
+| Bow Docks Border Post | 984 × 656 ft (300 × 200 m) | **Canon** (Jordan, 28 Nov 2026) · added by the city planner · Planner, 28 Nov 2026: border clearance for 11 hull doors more than 1.24 mi (2.00 km) from one | D5F3P1B3A3 |
+| Bow Docks First Aid Post | 492 × 328 ft (150 × 100 m) | **Canon** (Jordan, 28 Nov 2026) · added by the city planner · Planner, 28 Nov 2026: 3 hull doors were more than 1.55 mi (2.50 km) from medical | D5F3P1B3A4 |
+| Freight Gate | 3 berths, each 1,312 × 492 ft (400 × 150 m) | **Canon** (Jordan, 28 Nov 2026) · Jordan, 28 Nov 2026: the Port's freight gate at F34 to F36, 919 ft (280 m) hull doors; cargo goes on to Deck 8 by the Cargo Teleport Hall (P4) | D5F3P1B1A1 |
+| Freight Apron | 3 aprons behind the cargo berths | **Canon** (Jordan, 28 Nov 2026) · where freight is unloaded and staged | D5F3P1B1A2 |
+| Freight Road | 131 ft (40 m) wide | **Canon** (Jordan, 28 Nov 2026) · trucks between the Freight Apron and the Freight precinct | D5F3P1B3A2 |
+| Skiff Lock | 131 ft (40 m) wide | **Canon** (Jordan, 28 Nov 2026) · one lock in the hull beside Medium Berth 1; skiffs taxi up its channel to the Skiff Marina basin | D5F3P1B4A7 |
 
 <!-- designs P1 start -->
 
@@ -231,6 +236,17 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 - **Pilot Lounge** (D5F3P1B4A4): 26 ft (7.9 m) tall, 2 above deck. Two-storey cross-laminated timber on a concrete ground floor. Ground floor: pilots' lounge, canteen, briefing rooms, showers, sleep pods, laundry and gym. Upstairs: a long row of rest rooms and a roof lounge. Capacity About 140 rest rooms; the lounge seats 300..
 - **Bow Docks Utility Plant** (D5F3P1B4A5): 46 ft (14 m) tall, 2 above deck. Concrete plant house with heavy floors; steel cooling towers. A plant house with transformer bays, switch room, water pumps and control room below and air handling above; two cooling towers behind. Capacity Power, water and cooling for the front berths; about 15 staff per shift..
 - **Bow Docks Service Shaft** (D5F3P1B4A6): 43 ft (13 m) tall, 2 above deck, 1 below. Concrete shaft walls down to the 60 m (197 ft) service layer; steel head house. A control house and a shaft hall with a vehicle lift and a goods lift down to the service layer. Capacity One vehicle lift and one goods lift to the service layer..
+
+**Completed 28 Nov 2026 (Jordan: "complete every inch of Port of Arrivals", canon):**
+
+- **Bow Guard Berth** (D5F3P1B9A2): 13 ft (4 m) tall, Open berth (no roof); one guard booth. Reinforced deck with mooring-arm foundations; shore lines in trenches; blast-rated guard booth. Berth floor (L1): Bow guard berth, guard apron, berth guard booth, search room. Capacity: One patrol cutter, military transport or official ship.
+- **Port Guard Station** (D5F3P1B4A3): 44 ft (13.4 m) tall, 3 above deck. Reinforced concrete frame with a hardened ground floor and a steel-roofed garage. Ground floor (L1): Patrol bay 1, patrol bay 2, patrol bay 3, patrol bay 4, patrol bay 5, patrol bay 6, patrol bay 7, patrol bay 8, patrol bay 9 and 20 more rooms. Upper floor 1 to Upper floor 2 (L2–L3): Bunk rooms, mess, kitchen, gym, briefing room, shower room, staff toilets and showers, offices. Capacity: About 1,270 guards and cutter crew over three shifts.
+- **Bow Docks Crew Airlocks** (D5F3P1B4A4): 13 ft (4 m) tall, 1 (single chamber each). Void-ore pressure shell set into the hull, with two sealed doors and air pumps; each airlock sits in its own pressure zone. Airlock floor (L1): Airlock F36, airlock F37, airlock F38, airlock F39, airlock F40. Capacity: 5 airlocks; up to 4 suited crew in each at a time.
+- **Freight Gate** (D5F3P1B1A1): 13 ft (4 m) tall, Open berths (no roof). Reinforced deck with mooring-arm and crane foundations; fuel, power and water lines in trenches. Berth floor (L1): Cargo berth 1, cargo berth 2, cargo berth 3. Capacity: Three freighters.
+- **Freight Apron** (D5F3P1B1A2): 13 ft (4 m) tall, Open apron (no roof); one control booth. Heavy-duty deck paving rated for loaded container trucks; drainage and power for lights underneath. Apron (L1): Unloading strip, container stacks, truck lanes, apron control booth, drivers' shelter. Capacity: About 600 containers waiting at once across the three aprons.
+- **Skiff Lock** (D5F3P1B4A7): 33 ft (10 m) tall, 1 (lock chamber, 33 ft (10 m) clear) and an open channel. Void-ore lock chamber set into the hull with two pressure gates; reinforced deck channel behind. Lock floor (L1): Outer lock gate, lock chamber, inner lock gate, skiff channel. Capacity: Two skiffs at a time in the lock.
+- **Bow Docks Border Post** (D5F3P1B3A3): 30 ft (9.2 m) tall, 2 above deck. Reinforced concrete frame on a 9 m grid; a column-free clearance hall under a steel roof. Clearance floor (L1): Passport control hall, light court, customs counters, baggage search room, health check room, interview rooms, holding room, red and green channels, security desk and 3 more rooms. Office floor (L2): Chief officer's office, records room, training room, mess, tea point, staff toilets and showers, offices. Capacity: About 800 crew and travellers an hour; 1,310 staff.
+- **Bow Docks First Aid Post** (D5F3P1B3A4): 28 ft (8.5 m) tall, 2 above deck. Concrete frame on an 8 m grid; covered ambulance bay under a steel canopy. Ground floor (L1): Ambulance stall 1, ambulance stall 2, ambulance stall 3, ambulance stall 4, ambulance stall 5, ambulance stall 6, garden court, triage desk and waiting, treatment bays and 7 more rooms. Upper floor (L2): Crew rest room, bunk rooms, training room, manager's office, tea point, staff toilets and showers, medical store. Capacity: 6 treatment bays and a resuscitation room; 380 staff over three shifts.
 
 <!-- designs P1 end -->
 
@@ -260,8 +276,8 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 | Frigate Berths | 5 bays, each 1,312 × 492 ft (400 × 150 m) |  | D5F3P3B6A2 |
 | Yard Locks | 1,969 × 492 ft (600 × 150 m) |  | D5F3P3B1A2 |
 | Yard Taxiway | 853 × 3,675 ft (260 × 1120 m) |  | D5F3P3 |
-| Stern Guard Berth | 1 bay, 394 × 262 ft (120 × 80 m) | **Proposed** by the city planner · Planner, 28 Nov 2026: military and government door at the stern end of the port's hull front | D5F3P3B14A2 |
-| Stern Docks Crew Airlocks | 10 airlocks, each 33 × 26 ft (10 × 8 m) | **Proposed** by the city planner · Planner, 28 Nov 2026: one per pressure zone; outer door 6 x 7 ft (1.83 x 2.13 m), the standard double door | D5F3P3B1A3 |
+| Stern Guard Berth | 1 bay, 394 × 262 ft (120 × 80 m) | **Canon** (Jordan, 28 Nov 2026) · added by the city planner · Planner, 28 Nov 2026: military and government door at the stern end of the port's hull front | D5F3P3B14A2 |
+| Stern Docks Crew Airlocks | 10 airlocks, each 33 × 26 ft (10 × 8 m) | **Canon** (Jordan, 28 Nov 2026) · added by the city planner · Planner, 28 Nov 2026: one per pressure zone; outer door 6 x 7 ft (1.83 x 2.13 m), the standard double door | D5F3P3B1A3 |
 
 <!-- designs P3 start -->
 
@@ -275,10 +291,15 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 - **Stern Docks Fuel Depot** (D5F3P3B5A1): 59 ft (18 m) tall, 2 above deck. Nine welded steel tanks on ring foundations in a concrete spill wall; blast-rated pump and control house. A three-by-three grid of bunker tanks inside a spill wall, with the pump and control house and truck bay on the stern side. Capacity 9 tanks of about 15,000 m³: 135,000 m³ (about 36 million US gallons) of ship fuel..
 - **Frigate Service Yard** (D5F3P3B7A1): 138 ft (42 m) tall, 6 above deck. One clear-span steel shed, 42 m (138 ft) high and 300 m (984 ft) deep, with two 200-tonne gantry cranes running out over the crane yard. A single frigate dock under one great shed, an open crane yard beside it, and a heavy-shops row with engine overhaul, hull plate, armour and shield, and pipe and power shops, with canteen, drawing office and training rooms above. Capacity 1 frigate under cover and 1 in the crane yard; about 1,200 workers per shift..
 - **Company Berth Offices** (D5F3P3B8A1): 141 ft (43 m) tall, 10 above deck. Concrete podium with three steel-framed office towers stepping down from 10 to 6 storeys. A two-storey podium with a central arcade: shared reception, berth leasing hall, bank, insurers and brokers, restaurants and shops, and a conference centre, members' club and gym upstairs. Three office towers above for the shipping companies that lease the frigate berths. Capacity About 2,400 office staff for about 40 shipping companies..
-- **Stern Harbourmaster** (D5F3P3B12A1): 167 ft (51 m) tall, 12 above deck. Concrete frame on an 8 m grid; a slipformed concrete tower with a steel and glass cab. A long building along the docks with entrance hall, booking counters, frigate berth office and pilot assignment on the ground floor, the berth control room, traffic planning and Yard Locks control on level 2, and offices on top; a pilots' wing with ready room, mess and rest rooms; the stern tower with radar floors and the control cab. Capacity About 600 staff; the control cab holds 12 berth and lock controllers.. **Proposed addition (city planner, 28 Nov 2026, Jordan chose "put them in existing buildings"):** at the stern end, beside the tower, a fire appliance bay with two bays and a two-storey crew block, and a border post with passport desks, customs counters, a health check room, interview rooms and a holding room, so every far berth is within 1 mile (1.6 km) of fire and rescue and 1.24 mi (2 km) of border clearance.
+- **Stern Harbourmaster** (D5F3P3B12A1): 167 ft (51 m) tall, 12 above deck. Concrete frame on an 8 m grid; a slipformed concrete tower with a steel and glass cab. A long building along the docks with entrance hall, booking counters, frigate berth office and pilot assignment on the ground floor, the berth control room, traffic planning and Yard Locks control on level 2, and offices on top; a pilots' wing with ready room, mess and rest rooms; the stern tower with radar floors and the control cab. Capacity About 600 staff; the control cab holds 12 berth and lock controllers.. **Addition (city planner, 28 Nov 2026, canon; Jordan chose "put them in existing buildings"):** at the stern end, beside the tower, a fire appliance bay with two bays and a two-storey crew block, and a border post with passport desks, customs counters, a health check room, interview rooms and a holding room, so every far berth is within 1 mile (1.6 km) of fire and rescue and 1.24 mi (2 km) of border clearance.
 - **Stern Docks Utility Plant** (D5F3P3B15A1): 46 ft (14 m) tall, 2 above deck. Concrete plant floors with blast walls between transformers; steel roof over the plant hall. A substation with six transformer bays, a three-bay plant hall for chillers, air handling and water pumps, and a water tank behind. Capacity Power, cooling and water for the Stern Docks; about 30 staff per shift..
 - **Stern Docks Service Shaft** (D5F3P3B15A2): 43 ft (13 m) tall, 2 above deck, 1 below. Concrete shaft walls down to the 60 m (197 ft) service layer; steel head house with crane rails. A control house with shaft control and fans, and a shaft hall with a heavy vehicle lift, a goods lift and a vehicle lift down to the service layer. Capacity Two vehicle lifts (one for heavy loads) and one goods lift..
 - **Stern Docks Crew Rest** (D5F3P3B15A3): 71 ft (21.5 m) tall, 6 above deck. Cross-laminated timber on a concrete ground floor, six storeys. A ring of four wings round a courtyard garden. Ground floor: reception, canteen, lounge, gym, laundry and kitchen in the long wings and rest rooms in the short ones; rest rooms on every floor above. Capacity About 2,200 beds in two-bed rest rooms for corvette and frigate crews..
+
+**Completed 28 Nov 2026 (Jordan: "complete every inch of Port of Arrivals", canon):**
+
+- **Stern Guard Berth** (D5F3P3B14A2): 13 ft (4 m) tall, Open berth (no roof); one guard booth. Reinforced deck with mooring-arm foundations; shore lines in trenches; blast-rated guard booth. Berth floor (L1): Stern guard berth, guard apron, berth guard booth, search room. Capacity: One patrol cutter, military transport or official ship.
+- **Stern Docks Crew Airlocks** (D5F3P3B1A3): 13 ft (4 m) tall, 1 (single chamber each). Void-ore pressure shell set into the hull, with two sealed doors and air pumps; each airlock sits in its own pressure zone. Airlock floor (L1): Airlock F46, airlock F47, airlock F48, airlock F49, airlock F50, airlock F51, airlock F52, airlock F53, airlock F54 and 1 more rooms. Capacity: 10 airlocks; up to 4 suited crew in each at a time.
 
 <!-- designs P3 end -->
 
@@ -306,7 +327,7 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 | Forwarders | 2,953 × 1,476 ft (900 × 450 m) | freight offices | D5F3P4B8A1 |
 | Vehicle Workshop | 2,953 × 2,297 ft (900 × 700 m) | maintenance | D5F3P4B8A2 |
 | Container Yard | 2,953 × 2,559 ft (900 × 780 m) | on the Keelway siding | D5F3P4B8A3 |
-| Cargo Teleport Hall | 984 × 656 ft (300 × 200 m) | **Proposed** · Jordan, 28 Nov 2026: cargo-only teleport pads straight to Deck 8 (an exception to deck-to-deck travel only in the Spine Atrium); no people | D5F3P4B6A4 |
+| Cargo Teleport Hall | 984 × 656 ft (300 × 200 m) | **Canon** (Jordan, 28 Nov 2026) · Jordan, 28 Nov 2026: cargo-only teleport pads straight to Deck 8 (an exception to deck-to-deck travel only in the Spine Atrium); no people | D5F3P4B6A4 |
 
 <!-- designs P4 start -->
 
@@ -328,6 +349,10 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 - **Forwarders** (D5F3P4B8A1): 54 ft (16.5 m) tall, 4 above deck. Steel frame with timber-concrete floors on a 7.5 m grid. Three office blocks along the front and a long back block round a shared garden: shared reception, customs broker desks, freight booking hall, bank, insurance and courier counters on the ground floors, forwarder offices above. Capacity About 1,500 staff for about 60 freight forwarders and brokers..
 - **Vehicle Workshop** (D5F3P4B8A2): 39 ft (12 m) tall, 2 above deck. Steel portal frames, 12 m (39 ft) clear, with service pits and a 20-tonne crane in the heavy hall. A service hall with ten pit bays, a heavy truck hall with three bays, and a shops strip with tyre, battery, paint and body shops and parts store; canteen and offices above. Capacity 13 bays; about 250 mechanics per shift..
 - **Container Yard** (D5F3P4B8A3): 82 ft (25 m) tall, 2 above deck. Heavy concrete pavement for container stacks five high; two rail-mounted gantry cranes, 25 m (82 ft) tall, over the Keelway siding. A gate house with gate control and customs check, four container stack rows and a refrigerated row, and a crane runway where two gantry cranes load the Keelway freight trains. Capacity About 6,000 containers (one row plugged in for refrigerated boxes)..
+
+**Completed 28 Nov 2026 (Jordan: "complete every inch of Port of Arrivals", canon):**
+
+- **Cargo Teleport Hall** (D5F3P4B6A4): 56 ft (17 m) tall, 2 above deck. Steel portal hall with a long-span roof over the pads; heavy reinforced pad bases; concrete control wing. Pad floor (L1): Cargo teleport pad 1, cargo teleport pad 2, cargo teleport pad 3, cargo teleport pad 4, cargo teleport pad 5, cargo teleport pad 6, load reception dock, customs seal check, load scanners and 5 more rooms. Control gallery (L2): Cargo teleport pad 1, cargo teleport pad 2, cargo teleport pad 3, cargo teleport pad 4, cargo teleport pad 5, cargo teleport pad 6, teleport control room, pad power room, customs liaison office and 4 more rooms. Capacity: Six cargo teleport pads; 540 staff over three shifts.
 
 <!-- designs P4 end -->
 
@@ -359,7 +384,7 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 | Shuttle Yards Training Centre | 919 × 1,640 ft (280 × 500 m) | pilot and ground-crew training · simulators | D5F3P8B3A1 |
 | Engine Test Hall | 919 × 2,526 ft (280 × 770 m) | engine runs and test cells | D5F3P8B4A1 |
 | Yard Stores | 919 × 2,067 ft (280 × 630 m) | spares and consumables for the yards | D5F3P8B5A1 |
-| Stern Docks First Aid Post | 492 × 328 ft (150 × 100 m) | **Proposed** by the city planner · Planner, 28 Nov 2026: 7 hull doors were more than 1.55 mi (2.50 km) from medical | D5F3P8B15A4 |
+| Stern Docks First Aid Post | 492 × 328 ft (150 × 100 m) | **Canon** (Jordan, 28 Nov 2026) · added by the city planner · Planner, 28 Nov 2026: 7 hull doors were more than 1.55 mi (2.50 km) from medical | D5F3P8B15A4 |
 
 <!-- designs P8 start -->
 
@@ -381,6 +406,10 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 - **Shuttle Yards Training Centre** (D5F3P8B3A1): 52 ft (16 m) tall, 3 above deck. Steel frame with isolated slabs under the simulators; concrete classroom block. Eight full-motion flight simulator bays, a classroom block with briefing rooms, classrooms, library and exam hall, a ground-school courtyard and a training hangar with practice craft. Capacity 8 full-motion simulators; about 400 trainees a day..
 - **Engine Test Hall** (D5F3P8B4A1): 59 ft (18 m) tall, 3 above deck. Thick double concrete walls and roofs round each test cell, with acoustic baffles in the air intakes and exhaust stacks. Three sound-proof engine test cells in a row, then the engine prep shop and stores with three test control rooms, a data room and a viewing gallery above. Capacity 3 test cells (3 engines at once)..
 - **Yard Stores** (D5F3P8B5A1): 59 ft (18 m) tall, 3 above deck. Steel portal frames, 18 m (59 ft) clear, with a flat heavy-duty floor for the racks. Six high-bay rack blocks, a bulk store for consumables and heavy spares, and a receiving block with dock, goods-in check, issue counter and stock control. Capacity About 40,000 pallet spaces; about 80 staff per shift..
+
+**Completed 28 Nov 2026 (Jordan: "complete every inch of Port of Arrivals", canon):**
+
+- **Stern Docks First Aid Post** (D5F3P8B15A4): 28 ft (8.5 m) tall, 2 above deck. Concrete frame on an 8 m grid; covered ambulance bay under a steel canopy. Ground floor (L1): Ambulance stall 1, ambulance stall 2, ambulance stall 3, ambulance stall 4, ambulance stall 5, ambulance stall 6, garden court, triage desk and waiting, treatment bays and 7 more rooms. Upper floor (L2): Crew rest room, bunk rooms, training room, manager's office, tea point, staff toilets and showers, medical store. Capacity: 6 treatment bays and a resuscitation room; 380 staff over three shifts.
 
 <!-- designs P8 end -->
 

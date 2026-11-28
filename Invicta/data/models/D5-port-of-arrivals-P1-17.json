@@ -1,0 +1,504 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-port-of-arrivals-P1-17",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  1030.0,
+  421.4
+ ],
+ "grid_m": 10,
+ "source": "Designed bay by bay for this building from its bays and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Apron",
+   "z_m": 0.0,
+   "height_m": 4.0,
+   "status": "canon"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Unloading strip",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     181.8
+    ],
+    [
+     400.0,
+     181.8
+    ],
+    [
+     400.0,
+     250.3
+    ],
+    [
+     0.0,
+     250.3
+    ]
+   ],
+   "about": "Where the gantry cranes set loads down from the freighter at Apron 1.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E002",
+   "type": "zone",
+   "name": "Container stacks",
+   "level": "L1",
+   "outline_m": [
+    [
+     400.0,
+     250.3
+    ],
+    [
+     400.0,
+     352.9
+    ],
+    [
+     0.0,
+     352.9
+    ],
+    [
+     0.0,
+     250.3
+    ]
+   ],
+   "about": "Containers and crates stacked in numbered rows, waiting to be checked and moved on.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E003",
+   "type": "fixture",
+   "name": "Container rows",
+   "level": "L1",
+   "outline_m": [
+    [
+     32.0,
+     265.7
+    ],
+    [
+     368.0,
+     265.7
+    ],
+    [
+     368.0,
+     337.5
+    ],
+    [
+     32.0,
+     337.5
+    ]
+   ],
+   "about": "Numbered rows of containers stacked up to three high.",
+   "parent": "E002",
+   "status": "canon"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Truck lanes",
+   "level": "L1",
+   "outline_m": [
+    [
+     400.0,
+     352.9
+    ],
+    [
+     400.0,
+     421.4
+    ],
+    [
+     0.0,
+     421.4
+    ],
+    [
+     0.0,
+     352.9
+    ]
+   ],
+   "about": "Lanes where trucks and tugs pick up loads and drive off to the Freight Road.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E005",
+   "type": "room",
+   "name": "Apron control booth",
+   "level": "L1",
+   "outline_m": [
+    [
+     381.3,
+     418.5
+    ],
+    [
+     381.3,
+     408.5
+    ],
+    [
+     391.9,
+     408.5
+    ],
+    [
+     391.9,
+     418.5
+    ]
+   ],
+   "about": "The apron foreman plans which truck takes which load and keeps the cranes and tugs moving.",
+   "status": "canon"
+  },
+  {
+   "id": "E006",
+   "type": "room",
+   "name": "Drivers' shelter",
+   "level": "L1",
+   "outline_m": [
+    [
+     391.9,
+     418.5
+    ],
+    [
+     391.9,
+     408.5
+    ],
+    [
+     397.3,
+     408.5
+    ],
+    [
+     397.3,
+     418.5
+    ]
+   ],
+   "about": "Truck and tug drivers wait here, out of the way, while they are loaded.",
+   "status": "canon"
+  },
+  {
+   "id": "E007",
+   "type": "zone",
+   "name": "Unloading strip",
+   "level": "L1",
+   "outline_m": [
+    [
+     420.0,
+     90.9
+    ],
+    [
+     820.0,
+     90.9
+    ],
+    [
+     820.0,
+     185.3
+    ],
+    [
+     420.0,
+     185.3
+    ]
+   ],
+   "about": "Where the gantry cranes set loads down from the freighter at Apron 2.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E008",
+   "type": "zone",
+   "name": "Container stacks",
+   "level": "L1",
+   "outline_m": [
+    [
+     820.0,
+     185.3
+    ],
+    [
+     820.0,
+     327.0
+    ],
+    [
+     420.0,
+     327.0
+    ],
+    [
+     420.0,
+     185.3
+    ]
+   ],
+   "about": "Containers and crates stacked in numbered rows, waiting to be checked and moved on.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E009",
+   "type": "fixture",
+   "name": "Container rows",
+   "level": "L1",
+   "outline_m": [
+    [
+     452.0,
+     206.6
+    ],
+    [
+     788.0,
+     206.6
+    ],
+    [
+     788.0,
+     305.7
+    ],
+    [
+     452.0,
+     305.7
+    ]
+   ],
+   "about": "Numbered rows of containers stacked up to three high.",
+   "parent": "E008",
+   "status": "canon"
+  },
+  {
+   "id": "E010",
+   "type": "zone",
+   "name": "Truck lanes",
+   "level": "L1",
+   "outline_m": [
+    [
+     820.0,
+     327.0
+    ],
+    [
+     820.0,
+     421.4
+    ],
+    [
+     420.0,
+     421.4
+    ],
+    [
+     420.0,
+     327.0
+    ]
+   ],
+   "about": "Lanes where trucks and tugs pick up loads and drive off to the Freight Road.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E011",
+   "type": "room",
+   "name": "Apron control booth",
+   "level": "L1",
+   "outline_m": [
+    [
+     743.6,
+     348.4
+    ],
+    [
+     743.6,
+     338.4
+    ],
+    [
+     754.2,
+     338.4
+    ],
+    [
+     754.2,
+     348.4
+    ]
+   ],
+   "about": "The apron foreman plans which truck takes which load and keeps the cranes and tugs moving.",
+   "status": "canon"
+  },
+  {
+   "id": "E012",
+   "type": "room",
+   "name": "Drivers' shelter",
+   "level": "L1",
+   "outline_m": [
+    [
+     754.2,
+     348.4
+    ],
+    [
+     754.2,
+     338.4
+    ],
+    [
+     759.6,
+     338.4
+    ],
+    [
+     759.6,
+     348.4
+    ]
+   ],
+   "about": "Truck and tug drivers wait here, out of the way, while they are loaded.",
+   "status": "canon"
+  },
+  {
+   "id": "E013",
+   "type": "zone",
+   "name": "Unloading strip",
+   "level": "L1",
+   "outline_m": [
+    [
+     840.0,
+     0.0
+    ],
+    [
+     1030.0,
+     0.0
+    ],
+    [
+     1030.0,
+     120.4
+    ],
+    [
+     840.0,
+     120.4
+    ]
+   ],
+   "about": "Where the gantry cranes set loads down from the freighter at Apron 3.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E014",
+   "type": "zone",
+   "name": "Container stacks",
+   "level": "L1",
+   "outline_m": [
+    [
+     1030.0,
+     120.4
+    ],
+    [
+     1030.0,
+     301.0
+    ],
+    [
+     840.0,
+     301.0
+    ],
+    [
+     840.0,
+     120.4
+    ]
+   ],
+   "about": "Containers and crates stacked in numbered rows, waiting to be checked and moved on.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E015",
+   "type": "fixture",
+   "name": "Container rows",
+   "level": "L1",
+   "outline_m": [
+    [
+     855.2,
+     147.5
+    ],
+    [
+     1014.8,
+     147.5
+    ],
+    [
+     1014.8,
+     273.9
+    ],
+    [
+     855.2,
+     273.9
+    ]
+   ],
+   "about": "Numbered rows of containers stacked up to three high.",
+   "parent": "E014",
+   "status": "canon"
+  },
+  {
+   "id": "E016",
+   "type": "zone",
+   "name": "Truck lanes",
+   "level": "L1",
+   "outline_m": [
+    [
+     1030.0,
+     301.0
+    ],
+    [
+     1030.0,
+     421.4
+    ],
+    [
+     840.0,
+     421.4
+    ],
+    [
+     840.0,
+     301.0
+    ]
+   ],
+   "about": "Lanes where trucks and tugs pick up loads and drive off to the Freight Road.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Apron control booth",
+   "level": "L1",
+   "outline_m": [
+    [
+     912.5,
+     362.8
+    ],
+    [
+     912.5,
+     352.8
+    ],
+    [
+     923.2,
+     352.8
+    ],
+    [
+     923.2,
+     362.8
+    ]
+   ],
+   "about": "The apron foreman plans which truck takes which load and keeps the cranes and tugs moving.",
+   "status": "canon"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Drivers' shelter",
+   "level": "L1",
+   "outline_m": [
+    [
+     923.2,
+     362.8
+    ],
+    [
+     923.2,
+     352.8
+    ],
+    [
+     928.5,
+     352.8
+    ],
+    [
+     928.5,
+     362.8
+    ]
+   ],
+   "about": "Truck and tug drivers wait here, out of the way, while they are loaded.",
+   "status": "canon"
+  }
+ ],
+ "updated": "2026-11-28"
+}

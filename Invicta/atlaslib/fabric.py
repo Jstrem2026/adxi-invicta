@@ -694,4 +694,12 @@ def with_fabric(m):
     out["fabric"] = {"rules": "atlaslib/fabric.py", "status": "proposed", "derived_elements": len(extra),
                      "entrances": report["entrances"], "unreachable": len(report["unreachable"]),
                      "stairs_not_fitting": len(report["stairs_not_fitting"])}
+    # furniture in every room (Jordan, 28 Nov 2026), for the districts data/furniture.json names (atlaslib/furnish.py)
+    from . import furnish as FU
+    if FU.applies(m.get("building_uid") or ""):
+        furn, rep = FU.furnish(m, extra)
+        out["elements"] += furn
+        used = {it[0] for e in furn for it in e["items"]}
+        out["furniture_catalog"] = FU.catalog(used=used)
+        out["furniture"] = dict(rep, rules="data/furniture.json")
     return out

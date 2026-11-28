@@ -1,0 +1,1229 @@
+{
+  "about": "Furniture and fittings for the rooms (Jordan, 28 Nov 2026: \"Furnish the rooms with any three.js abilities\"). Like walls and doors, furniture is never written into a plan file: atlaslib/furnish.py places it in every room from these rules when a plan is shown or exported (model@2, \"furniture\" elements), the same way every time. Each item is modelled once here (US sizes first, metric in the numbers) and repeated. Change a size or a rule here, not in the code.",
+  "status": "canon",
+  "decided": "Jordan, 28 Nov 2026: furnish every room of the Port of Arrivals.",
+  "districts": ["D5-port-of-arrivals"],
+  "units": "Metres. Each part is [shape, width, depth, height, x, y, z, material]: shape b = box, c = cylinder (width is its diameter). x and y are from the item's centre, z from the floor. An item faces +y (a chair's seat, a desk's knee space, a counter's customer side).",
+  "materials": {
+    "wood": {
+      "color": "#8a6a4a",
+      "rough": 0.7
+    },
+    "fabric": {
+      "color": "#3d4a5c",
+      "rough": 0.95
+    },
+    "warm": {
+      "color": "#a5643f",
+      "rough": 0.9
+    },
+    "metal": {
+      "color": "#9aa4ad",
+      "rough": 0.4,
+      "metal": 0.6
+    },
+    "dark": {
+      "color": "#2b2f36",
+      "rough": 0.6
+    },
+    "white": {
+      "color": "#eef0f2",
+      "rough": 0.35
+    },
+    "screen": {
+      "color": "#16324a",
+      "rough": 0.2,
+      "glow": "#2f7fbf"
+    },
+    "pad": {
+      "color": "#bfe9ff",
+      "rough": 0.3,
+      "glow": "#5fd0ff"
+    },
+    "green": {
+      "color": "#4f7a45",
+      "rough": 1
+    },
+    "trunk": {
+      "color": "#5b4330",
+      "rough": 1
+    },
+    "red": {
+      "color": "#b8322c",
+      "rough": 0.5
+    },
+    "yellow": {
+      "color": "#d8b23a",
+      "rough": 0.5
+    },
+    "steel": {
+      "color": "#5d6b78",
+      "rough": 0.5,
+      "metal": 0.5
+    },
+    "cargo": {
+      "color": "#a3763f",
+      "rough": 0.9
+    },
+    "container": {
+      "color": "#3f6f8f",
+      "rough": 0.6,
+      "metal": 0.3
+    }
+  },
+  "items": {
+    "desk": {
+      "name": "Desk with screen",
+      "size_text": "5 × 2.5 ft, 30 in high (1.52 × 0.76 m, 0.76 m)",
+      "parts": [["b", 1.52, 0.76, 0.04, 0, 0, 0.72, "wood"], ["b", 0.04, 0.7, 0.72, -0.72, 0, 0, "metal"], ["b", 0.04, 0.7, 0.72, 0.72, 0, 0, "metal"], ["b", 0.55, 0.04, 0.35, 0, -0.25, 0.8, "screen"]]
+    },
+    "chair": {
+      "name": "Chair",
+      "size_text": "20 × 20 in, seat 18 in high (0.5 × 0.5 m, 0.46 m)",
+      "parts": [["b", 0.5, 0.5, 0.07, 0, 0, 0.42, "fabric"], ["b", 0.5, 0.06, 0.5, 0, 0.22, 0.49, "fabric"], ["c", 0.06, 0.06, 0.42, 0, 0, 0, "metal"]]
+    },
+    "table_meeting": {
+      "name": "Meeting table",
+      "size_text": "8 × 3 ft 6 in, 30 in high (2.44 × 1.07 m, 0.76 m)",
+      "parts": [["b", 2.44, 1.07, 0.05, 0, 0, 0.71, "wood"], ["b", 0.3, 0.6, 0.71, -0.8, 0, 0, "dark"], ["b", 0.3, 0.6, 0.71, 0.8, 0, 0, "dark"]]
+    },
+    "table_small": {
+      "name": "Table for four",
+      "size_text": "4 × 2 ft 8 in, 30 in high (1.22 × 0.81 m, 0.76 m)",
+      "parts": [["b", 1.22, 0.81, 0.04, 0, 0, 0.72, "wood"], ["c", 0.08, 0.08, 0.72, 0, 0, 0, "metal"]]
+    },
+    "table_cafe": {
+      "name": "Café table",
+      "size_text": "2 ft 4 in round, 30 in high (0.7 m, 0.76 m)",
+      "parts": [["c", 0.7, 0.7, 0.04, 0, 0, 0.72, "white"], ["c", 0.07, 0.07, 0.72, 0, 0, 0, "metal"]]
+    },
+    "table_student": {
+      "name": "Student desk for two",
+      "size_text": "4 × 2 ft, 30 in high (1.22 × 0.6 m, 0.76 m)",
+      "parts": [["b", 1.22, 0.6, 0.04, 0, 0, 0.72, "wood"], ["b", 0.04, 0.55, 0.72, -0.58, 0, 0, "metal"], ["b", 0.04, 0.55, 0.72, 0.58, 0, 0, "metal"]]
+    },
+    "console": {
+      "name": "Control console",
+      "size_text": "8 × 3 ft, 30 in high, with three screens (2.44 × 0.91 m, 0.76 m)",
+      "parts": [["b", 2.44, 0.91, 0.76, 0, 0, 0, "dark"], ["b", 0.6, 0.05, 0.4, -0.7, -0.3, 0.8, "screen"], ["b", 0.6, 0.05, 0.4, 0, -0.33, 0.8, "screen"], ["b", 0.6, 0.05, 0.4, 0.7, -0.3, 0.8, "screen"]]
+    },
+    "screen_wall": {
+      "name": "Wall of screens",
+      "size_text": "16 ft wide, 8 ft high (4.88 × 2.44 m)",
+      "parts": [["b", 4.88, 0.15, 2.44, 0, 0, 0.6, "screen"], ["b", 4.88, 0.3, 0.6, 0, 0, 0, "dark"]]
+    },
+    "bed_single": {
+      "name": "Single bed",
+      "size_text": "39 × 75 in (0.99 × 1.91 m), mattress top 22 in (0.55 m)",
+      "parts": [["b", 0.99, 1.91, 0.35, 0, 0, 0.1, "wood"], ["b", 0.97, 1.88, 0.15, 0, 0, 0.42, "white"], ["b", 0.99, 0.06, 0.95, 0, -0.95, 0, "wood"]]
+    },
+    "bed_double": {
+      "name": "Queen bed",
+      "size_text": "60 × 80 in (1.52 × 2.03 m), mattress top 22 in (0.55 m)",
+      "parts": [["b", 1.52, 2.03, 0.35, 0, 0, 0.1, "wood"], ["b", 1.5, 2.0, 0.15, 0, 0, 0.42, "white"], ["b", 1.6, 0.08, 1.1, 0, -1.02, 0, "warm"]]
+    },
+    "bunk": {
+      "name": "Bunk bed",
+      "size_text": "39 × 75 in, 5 ft 6 in high (0.99 × 1.91 m, 1.68 m)",
+      "parts": [["b", 0.99, 1.91, 0.15, 0, 0, 0.3, "white"], ["b", 0.99, 1.91, 0.15, 0, 0, 1.45, "white"], ["b", 0.05, 0.05, 1.68, -0.47, -0.93, 0, "metal"], ["b", 0.05, 0.05, 1.68, 0.47, -0.93, 0, "metal"], ["b", 0.05, 0.05, 1.68, -0.47, 0.93, 0, "metal"], ["b", 0.05, 0.05, 1.68, 0.47, 0.93, 0, "metal"]]
+    },
+    "capsule": {
+      "name": "Sleep capsule",
+      "size_text": "4 × 7 ft 3 in, 4 ft high, two stacked (1.22 × 2.2 m, 1.22 m)",
+      "parts": [["b", 1.22, 2.2, 1.18, 0, 0, 0, "white"], ["b", 1.22, 2.2, 1.18, 0, 0, 1.22, "white"], ["b", 0.9, 0.02, 0.8, 0, 1.1, 0.2, "dark"], ["b", 0.9, 0.02, 0.8, 0, 1.1, 1.42, "dark"]]
+    },
+    "hospital_bed": {
+      "name": "Hospital bed",
+      "size_text": "3 × 7 ft (0.91 × 2.13 m), 2 ft high (0.6 m)",
+      "parts": [["b", 0.91, 2.13, 0.12, 0, 0, 0.5, "white"], ["b", 0.85, 2.0, 0.5, 0, 0, 0, "metal"], ["b", 0.91, 0.05, 0.6, 0, -1.04, 0.5, "metal"], ["b", 0.5, 0.4, 1.2, 0.75, -0.8, 0, "dark"]]
+    },
+    "couch_exam": {
+      "name": "Examination couch",
+      "size_text": "2 ft 4 in × 6 ft 3 in, 2 ft 4 in high (0.7 × 1.9 m, 0.7 m)",
+      "parts": [["b", 0.7, 1.9, 0.12, 0, 0, 0.6, "white"], ["b", 0.6, 1.7, 0.6, 0, 0, 0, "metal"]]
+    },
+    "nightstand": {
+      "name": "Bedside table",
+      "size_text": "18 × 16 in, 22 in high (0.45 × 0.4 m, 0.55 m)",
+      "parts": [["b", 0.45, 0.4, 0.55, 0, 0, 0, "wood"]]
+    },
+    "wardrobe": {
+      "name": "Wardrobe",
+      "size_text": "3 ft 4 in × 2 ft, 6 ft 8 in high (1.0 × 0.6 m, 2.03 m)",
+      "parts": [["b", 1.0, 0.6, 2.03, 0, 0, 0, "wood"]]
+    },
+    "sofa": {
+      "name": "Sofa",
+      "size_text": "7 × 3 ft (2.13 × 0.91 m), seat 18 in (0.45 m)",
+      "parts": [["b", 2.13, 0.91, 0.45, 0, 0, 0, "fabric"], ["b", 2.13, 0.2, 0.45, 0, -0.35, 0.45, "fabric"], ["b", 0.2, 0.91, 0.25, -0.97, 0, 0.45, "fabric"], ["b", 0.2, 0.91, 0.25, 0.97, 0, 0.45, "fabric"]]
+    },
+    "armchair": {
+      "name": "Armchair",
+      "size_text": "3 × 3 ft (0.91 × 0.91 m)",
+      "parts": [["b", 0.91, 0.91, 0.45, 0, 0, 0, "fabric"], ["b", 0.91, 0.2, 0.45, 0, -0.35, 0.45, "fabric"]]
+    },
+    "coffee_table": {
+      "name": "Low table",
+      "size_text": "4 × 2 ft, 18 in high (1.22 × 0.6 m, 0.45 m)",
+      "parts": [["b", 1.22, 0.6, 0.45, 0, 0, 0, "wood"]]
+    },
+    "seat_row": {
+      "name": "Row of four seats",
+      "size_text": "8 ft long, seats 18 in high (2.44 × 0.66 m, 0.46 m)",
+      "parts": [["b", 2.44, 0.55, 0.08, 0, 0, 0.4, "fabric"], ["b", 2.44, 0.06, 0.45, 0, -0.27, 0.48, "fabric"], ["b", 2.3, 0.1, 0.4, 0, 0, 0, "metal"]]
+    },
+    "bench": {
+      "name": "Bench",
+      "size_text": "6 × 1 ft 4 in, 18 in high (1.83 × 0.4 m, 0.46 m)",
+      "parts": [["b", 1.83, 0.4, 0.06, 0, 0, 0.4, "wood"], ["b", 0.06, 0.35, 0.4, -0.8, 0, 0, "metal"], ["b", 0.06, 0.35, 0.4, 0.8, 0, 0, "metal"]]
+    },
+    "counter": {
+      "name": "Counter",
+      "size_text": "8 × 2 ft, 36 in high (2.44 × 0.61 m, 0.91 m)",
+      "parts": [["b", 2.44, 0.61, 0.87, 0, 0, 0, "dark"], ["b", 2.5, 0.65, 0.04, 0, 0, 0.87, "white"]]
+    },
+    "reception": {
+      "name": "Reception desk",
+      "size_text": "10 × 2 ft 8 in, 42 in high (3.05 × 0.81 m, 1.07 m)",
+      "parts": [["b", 3.05, 0.81, 0.74, 0, 0, 0, "warm"], ["b", 3.05, 0.25, 0.33, 0, 0.28, 0.74, "warm"], ["b", 0.5, 0.04, 0.32, 0, -0.1, 0.76, "screen"]]
+    },
+    "kitchen_line": {
+      "name": "Kitchen line (stoves, fryers, worktops)",
+      "size_text": "10 × 2 ft 8 in, 36 in high (3.05 × 0.81 m, 0.91 m)",
+      "parts": [["b", 3.05, 0.81, 0.91, 0, 0, 0, "metal"], ["b", 3.05, 0.5, 0.6, 0, -0.15, 1.5, "metal"]]
+    },
+    "shelving": {
+      "name": "Shelving unit",
+      "size_text": "4 ft × 18 in, 7 ft high (1.22 × 0.46 m, 2.13 m)",
+      "parts": [["b", 1.22, 0.46, 0.03, 0, 0, 0.05, "metal"], ["b", 1.22, 0.46, 0.03, 0, 0, 0.75, "metal"], ["b", 1.22, 0.46, 0.03, 0, 0, 1.45, "metal"], ["b", 1.22, 0.46, 0.03, 0, 0, 2.1, "metal"], ["b", 0.04, 0.46, 2.13, -0.59, 0, 0, "steel"], ["b", 0.04, 0.46, 2.13, 0.59, 0, 0, "steel"], ["b", 1.0, 0.36, 0.5, 0, 0, 0.08, "cargo"], ["b", 1.0, 0.36, 0.45, 0, 0, 0.78, "cargo"]]
+    },
+    "shop_shelf": {
+      "name": "Shop gondola",
+      "size_text": "8 ft × 3 ft 4 in, 5 ft high (2.44 × 1.02 m, 1.52 m)",
+      "parts": [["b", 2.44, 1.02, 0.1, 0, 0, 0, "dark"], ["b", 2.44, 0.06, 1.52, 0, 0, 0, "white"], ["b", 2.3, 0.4, 0.03, 0, -0.27, 0.5, "white"], ["b", 2.3, 0.4, 0.03, 0, 0.27, 0.5, "white"], ["b", 2.3, 0.4, 0.03, 0, -0.27, 1.0, "white"], ["b", 2.3, 0.4, 0.03, 0, 0.27, 1.0, "white"], ["b", 2.2, 0.32, 0.3, 0, -0.27, 0.53, "warm"], ["b", 2.2, 0.32, 0.3, 0, 0.27, 1.03, "cargo"]]
+    },
+    "pallet_rack": {
+      "name": "Pallet racking bay",
+      "size_text": "9 ft × 3 ft 6 in, 16 ft high, three levels (2.74 × 1.07 m, 4.88 m)",
+      "parts": [["b", 0.08, 1.07, 4.88, -1.33, 0, 0, "yellow"], ["b", 0.08, 1.07, 4.88, 1.33, 0, 0, "yellow"], ["b", 2.74, 1.07, 0.1, 0, 0, 1.6, "steel"], ["b", 2.74, 1.07, 0.1, 0, 0, 3.2, "steel"], ["b", 1.1, 1.0, 1.2, -0.65, 0, 0.0, "cargo"], ["b", 1.1, 1.0, 1.2, 0.65, 0, 1.7, "cargo"], ["b", 1.1, 1.0, 1.2, -0.65, 0, 3.3, "cargo"]]
+    },
+    "pallet": {
+      "name": "Pallet of goods",
+      "size_text": "4 × 3 ft 4 in, 4 ft high (1.22 × 1.02 m, 1.22 m)",
+      "parts": [["b", 1.22, 1.02, 0.14, 0, 0, 0, "wood"], ["b", 1.15, 0.95, 1.05, 0, 0, 0.14, "cargo"]]
+    },
+    "container": {
+      "name": "40 ft shipping container",
+      "size_text": "40 × 8 ft, 8 ft 6 in high (12.19 × 2.44 m, 2.59 m)",
+      "parts": [["b", 12.19, 2.44, 2.59, 0, 0, 0, "container"]]
+    },
+    "lockers": {
+      "name": "Bank of lockers",
+      "size_text": "6 ft × 18 in, 6 ft high (1.83 × 0.46 m, 1.83 m)",
+      "parts": [["b", 1.83, 0.46, 1.83, 0, 0, 0, "steel"]]
+    },
+    "toilet_stall": {
+      "name": "Toilet cubicle",
+      "size_text": "3 × 5 ft, partitions 6 ft high (0.91 × 1.52 m, 1.83 m)",
+      "parts": [["b", 0.03, 1.52, 1.83, -0.45, 0, 0.1, "white"], ["b", 0.03, 1.52, 1.83, 0.45, 0, 0.1, "white"], ["b", 0.86, 0.03, 1.83, 0, 0.75, 0.1, "white"], ["b", 0.38, 0.7, 0.4, 0, -0.35, 0, "white"]]
+    },
+    "sinks": {
+      "name": "Washbasin counter",
+      "size_text": "6 ft × 22 in, 34 in high (1.83 × 0.56 m, 0.86 m)",
+      "parts": [["b", 1.83, 0.56, 0.86, 0, 0, 0, "white"], ["b", 1.83, 0.03, 0.9, 0, -0.27, 1.0, "screen"]]
+    },
+    "shower": {
+      "name": "Shower stall",
+      "size_text": "3 × 3 ft, 7 ft high (0.91 × 0.91 m, 2.13 m)",
+      "parts": [["b", 0.91, 0.91, 0.05, 0, 0, 0, "white"], ["b", 0.03, 0.91, 2.13, -0.45, 0, 0, "white"], ["b", 0.03, 0.91, 2.13, 0.45, 0, 0, "white"]]
+    },
+    "workbench": {
+      "name": "Workbench with vice",
+      "size_text": "6 × 2 ft 6 in, 36 in high (1.83 × 0.76 m, 0.91 m)",
+      "parts": [["b", 1.83, 0.76, 0.06, 0, 0, 0.85, "wood"], ["b", 1.75, 0.7, 0.85, 0, 0, 0, "steel"], ["b", 0.2, 0.15, 0.15, 0.7, 0.25, 0.91, "dark"]]
+    },
+    "tool_cabinet": {
+      "name": "Tool cabinet",
+      "size_text": "3 ft 4 in × 20 in, 40 in high (1.02 × 0.51 m, 1.02 m)",
+      "parts": [["b", 1.02, 0.51, 1.02, 0, 0, 0, "red"]]
+    },
+    "machine": {
+      "name": "Machine tool",
+      "size_text": "8 × 5 ft, 6 ft high (2.44 × 1.52 m, 1.83 m)",
+      "parts": [["b", 2.44, 1.52, 1.0, 0, 0, 0, "steel"], ["b", 1.2, 0.8, 0.83, 0.4, -0.2, 1.0, "metal"]]
+    },
+    "equipment": {
+      "name": "Plant unit (pump, fan, chiller or air handler)",
+      "size_text": "10 × 5 ft, 7 ft high (3.05 × 1.52 m, 2.13 m)",
+      "parts": [["b", 3.05, 1.52, 0.15, 0, 0, 0, "dark"], ["b", 2.9, 1.4, 1.98, 0, 0, 0.15, "metal"], ["c", 0.3, 0.3, 0.6, 1.2, 0, 2.13, "metal"]]
+    },
+    "transformer": {
+      "name": "Transformer",
+      "size_text": "8 × 6 ft 6 in, 8 ft high (2.44 × 1.98 m, 2.44 m)",
+      "parts": [["b", 2.44, 1.98, 2.44, 0, 0, 0, "steel"], ["b", 0.15, 1.98, 1.8, -1.3, 0, 0.3, "dark"], ["b", 0.15, 1.98, 1.8, 1.3, 0, 0.3, "dark"]]
+    },
+    "battery_rack": {
+      "name": "Battery rack",
+      "size_text": "8 × 2 ft, 6 ft high (2.44 × 0.61 m, 1.83 m)",
+      "parts": [["b", 2.44, 0.61, 1.83, 0, 0, 0, "dark"], ["b", 2.3, 0.02, 0.1, 0, 0.31, 1.5, "screen"]]
+    },
+    "tank": {
+      "name": "Tank",
+      "size_text": "10 ft across, 12 ft high (3.05 m, 3.66 m)",
+      "parts": [["c", 3.05, 3.05, 3.66, 0, 0, 0, "metal"]]
+    },
+    "server_rack": {
+      "name": "Equipment rack",
+      "size_text": "2 × 3 ft 6 in, 7 ft high (0.61 × 1.07 m, 2.13 m)",
+      "parts": [["b", 0.61, 1.07, 2.13, 0, 0, 0, "dark"], ["b", 0.5, 0.02, 1.8, 0, 0.54, 0.15, "screen"]]
+    },
+    "treadmill": {
+      "name": "Treadmill",
+      "size_text": "2 ft 8 in × 6 ft 6 in (0.8 × 2.0 m), console 4 ft 7 in (1.4 m)",
+      "parts": [["b", 0.8, 2.0, 0.25, 0, 0, 0, "dark"], ["b", 0.8, 0.1, 1.4, 0, -0.95, 0, "dark"]]
+    },
+    "weight_bench": {
+      "name": "Weight bench and rack",
+      "size_text": "4 × 6 ft (1.22 × 1.83 m)",
+      "parts": [["b", 0.3, 1.2, 0.45, 0, 0, 0, "fabric"], ["b", 1.22, 0.1, 1.6, 0, -0.85, 0, "steel"]]
+    },
+    "bookcase": {
+      "name": "Bookcase",
+      "size_text": "3 ft × 1 ft, 7 ft high (0.91 × 0.3 m, 2.13 m)",
+      "parts": [["b", 0.91, 0.3, 2.13, 0, 0, 0, "wood"]]
+    },
+    "planter": {
+      "name": "Planter",
+      "size_text": "3 ft square, 3 ft high, with a shrub (0.91 m, 0.91 m)",
+      "parts": [["b", 0.91, 0.91, 0.6, 0, 0, 0, "dark"], ["b", 0.8, 0.8, 0.6, 0, 0, 0.6, "green"]]
+    },
+    "tree": {
+      "name": "Tree",
+      "size_text": "trunk 12 in, crown 16 ft across, 20 ft high (0.3 m, 4.9 m, 6.1 m)",
+      "parts": [["c", 0.3, 0.3, 2.4, 0, 0, 0, "trunk"], ["c", 4.9, 4.9, 3.7, 0, 0, 2.4, "green"]]
+    },
+    "van": {
+      "name": "Patrol van or ambulance",
+      "size_text": "20 × 7 ft, 9 ft high (6.1 × 2.13 m, 2.74 m)",
+      "parts": [["b", 2.13, 6.1, 2.2, 0, 0, 0.4, "white"], ["b", 1.9, 0.05, 0.8, 0, 3.05, 1.4, "screen"], ["b", 2.0, 5.8, 0.4, 0, 0, 0, "dark"]]
+    },
+    "fire_engine": {
+      "name": "Fire appliance",
+      "size_text": "35 × 8 ft 3 in, 10 ft 6 in high (10.67 × 2.51 m, 3.2 m)",
+      "parts": [["b", 2.51, 10.67, 2.7, 0, 0, 0.5, "red"], ["b", 2.4, 10.4, 0.5, 0, 0, 0, "dark"], ["b", 2.3, 0.05, 1.0, 0, 5.34, 1.8, "screen"]]
+    },
+    "truck": {
+      "name": "Cargo truck or tug",
+      "size_text": "30 × 8 ft 6 in, 11 ft high (9.14 × 2.59 m, 3.35 m)",
+      "parts": [["b", 2.59, 2.4, 2.9, 0, 3.37, 0.45, "yellow"], ["b", 2.59, 6.4, 2.9, 0, -1.37, 0.45, "steel"], ["b", 2.5, 8.9, 0.45, 0, 0, 0, "dark"]]
+    },
+    "pod": {
+      "name": "Ship pod (passenger car)",
+      "size_text": "14 × 6 ft, 5 ft high (4.27 × 1.83 m, 1.52 m)",
+      "parts": [["b", 1.83, 4.27, 1.1, 0, 0, 0.2, "white"], ["b", 1.6, 2.2, 0.4, 0, -0.3, 1.3, "screen"]]
+    },
+    "teleport_pad": {
+      "name": "Cargo teleport pad",
+      "size_text": "46 ft across (14 m), fits a 40 ft container, with a 3 ft 6 in safety rail",
+      "parts": [["c", 14.0, 14.0, 0.3, 0, 0, 0, "pad"], ["c", 15.5, 15.5, 0.05, 0, 0, 0, "yellow"]]
+    },
+    "scanner": {
+      "name": "Walk-through scanner",
+      "size_text": "3 ft wide inside, 7 ft high (0.91 m, 2.13 m)",
+      "parts": [["b", 0.15, 0.6, 2.2, -0.55, 0, 0, "dark"], ["b", 0.15, 0.6, 2.2, 0.55, 0, 0, "dark"], ["b", 1.25, 0.6, 0.15, 0, 0, 2.2, "dark"]]
+    },
+    "booth": {
+      "name": "Passport or check-in booth",
+      "size_text": "6 × 5 ft, 4 ft high (1.83 × 1.52 m, 1.22 m)",
+      "parts": [["b", 1.83, 0.6, 1.07, 0, 0.45, 0, "warm"], ["b", 0.05, 1.52, 1.22, -0.9, 0, 0, "warm"], ["b", 0.5, 0.04, 0.32, 0, 0.3, 1.08, "screen"]]
+    },
+    "pew": {
+      "name": "Pew",
+      "size_text": "8 ft long (2.44 m)",
+      "parts": [["b", 2.44, 0.45, 0.45, 0, 0, 0, "wood"], ["b", 2.44, 0.06, 0.5, 0, -0.2, 0.45, "wood"]]
+    },
+    "cart": {
+      "name": "Trolley or cart",
+      "size_text": "4 × 2 ft (1.22 × 0.61 m)",
+      "parts": [["b", 1.22, 0.61, 0.9, 0, 0, 0.1, "metal"]]
+    }
+  },
+  "groups": {
+    "workstation": {
+      "size": [1.6, 1.6],
+      "members": [["desk", 0, -0.3, 0], ["chair", 0, 0.35, 0]]
+    },
+    "meeting": {
+      "size": [3.6, 2.6],
+      "members": [["table_meeting", 0, 0, 0], ["chair", -0.8, -0.85, 180], ["chair", 0, -0.85, 180], ["chair", 0.8, -0.85, 180], ["chair", -0.8, 0.85, 0], ["chair", 0, 0.85, 0], ["chair", 0.8, 0.85, 0]]
+    },
+    "dining4": {
+      "size": [2.2, 2.0],
+      "members": [["table_small", 0, 0, 0], ["chair", -0.32, -0.62, 180], ["chair", 0.32, -0.62, 180], ["chair", -0.32, 0.62, 0], ["chair", 0.32, 0.62, 0]]
+    },
+    "cafe2": {
+      "size": [1.4, 1.8],
+      "members": [["table_cafe", 0, 0, 0], ["chair", 0, -0.58, 180], ["chair", 0, 0.58, 0]]
+    },
+    "classroom2": {
+      "size": [1.6, 1.4],
+      "members": [["table_student", 0, -0.2, 0], ["chair", -0.3, 0.3, 0], ["chair", 0.3, 0.3, 0]]
+    },
+    "control": {
+      "size": [2.8, 2.0],
+      "members": [["console", 0, -0.35, 0], ["chair", -0.6, 0.45, 0], ["chair", 0.6, 0.45, 0]]
+    },
+    "lounge": {
+      "size": [3.4, 3.2],
+      "members": [["sofa", 0, -1.0, 0], ["coffee_table", 0, 0.05, 0], ["armchair", -1.15, 0.95, 160], ["armchair", 1.15, 0.95, 200]]
+    },
+    "waiting": {
+      "size": [2.6, 1.6],
+      "members": [["seat_row", 0, 0, 0]]
+    },
+    "bed_single": {
+      "size": [2.0, 2.6],
+      "members": [["bed_single", 0, -0.2, 0], ["nightstand", 0.75, -0.9, 0]]
+    },
+    "guest_room": {
+      "size": [3.4, 3.2],
+      "members": [["bed_double", -0.4, -0.4, 0], ["nightstand", 0.65, -1.2, 0], ["nightstand", -1.45, -1.2, 0], ["armchair", 1.2, 1.0, 200]]
+    },
+    "bunk": {
+      "size": [1.8, 2.6],
+      "members": [["bunk", 0, -0.2, 0]]
+    },
+    "capsule": {
+      "size": [1.6, 3.4],
+      "members": [["capsule", 0, -0.5, 0]]
+    },
+    "hospital_bed": {
+      "size": [2.6, 3.0],
+      "members": [["hospital_bed", 0, -0.3, 0], ["chair", 1.0, 0.6, 0]]
+    },
+    "exam": {
+      "size": [2.4, 2.6],
+      "members": [["couch_exam", -0.4, 0, 0], ["chair", 0.6, 0.3, 270], ["cart", 0.6, -0.7, 0]]
+    },
+    "shop_row": {
+      "size": [2.6, 2.6],
+      "members": [["shop_shelf", 0, 0, 0]]
+    },
+    "shelving": {
+      "size": [1.4, 1.6],
+      "members": [["shelving", 0, 0, 0]]
+    },
+    "rack": {
+      "size": [2.9, 4.2],
+      "members": [["pallet_rack", 0, -0.55, 0], ["pallet_rack", 0, 0.55, 180]]
+    },
+    "pallets": {
+      "size": [3.0, 3.0],
+      "members": [["pallet", -0.7, -0.6, 0], ["pallet", 0.7, -0.6, 0], ["pallet", 0, 0.6, 0]]
+    },
+    "containers": {
+      "size": [13.0, 5.6],
+      "members": [["container", 0, -1.3, 0], ["container", 0, 1.3, 0]]
+    },
+    "workbench": {
+      "size": [3.0, 2.4],
+      "members": [["workbench", 0, -0.3, 0], ["tool_cabinet", 1.1, 0.6, 0]]
+    },
+    "machines": {
+      "size": [3.4, 3.0],
+      "members": [["machine", 0, 0, 0]]
+    },
+    "plant": {
+      "size": [4.2, 3.2],
+      "members": [["equipment", 0, 0, 0]]
+    },
+    "transformer": {
+      "size": [4.0, 4.0],
+      "members": [["transformer", 0, 0, 0]]
+    },
+    "batteries": {
+      "size": [2.8, 2.0],
+      "members": [["battery_rack", 0, 0, 0]]
+    },
+    "tank": {
+      "size": [4.2, 4.2],
+      "members": [["tank", 0, 0, 0]]
+    },
+    "servers": {
+      "size": [1.0, 2.6],
+      "members": [["server_rack", 0, -0.2, 0]]
+    },
+    "gym": {
+      "size": [2.2, 3.0],
+      "members": [["treadmill", -0.5, 0, 0], ["weight_bench", 0.6, 0.2, 0]]
+    },
+    "reading": {
+      "size": [2.4, 2.4],
+      "members": [["table_small", 0, 0, 0], ["chair", -0.32, 0.62, 0], ["chair", 0.32, -0.62, 180]]
+    },
+    "pews": {
+      "size": [2.6, 1.2],
+      "members": [["pew", 0, 0, 0]]
+    },
+    "seats_theatre": {
+      "size": [2.6, 1.0],
+      "members": [["seat_row", 0, 0, 0]]
+    },
+    "counter": {
+      "size": [2.6, 2.2],
+      "members": [["counter", 0, -0.4, 0], ["chair", 0, 0.45, 180]]
+    },
+    "booth": {
+      "size": [2.4, 3.2],
+      "members": [["booth", 0, 0, 0]]
+    },
+    "scanner": {
+      "size": [2.6, 3.0],
+      "members": [["scanner", 0, 0, 0]]
+    },
+    "van": {
+      "size": [3.4, 7.2],
+      "members": [["van", 0, 0, 0]]
+    },
+    "fire_engine": {
+      "size": [4.0, 12.0],
+      "members": [["fire_engine", 0, 0, 0]]
+    },
+    "truck": {
+      "size": [4.0, 10.6],
+      "members": [["truck", 0, 0, 0]]
+    },
+    "pod": {
+      "size": [2.8, 5.6],
+      "members": [["pod", 0, 0, 0]]
+    },
+    "carts": {
+      "size": [2.0, 1.6],
+      "members": [["cart", 0, 0, 0]]
+    },
+    "kitchen_island": {
+      "size": [3.6, 2.4],
+      "members": [["kitchen_line", 0, -0.45, 0], ["kitchen_line", 0, 0.45, 180]]
+    },
+    "trees": {
+      "size": [9.0, 9.0],
+      "members": [["tree", 0, 0, 0]]
+    },
+    "bench_out": {
+      "size": [6.0, 6.0],
+      "members": [["bench", 0, 0, 0]]
+    },
+    "planters": {
+      "size": [6.0, 6.0],
+      "members": [["planter", 0, 0, 0]]
+    },
+    "pad": {
+      "size": [16.0, 16.0],
+      "members": [["teleport_pad", 0, 0, 0]]
+    },
+    "bench_in": {
+      "size": [2.2, 1.0],
+      "members": [["bench", 0, 0, 0]]
+    }
+  },
+  "rules": [
+    {
+      "match": "teleport pad",
+      "fill": [
+        {
+          "type": "center",
+          "group": "pad"
+        }
+      ],
+      "note": "one pad in the middle of each pad room"
+    },
+    {
+      "match": "airlock|lock gate|lock chamber|^gate g\\d|^depot bay|^bay [ab]\\d|hangar bay|berth|slip|drill tower|shaft and lift|lift landing|^lift|lift hall|vehicle lift|tunnel|landing$|bunker tank|^ductwork|gallery$|walkway|corridor|concourse|^street|street$|arcade|platform|atrium|lobby|channel|belts|reclaim|apron|corvette bay|frigate dock|launch bay|drone hangar|tug and tow|charging bay|aerial ladder|gantry crane|service road|automated gates|stairs and loaders|gate lines|link from|freight lift|entrance|viewing deck|map wall|exhibition|cooling tower|^bay [a-z] ?\\d|masking bay|through-line|roof deck|courtyard garden|clean room",
+      "fill": [],
+      "note": "open floors, halls and spaces for craft, vehicles or people moving through: left clear"
+    },
+    {
+      "match": "appliance|tender|rescue unit|hazmat unit|command car|crash",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "fire_engine",
+          "spacing": [5.0, 14.0],
+          "clear": 1.5,
+          "max": 6
+        },
+        {
+          "type": "wall",
+          "item": "tool_cabinet",
+          "every": 4.0
+        }
+      ]
+    },
+    {
+      "match": "ambulance|patrol bay|garage|vehicle bay|motor pool",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "van",
+          "spacing": [3.6, 8.0],
+          "clear": 1.2,
+          "max": 40
+        },
+        {
+          "type": "wall",
+          "item": "tool_cabinet",
+          "every": 5.0
+        }
+      ]
+    },
+    {
+      "match": "pod parking|pod wash|battery swap|pod stop|taxi|pod and bus bay",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "pod",
+          "spacing": [3.2, 7.0],
+          "clear": 1.5,
+          "max": 400
+        }
+      ]
+    },
+    {
+      "match": "tug bay|hauler bay|truck|loading bay|loading dock|receiving dock|reception dock|dock$|staging|received cargo|goods in|despatch|dispatch bay|sorting|sorter|unloading|loading|bags|baggage|waste|metals|plastics|paper|organics|courier",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "pallets",
+          "spacing": [6.0, 6.0],
+          "clear": 3.0,
+          "max": 400
+        },
+        {
+          "type": "grid",
+          "group": "truck",
+          "spacing": [12.0, 20.0],
+          "clear": 4.0,
+          "max": 20,
+          "offset": [6.0, 10.0]
+        }
+      ]
+    },
+    {
+      "match": "container",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "containers",
+          "spacing": [16.0, 9.0],
+          "clear": 4.0,
+          "max": 2000
+        }
+      ]
+    },
+    {
+      "match": "transformer|substation|switch|switchgear",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "transformer",
+          "spacing": [6.0, 6.0],
+          "clear": 1.5,
+          "max": 200
+        }
+      ]
+    },
+    {
+      "match": "battery|ups|uninterruptible",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "batteries",
+          "spacing": [3.4, 3.0],
+          "clear": 1.2,
+          "max": 300
+        }
+      ]
+    },
+    {
+      "match": "tank|fuel|water treatment|filter|pump|chiller|boiler|heat exchanger|air handling|ventilation|fans|plant|winding|machinery|compressor|generator|power room|converters|heating|digester|reservoir|ground power|electrical room",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "plant",
+          "spacing": [6.0, 5.0],
+          "clear": 1.5,
+          "max": 400
+        }
+      ]
+    },
+    {
+      "match": "server|comms|equipment room|data|network|radio|records and tapes|exchange|telecom|communication|automation|cctv",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "servers",
+          "spacing": [1.0, 3.6],
+          "clear": 1.2,
+          "max": 400
+        }
+      ]
+    },
+    {
+      "match": "control|watch|command|operations|dispatch|radar|cab|monitoring|situation|traffic|flow management|duty harbourmaster|fleet|scheduling|planning floor|risk and targeting|lockdown",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "control",
+          "spacing": [3.4, 3.2],
+          "clear": 1.5,
+          "max": 120
+        }
+      ]
+    },
+    {
+      "match": "workshop|work shop|engine shop|machine shop|welding|electrical shop|repair|overhaul|paint|refit|benches|test|lab|avionics|maintenance|engineers' (workshop|room)|tool|(plating|pipe|hull|armour|shield|tyre|body|plate|power) shop|service bay|pit\\b|inspection|wheels and brakes|tyre and brake",
+      "fill": [
+        {
+          "type": "wall",
+          "item": "tool_cabinet",
+          "every": 3.0
+        },
+        {
+          "type": "grid",
+          "group": "workbench",
+          "spacing": [4.0, 4.0],
+          "clear": 2.0,
+          "max": 300
+        },
+        {
+          "type": "grid",
+          "group": "machines",
+          "spacing": [9.0, 8.0],
+          "clear": 3.0,
+          "max": 60,
+          "offset": [4.5, 4.0]
+        }
+      ]
+    },
+    {
+      "match": "toilet|wc|washroom|bathroom|restrooms",
+      "fill": [
+        {
+          "type": "wall",
+          "item": "toilet_stall",
+          "every": 0.95,
+          "side": "long"
+        },
+        {
+          "type": "wall",
+          "item": "sinks",
+          "every": 2.2,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "match": "shower|changing",
+      "fill": [
+        {
+          "type": "wall",
+          "item": "shower",
+          "every": 1.0,
+          "side": "long"
+        },
+        {
+          "type": "grid",
+          "group": "bench_in",
+          "spacing": [3.0, 2.4],
+          "clear": 1.5,
+          "max": 40
+        }
+      ]
+    },
+    {
+      "match": "locker",
+      "fill": [
+        {
+          "type": "wall",
+          "item": "lockers",
+          "every": 1.9
+        },
+        {
+          "type": "grid",
+          "group": "bench_in",
+          "spacing": [3.0, 2.4],
+          "clear": 1.8,
+          "max": 60
+        }
+      ]
+    },
+    {
+      "match": "kitchen|kitchens|tea point|pantry|kitchenette|servery|galley",
+      "fill": [
+        {
+          "type": "wall",
+          "item": "kitchen_line",
+          "every": 3.1
+        },
+        {
+          "type": "grid",
+          "group": "kitchen_island",
+          "spacing": [5.0, 4.0],
+          "clear": 2.2,
+          "max": 20
+        }
+      ]
+    },
+    {
+      "match": "bunk",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "bunk",
+          "spacing": [2.2, 3.0],
+          "clear": 0.9,
+          "max": 60
+        }
+      ]
+    },
+    {
+      "match": "capsule|nap pod|sleep pod",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "capsule",
+          "spacing": [1.6, 4.2],
+          "clear": 0.9,
+          "max": 60
+        }
+      ]
+    },
+    {
+      "match": "patient|ward|recovery|quarantine (room|suite)|negative-pressure|treatment bay|resuscitation|emergency department|admissions|isolation|sick bay|infirmary",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "hospital_bed",
+          "spacing": [3.0, 3.6],
+          "clear": 1.0,
+          "max": 60
+        }
+      ]
+    },
+    {
+      "match": "morgue",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "exam",
+          "spacing": [3.2, 3.2],
+          "clear": 1.0,
+          "max": 12
+        }
+      ]
+    },
+    {
+      "match": "treatment|consult|exam|clinic|surgery|first-aid|first aid|vaccination|imaging|dental|physio|health check|triage|nurses|operating|theatre|medical|pharmacy",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "exam",
+          "spacing": [3.2, 3.2],
+          "clear": 1.0,
+          "max": 30
+        }
+      ]
+    },
+    {
+      "match": "guest room|suite|cabin|quarters?\\b|quarter \\d|bedroom|rest room \\(two beds\\)|crew room|members' rooms|sleep",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "guest_room",
+          "spacing": [4.2, 4.6],
+          "clear": 0.9,
+          "max": 2
+        },
+        {
+          "type": "wall",
+          "item": "wardrobe",
+          "every": 3.0,
+          "max": 1
+        }
+      ]
+    },
+    {
+      "match": "decontamination",
+      "fill": [
+        {
+          "type": "wall",
+          "item": "shower",
+          "every": 1.0
+        }
+      ]
+    },
+    {
+      "match": "^rest rooms?$",
+      "about": "rest between shifts",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "bed_single",
+          "spacing": [2.4, 3.0],
+          "clear": 0.9,
+          "max": 2
+        }
+      ]
+    },
+    {
+      "match": "^rest rooms?\\b|cell|holding|detain|custody",
+      "about": "bed|sleep|bunk|cell",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "bed_single",
+          "spacing": [2.4, 3.0],
+          "clear": 0.9,
+          "max": 2
+        }
+      ]
+    },
+    {
+      "match": "cell|holding|detain|custody",
+      "fill": [
+        {
+          "type": "wall",
+          "item": "bench",
+          "every": 2.2
+        }
+      ]
+    },
+    {
+      "match": "gym|fitness|exercise",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "gym",
+          "spacing": [2.8, 3.6],
+          "clear": 1.2,
+          "max": 80
+        }
+      ]
+    },
+    {
+      "match": "library|reading|study",
+      "fill": [
+        {
+          "type": "wall",
+          "item": "bookcase",
+          "every": 1.0
+        },
+        {
+          "type": "grid",
+          "group": "reading",
+          "spacing": [3.2, 3.2],
+          "clear": 2.0,
+          "max": 60
+        }
+      ]
+    },
+    {
+      "match": "prayer|quiet|chapel|faith",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "pews",
+          "spacing": [3.0, 1.6],
+          "clear": 1.5,
+          "max": 20
+        }
+      ]
+    },
+    {
+      "match": "cinema|auditorium|lecture|presentation|music venue",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "seats_theatre",
+          "spacing": [2.7, 1.2],
+          "clear": 2.0,
+          "max": 1200
+        }
+      ]
+    },
+    {
+      "match": "conference hall|exam hall|hall$",
+      "about": "seat|watch|talk|show|film|lecture|exam|audience",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "seats_theatre",
+          "spacing": [2.7, 1.2],
+          "clear": 2.0,
+          "max": 1200
+        }
+      ]
+    },
+    {
+      "match": "classroom|training|class|teaching|school|academy|simulator",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "classroom2",
+          "spacing": [2.0, 2.0],
+          "clear": 1.5,
+          "max": 60
+        }
+      ]
+    },
+    {
+      "match": "meeting|conference|briefing|board|crisis|interview|consulting room|liaison room|seminar|group room",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "meeting",
+          "spacing": [4.6, 3.8],
+          "clear": 1.2,
+          "max": 12
+        }
+      ]
+    },
+    {
+      "match": "ballroom|banquet",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "dining4",
+          "spacing": [3.2, 3.2],
+          "clear": 3.0,
+          "max": 400
+        }
+      ]
+    },
+    {
+      "match": "canteen|mess|dining|restaurant|food court|food hall|eatery|street food|buffet|function room",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "dining4",
+          "spacing": [2.6, 2.6],
+          "clear": 1.5,
+          "max": 600
+        }
+      ]
+    },
+    {
+      "match": "caf[eé]|coffee|bar\\b|bars|pub|tea room|kiosk|snack",
+      "fill": [
+        {
+          "type": "wall",
+          "item": "counter",
+          "every": 2.5,
+          "max": 3
+        },
+        {
+          "type": "grid",
+          "group": "cafe2",
+          "spacing": [2.0, 2.4],
+          "clear": 2.0,
+          "max": 300
+        }
+      ]
+    },
+    {
+      "match": "store$",
+      "about": "sell|buy|shopp|for sale|browse",
+      "fill": [
+        {
+          "type": "wall",
+          "item": "counter",
+          "every": 2.5,
+          "max": 2
+        },
+        {
+          "type": "grid",
+          "group": "shop_row",
+          "spacing": [3.4, 3.2],
+          "clear": 2.0,
+          "max": 600
+        }
+      ]
+    },
+    {
+      "match": "shop|retail|grocery|duty-free|market|boutique|outfitters|chandlery|trade counter|trade aisle|trade floor|travel goods|gifts?|fashion|newsagent|charts|bakers|bakery|butchers|stalls|grocers|travel centre|electronics|beauty|barbers",
+      "fill": [
+        {
+          "type": "wall",
+          "item": "counter",
+          "every": 2.5,
+          "max": 2
+        },
+        {
+          "type": "grid",
+          "group": "shop_row",
+          "spacing": [3.4, 3.2],
+          "clear": 2.0,
+          "max": 600
+        }
+      ]
+    },
+    {
+      "match": "warehouse|bonded|bulk|cold store|chilled|freezer|provisions|racked|warehouse bay|storage hall|stock hall|heavy parts|dry bay|^hall \\d|freeze|chill|produce|ripening|^unit \\d|rack aisle|returns|damaged goods|rack block|goods-in",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "rack",
+          "spacing": [3.2, 7.2],
+          "clear": 3.0,
+          "max": 4000
+        }
+      ]
+    },
+    {
+      "match": "store|stores|stock|spares|parts|supplies|archive|records|evidence|armoury|kit|uniform|linen|lost|property|uniforms|holding store|stockroom|back of house|housekeeping|cleaners|breathing apparatus|vault|luggage storage|belt feed",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "shelving",
+          "spacing": [1.6, 2.6],
+          "clear": 1.2,
+          "max": 400
+        }
+      ]
+    },
+    {
+      "match": "laundry",
+      "fill": [
+        {
+          "type": "wall",
+          "item": "machine",
+          "every": 2.6
+        },
+        {
+          "type": "grid",
+          "group": "carts",
+          "spacing": [3.0, 3.0],
+          "clear": 3.0,
+          "max": 30
+        }
+      ]
+    },
+    {
+      "match": "reception|front desk|information|welcome desk|help desk|enquir|service counter|counters|ticket|booking|check-in|account desk|order office|desk$|desks$|clerks|permits|licensing|declaration|cashier|mail room|secondary checks|issue counter",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "counter",
+          "spacing": [3.0, 3.0],
+          "clear": 2.5,
+          "max": 40
+        },
+        {
+          "type": "grid",
+          "group": "waiting",
+          "spacing": [3.0, 2.6],
+          "clear": 6.0,
+          "max": 200
+        }
+      ]
+    },
+    {
+      "match": "passport|border|immigration|customs|screening|search|scan|security|portal|sniffer|dog unit|bag drop",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "booth",
+          "spacing": [3.0, 6.0],
+          "clear": 2.0,
+          "max": 120
+        },
+        {
+          "type": "grid",
+          "group": "scanner",
+          "spacing": [3.0, 6.0],
+          "clear": 2.0,
+          "max": 120,
+          "offset": [1.5, 3.0]
+        }
+      ]
+    },
+    {
+      "match": "lounge|waiting|rest area|common room|break|staff room|crew rest|ready room|family|social|visitor|greeters|meeting point|hall|drivers'|guides'|porters'|guard room|welfare|recreation|club|sitting|gaming|spa\\b|shelter|instructors'|seating|play area",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "lounge",
+          "spacing": [4.4, 4.2],
+          "clear": 1.5,
+          "max": 400
+        },
+        {
+          "type": "grid",
+          "group": "waiting",
+          "spacing": [8.8, 8.4],
+          "clear": 3.0,
+          "max": 200,
+          "offset": [4.4, 4.2]
+        }
+      ]
+    },
+    {
+      "match": "office|offices|admin|clerk|hr\\b|payroll|purchasing|leasing|agency|agents|forwarder|bank|manager|intelligence|engineering|design|analysts?|planning|planners|staff$|team|bureau|registry|desk|translation|insur|broker|assignment|management|marine unit|claims|liaison|call centre",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "workstation",
+          "spacing": [2.0, 2.4],
+          "clear": 1.2,
+          "max": 2000
+        }
+      ]
+    },
+    {
+      "match": "garden|lawn|grove|woodland|tree|park|green|planted",
+      "outdoor": true,
+      "fill": [
+        {
+          "type": "grid",
+          "group": "trees",
+          "spacing": [12.0, 12.0],
+          "clear": 4.0,
+          "max": 3000
+        },
+        {
+          "type": "grid",
+          "group": "bench_out",
+          "spacing": [24.0, 24.0],
+          "clear": 4.0,
+          "max": 400,
+          "offset": [6.0, 6.0]
+        }
+      ]
+    },
+    {
+      "match": "square|plaza|court|forecourt|paved|edge|waiting area|meeting point|promenade|walk",
+      "outdoor": true,
+      "fill": [
+        {
+          "type": "grid",
+          "group": "planters",
+          "spacing": [18.0, 18.0],
+          "clear": 4.0,
+          "max": 400
+        },
+        {
+          "type": "grid",
+          "group": "bench_out",
+          "spacing": [18.0, 18.0],
+          "clear": 4.0,
+          "max": 400,
+          "offset": [9.0, 9.0]
+        }
+      ]
+    }
+  ],
+  "default": {
+    "fill": [],
+    "note": "A room no rule names is left empty rather than given furniture it may not have."
+  }
+}

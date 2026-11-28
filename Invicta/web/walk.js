@@ -132,7 +132,7 @@
   }
 
   // Everything a walker bumps into or stands on, for one building.
-  function building(b, model, gx, gz) {
+  function building(b, model, gx, gz, furniture) {
     const W = { gx, gz, levels: [], stairs: [], lifts: [], solid: [], entrances: [], box: null };
     const r = b.rect_km;
     if (!model || !model.fabric || !model.levels || !model.levels.length) {
@@ -153,6 +153,10 @@
       if (!byId[id]) continue;
       for (const s of c.walls) gridAdd(byId[id].walls, s);
       for (const d of c.doors) if (/entrance|outside/i.test(d.name)) W.entrances.push(Object.assign({ level: id }, d));
+    }
+    // furniture you walk round (web/furnish3d.js), only where it is drawn
+    if (furniture && root.adxiFurnish) for (const [id, segs] of Object.entries(root.adxiFurnish.obstacles(model))) {
+      if (byId[id]) for (const s of segs) gridAdd(byId[id].walls, s);
     }
     for (const e of model.elements || []) {
       // a hole is a stairwell, a lift shaft or a courtyard; a sliver left where two rooms almost meet is floor
@@ -191,7 +195,7 @@
 
   function make(list) {
     // list: [{b, model, gx, gz}]
-    const ws = list.map((x) => building(x.b, x.model, x.gx, x.gz));
+    const ws = list.map((x) => building(x.b, x.model, x.gx, x.gz, x.furniture));
     const me = { x: 0, z: 0, feet: 0, vy: 0, yaw: 0, pitch: 0 };
     const near = (X, Z, pad) => ws.filter((W) => W.box && inBox(W.box, X - W.gx, Z - W.gz, pad));
 
@@ -234,6 +238,7 @@
           }
           const L = levelOf(W, feet), x = X - W.gx, y = Z - W.gz;
           for (const s of gridNear(L.walls, x, y, RADIUS + 0.5)) {
+            if (s.furniture && !(root.adxiFurnish && root.adxiFurnish.on())) continue;   // furniture hidden: walk through
             const dx = s.bx - s.ax, dy = s.by - s.ay, l2 = dx * dx + dy * dy;
             const f = l2 ? Math.max(0, Math.min(1, ((x - s.ax) * dx + (y - s.ay) * dy) / l2)) : 0;
             let nx = x - (s.ax + dx * f), ny = y - (s.ay + dy * f);

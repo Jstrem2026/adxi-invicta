@@ -123,8 +123,11 @@ def report(d, prog, res, props, after=None, gaps=()):
             o += ["", "The planner found no free land for these (every lot near those doors is taken):", ""] + ["- %s." % g for g in nofit]
     o += ["", "## 5. Left for Jordan", ""]
     o += ["- %s: %s" % (c["name"], c["why"]) for c in prog["door_classes"] if c.get("min", 1) == 0 and c.get("why")]
-    o += ["- Escape craft and lifeboats are not designed anywhere on the ship yet, so the planner does not place any.",
-          "- Room plans, heights and looks of the new items are not designed yet."]
+    o += ["- Escape craft and lifeboats are not designed anywhere on the ship yet, so the planner does not place any."]
+    bare = [b["name"] for p in d["precincts"] for b in p["buildings"]
+            if b.get("planner") and b.get("kind") != "transport" and not b.get("height_m")]
+    if bare:
+        o.append("- Room plans, heights and looks not designed yet: %s." % ", ".join(bare))
     if prog.get("decisions"):
         o += ["", "## 6. Decided by Jordan", ""] + ["- %s" % x for x in prog["decisions"]]
     return "\n".join(o) + "\n"

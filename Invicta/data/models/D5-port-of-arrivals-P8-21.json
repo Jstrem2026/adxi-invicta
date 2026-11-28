@@ -1,0 +1,5545 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-port-of-arrivals-P8-21",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  150.0,
+  100.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. Canon.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground floor",
+   "z_m": 0.0,
+   "height_m": 4.5,
+   "status": "canon"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Upper floor",
+   "z_m": 4.5,
+   "height_m": 4.0,
+   "status": "canon"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Ambulance stall 1",
+   "level": "L1",
+   "outline_m": [
+    [
+     20.0,
+     30.0
+    ],
+    [
+     20.0,
+     20.0
+    ],
+    [
+     45.0,
+     20.0
+    ],
+    [
+     45.0,
+     30.0
+    ]
+   ],
+   "about": "One parking stall for an ambulance or rescue cart, with a charger and kit locker.",
+   "status": "canon"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Ambulance stall 2",
+   "level": "L1",
+   "outline_m": [
+    [
+     20.0,
+     30.0
+    ],
+    [
+     45.0,
+     30.0
+    ],
+    [
+     45.0,
+     40.0
+    ],
+    [
+     20.0,
+     40.0
+    ]
+   ],
+   "about": "One parking stall for an ambulance or rescue cart, with a charger and kit locker.",
+   "status": "canon"
+  },
+  {
+   "id": "E003",
+   "type": "room",
+   "name": "Ambulance stall 3",
+   "level": "L1",
+   "outline_m": [
+    [
+     20.0,
+     40.0
+    ],
+    [
+     45.0,
+     40.0
+    ],
+    [
+     45.0,
+     50.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "about": "One parking stall for an ambulance or rescue cart, with a charger and kit locker.",
+   "status": "canon"
+  },
+  {
+   "id": "E004",
+   "type": "room",
+   "name": "Ambulance stall 4",
+   "level": "L1",
+   "outline_m": [
+    [
+     20.0,
+     50.0
+    ],
+    [
+     45.0,
+     50.0
+    ],
+    [
+     45.0,
+     60.0
+    ],
+    [
+     20.0,
+     60.0
+    ]
+   ],
+   "about": "One parking stall for an ambulance or rescue cart, with a charger and kit locker.",
+   "status": "canon"
+  },
+  {
+   "id": "E005",
+   "type": "room",
+   "name": "Ambulance stall 5",
+   "level": "L1",
+   "outline_m": [
+    [
+     20.0,
+     60.0
+    ],
+    [
+     45.0,
+     60.0
+    ],
+    [
+     45.0,
+     70.0
+    ],
+    [
+     20.0,
+     70.0
+    ]
+   ],
+   "about": "One parking stall for an ambulance or rescue cart, with a charger and kit locker.",
+   "status": "canon"
+  },
+  {
+   "id": "E006",
+   "type": "room",
+   "name": "Ambulance stall 6",
+   "level": "L1",
+   "outline_m": [
+    [
+     20.0,
+     70.0
+    ],
+    [
+     45.0,
+     70.0
+    ],
+    [
+     45.0,
+     80.0
+    ],
+    [
+     20.0,
+     80.0
+    ]
+   ],
+   "about": "One parking stall for an ambulance or rescue cart, with a charger and kit locker.",
+   "status": "canon"
+  },
+  {
+   "id": "E007",
+   "type": "zone",
+   "name": "Garden court",
+   "level": "L1",
+   "outline_m": [
+    [
+     45.0,
+     20.0
+    ],
+    [
+     130.0,
+     20.0
+    ],
+    [
+     130.0,
+     80.0
+    ],
+    [
+     45.0,
+     80.0
+    ]
+   ],
+   "about": "A small garden where staff and patients get some air.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E008",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     130.0,
+     8.5
+    ],
+    [
+     130.0,
+     11.5
+    ],
+    [
+     11.6,
+     11.5
+    ],
+    [
+     11.6,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     8.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E009",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     141.5,
+     91.5
+    ],
+    [
+     110.0,
+     91.5
+    ],
+    [
+     110.0,
+     88.5
+    ],
+    [
+     138.5,
+     88.5
+    ],
+    [
+     138.5,
+     11.5
+    ],
+    [
+     130.0,
+     11.5
+    ],
+    [
+     130.0,
+     8.5
+    ],
+    [
+     141.5,
+     8.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E010",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     8.5,
+     91.5
+    ],
+    [
+     8.5,
+     70.0
+    ],
+    [
+     11.5,
+     70.0
+    ],
+    [
+     11.5,
+     88.5
+    ],
+    [
+     110.0,
+     88.5
+    ],
+    [
+     110.0,
+     91.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E011",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     8.5,
+     70.0
+    ],
+    [
+     8.5,
+     10.0
+    ],
+    [
+     11.6,
+     10.0
+    ],
+    [
+     11.6,
+     11.5
+    ],
+    [
+     11.5,
+     11.5
+    ],
+    [
+     11.5,
+     70.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E012",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     49.1,
+     11.5
+    ],
+    [
+     57.1,
+     11.5
+    ],
+    [
+     57.1,
+     20.0
+    ],
+    [
+     49.1,
+     20.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E013",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     123.9,
+     11.5
+    ],
+    [
+     131.9,
+     11.5
+    ],
+    [
+     131.9,
+     20.1
+    ],
+    [
+     130.0,
+     20.1
+    ],
+    [
+     130.0,
+     20.0
+    ],
+    [
+     123.9,
+     20.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E014",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     130.2,
+     88.5
+    ],
+    [
+     130.2,
+     84.3
+    ],
+    [
+     129.9,
+     84.3
+    ],
+    [
+     129.9,
+     80.3
+    ],
+    [
+     130.2,
+     80.3
+    ],
+    [
+     130.2,
+     80.0
+    ],
+    [
+     134.2,
+     80.0
+    ],
+    [
+     134.2,
+     80.3
+    ],
+    [
+     138.5,
+     80.3
+    ],
+    [
+     138.5,
+     88.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E015",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     63.4,
+     88.5
+    ],
+    [
+     55.4,
+     88.5
+    ],
+    [
+     55.4,
+     80.0
+    ],
+    [
+     63.4,
+     80.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E016",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     11.5,
+     57.1
+    ],
+    [
+     11.5,
+     49.1
+    ],
+    [
+     20.0,
+     49.1
+    ],
+    [
+     20.0,
+     57.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "canon"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Triage desk and waiting",
+   "level": "L1",
+   "outline_m": [
+    [
+     18.4,
+     0.0
+    ],
+    [
+     18.4,
+     8.5
+    ],
+    [
+     8.6,
+     8.5
+    ],
+    [
+     8.6,
+     4.2
+    ],
+    [
+     4.2,
+     4.2
+    ],
+    [
+     4.2,
+     0.0
+    ]
+   ],
+   "about": "Patients are checked here and seen in order of need.",
+   "status": "canon"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Treatment bays",
+   "level": "L1",
+   "outline_m": [
+    [
+     18.4,
+     0.0
+    ],
+    [
+     21.9,
+     0.0
+    ],
+    [
+     21.9,
+     8.5
+    ],
+    [
+     18.4,
+     8.5
+    ]
+   ],
+   "about": "Curtained bays with a trolley, oxygen and monitors.",
+   "status": "canon"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Treatment bays",
+   "level": "L1",
+   "outline_m": [
+    [
+     21.9,
+     0.0
+    ],
+    [
+     25.4,
+     0.0
+    ],
+    [
+     25.4,
+     8.5
+    ],
+    [
+     21.9,
+     8.5
+    ]
+   ],
+   "about": "Curtained bays with a trolley, oxygen and monitors.",
+   "status": "canon"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Treatment bays",
+   "level": "L1",
+   "outline_m": [
+    [
+     25.4,
+     0.0
+    ],
+    [
+     29.0,
+     0.0
+    ],
+    [
+     29.0,
+     8.5
+    ],
+    [
+     25.4,
+     8.5
+    ]
+   ],
+   "about": "Curtained bays with a trolley, oxygen and monitors.",
+   "status": "canon"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Treatment bays",
+   "level": "L1",
+   "outline_m": [
+    [
+     29.0,
+     0.0
+    ],
+    [
+     32.5,
+     0.0
+    ],
+    [
+     32.5,
+     8.5
+    ],
+    [
+     29.0,
+     8.5
+    ]
+   ],
+   "about": "Curtained bays with a trolley, oxygen and monitors.",
+   "status": "canon"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Treatment bays",
+   "level": "L1",
+   "outline_m": [
+    [
+     32.5,
+     0.0
+    ],
+    [
+     36.0,
+     0.0
+    ],
+    [
+     36.0,
+     8.5
+    ],
+    [
+     32.5,
+     8.5
+    ]
+   ],
+   "about": "Curtained bays with a trolley, oxygen and monitors.",
+   "status": "canon"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Treatment bays",
+   "level": "L1",
+   "outline_m": [
+    [
+     36.0,
+     0.0
+    ],
+    [
+     39.5,
+     0.0
+    ],
+    [
+     39.5,
+     8.5
+    ],
+    [
+     36.0,
+     8.5
+    ]
+   ],
+   "about": "Curtained bays with a trolley, oxygen and monitors.",
+   "status": "canon"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Resuscitation room",
+   "level": "L1",
+   "outline_m": [
+    [
+     39.5,
+     0.0
+    ],
+    [
+     46.6,
+     0.0
+    ],
+    [
+     46.6,
+     8.5
+    ],
+    [
+     39.5,
+     8.5
+    ]
+   ],
+   "about": "For the most serious cases: a ventilator, defibrillator and full emergency kit.",
+   "status": "canon"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Decontamination room",
+   "level": "L1",
+   "outline_m": [
+    [
+     46.6,
+     0.0
+    ],
+    [
+     52.5,
+     0.0
+    ],
+    [
+     52.5,
+     8.5
+    ],
+    [
+     46.6,
+     8.5
+    ]
+   ],
+   "about": "Showers and kit to clean off fuel, chemicals or vacuum frost before treatment.",
+   "status": "canon"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Pharmacy store",
+   "level": "L1",
+   "outline_m": [
+    [
+     52.5,
+     0.0
+    ],
+    [
+     56.0,
+     0.0
+    ],
+    [
+     56.0,
+     8.5
+    ],
+    [
+     52.5,
+     8.5
+    ]
+   ],
+   "about": "Locked store of medicines and dressings.",
+   "status": "canon"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Nurses' station",
+   "level": "L1",
+   "outline_m": [
+    [
+     56.0,
+     0.0
+    ],
+    [
+     59.5,
+     0.0
+    ],
+    [
+     59.5,
+     8.5
+    ],
+    [
+     56.0,
+     8.5
+    ]
+   ],
+   "about": "Nurses watch every bay from here.",
+   "status": "canon"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     59.5,
+     0.0
+    ],
+    [
+     66.6,
+     0.0
+    ],
+    [
+     66.6,
+     8.5
+    ],
+    [
+     59.5,
+     8.5
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "canon"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Cleaners' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     66.6,
+     0.0
+    ],
+    [
+     69.6,
+     0.0
+    ],
+    [
+     69.6,
+     8.5
+    ],
+    [
+     66.6,
+     8.5
+    ]
+   ],
+   "about": "Cleaning machines, supplies and a sink for the building's cleaning crew.",
+   "status": "canon"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     69.6,
+     0.0
+    ],
+    [
+     78.4,
+     0.0
+    ],
+    [
+     78.4,
+     8.5
+    ],
+    [
+     69.6,
+     8.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     78.4,
+     0.0
+    ],
+    [
+     87.3,
+     0.0
+    ],
+    [
+     87.3,
+     8.5
+    ],
+    [
+     78.4,
+     8.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     87.3,
+     0.0
+    ],
+    [
+     96.1,
+     0.0
+    ],
+    [
+     96.1,
+     8.5
+    ],
+    [
+     87.3,
+     8.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     96.1,
+     0.0
+    ],
+    [
+     104.9,
+     0.0
+    ],
+    [
+     104.9,
+     8.5
+    ],
+    [
+     96.1,
+     8.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     104.9,
+     0.0
+    ],
+    [
+     113.7,
+     0.0
+    ],
+    [
+     113.7,
+     8.5
+    ],
+    [
+     104.9,
+     8.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     113.7,
+     0.0
+    ],
+    [
+     122.5,
+     0.0
+    ],
+    [
+     122.5,
+     8.5
+    ],
+    [
+     113.7,
+     8.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.5,
+     0.0
+    ],
+    [
+     131.4,
+     0.0
+    ],
+    [
+     131.4,
+     8.5
+    ],
+    [
+     122.5,
+     8.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.4,
+     0.0
+    ],
+    [
+     140.2,
+     0.0
+    ],
+    [
+     140.2,
+     8.5
+    ],
+    [
+     131.4,
+     8.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     150.0,
+     0.0
+    ],
+    [
+     150.0,
+     7.5
+    ],
+    [
+     145.7,
+     7.5
+    ],
+    [
+     141.4,
+     7.5
+    ],
+    [
+     141.4,
+     8.5
+    ],
+    [
+     140.2,
+     8.5
+    ],
+    [
+     140.2,
+     0.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     150.0,
+     7.5
+    ],
+    [
+     150.0,
+     16.3
+    ],
+    [
+     141.5,
+     16.3
+    ],
+    [
+     141.5,
+     8.5
+    ],
+    [
+     141.4,
+     8.5
+    ],
+    [
+     141.4,
+     7.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     150.0,
+     16.3
+    ],
+    [
+     150.0,
+     25.2
+    ],
+    [
+     141.5,
+     25.2
+    ],
+    [
+     141.5,
+     16.3
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     150.0,
+     25.2
+    ],
+    [
+     150.0,
+     34.0
+    ],
+    [
+     141.5,
+     34.0
+    ],
+    [
+     141.5,
+     25.2
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     150.0,
+     34.0
+    ],
+    [
+     150.0,
+     42.8
+    ],
+    [
+     141.5,
+     42.8
+    ],
+    [
+     141.5,
+     34.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     150.0,
+     42.8
+    ],
+    [
+     150.0,
+     51.6
+    ],
+    [
+     141.5,
+     51.6
+    ],
+    [
+     141.5,
+     42.8
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     150.0,
+     51.6
+    ],
+    [
+     150.0,
+     60.5
+    ],
+    [
+     141.5,
+     60.5
+    ],
+    [
+     141.5,
+     51.6
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     150.0,
+     60.5
+    ],
+    [
+     150.0,
+     69.3
+    ],
+    [
+     141.5,
+     69.3
+    ],
+    [
+     141.5,
+     60.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     150.0,
+     69.3
+    ],
+    [
+     150.0,
+     78.1
+    ],
+    [
+     141.5,
+     78.1
+    ],
+    [
+     141.5,
+     69.3
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     150.0,
+     78.1
+    ],
+    [
+     150.0,
+     86.9
+    ],
+    [
+     141.5,
+     86.9
+    ],
+    [
+     141.5,
+     78.1
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     150.0,
+     86.9
+    ],
+    [
+     150.0,
+     100.0
+    ],
+    [
+     145.7,
+     100.0
+    ],
+    [
+     145.7,
+     93.6
+    ],
+    [
+     145.7,
+     91.5
+    ],
+    [
+     141.5,
+     91.5
+    ],
+    [
+     141.5,
+     86.9
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.7,
+     100.0
+    ],
+    [
+     136.9,
+     100.0
+    ],
+    [
+     136.9,
+     91.5
+    ],
+    [
+     141.5,
+     91.5
+    ],
+    [
+     145.7,
+     91.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     136.9,
+     100.0
+    ],
+    [
+     128.1,
+     100.0
+    ],
+    [
+     128.1,
+     91.5
+    ],
+    [
+     136.9,
+     91.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     128.1,
+     100.0
+    ],
+    [
+     119.3,
+     100.0
+    ],
+    [
+     119.3,
+     91.5
+    ],
+    [
+     128.1,
+     91.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     119.3,
+     100.0
+    ],
+    [
+     110.5,
+     100.0
+    ],
+    [
+     110.5,
+     91.5
+    ],
+    [
+     119.3,
+     91.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     110.5,
+     100.0
+    ],
+    [
+     101.6,
+     100.0
+    ],
+    [
+     101.6,
+     91.5
+    ],
+    [
+     110.5,
+     91.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     101.6,
+     100.0
+    ],
+    [
+     92.8,
+     100.0
+    ],
+    [
+     92.8,
+     91.5
+    ],
+    [
+     101.6,
+     91.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     92.8,
+     100.0
+    ],
+    [
+     84.0,
+     100.0
+    ],
+    [
+     84.0,
+     91.5
+    ],
+    [
+     92.8,
+     91.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     84.0,
+     100.0
+    ],
+    [
+     75.2,
+     100.0
+    ],
+    [
+     75.2,
+     91.5
+    ],
+    [
+     84.0,
+     91.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     75.2,
+     100.0
+    ],
+    [
+     66.3,
+     100.0
+    ],
+    [
+     66.3,
+     91.5
+    ],
+    [
+     75.2,
+     91.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     66.3,
+     100.0
+    ],
+    [
+     57.5,
+     100.0
+    ],
+    [
+     57.5,
+     91.5
+    ],
+    [
+     66.3,
+     91.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     57.5,
+     100.0
+    ],
+    [
+     48.7,
+     100.0
+    ],
+    [
+     48.7,
+     91.5
+    ],
+    [
+     57.5,
+     91.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     48.7,
+     100.0
+    ],
+    [
+     39.9,
+     100.0
+    ],
+    [
+     39.9,
+     91.5
+    ],
+    [
+     48.7,
+     91.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     39.9,
+     100.0
+    ],
+    [
+     31.0,
+     100.0
+    ],
+    [
+     31.0,
+     91.5
+    ],
+    [
+     39.9,
+     91.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     31.0,
+     100.0
+    ],
+    [
+     22.2,
+     100.0
+    ],
+    [
+     22.2,
+     91.5
+    ],
+    [
+     31.0,
+     91.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     22.2,
+     100.0
+    ],
+    [
+     13.4,
+     100.0
+    ],
+    [
+     13.4,
+     91.5
+    ],
+    [
+     22.2,
+     91.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E064",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.4,
+     100.0
+    ],
+    [
+     4.6,
+     100.0
+    ],
+    [
+     4.6,
+     91.5
+    ],
+    [
+     8.5,
+     91.5
+    ],
+    [
+     13.4,
+     91.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E065",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     4.6,
+     91.5
+    ],
+    [
+     4.6,
+     93.9
+    ],
+    [
+     4.6,
+     100.0
+    ],
+    [
+     0.0,
+     100.0
+    ],
+    [
+     0.0,
+     87.2
+    ],
+    [
+     8.5,
+     87.2
+    ],
+    [
+     8.5,
+     91.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E066",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     87.2
+    ],
+    [
+     0.0,
+     78.4
+    ],
+    [
+     8.5,
+     78.4
+    ],
+    [
+     8.5,
+     87.2
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E067",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     78.4
+    ],
+    [
+     0.0,
+     69.6
+    ],
+    [
+     8.5,
+     69.6
+    ],
+    [
+     8.5,
+     78.4
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E068",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     69.6
+    ],
+    [
+     0.0,
+     60.8
+    ],
+    [
+     8.5,
+     60.8
+    ],
+    [
+     8.5,
+     69.6
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E069",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     60.8
+    ],
+    [
+     0.0,
+     52.0
+    ],
+    [
+     8.5,
+     52.0
+    ],
+    [
+     8.5,
+     60.8
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E070",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     52.0
+    ],
+    [
+     0.0,
+     43.1
+    ],
+    [
+     8.5,
+     43.1
+    ],
+    [
+     8.5,
+     52.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E071",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     43.1
+    ],
+    [
+     0.0,
+     34.3
+    ],
+    [
+     8.5,
+     34.3
+    ],
+    [
+     8.5,
+     43.1
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E072",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     34.3
+    ],
+    [
+     0.0,
+     25.5
+    ],
+    [
+     8.5,
+     25.5
+    ],
+    [
+     8.5,
+     34.3
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E073",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     16.7
+    ],
+    [
+     8.5,
+     16.7
+    ],
+    [
+     8.5,
+     25.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E074",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     16.7
+    ],
+    [
+     0.0,
+     4.2
+    ],
+    [
+     8.6,
+     4.2
+    ],
+    [
+     8.6,
+     8.5
+    ],
+    [
+     8.5,
+     8.5
+    ],
+    [
+     8.5,
+     16.7
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E075",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.6,
+     11.5
+    ],
+    [
+     24.6,
+     20.0
+    ],
+    [
+     20.0,
+     20.0
+    ],
+    [
+     20.0,
+     15.8
+    ],
+    [
+     15.7,
+     15.8
+    ],
+    [
+     15.7,
+     11.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E076",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.6,
+     11.5
+    ],
+    [
+     33.4,
+     11.5
+    ],
+    [
+     33.4,
+     20.0
+    ],
+    [
+     24.6,
+     20.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E077",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     33.4,
+     11.5
+    ],
+    [
+     42.2,
+     11.5
+    ],
+    [
+     42.2,
+     20.0
+    ],
+    [
+     33.4,
+     20.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E078",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     42.2,
+     11.5
+    ],
+    [
+     49.1,
+     11.5
+    ],
+    [
+     49.1,
+     20.0
+    ],
+    [
+     42.2,
+     20.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E079",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     57.1,
+     11.5
+    ],
+    [
+     66.0,
+     11.5
+    ],
+    [
+     66.0,
+     20.0
+    ],
+    [
+     57.1,
+     20.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E080",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     66.0,
+     11.5
+    ],
+    [
+     74.8,
+     11.5
+    ],
+    [
+     74.8,
+     20.0
+    ],
+    [
+     66.0,
+     20.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E081",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     74.8,
+     11.5
+    ],
+    [
+     83.6,
+     11.5
+    ],
+    [
+     83.6,
+     20.0
+    ],
+    [
+     74.8,
+     20.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E082",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     83.6,
+     11.5
+    ],
+    [
+     92.4,
+     11.5
+    ],
+    [
+     92.4,
+     20.0
+    ],
+    [
+     83.6,
+     20.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E083",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     92.4,
+     11.5
+    ],
+    [
+     101.3,
+     11.5
+    ],
+    [
+     101.3,
+     20.0
+    ],
+    [
+     92.4,
+     20.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E084",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     101.3,
+     11.5
+    ],
+    [
+     110.1,
+     11.5
+    ],
+    [
+     110.1,
+     20.0
+    ],
+    [
+     101.3,
+     20.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E085",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     110.1,
+     11.5
+    ],
+    [
+     118.9,
+     11.5
+    ],
+    [
+     118.9,
+     20.0
+    ],
+    [
+     110.1,
+     20.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E086",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     118.9,
+     11.5
+    ],
+    [
+     123.9,
+     11.5
+    ],
+    [
+     123.9,
+     20.0
+    ],
+    [
+     118.9,
+     20.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E087",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.9,
+     20.1
+    ],
+    [
+     131.9,
+     15.8
+    ],
+    [
+     131.9,
+     11.5
+    ],
+    [
+     138.5,
+     11.5
+    ],
+    [
+     138.5,
+     22.3
+    ],
+    [
+     130.0,
+     22.3
+    ],
+    [
+     130.0,
+     20.1
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E088",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     138.5,
+     22.3
+    ],
+    [
+     138.5,
+     31.1
+    ],
+    [
+     130.0,
+     31.1
+    ],
+    [
+     130.0,
+     22.3
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E089",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     138.5,
+     31.1
+    ],
+    [
+     138.5,
+     39.9
+    ],
+    [
+     130.0,
+     39.9
+    ],
+    [
+     130.0,
+     31.1
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E090",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     138.5,
+     39.9
+    ],
+    [
+     138.5,
+     48.7
+    ],
+    [
+     130.0,
+     48.7
+    ],
+    [
+     130.0,
+     39.9
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E091",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     138.5,
+     48.7
+    ],
+    [
+     138.5,
+     57.6
+    ],
+    [
+     130.0,
+     57.6
+    ],
+    [
+     130.0,
+     48.7
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E092",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     138.5,
+     57.6
+    ],
+    [
+     138.5,
+     66.4
+    ],
+    [
+     130.0,
+     66.4
+    ],
+    [
+     130.0,
+     57.6
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E093",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     138.5,
+     66.4
+    ],
+    [
+     138.5,
+     75.2
+    ],
+    [
+     130.0,
+     75.2
+    ],
+    [
+     130.0,
+     66.4
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E094",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     138.5,
+     75.2
+    ],
+    [
+     138.5,
+     80.3
+    ],
+    [
+     134.2,
+     80.3
+    ],
+    [
+     134.2,
+     80.0
+    ],
+    [
+     130.2,
+     80.0
+    ],
+    [
+     130.2,
+     80.3
+    ],
+    [
+     129.9,
+     80.3
+    ],
+    [
+     129.9,
+     80.0
+    ],
+    [
+     130.0,
+     80.0
+    ],
+    [
+     130.0,
+     75.2
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E095",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     121.4,
+     88.5
+    ],
+    [
+     121.4,
+     80.0
+    ],
+    [
+     129.9,
+     80.0
+    ],
+    [
+     129.9,
+     80.3
+    ],
+    [
+     129.9,
+     84.3
+    ],
+    [
+     130.2,
+     84.3
+    ],
+    [
+     130.2,
+     88.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E096",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     121.4,
+     88.5
+    ],
+    [
+     112.6,
+     88.5
+    ],
+    [
+     112.6,
+     80.0
+    ],
+    [
+     121.4,
+     80.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E097",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     112.6,
+     88.5
+    ],
+    [
+     103.8,
+     88.5
+    ],
+    [
+     103.8,
+     80.0
+    ],
+    [
+     112.6,
+     80.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E098",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     103.8,
+     88.5
+    ],
+    [
+     95.0,
+     88.5
+    ],
+    [
+     95.0,
+     80.0
+    ],
+    [
+     103.8,
+     80.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E099",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     95.0,
+     88.5
+    ],
+    [
+     86.1,
+     88.5
+    ],
+    [
+     86.1,
+     80.0
+    ],
+    [
+     95.0,
+     80.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E100",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.1,
+     88.5
+    ],
+    [
+     77.3,
+     88.5
+    ],
+    [
+     77.3,
+     80.0
+    ],
+    [
+     86.1,
+     80.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E101",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     77.3,
+     88.5
+    ],
+    [
+     68.5,
+     88.5
+    ],
+    [
+     68.5,
+     80.0
+    ],
+    [
+     77.3,
+     80.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E102",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     68.5,
+     88.5
+    ],
+    [
+     63.4,
+     88.5
+    ],
+    [
+     63.4,
+     80.0
+    ],
+    [
+     68.5,
+     80.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E103",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     55.4,
+     88.5
+    ],
+    [
+     46.6,
+     88.5
+    ],
+    [
+     46.6,
+     80.0
+    ],
+    [
+     55.4,
+     80.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E104",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     46.6,
+     88.5
+    ],
+    [
+     37.8,
+     88.5
+    ],
+    [
+     37.8,
+     80.0
+    ],
+    [
+     46.6,
+     80.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E105",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     37.8,
+     88.5
+    ],
+    [
+     29.0,
+     88.5
+    ],
+    [
+     29.0,
+     80.0
+    ],
+    [
+     37.8,
+     80.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E106",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     29.0,
+     88.5
+    ],
+    [
+     20.2,
+     88.5
+    ],
+    [
+     20.2,
+     80.0
+    ],
+    [
+     29.0,
+     80.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E107",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     11.5,
+     88.5
+    ],
+    [
+     11.5,
+     79.8
+    ],
+    [
+     20.0,
+     79.8
+    ],
+    [
+     20.0,
+     80.0
+    ],
+    [
+     20.2,
+     80.0
+    ],
+    [
+     20.2,
+     88.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E108",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     11.5,
+     79.8
+    ],
+    [
+     11.5,
+     71.0
+    ],
+    [
+     20.0,
+     71.0
+    ],
+    [
+     20.0,
+     79.8
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E109",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     11.5,
+     71.0
+    ],
+    [
+     11.5,
+     62.2
+    ],
+    [
+     20.0,
+     62.2
+    ],
+    [
+     20.0,
+     71.0
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E110",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     11.5,
+     62.2
+    ],
+    [
+     11.5,
+     57.1
+    ],
+    [
+     20.0,
+     57.1
+    ],
+    [
+     20.0,
+     62.2
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E111",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     11.5,
+     49.1
+    ],
+    [
+     11.5,
+     40.3
+    ],
+    [
+     20.0,
+     40.3
+    ],
+    [
+     20.0,
+     49.1
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E112",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     11.5,
+     40.3
+    ],
+    [
+     11.5,
+     31.5
+    ],
+    [
+     20.0,
+     31.5
+    ],
+    [
+     20.0,
+     40.3
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E113",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     11.5,
+     31.5
+    ],
+    [
+     11.5,
+     22.7
+    ],
+    [
+     20.0,
+     22.7
+    ],
+    [
+     20.0,
+     31.5
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E114",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     11.5,
+     22.7
+    ],
+    [
+     11.5,
+     15.8
+    ],
+    [
+     20.0,
+     15.8
+    ],
+    [
+     20.0,
+     20.0
+    ],
+    [
+     20.0,
+     22.7
+    ]
+   ],
+   "about": "A private room with a couch and equipment for stitching, burns and minor injuries.",
+   "status": "canon"
+  },
+  {
+   "id": "E115",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     130.0,
+     8.5
+    ],
+    [
+     130.0,
+     11.5
+    ],
+    [
+     11.6,
+     11.5
+    ],
+    [
+     11.6,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     8.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E116",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     141.5,
+     91.5
+    ],
+    [
+     110.0,
+     91.5
+    ],
+    [
+     110.0,
+     88.5
+    ],
+    [
+     138.5,
+     88.5
+    ],
+    [
+     138.5,
+     11.5
+    ],
+    [
+     130.0,
+     11.5
+    ],
+    [
+     130.0,
+     8.5
+    ],
+    [
+     141.5,
+     8.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E117",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     8.5,
+     91.5
+    ],
+    [
+     8.5,
+     70.0
+    ],
+    [
+     11.5,
+     70.0
+    ],
+    [
+     11.5,
+     88.5
+    ],
+    [
+     110.0,
+     88.5
+    ],
+    [
+     110.0,
+     91.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E118",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     8.5,
+     70.0
+    ],
+    [
+     8.5,
+     10.0
+    ],
+    [
+     11.6,
+     10.0
+    ],
+    [
+     11.6,
+     11.5
+    ],
+    [
+     11.5,
+     11.5
+    ],
+    [
+     11.5,
+     70.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E119",
+   "type": "room",
+   "name": "Crew rest room",
+   "level": "L2",
+   "outline_m": [
+    [
+     4.2,
+     0.0
+    ],
+    [
+     11.3,
+     0.0
+    ],
+    [
+     11.3,
+     8.5
+    ],
+    [
+     8.5,
+     8.5
+    ],
+    [
+     8.5,
+     8.6
+    ],
+    [
+     4.2,
+     8.6
+    ]
+   ],
+   "about": "Paramedics and nurses rest here between calls.",
+   "status": "canon"
+  },
+  {
+   "id": "E120",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     11.3,
+     0.0
+    ],
+    [
+     14.3,
+     0.0
+    ],
+    [
+     14.3,
+     8.5
+    ],
+    [
+     11.3,
+     8.5
+    ]
+   ],
+   "about": "Rooms with bunks for crews on night shifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E121",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.3,
+     0.0
+    ],
+    [
+     17.3,
+     0.0
+    ],
+    [
+     17.3,
+     8.5
+    ],
+    [
+     14.3,
+     8.5
+    ]
+   ],
+   "about": "Rooms with bunks for crews on night shifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E122",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     17.3,
+     0.0
+    ],
+    [
+     20.3,
+     0.0
+    ],
+    [
+     20.3,
+     8.5
+    ],
+    [
+     17.3,
+     8.5
+    ]
+   ],
+   "about": "Rooms with bunks for crews on night shifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E123",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     20.3,
+     0.0
+    ],
+    [
+     23.3,
+     0.0
+    ],
+    [
+     23.3,
+     8.5
+    ],
+    [
+     20.3,
+     8.5
+    ]
+   ],
+   "about": "Rooms with bunks for crews on night shifts.",
+   "status": "canon"
+  },
+  {
+   "id": "E124",
+   "type": "room",
+   "name": "Training room",
+   "level": "L2",
+   "outline_m": [
+    [
+     23.3,
+     0.0
+    ],
+    [
+     30.4,
+     0.0
+    ],
+    [
+     30.4,
+     8.5
+    ],
+    [
+     23.3,
+     8.5
+    ]
+   ],
+   "about": "Classes in first aid, rescue and suited-casualty care.",
+   "status": "canon"
+  },
+  {
+   "id": "E125",
+   "type": "room",
+   "name": "Manager's office",
+   "level": "L2",
+   "outline_m": [
+    [
+     30.4,
+     0.0
+    ],
+    [
+     33.4,
+     0.0
+    ],
+    [
+     33.4,
+     8.5
+    ],
+    [
+     30.4,
+     8.5
+    ]
+   ],
+   "about": "The post's manager plans rotas and supplies.",
+   "status": "canon"
+  },
+  {
+   "id": "E126",
+   "type": "room",
+   "name": "Tea point",
+   "level": "L2",
+   "outline_m": [
+    [
+     33.4,
+     0.0
+    ],
+    [
+     36.4,
+     0.0
+    ],
+    [
+     36.4,
+     8.5
+    ],
+    [
+     33.4,
+     8.5
+    ]
+   ],
+   "about": "A small kitchen with a sink, fridge and drinks machine for staff on this floor.",
+   "status": "canon"
+  },
+  {
+   "id": "E127",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "level": "L2",
+   "outline_m": [
+    [
+     36.4,
+     0.0
+    ],
+    [
+     44.6,
+     0.0
+    ],
+    [
+     44.6,
+     8.5
+    ],
+    [
+     36.4,
+     8.5
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "canon"
+  },
+  {
+   "id": "E128",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     44.6,
+     0.0
+    ],
+    [
+     55.2,
+     0.0
+    ],
+    [
+     55.2,
+     8.5
+    ],
+    [
+     44.6,
+     8.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E129",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     55.2,
+     0.0
+    ],
+    [
+     65.8,
+     0.0
+    ],
+    [
+     65.8,
+     8.5
+    ],
+    [
+     55.2,
+     8.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E130",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     65.8,
+     0.0
+    ],
+    [
+     76.4,
+     0.0
+    ],
+    [
+     76.4,
+     8.5
+    ],
+    [
+     65.8,
+     8.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E131",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     76.4,
+     0.0
+    ],
+    [
+     87.0,
+     0.0
+    ],
+    [
+     87.0,
+     8.5
+    ],
+    [
+     76.4,
+     8.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E132",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     87.0,
+     0.0
+    ],
+    [
+     97.5,
+     0.0
+    ],
+    [
+     97.5,
+     8.5
+    ],
+    [
+     87.0,
+     8.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E133",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     97.5,
+     0.0
+    ],
+    [
+     108.1,
+     0.0
+    ],
+    [
+     108.1,
+     8.5
+    ],
+    [
+     97.5,
+     8.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E134",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     108.1,
+     0.0
+    ],
+    [
+     118.7,
+     0.0
+    ],
+    [
+     118.7,
+     8.5
+    ],
+    [
+     108.1,
+     8.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E135",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     118.7,
+     0.0
+    ],
+    [
+     129.3,
+     0.0
+    ],
+    [
+     129.3,
+     8.5
+    ],
+    [
+     118.7,
+     8.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E136",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     129.3,
+     0.0
+    ],
+    [
+     139.9,
+     0.0
+    ],
+    [
+     139.9,
+     8.5
+    ],
+    [
+     129.3,
+     8.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E137",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     150.0,
+     0.0
+    ],
+    [
+     150.0,
+     9.0
+    ],
+    [
+     141.5,
+     9.0
+    ],
+    [
+     141.5,
+     8.5
+    ],
+    [
+     139.9,
+     8.5
+    ],
+    [
+     139.9,
+     0.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E138",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     150.0,
+     9.0
+    ],
+    [
+     150.0,
+     19.6
+    ],
+    [
+     141.5,
+     19.6
+    ],
+    [
+     141.5,
+     9.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E139",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     150.0,
+     19.6
+    ],
+    [
+     150.0,
+     30.2
+    ],
+    [
+     141.5,
+     30.2
+    ],
+    [
+     141.5,
+     19.6
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E140",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     150.0,
+     30.2
+    ],
+    [
+     150.0,
+     40.8
+    ],
+    [
+     141.5,
+     40.8
+    ],
+    [
+     141.5,
+     30.2
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E141",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     150.0,
+     40.8
+    ],
+    [
+     150.0,
+     51.3
+    ],
+    [
+     141.5,
+     51.3
+    ],
+    [
+     141.5,
+     40.8
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E142",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     150.0,
+     51.3
+    ],
+    [
+     150.0,
+     61.9
+    ],
+    [
+     141.5,
+     61.9
+    ],
+    [
+     141.5,
+     51.3
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E143",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     150.0,
+     61.9
+    ],
+    [
+     150.0,
+     72.5
+    ],
+    [
+     141.5,
+     72.5
+    ],
+    [
+     141.5,
+     61.9
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E144",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     150.0,
+     72.5
+    ],
+    [
+     150.0,
+     83.1
+    ],
+    [
+     141.5,
+     83.1
+    ],
+    [
+     141.5,
+     72.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E145",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     150.0,
+     83.1
+    ],
+    [
+     150.0,
+     93.7
+    ],
+    [
+     141.4,
+     93.7
+    ],
+    [
+     141.4,
+     91.5
+    ],
+    [
+     141.5,
+     91.5
+    ],
+    [
+     141.5,
+     83.1
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E146",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     141.4,
+     93.7
+    ],
+    [
+     145.7,
+     93.7
+    ],
+    [
+     150.0,
+     93.7
+    ],
+    [
+     150.0,
+     100.0
+    ],
+    [
+     137.2,
+     100.0
+    ],
+    [
+     137.2,
+     91.5
+    ],
+    [
+     141.4,
+     91.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E147",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     137.2,
+     100.0
+    ],
+    [
+     126.6,
+     100.0
+    ],
+    [
+     126.6,
+     91.5
+    ],
+    [
+     137.2,
+     91.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E148",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     126.6,
+     100.0
+    ],
+    [
+     116.0,
+     100.0
+    ],
+    [
+     116.0,
+     91.5
+    ],
+    [
+     126.6,
+     91.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E149",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     116.0,
+     100.0
+    ],
+    [
+     105.5,
+     100.0
+    ],
+    [
+     105.5,
+     91.5
+    ],
+    [
+     116.0,
+     91.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E150",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     105.5,
+     100.0
+    ],
+    [
+     94.9,
+     100.0
+    ],
+    [
+     94.9,
+     91.5
+    ],
+    [
+     105.5,
+     91.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E151",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     94.9,
+     100.0
+    ],
+    [
+     84.3,
+     100.0
+    ],
+    [
+     84.3,
+     91.5
+    ],
+    [
+     94.9,
+     91.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E152",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     84.3,
+     100.0
+    ],
+    [
+     73.7,
+     100.0
+    ],
+    [
+     73.7,
+     91.5
+    ],
+    [
+     84.3,
+     91.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E153",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     73.7,
+     100.0
+    ],
+    [
+     63.1,
+     100.0
+    ],
+    [
+     63.1,
+     91.5
+    ],
+    [
+     73.7,
+     91.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E154",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     63.1,
+     100.0
+    ],
+    [
+     52.5,
+     100.0
+    ],
+    [
+     52.5,
+     91.5
+    ],
+    [
+     63.1,
+     91.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E155",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     52.5,
+     100.0
+    ],
+    [
+     41.9,
+     100.0
+    ],
+    [
+     41.9,
+     91.5
+    ],
+    [
+     52.5,
+     91.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E156",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     41.9,
+     100.0
+    ],
+    [
+     31.3,
+     100.0
+    ],
+    [
+     31.3,
+     91.5
+    ],
+    [
+     41.9,
+     91.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E157",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     31.3,
+     100.0
+    ],
+    [
+     20.7,
+     100.0
+    ],
+    [
+     20.7,
+     91.5
+    ],
+    [
+     31.3,
+     91.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E158",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     20.7,
+     100.0
+    ],
+    [
+     10.2,
+     100.0
+    ],
+    [
+     10.2,
+     91.5
+    ],
+    [
+     20.7,
+     91.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E159",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     100.0
+    ],
+    [
+     0.0,
+     91.1
+    ],
+    [
+     8.5,
+     91.1
+    ],
+    [
+     8.5,
+     91.5
+    ],
+    [
+     10.2,
+     91.5
+    ],
+    [
+     10.2,
+     100.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E160",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     91.1
+    ],
+    [
+     0.0,
+     80.5
+    ],
+    [
+     8.5,
+     80.5
+    ],
+    [
+     8.5,
+     91.1
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E161",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     80.5
+    ],
+    [
+     0.0,
+     69.9
+    ],
+    [
+     8.5,
+     69.9
+    ],
+    [
+     8.5,
+     80.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E162",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     69.9
+    ],
+    [
+     0.0,
+     59.3
+    ],
+    [
+     8.5,
+     59.3
+    ],
+    [
+     8.5,
+     69.9
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E163",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     59.3
+    ],
+    [
+     0.0,
+     48.7
+    ],
+    [
+     8.5,
+     48.7
+    ],
+    [
+     8.5,
+     59.3
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E164",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     48.7
+    ],
+    [
+     0.0,
+     38.1
+    ],
+    [
+     8.5,
+     38.1
+    ],
+    [
+     8.5,
+     48.7
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E165",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     38.1
+    ],
+    [
+     0.0,
+     27.5
+    ],
+    [
+     8.5,
+     27.5
+    ],
+    [
+     8.5,
+     38.1
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E166",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     27.5
+    ],
+    [
+     0.0,
+     17.0
+    ],
+    [
+     8.5,
+     17.0
+    ],
+    [
+     8.5,
+     27.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E167",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     17.0
+    ],
+    [
+     0.0,
+     4.2
+    ],
+    [
+     4.2,
+     4.2
+    ],
+    [
+     4.2,
+     8.6
+    ],
+    [
+     8.5,
+     8.6
+    ],
+    [
+     8.5,
+     17.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E168",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     15.7,
+     11.5
+    ],
+    [
+     26.3,
+     11.5
+    ],
+    [
+     26.3,
+     20.0
+    ],
+    [
+     20.0,
+     20.0
+    ],
+    [
+     20.0,
+     20.1
+    ],
+    [
+     15.7,
+     20.1
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E169",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     26.3,
+     11.5
+    ],
+    [
+     36.9,
+     11.5
+    ],
+    [
+     36.9,
+     20.0
+    ],
+    [
+     26.3,
+     20.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E170",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     36.9,
+     11.5
+    ],
+    [
+     49.1,
+     11.5
+    ],
+    [
+     49.1,
+     20.0
+    ],
+    [
+     36.9,
+     20.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E171",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     57.1,
+     11.5
+    ],
+    [
+     67.7,
+     11.5
+    ],
+    [
+     67.7,
+     20.0
+    ],
+    [
+     57.1,
+     20.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E172",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     67.7,
+     11.5
+    ],
+    [
+     78.3,
+     11.5
+    ],
+    [
+     78.3,
+     20.0
+    ],
+    [
+     67.7,
+     20.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E173",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     78.3,
+     11.5
+    ],
+    [
+     88.9,
+     11.5
+    ],
+    [
+     88.9,
+     20.0
+    ],
+    [
+     78.3,
+     20.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E174",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     88.9,
+     11.5
+    ],
+    [
+     99.5,
+     11.5
+    ],
+    [
+     99.5,
+     20.0
+    ],
+    [
+     88.9,
+     20.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E175",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     99.5,
+     11.5
+    ],
+    [
+     110.1,
+     11.5
+    ],
+    [
+     110.1,
+     20.0
+    ],
+    [
+     99.5,
+     20.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E176",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     110.1,
+     11.5
+    ],
+    [
+     123.9,
+     11.5
+    ],
+    [
+     123.9,
+     20.0
+    ],
+    [
+     110.1,
+     20.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E177",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.9,
+     20.1
+    ],
+    [
+     131.9,
+     15.8
+    ],
+    [
+     131.9,
+     11.5
+    ],
+    [
+     138.5,
+     11.5
+    ],
+    [
+     138.5,
+     24.0
+    ],
+    [
+     130.0,
+     24.0
+    ],
+    [
+     130.0,
+     20.1
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E178",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     138.5,
+     24.0
+    ],
+    [
+     138.5,
+     34.6
+    ],
+    [
+     130.0,
+     34.6
+    ],
+    [
+     130.0,
+     24.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E179",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     138.5,
+     34.6
+    ],
+    [
+     138.5,
+     45.2
+    ],
+    [
+     130.0,
+     45.2
+    ],
+    [
+     130.0,
+     34.6
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E180",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     138.5,
+     45.2
+    ],
+    [
+     138.5,
+     55.8
+    ],
+    [
+     130.0,
+     55.8
+    ],
+    [
+     130.0,
+     45.2
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E181",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     138.5,
+     55.8
+    ],
+    [
+     138.5,
+     66.4
+    ],
+    [
+     130.0,
+     66.4
+    ],
+    [
+     130.0,
+     55.8
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E182",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     138.5,
+     66.4
+    ],
+    [
+     138.5,
+     80.3
+    ],
+    [
+     134.2,
+     80.3
+    ],
+    [
+     134.2,
+     80.0
+    ],
+    [
+     130.2,
+     80.0
+    ],
+    [
+     130.0,
+     80.0
+    ],
+    [
+     130.0,
+     66.4
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E183",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     119.7,
+     80.0
+    ],
+    [
+     130.0,
+     80.0
+    ],
+    [
+     130.2,
+     80.0
+    ],
+    [
+     130.2,
+     80.3
+    ],
+    [
+     129.9,
+     80.3
+    ],
+    [
+     129.9,
+     84.3
+    ],
+    [
+     130.2,
+     84.3
+    ],
+    [
+     130.2,
+     88.5
+    ],
+    [
+     119.7,
+     88.5
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E184",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     119.7,
+     88.5
+    ],
+    [
+     109.1,
+     88.5
+    ],
+    [
+     109.1,
+     80.0
+    ],
+    [
+     119.7,
+     80.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E185",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     109.1,
+     88.5
+    ],
+    [
+     98.5,
+     88.5
+    ],
+    [
+     98.5,
+     80.0
+    ],
+    [
+     109.1,
+     80.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E186",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     98.5,
+     88.5
+    ],
+    [
+     87.9,
+     88.5
+    ],
+    [
+     87.9,
+     80.0
+    ],
+    [
+     98.5,
+     80.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E187",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     87.9,
+     88.5
+    ],
+    [
+     77.3,
+     88.5
+    ],
+    [
+     77.3,
+     80.0
+    ],
+    [
+     87.9,
+     80.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E188",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     77.3,
+     88.5
+    ],
+    [
+     63.4,
+     88.5
+    ],
+    [
+     63.4,
+     80.0
+    ],
+    [
+     77.3,
+     80.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E189",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     55.4,
+     88.5
+    ],
+    [
+     44.9,
+     88.5
+    ],
+    [
+     44.9,
+     80.0
+    ],
+    [
+     55.4,
+     80.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E190",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     44.9,
+     88.5
+    ],
+    [
+     34.3,
+     88.5
+    ],
+    [
+     34.3,
+     80.0
+    ],
+    [
+     44.9,
+     80.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E191",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     34.3,
+     88.5
+    ],
+    [
+     23.7,
+     88.5
+    ],
+    [
+     23.7,
+     80.0
+    ],
+    [
+     34.3,
+     80.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E192",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     23.7,
+     88.5
+    ],
+    [
+     11.5,
+     88.5
+    ],
+    [
+     11.5,
+     81.6
+    ],
+    [
+     15.7,
+     81.6
+    ],
+    [
+     20.0,
+     81.6
+    ],
+    [
+     20.0,
+     80.0
+    ],
+    [
+     23.7,
+     80.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E193",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     11.5,
+     81.6
+    ],
+    [
+     11.5,
+     71.0
+    ],
+    [
+     20.0,
+     71.0
+    ],
+    [
+     20.0,
+     80.0
+    ],
+    [
+     20.0,
+     81.6
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E194",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     11.5,
+     71.0
+    ],
+    [
+     11.5,
+     57.1
+    ],
+    [
+     20.0,
+     57.1
+    ],
+    [
+     20.0,
+     71.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E195",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     11.5,
+     49.1
+    ],
+    [
+     11.5,
+     38.6
+    ],
+    [
+     20.0,
+     38.6
+    ],
+    [
+     20.0,
+     49.1
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E196",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     11.5,
+     38.6
+    ],
+    [
+     11.5,
+     28.0
+    ],
+    [
+     20.0,
+     28.0
+    ],
+    [
+     20.0,
+     38.6
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  },
+  {
+   "id": "E197",
+   "type": "room",
+   "name": "Medical store",
+   "level": "L2",
+   "outline_m": [
+    [
+     11.5,
+     28.0
+    ],
+    [
+     11.5,
+     15.8
+    ],
+    [
+     15.7,
+     15.8
+    ],
+    [
+     15.7,
+     20.1
+    ],
+    [
+     20.0,
+     20.1
+    ],
+    [
+     20.0,
+     28.0
+    ]
+   ],
+   "about": "Spare stretchers, oxygen, dressings and suits.",
+   "status": "canon"
+  }
+ ],
+ "updated": "2026-11-28"
+}

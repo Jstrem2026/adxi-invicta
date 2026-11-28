@@ -64,7 +64,6 @@ Nothing: the district meets its program.
 ## 5. Left for Jordan
 
 - Escape craft and lifeboats are not designed anywhere on the ship yet, so the planner does not place any.
-- Room plans, heights and looks of the new items are not designed yet.
 
 ## 6. Decided by Jordan
 
