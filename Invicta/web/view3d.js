@@ -270,7 +270,7 @@
     // Door frames, in the legend's door green; entrances brighter and lit, with a sign band over them, so they read from the street.
     const matFrame = new THREE.MeshStandardMaterial({ color: 0x3fbf7f, roughness: 0.6 });
     const matEntrance = new THREE.MeshStandardMaterial({ color: 0x3dff9a, emissive: 0x1d9c5a, emissiveIntensity: 0.9, roughness: 0.4 });
-    const matLift = new THREE.MeshStandardMaterial({ color: 0xe0a24a, roughness: 0.4, transparent: true, opacity: 0.28, depthWrite: false, side: THREE.DoubleSide });
+    const matLift = (LOOK() && LOOK().liftMaterial(THREE, T)) || new THREE.MeshStandardMaterial({ color: 0xe0a24a, roughness: 0.4, transparent: true, opacity: 0.28, depthWrite: false, side: THREE.DoubleSide });
     const matFix = new THREE.MeshStandardMaterial({ color: 0xc8d2dc, roughness: 0.9 });
     const matRoof = new THREE.MeshStandardMaterial({ color: f.greenRoof ? new THREE.Color(0x5f8f4e) : new THREE.Color(f.wall).multiplyScalar(0.82), roughness: 0.95 });
     const matYard = new THREE.MeshStandardMaterial({ color: 0x3e4955, roughness: 1 });
@@ -452,6 +452,7 @@
           }
         }
         for (const m of [boxes(wallIt, matWall), boxes(frameIt, matFrame), boxes(entIt, matEntrance), boxes(paneIt, matGlass), boxes(treadIt, matCore), boxes(railIt, matRail), slopes(stairSlab, matCore), slopes(stairRail, matRail)]) if (m) lg.add(m);
+        if (LOOK()) LOOK().trim(THREE, lg, { level: l, els, walls: c.walls, treads: treadIt, byId }, T);   // baseboards, ceiling lights, lift frame, tread plates
         g.add(lg);
         info.levels.push(lg);
         continue;
@@ -509,6 +510,7 @@
     if (FURN && window.adxiFurnish && model.furniture_catalog) {
       info.furniture = window.adxiFurnish.build(THREE, model, info.levels);
       for (const fg of info.furniture.groups) fg.visible = window.adxiFurnish.on();
+      if (LOOK()) LOOK().dressFurniture(THREE, info.furniture.groups, T);   // real surfaces, bevels, no shadow casting
     }
     // Lights the look text names (the Harbourmaster's "green and red navigation lights"), on the top level so the
     // level cut hides them with it.
@@ -675,11 +677,13 @@
     // Realistic and Balanced: the deck's light, shadows, haze and finish (web/look3d.js)
     const look = T.simple ? null : LOOK().stage({ THREE, renderer, scene, camera, sc, area: [Lm, Wm], size, t: T, stage });
     if (look) look.shadows();
+    // furniture is drawn only when the camera is near its building (walls hide it from farther off anyway)
+    const furnNear = LOOK() ? LOOK().furnitureNear(THREE, built, T) : null;
     // Walk: a person on the floor (web/walk.js): walls and windows stop you, doors let you through, gravity holds
     // you down, stairs carry you up and down, lifts change floors. Orbit stays the free camera.
     let mode = "orbit", walker = null, liftNote = 0;
     state.walker = () => walker;
-    state.scene = scene; state.camera = camera; state.orbit = orbit;   // for tests and screenshots
+    state.scene = scene; state.camera = camera; state.renderer = renderer; state.orbit = orbit;   // for tests and screenshots
     const hud = ov.querySelector(".v3d-hud");
     const startWalk = () => {
       if (!walker && window.adxiWalk) walker = window.adxiWalk.make(built.map((x) => ({ b: x.b, model: x.model, gx: x.group.position.x, gz: x.group.position.z, furniture: !!x.info.furniture })));
@@ -780,6 +784,7 @@
         pin.scale.set(k, k * 2.2, k);
         pin.position.y = pin.userData.base + k * 1.3;
       }
+      if (furnNear) furnNear(camera);
       if (look) { look.follow(camera.position.x, camera.position.z, mode === "walk" && !!walker); look.render(); }   // shadows follow you in Walk
       else renderer.render(scene, camera);
       requestAnimationFrame(tick);
@@ -810,5 +815,5 @@
     tools.prepend(bt);
   }
   new MutationObserver(addButton).observe(document.documentElement, { childList: true, subtree: true });
-  window.adxi3D = { open, close, walker: () => state && state.walker && state.walker(), scene: () => state && state.scene, camera: () => state && state.camera, controls: () => state && state.orbit };
+  window.adxi3D = { open, close, walker: () => state && state.walker && state.walker(), scene: () => state && state.scene, camera: () => state && state.camera, controls: () => state && state.orbit, orbit: () => state && state.orbit, renderer: () => state && state.renderer };
 })();
