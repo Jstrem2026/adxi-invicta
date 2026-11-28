@@ -15,7 +15,13 @@
   let THREE = null, Orbit = null;
   let T = null;   // the look in use (web/look3d.js): Realistic, Balanced or Simple
   let FURN = false;   // furnish the rooms (web/furnish3d.js): one building at a time, so precinct views stay light
-  const LOOK = () => window.adxiLook;
+  // Fast mode (Jordan, 28 Nov 2026: "I want everything FAST. I dont care about textures and things that bog it down. ...
+  // Disable the walk-through."): the 3D view is a light reference model, Orbit only. No Walk, no textures, shadows,
+  // glow or trim (the Simple look), no furniture drawn (it stays in the data). Nothing is deleted: to bring it all
+  // back, set FAST_DEFAULT to false, or in one browser run localStorage.setItem("adxi.fast", "off") and reload.
+  const FAST_DEFAULT = true;
+  const FAST = (() => { try { const v = localStorage.getItem("adxi.fast"); if (v === "off") return false; if (v === "on") return true; } catch (e) { /* private mode */ } return FAST_DEFAULT; })();
+  const LOOK = () => (FAST ? null : window.adxiLook);
   const isGround = (b) => !!(window.adxiWalk && window.adxiWalk.isGround(b));
 
   async function lib() {
@@ -444,7 +450,11 @@
           else if (e.type === "fixture" && e.outline_m) {
             // pads and markings flush with the floor, doors and gates full height, counters and machines waist high (web/walk.js)
             const fh = window.adxiWalk ? window.adxiWalk.fixtureHeight(e, l.height_m) : Math.min(e.height_m || 1.1, l.height_m);
-            const fr = window.adxiWalk && window.adxiWalk.isDoorFixture(e) && window.adxiWalk.doorFrame(e);
+            // A door named in the plan (an airlock's inner door, a craft door) is shown by the green door the fabric cuts in
+            // the wall; drawing a second, free-standing frame put a dark steel portal in front of doorways (Jordan, 28 Nov
+            // 2026: "are you still putting shit in front of doorways?"). So door fixtures are no longer drawn.
+            if (window.adxiWalk && window.adxiWalk.isDoorFixture(e)) continue;
+            const fr = false;
             if (fr) {   // a door standing open: jambs and a head, in steel
               for (const j of fr.jambs) lg.add(prism(j, l.z_m + 0.3, fh, matLiftDoor, edge));
               lg.add(prism(fr.head, l.z_m + 0.3 + fh - Math.min(0.6, fh * 0.1), Math.min(0.6, fh * 0.1), matLiftDoor, edge));
@@ -478,6 +488,7 @@
         } else if (e.type === "core") {
           lg.add(prism(e.outline_m, l.z_m, l.height_m, matCore, edge));
         } else if (e.type === "fixture" && e.outline_m) {
+          if (window.adxiWalk && window.adxiWalk.isDoorFixture(e)) continue;   // see above: no frames in front of doors
           const fh = window.adxiWalk ? window.adxiWalk.fixtureHeight(e, l.height_m) : Math.min(e.height_m || 1.1, l.height_m);
           lg.add(prism(e.outline_m, l.z_m + 0.3, fh, matFix, fh > 0.1 ? edge : null));
         } else if (e.type === "wall" && e.line_m) {
@@ -552,8 +563,9 @@
       <div class="v3d-walkpad" hidden><button data-k="f">▲</button><button data-k="l">◀</button><button data-k="b">▼</button><button data-k="r">▶</button><button data-k="run" class="v3d-run" title="Run (Shift)">Run</button><button data-s="1" class="v3d-run on" title="Normal pace (1)">1×</button><button data-s="5" class="v3d-run" title="5 times faster (5)">5×</button><button data-s="10" class="v3d-run" title="10 times faster (0)">10×</button><button data-k="u" title="In a lift: up a floor (E)">Lift ↑</button><button data-k="d" title="In a lift: down a floor (Q)">Lift ↓</button></div>`;
     document.body.append(ov);
     ov.querySelector(".v3d-x").onclick = close;
+    if (FAST) ov.querySelector(".v3d-modes").hidden = true;   // fast mode: Orbit only, no Walk
     T = LOOK() ? LOOK().tier(LOOK().current()) : { simple: true };
-    FURN = sc.kind === "building";
+    FURN = !FAST && sc.kind === "building";
     if (LOOK()) ov.querySelector(".v3d-x").before(LOOK().picker(() => open()));   // a new look rebuilds the view
     state = { ov, keys: {}, stop: false, speed: 1 };
     try { await lib(); } catch (e) { ov.querySelector(".v3d-msg").textContent = "Couldn't load the 3D library. Check the connection and try again."; return; }
@@ -561,8 +573,8 @@
     if (!state || state.ov !== ov) return;
     ov.querySelector(".v3d-msg").remove();
     const stage = ov.querySelector(".v3d-stage");
-    const renderer = new THREE.WebGLRenderer({ antialias: true });
-    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance" });
+    renderer.setPixelRatio(Math.min(devicePixelRatio, FAST ? 1.25 : 2));
     renderer.setSize(stage.clientWidth, stage.clientHeight);
     stage.append(renderer.domElement);
     const scene = new THREE.Scene();
