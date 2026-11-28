@@ -703,15 +703,17 @@ const deckCrumb = d => [`Deck ${d.n} · ${d.name}`, `#/deck/${d.n}`];
 // ---- ship
 // Hull shape (Jordan, 28 Nov 2026): the ship page draws the Rev C concept hull traced from Jordan's six-view
 // concept sheet. It is never smaller than the canon hull, so the decks do not move. "Canon" shows the old shape.
-function shipHullMode() { try { return localStorage.getItem("adxi.hull") === "canon" ? "canon" : "concept"; } catch (e) { return "concept"; } }
-function setShipHull(m) { try { localStorage.setItem("adxi.hull", m); } catch (e) {} render(); }
+// The choice is remembered per browser. Key "adxi.hull2" (28 Nov 2026): the concept hull became canon (C9), so an old
+// "canon" choice saved under "adxi.hull" is ignored and everyone starts on the canon concept hull again.
+function shipHullMode() { try { return localStorage.getItem("adxi.hull2") === "canon" ? "canon" : "concept"; } catch (e) { return "concept"; } }
+function setShipHull(m) { try { localStorage.setItem("adxi.hull2", m); } catch (e) {} route(); }
 function shipView() {
   const s = D.model.ship, ex = 2.5;
   const hasConcept = !!(s.hull_plan_concept && s.hull_side_concept);
   const useConcept = hasConcept && shipHullMode() === "concept";
   const side = (useConcept ? s.hull_side_concept : s.hull_side) || [];
   const otherSide = hasConcept ? (useConcept ? s.hull_side : s.hull_side_concept) : null;
-  const cr = useConcept ? s.crown_concept : null;   // the Crown and Crown Bridge on the dorsal hull (Rev C)
+  const cr = s.crown_concept || null;   // the Crown and Crown Bridge (canon, C9 and C11): drawn with either hull
   const topZ = Math.max(4.1, ...side.map(p => p[1]), ...(cr ? cr.crown_side_km.map(p => p[1]) : []));
   const SY = z => -z * 1000 * ex;
   const sidePath = pts => `M${pts.map(p => `${X(p[0])},${SY(p[1])}`).join("L")}Z`;
@@ -745,7 +747,7 @@ function shipView() {
   const decks = D.model.decks.map(d => `<li onclick="go('#/deck/${d.n}')"><span>${d.emblem_web ? `<img class="emblem-sm" src="${staticSrc(d.emblem_web)}" alt="">` : ""}<b>${d.n} ${esc(d.name)}</b> <span class="muted small">${esc(d.role)}</span></span><span class="small">${area(d.net_area_calc)}</span></li>`).join("");
   const panel = `<h1>${esc(s.name)}</h1><div class="small muted">${esc((s.meta || {}).title || "")} · ${fileLink(s.sheet, "Sheet S0")}</div>
     ${hasConcept ? `<h3>Hull shape</h3><div class="hull-pick"><button class="${useConcept ? "on" : ""}" onclick="setShipHull('concept')">Concept (canon)</button><button class="${useConcept ? "" : "on"}" onclick="setShipHull('canon')">Old (Rev B)</button></div>
-    <div class="small muted">${useConcept ? "Traced from the concept sheet below: pointed bow, wide armoured flanks, blunt stern with four engines. The raised part on top is the Crown (gold): it holds the Bridge Level, a level like Deck 1 but smaller, with the Crown Bridge at its front behind the stepped forward windows; click it to open the bridge. Same length, beam and hull height as canon. The decks are cut back where the art's nose and tail are too thin to hold them (errata C10). The dashed orange line is the old canon hull." : "The canon hull from the original drawings. The dashed orange line is the concept hull, now canon (errata C9)."} ${fileLink(s.revC_readme, "Rev C notes")}</div>
+    <div class="small muted">${useConcept ? "Traced from the concept sheet below: pointed bow, wide armoured flanks, blunt stern with four engines. The raised part on top is the Crown (gold): it holds the Bridge Level, a level like Deck 1 but smaller, with the Crown Bridge at its front behind the stepped forward windows; click it to open the bridge. Same length, beam and hull height as canon. The decks are cut back where the art's nose and tail are too thin to hold them (errata C10). The dashed orange line is the old canon hull." : "The old hull from the original drawings (Rev B), for comparison. The dashed orange line is the concept hull, now canon (errata C9). The Crown and Bridge Level are shown on both."} ${fileLink(s.revC_readme, "Rev C notes")}</div>
     <a href="${staticSrc("ship/invicta-concept-six-views.webp")}" target="_blank" rel="noopener"><img class="hull-concept" src="${staticSrc("ship/invicta-concept-six-views.webp")}" alt="Invicta concept sheet: top, bottom, left, right, front and back views" loading="lazy"></a>
     <div class="small muted">Concept sheet (Jordan, 28 Nov 2026) · ${fileLink(s.concept_sheet, "full size")}</div>` : ""}
     <h3>Key dimensions (canon)</h3><div class="kv">${dims}</div>
