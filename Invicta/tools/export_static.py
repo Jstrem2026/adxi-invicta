@@ -183,7 +183,7 @@ def map_codes(data):
                     has = os.path.isfile(os.path.join(APP, "data", "models", "%s.json" % b.get("uid")))
                     out["%sA%d" % (bc, k)] = "%s, %s, building %d: %s %s (%s, %s). %s" % (
                         where, blk.get("name"), k, b.get("id"), b.get("name", ""), b.get("status", "?"), b.get("category", "?"),
-                        ("Plan with levels and rooms: " + plan) if has else "No room plan yet.")
+                        ("Plan with levels and rooms: " + plan) if has else "No room plan yet.") + " Building uid: %s." % b.get("uid")
     return out
 
 
@@ -290,6 +290,11 @@ def main():
     with open(os.path.join(out, "api", "decks.md"), "w", encoding="utf-8") as f:
         f.write(deck_brief(data))
         f.write(progress_brief(data, set((data.get("model_index") or {}).keys())))
+
+    # Status maps per district and precinct for the Discord assistants (tools/district_maps.py; needs Pillow).
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from district_maps import write_maps
+    print("District maps:", write_maps(data, out, published))
 
     shutil.copytree(WEB, os.path.join(out, "static"))
     with open(os.path.join(WEB, "index.html"), encoding="utf-8") as f:

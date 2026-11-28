@@ -60,7 +60,7 @@ jobs:
           node-version: "22"
       - run: npm ci
         if: env.HAS_TOKEN == 'true'
-      - run: python -m pip install -r Invicta/requirements.txt
+      - run: python -m pip install -r Invicta/requirements.txt pillow  # pillow: the district maps for Discord
         if: env.HAS_TOKEN == 'true'
       - name: Reuse saved room-check results
         if: env.HAS_TOKEN == 'true'
