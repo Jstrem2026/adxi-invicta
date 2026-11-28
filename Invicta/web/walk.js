@@ -3,13 +3,18 @@
    - Walls stop you. Doors and openings are gaps in the walls that you walk through. Windows are glass, so they stop you.
    - Gravity: you stand on a floor (or on the deck outside) and fall where there is none.
    - Stairs are ramps up their treads, so walking up a flight carries you up a floor. You can't walk under a flight.
-   - Lifts: standing in a lift, up and down take you to the next floor it serves.
+   - Lifts are real elevators (Jordan, 28 Nov 2026: "that should look and work like an elevator"): a shaft with walls,
+     sliding doors on every floor it serves and a cab that moves. Stand at a lift's doors and it is called to your floor;
+     the doors open when the cab arrives. Step in, pick a floor on the panel (or E / Q for one up or down) and the doors
+     close, the cab rides there at 350 ft a minute (1.75 m/s) and the doors open again. Closed doors are solid.
+   - Stair guards (atlaslib/fabric.py "guards") stop you stepping off a flight, a landing or the edge of a stairwell.
    - A building that isn't designed yet (footprint only) is a solid block.
    Plain maths, no three.js. The 3D view also uses cutWalls() to draw the doorways, so what you see is what stops you.
    Plan frame: metres from the lot's bow-port corner, x toward the stern, y toward starboard. In the 3D world plan x is
    world x and plan y is world z, plus each building's offset (gx, gz). */
 (function (root) {
   const EYE = 1.7, RADIUS = 0.25, JAMB = 0.12, STEP = 0.5, HEAD = 2.03, GRAVITY = 9.8, WALK = 1.6, RUN = 5.0, SLAB = 0.3, CELL = 4;
+  const LIFT_SPEED = 1.75, DOOR_TIME = 2.5, CALL_REACH = 1.6;   // data/standards.json "lifts"
 
   function inPoly(x, y, pts) {
     let ins = false;
@@ -132,9 +137,46 @@
   }
 
   // Everything a walker bumps into or stands on, for one building.
+  // How tall a fixture stands (Jordan, 28 Nov 2026, in the Arrival hangar: "what is this?" — a 131 ft landing pad and the
+  // hull dock door were both drawn as 3 ft 7 in blocks). Pads, markings, tracks and lights are flush with the floor;
+  // a door or gate fixture stands as tall as its "about" says (40 × 10 m: 10 m), or 33 ft (10 m); anything else keeps
+  // its own height_m, or 3 ft 7 in (1.1 m), a counter or a machine. Fixtures over 1 ft 8 in (0.5 m) are solid in Walk.
+  const isDoorFixture = (e) => /\bdoors?\b/i.test(e.name || "") && !/wall/i.test(e.name || "");
+  // A door fixture (a hangar's dock door, a craft door, an airlock door) is drawn standing open: two jambs and a head
+  // round the opening, so you walk through it, not into a block. Returns {jambs: [outline, outline], head: outline}.
+  function doorFrame(e) {
+    const o = e.outline_m;
+    if (!o || o.length < 4) return null;
+    let A = o[0], B = o[1], C = o[3];
+    if (Math.hypot(B[0] - A[0], B[1] - A[1]) < Math.hypot(C[0] - A[0], C[1] - A[1])) [B, C] = [C, B];
+    const L = Math.hypot(B[0] - A[0], B[1] - A[1]), u = [(B[0] - A[0]) / L, (B[1] - A[1]) / L], v = [C[0] - A[0], C[1] - A[1]];
+    const j = Math.min(0.6, L * 0.08);
+    const rect = (s0, s1) => [[A[0] + u[0] * s0, A[1] + u[1] * s0], [A[0] + u[0] * s1, A[1] + u[1] * s1], [A[0] + u[0] * s1 + v[0], A[1] + u[1] * s1 + v[1]], [A[0] + u[0] * s0 + v[0], A[1] + u[1] * s0 + v[1]]];
+    return { jambs: [rect(0, j), rect(L - j, L)], head: rect(0, L) };
+  }
+  function fixtureHeight(e, levelH) {
+    const nm = e.name || "", h = levelH || 99;
+    if (/\b(pads?|markings?|tracks?|runway|lights|slip|lanes?|circle)\b/i.test(nm)) return 0.05;
+    if (isDoorFixture(e)) {
+      const m = /×\s*([\d.]+)\s*m\)/.exec(e.about || "");
+      return Math.min(m ? +m[1] : 10, h - 0.3);
+    }
+    return Math.min(e.height_m || 1.1, h);
+  }
+
+  // Roads, streets and lanes with no plan are paving you walk on, not blocks (Jordan, 28 Nov 2026).
+  const isGround = (b) => b.kind === "transport" && /\b(roads?|streets?|lanes?|boulevard|avenue|drive)\b/i.test(b.name || "");
+
   function building(b, model, gx, gz, furniture) {
-    const W = { gx, gz, levels: [], stairs: [], lifts: [], solid: [], entrances: [], box: null };
+    const W = { gx, gz, levels: [], stairs: [], lifts: [], solid: [], entrances: [], grounds: [], box: null };
     const r = b.rect_km;
+    const loc0 = (q) => [(q[0] - r[0]) * 1000, (q[1] - r[2]) * 1000];
+    if ((!model || !model.levels || !model.levels.length) && isGround(b)) {
+      W.grounds = (b.outline_km && !b.bays_km ? b.outline_km.map((o) => o.map(loc0)) : (b.bays_km || [r]).map((q) => [[q[0], q[2]], [q[1], q[2]], [q[1], q[3]], [q[0], q[3]]].map(loc0)))
+        .map((pts) => ({ name: b.name, pts, box: bbox(pts) }));
+      W.box = bbox(W.grounds.flatMap((g) => g.pts));
+      return W;
+    }
     if (!model || !model.fabric || !model.levels || !model.levels.length) {
       const loc = (q) => [(q[0] - r[0]) * 1000, (q[1] - r[2]) * 1000];
       W.solid = b.outline_km && !b.bays_km ? b.outline_km.map((o) => o.map(loc)) : (b.bays_km || [r]).map((q) => [[q[0], q[2]], [q[1], q[2]], [q[1], q[3]], [q[0], q[3]]].map(loc));
@@ -160,12 +202,50 @@
     }
     for (const e of model.elements || []) {
       // a hole is a stairwell, a lift shaft or a courtyard; a sliver left where two rooms almost meet is floor
+      if (e.outdoor && e.outline_m) W.grounds.push({ name: b.name + ": " + e.name, pts: e.outline_m, box: bbox(e.outline_m) });
       if (e.type === "slab" && byId[e.level]) byId[e.level].slabs.push({ outer: e.outline_m, holes: (e.holes_m || []).filter((h) => holeWidth(h) >= 0.5), box: bbox(e.outline_m) });
       else if (e.type === "stair" && byId[e.level]) W.stairs.push(Object.assign({}, e, { z0: byId[e.level].top, box: bbox(e.outline_m) }));
-      else if (e.type === "lift" && e.levels) W.lifts.push({ outline: e.outline_m, box: bbox(e.outline_m), tops: e.levels.map((id) => byId[id] && byId[id].top).filter((v) => v !== undefined).sort((a, c) => a - c) });
+      else if (e.type === "lift" && e.levels) {
+        const ls = e.levels.map((id) => byId[id]).filter(Boolean).sort((a, c) => a.top - c.top);
+        if (!ls.length) continue;
+        const lf = { id: e.id, key: (b.uid || b.id) + "|" + e.id, outline: e.outline_m, box: bbox(e.outline_m), levels: ls, tops: ls.map((L) => L.top),
+          door: e.door_m || null, z: ls[0].top, at: 0, target: null, open: 0 };
+        W.lifts.push(lf);
+        // the shaft's walls on every floor it serves; the doorway is a wall too while the doors aren't open there
+        const o = e.outline_m, D = lf.door;
+        for (const [k, L] of ls.entries()) for (let i = 0; i < o.length; i++) {
+          const A = o[i], B = o[(i + 1) % o.length];
+          const seg = { ax: A[0], ay: A[1], bx: B[0], by: B[1], t: 0.15 };
+          const onEdge = D && [D[0], D[1]].every((p) => Math.abs((B[0] - A[0]) * (p[1] - A[1]) - (B[1] - A[1]) * (p[0] - A[0])) / (Math.hypot(B[0] - A[0], B[1] - A[1]) || 1) < 0.05);
+          if (!onEdge) { gridAdd(L.walls, seg); continue; }
+          const c = cutDoors(seg, [{ ax: D[0][0], ay: D[0][1], bx: D[1][0], by: D[1][1] }]);
+          for (const pc of c.pieces) gridAdd(L.walls, pc);
+          gridAdd(L.walls, { ax: D[0][0], ay: D[0][1], bx: D[1][0], by: D[1][1], t: 0.15, liftDoor: lf, k });
+        }
+      }
+
+    }
+    // fixtures taller than a step are solid: walk round a counter, a machine or a closed dock door
+    for (const e of model.elements || []) {
+      if (e.type !== "fixture" || !e.outline_m) continue;
+      for (const id of e.levels || [e.level]) {
+        const L = byId[id];
+        if (!L || fixtureHeight(e, L.h) <= STEP) continue;
+        if (isDoorFixture(e)) {   // an open door: only its jambs stop you
+          const fr = doorFrame(e);
+          if (fr) for (const o of fr.jambs) for (let i = 0; i < 4; i++) { const A = o[i], B = o[(i + 1) % 4]; gridAdd(L.walls, { ax: A[0], ay: A[1], bx: B[0], by: B[1], t: 0.05 }); }
+          continue;
+        }
+        const o = e.outline_m;
+        for (let i = 0; i < o.length; i++) { const A = o[i], B = o[(i + 1) % o.length]; gridAdd(L.walls, { ax: A[0], ay: A[1], bx: B[0], by: B[1], t: 0.05 }); }
+      }
+    }
+    for (const e of model.elements || []) if (e.type === "stair" && e.guards) for (const g of e.guards) {
+      if (byId[g.level]) gridAdd(byId[g.level].walls, { ax: g.line_m[0][0], ay: g.line_m[0][1], bx: g.line_m[1][0], by: g.line_m[1][1], t: 0.05, guard: true });
     }
     const all = [];
     for (const L of W.levels) for (const sl of L.slabs) all.push(...sl.outer);
+    for (const g of W.grounds) all.push(...g.pts);   // open yards and plazas belong to the building too
     W.box = all.length ? bbox(all) : [0, (r[1] - r[0]) * 1000, 0, (r[3] - r[2]) * 1000];
     return W;
   }
@@ -188,7 +268,7 @@
     for (const lf of W.lifts) {
       if (!inBox(lf.box, x, y, 0) || !inPoly(x, y, lf.outline)) continue;
       covered = true;
-      out.push(...lf.tops);
+      out.push(lf.z);   // the cab's floor: the shaft is empty above and below it
     }
     return { heights: out, covered };
   }
@@ -236,9 +316,11 @@
             }
             continue;
           }
+          if (!W.levels.length) continue;   // paving: nothing to bump into
           const L = levelOf(W, feet), x = X - W.gx, y = Z - W.gz;
           for (const s of gridNear(L.walls, x, y, RADIUS + 0.5)) {
             if (s.furniture && !(root.adxiFurnish && root.adxiFurnish.on())) continue;   // furniture hidden: walk through
+            if (s.liftDoor && s.liftDoor.at === s.k && s.liftDoor.target === null && s.liftDoor.open > 0.85) continue;   // doors open here
             const dx = s.bx - s.ax, dy = s.by - s.ay, l2 = dx * dx + dy * dy;
             const f = l2 ? Math.max(0, Math.min(1, ((x - s.ax) * dx + (y - s.ay) * dy) / l2)) : 0;
             let nx = x - (s.ax + dx * f), ny = y - (s.ay + dy * f);
@@ -281,8 +363,39 @@
       return [best.px + nx * (RADIUS + 0.02), best.py + ny * (RADIUS + 0.02)];
     }
     function liftHere() {
-      for (const W of near(me.x, me.z, 0)) for (const lf of W.lifts) if (inPoly(me.x - W.gx, me.z - W.gz, lf.outline)) return lf;
+      for (const W of near(me.x, me.z, 0)) for (const lf of W.lifts) if (inPoly(me.x - W.gx, me.z - W.gz, lf.outline) && Math.abs(me.feet - lf.z) < 0.6) return lf;
       return null;
+    }
+    // The lift whose doors you stand at (outside the shaft, on a floor it serves), and that floor's index.
+    function liftAtDoor() {
+      for (const W of near(me.x, me.z, 2)) for (const lf of W.lifts) {
+        if (!lf.door) continue;
+        const x = me.x - W.gx, y = me.z - W.gz, D = lf.door, mx = (D[0][0] + D[1][0]) / 2, my = (D[0][1] + D[1][1]) / 2;
+        if (Math.hypot(x - mx, y - my) > CALL_REACH || inPoly(x, y, lf.outline)) continue;
+        const k = lf.tops.findIndex((t) => Math.abs(t - me.feet) < 0.6);
+        if (k >= 0) return { lf, k };
+      }
+      return null;
+    }
+    const allLifts = () => ws.flatMap((W) => W.lifts);
+    // Doors close, the cab rides, the doors open (and stay open until it is sent somewhere else).
+    function runLifts(dt, ride) {
+      for (const lf of allLifts()) {
+        if (lf.target !== null) {
+          if (lf.open > 0) { lf.open = Math.max(0, lf.open - dt / DOOR_TIME); continue; }
+          const goal = lf.tops[lf.target], dz = goal - lf.z, stepZ = LIFT_SPEED * dt;
+          const was = lf.z;
+          lf.z = Math.abs(dz) <= stepZ ? goal : lf.z + Math.sign(dz) * stepZ;
+          if (ride === lf) me.feet += lf.z - was;
+          if (lf.z === goal) { lf.at = lf.target; lf.target = null; }
+        } else if (lf.open < 1) lf.open = Math.min(1, lf.open + dt / DOOR_TIME);
+      }
+    }
+    function send(lf, k) {
+      k = Math.max(0, Math.min(lf.tops.length - 1, k));
+      if (lf.target === null && lf.at === k) return true;
+      lf.target = k;
+      return true;
     }
 
     return {
@@ -314,6 +427,10 @@
       // One frame. keys: {f, b, l, r, run, speed} (speed: 1, 5 or 10 times the pace). Moves in small steps so nobody slips through a wall.
       step(dt, keys) {
         dt = Math.min(dt, 0.1);
+        const ride = liftHere();
+        runLifts(dt, ride);
+        const call = liftAtDoor();   // standing at a lift's doors presses its call button
+        if (call && !(call.lf.target === null && call.lf.at === call.k) && call.lf.target !== call.k && !ride) send(call.lf, call.k);
         const fx = Math.sin(me.yaw), fz = Math.cos(me.yaw);
         let mx = 0, mz = 0;
         if (keys.f) { mx += fx; mz += fz; }
@@ -340,17 +457,35 @@
         } else me.vy = 0;
         return me;
       },
-      // Ride a lift one floor up (+1) or down (-1). False when you aren't standing in a lift.
+      // In a lift: ride one floor up (+1) or down (-1). False when you aren't in a lift's cab.
       lift(d) {
         const lf = liftHere();
-        if (!lf || !lf.tops.length) return false;
-        let i = 0;
-        lf.tops.forEach((t, k) => { if (Math.abs(t - me.feet) < Math.abs(lf.tops[i] - me.feet)) i = k; });
-        me.feet = lf.tops[Math.max(0, Math.min(lf.tops.length - 1, i + d))];
-        me.vy = 0;
-        return true;
+        if (!lf) return false;
+        return send(lf, (lf.target !== null ? lf.target : lf.at) + d);
+      },
+      // In a lift: go to floor k of the ones it serves (the panel's buttons).
+      goFloor(k) {
+        const lf = liftHere();
+        return lf ? send(lf, k) : false;
       },
       inLift: () => !!liftHere(),
+      // The panel inside the cab you stand in: its floors, where the cab is and where it is going (null outside a lift).
+      liftPanel() {
+        const lf = liftHere();
+        if (!lf) return null;
+        return { key: lf.key, floors: lf.levels.map((L) => String(L.name).split("·")[0].trim()), at: lf.at, target: lf.target, moving: lf.target !== null };
+      },
+      // At a lift's doors: whether it is here, coming, or ready.
+      liftCall() {
+        const c = liftAtDoor();
+        return c ? { here: c.lf.at === c.k && c.lf.target === null, coming: c.lf.target === c.k, floor: c.k } : null;
+      },
+      // Every lift's state, for drawing: {key: {z, at, target, open}}
+      lifts() {
+        const out = {};
+        for (const lf of allLifts()) out[lf.key] = { z: lf.z, at: lf.at, target: lf.target, open: lf.open };
+        return out;
+      },
       // Could someone stand at (X, Z) with feet at this height? (For route finding and tests.)
       free(X, Z, feet) {
         const [x, z] = collide(X, Z, feet);
@@ -359,6 +494,11 @@
         return f > feet - STEP && !lowCeiling(hs, f);
       },
       eye: () => me.feet + EYE,
+      // Outside: the named ground under you (a plaza, a yard, a road), or null.
+      ground() {
+        for (const W of near(me.x, me.z, 0)) for (const g of W.grounds) if (inBox(g.box, me.x - W.gx, me.z - W.gz, 0) && inPoly(me.x - W.gx, me.z - W.gz, g.pts)) return g.name;
+        return null;
+      },
       // The floor you are on, when you are inside a designed building.
       where() {
         for (const W of near(me.x, me.z, 0)) if (W.levels.length && surfaces(W, me.x - W.gx, me.z - W.gz).covered) return levelOf(W, me.feet);
@@ -367,7 +507,7 @@
     };
   }
 
-  const api = { make, building, surfaces, stairHeights, cutDoors, cutWalls, inPoly, holeWidth, EYE, RADIUS, WALK, RUN };
+  const api = { make, building, isGround, fixtureHeight, isDoorFixture, doorFrame, surfaces, stairHeights, cutDoors, cutWalls, inPoly, holeWidth, EYE, RADIUS, WALK, RUN };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.adxiWalk = api;
 })(typeof window !== "undefined" ? window : globalThis);

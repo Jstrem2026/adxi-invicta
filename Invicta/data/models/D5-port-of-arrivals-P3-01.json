@@ -1,0 +1,209 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-port-of-arrivals-P3-01",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  300.0,
+  300.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. Canon (Jordan, 28 Nov 2026).",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Station",
+   "z_m": 0.0,
+   "height_m": 10.0,
+   "status": "canon"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Cross-line platforms",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     100.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     300.0,
+     0.0
+    ],
+    [
+     300.0,
+     100.0
+    ]
+   ],
+   "about": "The covered platforms where the cross-line to Flight Control stops to pick up and drop off passengers.",
+   "status": "canon"
+  },
+  {
+   "id": "E002",
+   "type": "fixture",
+   "name": "Cross-line tracks",
+   "level": "L1",
+   "outline_m": [
+    [
+     6.0,
+     40.0
+    ],
+    [
+     294.0,
+     40.0
+    ],
+    [
+     294.0,
+     60.0
+    ],
+    [
+     6.0,
+     60.0
+    ]
+   ],
+   "about": "The tracks of the line across the deck to Flight Control.",
+   "parent": "E001",
+   "status": "canon"
+  },
+  {
+   "id": "E003",
+   "type": "room",
+   "name": "Station hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     100.0
+    ],
+    [
+     300.0,
+     100.0
+    ],
+    [
+     300.0,
+     200.0
+    ],
+    [
+     0.0,
+     200.0
+    ]
+   ],
+   "about": "The station's hall: tickets, departure boards and seats while people wait for the next train.",
+   "status": "canon"
+  },
+  {
+   "id": "E004",
+   "type": "fixture",
+   "name": "Departure boards",
+   "level": "L1",
+   "outline_m": [
+    [
+     30.0,
+     110.0
+    ],
+    [
+     270.0,
+     110.0
+    ],
+    [
+     270.0,
+     116.0
+    ],
+    [
+     30.0,
+     116.0
+    ]
+   ],
+   "about": "Boards showing the next trains to Flight Control and back.",
+   "parent": "E003",
+   "status": "canon"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Station forecourt",
+   "level": "L1",
+   "outline_m": [
+    [
+     300.0,
+     200.0
+    ],
+    [
+     300.0,
+     300.0
+    ],
+    [
+     0.0,
+     300.0
+    ],
+    [
+     0.0,
+     200.0
+    ]
+   ],
+   "about": "Open ground in front of the station where people walk in from the stern docks.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E006",
+   "type": "room",
+   "name": "Ticket and information office",
+   "level": "L1",
+   "outline_m": [
+    [
+     237.7,
+     212.7
+    ],
+    [
+     237.7,
+     202.7
+    ],
+    [
+     251.0,
+     202.7
+    ],
+    [
+     251.0,
+     212.7
+    ]
+   ],
+   "about": "Staff sell tickets and help passengers find their way.",
+   "status": "canon"
+  },
+  {
+   "id": "E007",
+   "type": "room",
+   "name": "Station staff room",
+   "level": "L1",
+   "outline_m": [
+    [
+     251.0,
+     212.7
+    ],
+    [
+     251.0,
+     202.7
+    ],
+    [
+     257.7,
+     202.7
+    ],
+    [
+     257.7,
+     212.7
+    ]
+   ],
+   "about": "The station's staff take their breaks here.",
+   "status": "canon"
+  }
+ ],
+ "updated": "2026-11-28"
+}

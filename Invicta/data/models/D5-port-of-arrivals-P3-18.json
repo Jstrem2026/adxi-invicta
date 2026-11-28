@@ -1,0 +1,132 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-port-of-arrivals-P3-18",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  260.0,
+  1120.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. Canon (Jordan, 28 Nov 2026).",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Taxiway",
+   "z_m": 0.0,
+   "height_m": 4.0,
+   "status": "canon"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Taxi lane (to the yards)",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     117.0,
+     0.0
+    ],
+    [
+     117.0,
+     1120.0
+    ],
+    [
+     0.0,
+     1120.0
+    ]
+   ],
+   "about": "The lane ships taxi along from the berths to the repair yards.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E002",
+   "type": "zone",
+   "name": "Centre strip",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.0,
+     0.0
+    ],
+    [
+     143.0,
+     0.0
+    ],
+    [
+     143.0,
+     1120.0
+    ],
+    [
+     117.0,
+     1120.0
+    ]
+   ],
+   "about": "A marked strip between the two lanes, with lights and marshal posts.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E003",
+   "type": "fixture",
+   "name": "Taxiway lights and marshal posts",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.2,
+     22.4
+    ],
+    [
+     137.8,
+     22.4
+    ],
+    [
+     137.8,
+     1097.6
+    ],
+    [
+     122.2,
+     1097.6
+    ]
+   ],
+   "about": "Guide lights and posts where marshals wave ships along.",
+   "parent": "E002",
+   "status": "canon"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Taxi lane (to the berths)",
+   "level": "L1",
+   "outline_m": [
+    [
+     143.0,
+     0.0
+    ],
+    [
+     260.0,
+     0.0
+    ],
+    [
+     260.0,
+     1120.0
+    ],
+    [
+     143.0,
+     1120.0
+    ]
+   ],
+   "about": "The lane ships taxi along from the repair yards back to the berths.",
+   "outdoor": true,
+   "status": "canon"
+  }
+ ],
+ "updated": "2026-11-28"
+}
