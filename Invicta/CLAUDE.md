@@ -112,6 +112,10 @@ to keep in sync and no build step.
   blocks. Guard lines and lift doors are worked out in `atlaslib/fabric.py`; sizes and lift speed in `data/standards.json`.
 - Furniture and doors (Jordan, 28 Nov 2026): nothing stands in a door's 5 ft (1.52 m) clear space, and every door of a
   room is reachable from the others round the furniture; the scan checks both.
+- City systems (Jordan, 28 Nov 2026): each deck's population target and the systems thresholds are in `data/standards.json`
+  (`systems`). `python tools/systems_layers.py 5 --write` builds the capacity, structure, utilities and walk layers into
+  `data/systems/D5.json` and the audit `Game/Docs/Aerion_Systems_Audit.md`; the map's Systems button draws them. Re-run it after
+  any Deck 5 change (the scan warns when the layers are stale). `tools/systems_build.py` fills gaps as `proposed` (backups in `backups/`).
 - Label everything. Anything without its own name gets a generic one: Street A, Warehouse 3,
   Berth 2. Real names always win.
 - Keep game data separate from website data.
