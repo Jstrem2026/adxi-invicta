@@ -810,3 +810,7 @@ for name, st in _PLANTS.items():
 for _k, _v in PROGRAMS:
     if isinstance(_v, dict) and _v.get("mode") == "ring":
         _v.setdefault("hall_max_m2", 12000)
+
+# Shared programs for what the Deck 5 systems build adds (28 Nov 2026); this district's own programs win.
+from .systems import SYSTEMS_PROGRAMS  # noqa: E402
+PROGRAMS = list(PROGRAMS) + SYSTEMS_PROGRAMS

@@ -2,7 +2,7 @@
 
 Deck 5 · Atrium Plaza. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**33 buildings, 5,377 rooms.**
+**38 buildings, 5,428 rooms.**
 
 This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
 
@@ -359,9 +359,87 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 | Herb garden (open air) | 1 | 109,700 sq ft (10,190 m²) | Scented herbs in low beds; people are welcome to pick a sprig. |
 | Paths (open air) | 1 | 109,700 sq ft (10,190 m²) | Paved paths that join the plaza crossings. |
 
+### P1-10 · Governor's Quarter Service Shaft
+
+**What it is for:** The Governor's Quarter's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
+
+49 ft (15 m) tall, 2 above deck, 1 below, 69,750 sq ft (6,480 m²) of rooms. Room plan proposed.
+
+**Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
+
+#### Level B1 · Service layer landing
+
+Floor at 20 ft (6 m) below the deck; 20 ft (6 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Service layer landing | 1 | 15,540 sq ft (1,444 m²) | The foot of the shaft in the service layer, where tunnels lead off to the precinct's pipes, cables and plant. |
+| Tunnel portal | 1 | 15,540 sq ft (1,444 m²) | Where the service tunnels meet the shaft. |
+
+#### Level 1 · Lift landing
+
+Floor at deck level; 30 ft (9 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Shaft and lift landing | 1 | 23,250 sq ft (2,160 m²) | The top of the shaft that drops 197 ft (60 m) to the service layer: goods lifts, a crew lift and a stair land here. Inside: Goods lift cage, Crew lift and stair. |
+| Lift control room | 1 | 1,830 sq ft (170 m²) | Operators run the goods lifts and watch the shaft cameras from here. |
+| Loading bay | 1 | 3,230 sq ft (300 m²) | Trucks back in here to load and unload goods going to or from the service layer. |
+| Crew check-in | 1 | 690 sq ft (64 m²) | Crews going down sign out, pick up radios and gas detectors and sign back in when they return. |
+| Tool store | 1 | 860 sq ft (80 m²) | Tools, harnesses and lamps for work in the service layer. |
+| Staff toilets and showers | 1 | 1,100 sq ft (102 m²) | Toilets, showers and changing space for the staff. |
+
+#### Level 2 · Winding room
+
+Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Shaft and lift landing | 1 | 23,250 sq ft (2,160 m²) | The top of the shaft that drops 197 ft (60 m) to the service layer: goods lifts, a crew lift and a stair land here. Inside: Goods lift cage, Crew lift and stair. |
+| Winding machinery | 1 | 1,830 sq ft (170 m²) | The motors, brakes and cables that drive the shaft lifts. |
+| Shaft ventilation fans | 1 | 1,300 sq ft (120 m²) | Fans that push fresh air down the shaft and the service tunnels. |
+| Machine gallery | 5 | 920 sq ft (85 m²) each | Walkways around the lift machinery for inspection. |
+
 ## P2 · Station Quarter
 
 Atrium Central station (canon), interchange, transit crews
+
+### P2-01 · Atrium Central Station
+
+**What it is for:** Atrium Central, the deck's main interchange where the Keelway and the cross-line meet at the rim of the Spine Atrium. Travellers change lines and reach the plaza from here.
+
+39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 462,500 sq ft (42,970 m²) of rooms. Room plan proposed.
+
+**Look:** A gunmetal station shed with a long glazed roof over the platforms and a lit name band over the forecourt.
+
+#### Level 1 · Station
+
+Floor at deck level; 39 ft (12 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Platforms | 1 | 229,500 sq ft (21,320 m²) | The covered platforms where trains stop to pick up and drop off passengers. Inside: Tracks. |
+| Station hall | 1 | 229,900 sq ft (21,360 m²) | The station's hall: ticket gates, departure boards and seats while people wait for the next train. Inside: Departure boards, Ticket gates. |
+| Ticket and information office | 1 | 1,550 sq ft (144 m²) | Staff sell tickets and help passengers find their way. |
+| Station staff room | 1 | 780 sq ft (72 m²) | The station's staff take their breaks here. |
+| Toilets | 1 | 780 sq ft (72 m²) | Public toilets. |
+| Station forecourt (open air) | 1 | 229,500 sq ft (21,320 m²) | Open ground in front of the station where people walk in from the streets. |
+
+### P2-02 · Interchange Walk
+
+**What it is for:** A covered walk linking the Keelway platforms and the cross-line platforms, so travellers can change lines at Atrium Central without going outside.
+
+20 ft (6 m) tall, 1 (covered walkway, 20 ft (6 m) clear), 322,900 sq ft (30,000 m²) of rooms. Room plan proposed.
+
+**Look:** A glazed covered walkway with a moving walkway and white light lines.
+
+#### Level 1 · Walk
+
+Floor at deck level; 20 ft (6 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Covered walkway | 1 | 322,900 sq ft (30,000 m²) | A covered walkway so travellers change lines without going outside. Inside: Moving walkway. |
 
 ### P2-03 · Station Plaza
 
@@ -533,6 +611,47 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 | Ticket kiosk | 1 | 300 sq ft (28 m²) | Tickets for Keelway tours, events and the Atrium Overlook. |
 | Toilets | 1 | 1,110 sq ft (103 m²) | Public toilets, with an accessible toilet and baby-changing room. |
 | Seating | 45 | 3,040 sq ft (282 m²) each | Tables and chairs under the pavilion roof. |
+
+### P2-10 · Station Quarter Service Shaft
+
+**What it is for:** The Station Quarter's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
+
+49 ft (15 m) tall, 2 above deck, 1 below, 69,750 sq ft (6,480 m²) of rooms. Room plan proposed.
+
+**Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
+
+#### Level B1 · Service layer landing
+
+Floor at 20 ft (6 m) below the deck; 20 ft (6 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Service layer landing | 1 | 15,540 sq ft (1,444 m²) | The foot of the shaft in the service layer, where tunnels lead off to the precinct's pipes, cables and plant. |
+| Tunnel portal | 1 | 15,540 sq ft (1,444 m²) | Where the service tunnels meet the shaft. |
+
+#### Level 1 · Lift landing
+
+Floor at deck level; 30 ft (9 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Shaft and lift landing | 1 | 23,250 sq ft (2,160 m²) | The top of the shaft that drops 197 ft (60 m) to the service layer: goods lifts, a crew lift and a stair land here. Inside: Goods lift cage, Crew lift and stair. |
+| Lift control room | 1 | 1,830 sq ft (170 m²) | Operators run the goods lifts and watch the shaft cameras from here. |
+| Loading bay | 1 | 3,230 sq ft (300 m²) | Trucks back in here to load and unload goods going to or from the service layer. |
+| Crew check-in | 1 | 690 sq ft (64 m²) | Crews going down sign out, pick up radios and gas detectors and sign back in when they return. |
+| Tool store | 1 | 860 sq ft (80 m²) | Tools, harnesses and lamps for work in the service layer. |
+| Staff toilets and showers | 1 | 1,100 sq ft (102 m²) | Toilets, showers and changing space for the staff. |
+
+#### Level 2 · Winding room
+
+Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Shaft and lift landing | 1 | 23,250 sq ft (2,160 m²) | The top of the shaft that drops 197 ft (60 m) to the service layer: goods lifts, a crew lift and a stair land here. Inside: Goods lift cage, Crew lift and stair. |
+| Winding machinery | 1 | 1,830 sq ft (170 m²) | The motors, brakes and cables that drive the shaft lifts. |
+| Shaft ventilation fans | 1 | 1,300 sq ft (120 m²) | Fans that push fresh air down the shaft and the service tunnels. |
+| Machine gallery | 5 | 920 sq ft (85 m²) each | Walkways around the lift machinery for inspection. |
 
 ## P3 · Guild Quarter
 
@@ -775,6 +894,47 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 | Ticket kiosk | 1 | 310 sq ft (29 m²) | Tickets for Keelway tours, events and the Atrium Overlook. |
 | Toilets | 1 | 1,510 sq ft (140 m²) | Public toilets, with an accessible toilet and baby-changing room. |
 | Seating | 71 | 2,980 sq ft (277 m²) each | Tables and chairs under the pavilion roof. |
+
+### P3-08 · Guild Quarter Service Shaft
+
+**What it is for:** The Guild Quarter's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
+
+49 ft (15 m) tall, 2 above deck, 1 below, 69,750 sq ft (6,480 m²) of rooms. Room plan proposed.
+
+**Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
+
+#### Level B1 · Service layer landing
+
+Floor at 20 ft (6 m) below the deck; 20 ft (6 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Service layer landing | 1 | 15,540 sq ft (1,444 m²) | The foot of the shaft in the service layer, where tunnels lead off to the precinct's pipes, cables and plant. |
+| Tunnel portal | 1 | 15,540 sq ft (1,444 m²) | Where the service tunnels meet the shaft. |
+
+#### Level 1 · Lift landing
+
+Floor at deck level; 30 ft (9 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Shaft and lift landing | 1 | 23,250 sq ft (2,160 m²) | The top of the shaft that drops 197 ft (60 m) to the service layer: goods lifts, a crew lift and a stair land here. Inside: Goods lift cage, Crew lift and stair. |
+| Lift control room | 1 | 1,830 sq ft (170 m²) | Operators run the goods lifts and watch the shaft cameras from here. |
+| Loading bay | 1 | 3,230 sq ft (300 m²) | Trucks back in here to load and unload goods going to or from the service layer. |
+| Crew check-in | 1 | 690 sq ft (64 m²) | Crews going down sign out, pick up radios and gas detectors and sign back in when they return. |
+| Tool store | 1 | 860 sq ft (80 m²) | Tools, harnesses and lamps for work in the service layer. |
+| Staff toilets and showers | 1 | 1,100 sq ft (102 m²) | Toilets, showers and changing space for the staff. |
+
+#### Level 2 · Winding room
+
+Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Shaft and lift landing | 1 | 23,250 sq ft (2,160 m²) | The top of the shaft that drops 197 ft (60 m) to the service layer: goods lifts, a crew lift and a stair land here. Inside: Goods lift cage, Crew lift and stair. |
+| Winding machinery | 1 | 1,830 sq ft (170 m²) | The motors, brakes and cables that drive the shaft lifts. |
+| Shaft ventilation fans | 1 | 1,230 sq ft (114 m²) | Fans that push fresh air down the shaft and the service tunnels. |
+| Machine gallery | 5 | 930 sq ft (86 m²) each | Walkways around the lift machinery for inspection. |
 
 ## P4 · Rim Gardens
 

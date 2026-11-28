@@ -572,3 +572,7 @@ for _p, _i, _rows in _MORE:
 HOSTEL["rooms"][0] = [r for r in HOSTEL["rooms"][0] if r[0] != "*Lockers"] + [F("Games room", 60, "Pool table and games."), F("Lounge", 80, "Sofas.")]
 SPORTS_CENTRE["rooms"][0] = list(SPORTS_CENTRE["rooms"][0]) + [F("Dance studio", 120, "Dance and martial arts classes."),
                                                                F("Indoor court", 300, "A court for five-a-side, futsal and volleyball.")]
+
+# Shared programs for what the Deck 5 systems build adds (28 Nov 2026); this district's own programs win.
+from .systems import SYSTEMS_PROGRAMS  # noqa: E402
+PROGRAMS = list(PROGRAMS) + SYSTEMS_PROGRAMS

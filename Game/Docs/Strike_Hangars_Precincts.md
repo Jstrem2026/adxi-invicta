@@ -46,6 +46,8 @@ Streets: Keelway, 197 ft (60 m); F6 Street, 98 ft (30 m).
 | Gate Service Shaft | 659 × 505 ft (201 × 154 m) | **Canon** · access to the 60 m service layer | D5F2P1B5A3 |
 | Crew Garden 4 | 719 × 505 ft (219 × 154 m) | **Canon** · small park for crews between shifts · shape: rounded corners | D5F2P1B5A4 |
 | Gate Yard 6 | 1,394 × 318 ft (425 × 97 m) | **Canon** · parking for crew pods and tugs | D5F2P1B4A7 |
+| Keelway Gate Neighbourhood Hub 1 | 157 × 210 ft (48 × 64 m) | **Proposed** by the systems build · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
+| Keelway Gate Neighbourhood School 1 | 236 × 315 ft (72 × 96 m) | **Proposed** by the systems build · neighbourhood school (systems build: a school within a 10-minute walk) |  |
 
 ## P2 · Ordnance Yards — F8 to F16, lanes G–S
 
@@ -437,6 +439,8 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P1-12 Gate Service Shaft**: The Keelway Gate's shaft down to the service layer, used for maintenance and deliveries.
 - **P1-19 Crew Garden 4**: A small garden in the Keelway Gate where crews relax between shifts.
 - **P1-24 Gate Yard 6**: A yard in the Keelway Gate where crew pods and tugs are parked between trips.
+- **P1-25 Keelway Gate Neighbourhood Hub 1**: A neighbourhood hub for the homes of Keelway Gate: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
+- **P1-26 Keelway Gate Neighbourhood School 1**: A neighbourhood school for the children of Keelway Gate, from nursery to 16, round a sunny playground, within a 10-minute walk of every home near it.
 
 ### P2 Ordnance Yards
 

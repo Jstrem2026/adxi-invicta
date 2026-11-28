@@ -2,9 +2,9 @@
 
 Deck 5 · Port of Arrivals. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**140 buildings, 12,193 rooms.**
+**141 buildings, 12,222 rooms.**
 
-This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
+This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
 
 ## P2 · Arrivals
 
@@ -848,6 +848,48 @@ Floor at 36 ft (11 m) above the deck; 14 ft (4.2 m) floor to floor.
 | Mess | 1 | 1,290 sq ft (120 m²) | Meals for the staff of every watch. |
 | Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
 | Offices | 173 | 960 sq ft (89 m²) each | Offices for the port security staff. |
+
+### P2-26 · Arrivals Neighbourhood Hub 1
+
+**What it is for:** A neighbourhood hub for the homes of Arrivals: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
+
+30 ft (9.2 m) tall, 2 above deck, 54,450 sq ft (5,059 m²) of rooms. Room plan proposed.
+
+**Look:** A warm two-storey hub in tan stone and glass, its café spilling into a planted courtyard, with a blue police lamp and a red fire bay door at one corner.
+
+#### Level 1 · Ground floor
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Grocer and food hall | 1 | 2,620 sq ft (243 m²) | The neighbourhood's grocer and a food hall with hot counters, so fresh food is a short walk from every home. |
+| Café | 1 | 3,150 sq ft (293 m²) | A café and meeting place for the neighbourhood, open from early till late. |
+| Pharmacy and first aid | 1 | 1,910 sq ft (178 m²) | A pharmacist hands out medicines and gives first aid; a defibrillator by the door. |
+| Police post | 1 | 1,910 sq ft (178 m²) | A small police post with a front desk, where two officers are on duty round the clock. |
+| Fire post appliance bay | 1 | 1,890 sq ft (175 m²) | A fire post with one fast rescue appliance and its crew, for fires and rescues in the neighbourhood. |
+| Fire post crew room | 1 | 2,440 sq ft (227 m²) | The fire post crew rest and eat here between calls. |
+| Community and civic desk | 1 | 1,440 sq ft (134 m²) | A city desk where residents register, report problems, book rooms and get help from the city. |
+| Parcel lockers | 1 | 1,420 sq ft (132 m²) | Lockers where residents collect parcels day or night. |
+| Pod stop | 1 | 2,320 sq ft (216 m²) | A covered pod stop at the hub's kerb, with seats and arrival boards, linking the neighbourhood to the Keelway and the rest of the deck. |
+| Toilets | 1 | 940 sq ft (88 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Cleaners' room | 1 | 1,910 sq ft (178 m²) | Cleaning machines, supplies and a sink for the building's cleaning crew. |
+| Shop unit | 3 | 1,750 sq ft (163 m²) each | A small shop: bakery, hairdresser, repairs or flowers. |
+
+#### Level 2 · Upper floor
+
+Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Family clinic | 1 | 1,430 sq ft (133 m²) | A doctors' and nurses' clinic for the neighbourhood: check-ups, vaccinations and minor treatment. |
+| Clinic waiting room | 1 | 1,500 sq ft (140 m²) | Where patients wait to be seen. |
+| Community hall | 1 | 2,830 sq ft (263 m²) | A hall residents book for meetings, classes, parties and the orientation talks for new arrivals. |
+| Meeting room | 2 | 1,910 sq ft (178 m²) each | A small room for meetings and tutoring. |
+| Hub manager's office | 1 | 1,890 sq ft (175 m²) | The hub manager runs the building and the community bookings. |
+| Toilets | 1 | 2,440 sq ft (227 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Plant room | 1 | 1,440 sq ft (134 m²) | Air handling units, pumps and electrical boards that keep this floor running. |
+| Community room | 7 | 1,690 sq ft (157 m²) each | A room residents can book: clubs, classes and children's groups. |
 
 ## P5 · Terminals
 

@@ -1,0 +1,131 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-strike-hangars-P6-22",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  240.0,
+  100.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Stop",
+   "z_m": 0.0,
+   "height_m": 5.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Pod lane",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     240.0,
+     0.0
+    ],
+    [
+     240.0,
+     40.0
+    ],
+    [
+     0.0,
+     40.0
+    ]
+   ],
+   "about": "The lane where pods pull in, stop at the platform and pull away.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Pod platform",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     40.0
+    ],
+    [
+     240.0,
+     40.0
+    ],
+    [
+     240.0,
+     60.0
+    ],
+    [
+     0.0,
+     60.0
+    ]
+   ],
+   "about": "A covered platform with seats and arrival boards, where people wait for and board pods.",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "fixture",
+   "name": "Arrival boards",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.0,
+     49.0
+    ],
+    [
+     228.0,
+     49.0
+    ],
+    [
+     228.0,
+     50.6
+    ],
+    [
+     12.0,
+     50.6
+    ]
+   ],
+   "about": "Boards showing the next pods and where each one goes.",
+   "parent": "E002",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Pod lane",
+   "level": "L1",
+   "outline_m": [
+    [
+     240.0,
+     60.0
+    ],
+    [
+     240.0,
+     100.0
+    ],
+    [
+     0.0,
+     100.0
+    ],
+    [
+     0.0,
+     60.0
+    ]
+   ],
+   "about": "The lane where pods pull in, stop at the platform and pull away.",
+   "outdoor": true,
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

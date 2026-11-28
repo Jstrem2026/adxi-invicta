@@ -1,0 +1,1059 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-pilots-quarter-P3-44",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  48.0,
+  64.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground floor",
+   "z_m": 0.0,
+   "height_m": 5.0,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Upper floor",
+   "z_m": 5.0,
+   "height_m": 4.2,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     48.0,
+     15.2
+    ],
+    [
+     48.0,
+     23.2
+    ],
+    [
+     25.5,
+     23.2
+    ],
+    [
+     25.5,
+     22.5
+    ],
+    [
+     25.5,
+     15.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     48.8
+    ],
+    [
+     0.0,
+     40.8
+    ],
+    [
+     22.5,
+     40.8
+    ],
+    [
+     22.5,
+     41.5
+    ],
+    [
+     22.5,
+     48.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     25.5,
+     22.5
+    ],
+    [
+     25.5,
+     41.5
+    ],
+    [
+     22.5,
+     41.5
+    ],
+    [
+     22.5,
+     22.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "room",
+   "name": "Grocer and food hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     11.2,
+     0.0
+    ],
+    [
+     29.9,
+     0.0
+    ],
+    [
+     29.9,
+     11.2
+    ],
+    [
+     25.5,
+     11.2
+    ],
+    [
+     25.5,
+     15.2
+    ],
+    [
+     25.5,
+     22.5
+    ],
+    [
+     22.5,
+     22.5
+    ],
+    [
+     22.5,
+     17.2
+    ],
+    [
+     22.5,
+     11.2
+    ],
+    [
+     11.2,
+     11.2
+    ]
+   ],
+   "about": "The neighbourhood's grocer and a food hall with hot counters, so fresh food is a short walk from every home.",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "room",
+   "name": "Café",
+   "level": "L1",
+   "outline_m": [
+    [
+     29.9,
+     0.0
+    ],
+    [
+     48.0,
+     0.0
+    ],
+    [
+     48.0,
+     15.2
+    ],
+    [
+     35.1,
+     15.2
+    ],
+    [
+     29.9,
+     15.2
+    ],
+    [
+     25.5,
+     15.2
+    ],
+    [
+     25.5,
+     11.2
+    ],
+    [
+     29.9,
+     11.2
+    ]
+   ],
+   "about": "A café and meeting place for the neighbourhood, open from early till late.",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "room",
+   "name": "Pharmacy and first aid",
+   "level": "L1",
+   "outline_m": [
+    [
+     48.0,
+     23.2
+    ],
+    [
+     48.0,
+     31.1
+    ],
+    [
+     25.5,
+     31.1
+    ],
+    [
+     25.5,
+     23.2
+    ]
+   ],
+   "about": "A pharmacist hands out medicines and gives first aid; a defibrillator by the door.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "room",
+   "name": "Police post",
+   "level": "L1",
+   "outline_m": [
+    [
+     48.0,
+     31.1
+    ],
+    [
+     48.0,
+     39.0
+    ],
+    [
+     25.5,
+     39.0
+    ],
+    [
+     25.5,
+     31.1
+    ]
+   ],
+   "about": "A small police post with a front desk, where two officers are on duty round the clock.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "room",
+   "name": "Fire post appliance bay",
+   "level": "L1",
+   "outline_m": [
+    [
+     48.0,
+     39.0
+    ],
+    [
+     48.0,
+     46.8
+    ],
+    [
+     25.5,
+     46.8
+    ],
+    [
+     25.5,
+     41.5
+    ],
+    [
+     25.5,
+     39.0
+    ]
+   ],
+   "about": "A fire post with one fast rescue appliance and its crew, for fires and rescues in the neighbourhood.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "room",
+   "name": "Fire post crew room",
+   "level": "L1",
+   "outline_m": [
+    [
+     34.8,
+     46.8
+    ],
+    [
+     36.8,
+     46.8
+    ],
+    [
+     48.0,
+     46.8
+    ],
+    [
+     48.0,
+     64.0
+    ],
+    [
+     34.8,
+     64.0
+    ],
+    [
+     34.8,
+     49.1
+    ]
+   ],
+   "about": "The fire post crew rest and eat here between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "room",
+   "name": "Community and civic desk",
+   "level": "L1",
+   "outline_m": [
+    [
+     34.8,
+     64.0
+    ],
+    [
+     27.0,
+     64.0
+    ],
+    [
+     27.0,
+     46.8
+    ],
+    [
+     34.8,
+     46.8
+    ]
+   ],
+   "about": "A city desk where residents register, report problems, book rooms and get help from the city.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "room",
+   "name": "Parcel lockers",
+   "level": "L1",
+   "outline_m": [
+    [
+     27.0,
+     64.0
+    ],
+    [
+     19.1,
+     64.0
+    ],
+    [
+     19.1,
+     52.7
+    ],
+    [
+     22.5,
+     52.7
+    ],
+    [
+     22.5,
+     48.8
+    ],
+    [
+     22.5,
+     41.5
+    ],
+    [
+     25.5,
+     41.5
+    ],
+    [
+     25.5,
+     46.8
+    ],
+    [
+     27.0,
+     46.8
+    ]
+   ],
+   "about": "Lockers where residents collect parcels day or night.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "room",
+   "name": "Pod stop",
+   "level": "L1",
+   "outline_m": [
+    [
+     19.1,
+     52.7
+    ],
+    [
+     19.1,
+     52.8
+    ],
+    [
+     19.1,
+     64.0
+    ],
+    [
+     0.0,
+     64.0
+    ],
+    [
+     0.0,
+     52.7
+    ],
+    [
+     16.9,
+     52.7
+    ]
+   ],
+   "about": "A covered pod stop at the hub's kerb, with seats and arrival boards, linking the neighbourhood to the Keelway and the rest of the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     52.7
+    ],
+    [
+     0.0,
+     48.8
+    ],
+    [
+     22.5,
+     48.8
+    ],
+    [
+     22.5,
+     52.7
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "room",
+   "name": "Cleaners' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     40.8
+    ],
+    [
+     0.0,
+     32.9
+    ],
+    [
+     22.5,
+     32.9
+    ],
+    [
+     22.5,
+     40.8
+    ]
+   ],
+   "about": "Cleaning machines, supplies and a sink for the building's cleaning crew.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     32.9
+    ],
+    [
+     0.0,
+     25.0
+    ],
+    [
+     22.5,
+     25.0
+    ],
+    [
+     22.5,
+     32.9
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     25.0
+    ],
+    [
+     0.0,
+     17.2
+    ],
+    [
+     22.5,
+     17.2
+    ],
+    [
+     22.5,
+     22.5
+    ],
+    [
+     22.5,
+     25.0
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     17.2
+    ],
+    [
+     0.0,
+     11.2
+    ],
+    [
+     22.5,
+     11.2
+    ],
+    [
+     22.5,
+     17.2
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     25.5,
+     22.5
+    ],
+    [
+     25.5,
+     41.5
+    ],
+    [
+     22.5,
+     41.5
+    ],
+    [
+     22.5,
+     22.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Family clinic",
+   "level": "L2",
+   "outline_m": [
+    [
+     22.8,
+     0.0
+    ],
+    [
+     22.8,
+     22.5
+    ],
+    [
+     22.5,
+     22.5
+    ],
+    [
+     22.5,
+     17.2
+    ],
+    [
+     22.5,
+     11.2
+    ],
+    [
+     11.2,
+     11.2
+    ],
+    [
+     11.2,
+     0.0
+    ]
+   ],
+   "about": "A doctors' and nurses' clinic for the neighbourhood: check-ups, vaccinations and minor treatment.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Clinic waiting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     22.8,
+     0.0
+    ],
+    [
+     30.7,
+     0.0
+    ],
+    [
+     30.7,
+     15.2
+    ],
+    [
+     25.5,
+     15.2
+    ],
+    [
+     25.5,
+     22.5
+    ],
+    [
+     22.8,
+     22.5
+    ]
+   ],
+   "about": "Where patients wait to be seen.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Community hall",
+   "level": "L2",
+   "outline_m": [
+    [
+     30.7,
+     15.2
+    ],
+    [
+     30.7,
+     11.2
+    ],
+    [
+     30.7,
+     0.0
+    ],
+    [
+     48.0,
+     0.0
+    ],
+    [
+     48.0,
+     15.2
+    ],
+    [
+     35.1,
+     15.2
+    ]
+   ],
+   "about": "A hall residents book for meetings, classes, parties and the orientation talks for new arrivals.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Meeting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     48.0,
+     23.2
+    ],
+    [
+     48.0,
+     31.1
+    ],
+    [
+     25.5,
+     31.1
+    ],
+    [
+     25.5,
+     23.2
+    ]
+   ],
+   "about": "A small room for meetings and tutoring.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Meeting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     48.0,
+     31.1
+    ],
+    [
+     48.0,
+     39.0
+    ],
+    [
+     25.5,
+     39.0
+    ],
+    [
+     25.5,
+     31.1
+    ]
+   ],
+   "about": "A small room for meetings and tutoring.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Hub manager's office",
+   "level": "L2",
+   "outline_m": [
+    [
+     48.0,
+     39.0
+    ],
+    [
+     48.0,
+     46.8
+    ],
+    [
+     25.5,
+     46.8
+    ],
+    [
+     25.5,
+     41.5
+    ],
+    [
+     25.5,
+     39.0
+    ]
+   ],
+   "about": "The hub manager runs the building and the community bookings.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L2",
+   "outline_m": [
+    [
+     34.8,
+     46.8
+    ],
+    [
+     36.8,
+     46.8
+    ],
+    [
+     48.0,
+     46.8
+    ],
+    [
+     48.0,
+     64.0
+    ],
+    [
+     34.8,
+     64.0
+    ],
+    [
+     34.8,
+     49.1
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L2",
+   "outline_m": [
+    [
+     34.8,
+     64.0
+    ],
+    [
+     27.0,
+     64.0
+    ],
+    [
+     27.0,
+     46.8
+    ],
+    [
+     34.8,
+     46.8
+    ]
+   ],
+   "about": "Air handling units, pumps and electrical boards that keep this floor running.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     27.0,
+     64.0
+    ],
+    [
+     19.1,
+     64.0
+    ],
+    [
+     19.1,
+     52.7
+    ],
+    [
+     22.5,
+     52.7
+    ],
+    [
+     22.5,
+     48.8
+    ],
+    [
+     22.5,
+     41.5
+    ],
+    [
+     25.5,
+     41.5
+    ],
+    [
+     25.5,
+     46.8
+    ],
+    [
+     27.0,
+     46.8
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     19.1,
+     52.7
+    ],
+    [
+     19.1,
+     52.8
+    ],
+    [
+     19.1,
+     64.0
+    ],
+    [
+     0.0,
+     64.0
+    ],
+    [
+     0.0,
+     52.7
+    ],
+    [
+     16.9,
+     52.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     52.7
+    ],
+    [
+     0.0,
+     48.8
+    ],
+    [
+     22.5,
+     48.8
+    ],
+    [
+     22.5,
+     52.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     40.8
+    ],
+    [
+     0.0,
+     32.9
+    ],
+    [
+     22.5,
+     32.9
+    ],
+    [
+     22.5,
+     40.8
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     32.9
+    ],
+    [
+     0.0,
+     25.0
+    ],
+    [
+     22.5,
+     25.0
+    ],
+    [
+     22.5,
+     32.9
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     25.0
+    ],
+    [
+     0.0,
+     17.2
+    ],
+    [
+     22.5,
+     17.2
+    ],
+    [
+     22.5,
+     22.5
+    ],
+    [
+     22.5,
+     25.0
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     17.2
+    ],
+    [
+     0.0,
+     11.2
+    ],
+    [
+     22.5,
+     11.2
+    ],
+    [
+     22.5,
+     17.2
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

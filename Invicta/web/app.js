@@ -245,6 +245,7 @@ function route() {
     else if (kind === "sources") app.innerHTML = sourcesPage();
     else if (kind === "help") app.innerHTML = helpPage();
     else explore(kind, a, b);
+    if (window.sysDraw) sysDraw();   // systems layers on top of the map (web/systems.js)
   } catch (e) {
     app.innerHTML = `<div class="note">Could not show this page: ${esc(e.message)}</div>`;
     console.error(e);
@@ -841,8 +842,9 @@ function deckView(n) {
     <h3>Keelway</h3><div class="kv">${stopsT || "<div class='muted'>none listed</div>"}</div>
     <h3>Systems (peacetime)</h3><div class="kv">${(d.systems || []).map(s => `<div>${esc(s.load)}</div><div>${esc(s.draw)}</div>`).join("")}</div>
     <h3>Drones</h3><div class="small">${esc(d.drones)}</div>
+    ${window.sysPanel ? sysPanel(n) : ""}
     ${issueBlock("D" + n, "Issues on this deck")}`;
-  return layout([["Invicta", "#/ship"], deckCrumb(d)], mapShell(g, vb, "", legend, "Click a district · scroll to zoom"), panel);
+  return layout([["Invicta", "#/ship"], deckCrumb(d)], mapShell(g, vb, window.sysTools ? sysTools(n) : "", legend, "Click a district · scroll to zoom"), panel);
 }
 
 // Everything inside a precinct (streets, buildings, names), drawn for context only: nothing here takes
@@ -915,7 +917,7 @@ function districtView(id) {
     body += `<div class="note" style="margin-top:10px">Not designed yet. Canon gives this district's area, role, centre and workforce (above) and its shape on Sheet S${d.n}. It has no precincts, blocks or buildings yet. The app will show them once a precinct plan exists in <code>Invicta/data</code>.</div>`;
   }
   const panel = `<h1>${esc(x.name)}</h1><div class="small muted">Deck ${d.n} · ${esc(d.name)} · ${fileLink(d.paths.sheet, "Sheet S" + d.n)}</div>${codeLine(districtCode(x), "deck · district")}${body}${issueBlock(id, "Issues in this district")}`;
-  return layout([["Invicta", "#/ship"], deckCrumb(d), [x.name, ""]], mapShell(g, vb, "", ps ? catLegend() : "", ps ? "Click a precinct" : ""), panel);
+  return layout([["Invicta", "#/ship"], deckCrumb(d), [x.name, ""]], mapShell(g, vb, window.sysTools ? sysTools(d.n) : "", ps ? catLegend() : "", ps ? "Click a precinct" : ""), panel);
 }
 function circlePts(c) { const out = []; for (let i = 0; i < 48; i++) { const a = i / 48 * 2 * Math.PI; out.push([c[0] + c[2] * Math.cos(a), c[1] + c[2] * Math.sin(a)]); } return out; }
 
@@ -983,7 +985,7 @@ function precinctView(uid) {
   let g = frameGrid([b[0], b[1], b[2], b[3]], 1, fs * 0.8, true);
   g += drawPrecinct(p, fs, {});
   g += blocksLayer(p, fs, true);
-  const tools = "";
+  const tools = window.sysTools ? sysTools(d.n) : "";
   const legend = catLegend() + `<span><i style="background:none;border-color:#5fd39a"></i>canon (green outline)</span>` + legendItem("door", "dock door", "background:#ff8a3d;border:0") + legendItem("block", "block outlines and names", "background:none;border-color:#6fd0ff");
   const groups = {};
   for (const bd of p.buildings) (groups[bd.kind] = groups[bd.kind] || []).push(bd);

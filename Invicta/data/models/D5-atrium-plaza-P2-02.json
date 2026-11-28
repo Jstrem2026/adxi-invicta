@@ -1,0 +1,77 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-atrium-plaza-P2-02",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  100.0,
+  300.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Walk",
+   "z_m": 0.0,
+   "height_m": 6.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Covered walkway",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     300.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     100.0,
+     0.0
+    ],
+    [
+     100.0,
+     300.0
+    ]
+   ],
+   "about": "A covered walkway so travellers change lines without going outside.",
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "fixture",
+   "name": "Moving walkway",
+   "level": "L1",
+   "outline_m": [
+    [
+     2.0,
+     105.0
+    ],
+    [
+     98.0,
+     105.0
+    ],
+    [
+     98.0,
+     180.0
+    ],
+    [
+     2.0,
+     180.0
+    ]
+   ],
+   "about": "A moving walkway for people with bags.",
+   "parent": "E001",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

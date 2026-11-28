@@ -2,13 +2,34 @@
 
 Deck 5 · Strike Hangars. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**305 buildings, 107,390 rooms.**
+**313 buildings, 107,723 rooms.**
 
 This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
 
 ## P1 · Keelway Gate
 
 Strike Hangars Keelway station (F3), crew check-in, lifts, clinic
+
+### P1-01 · Strike Hangars Station
+
+**What it is for:** The Strike Hangars stop on the Keelway at the bow end of the deck. Strike crews arrive and leave for every shift through its two platforms and crew turnstiles.
+
+39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 469,700 sq ft (43,640 m²) of rooms. Room plan proposed.
+
+**Look:** A tall station hall of white steel arches and glass, with the line colours running along its eaves.
+
+#### Level 1 · Station
+
+Floor at deck level; 39 ft (12 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Platforms | 1 | 233,000 sq ft (21,650 m²) | The covered platforms where trains stop to pick up and drop off passengers. Inside: Tracks. |
+| Station hall | 1 | 233,600 sq ft (21,700 m²) | The station's hall: ticket gates, departure boards and seats while people wait for the next train. Inside: Departure boards, Ticket gates. |
+| Ticket and information office | 1 | 1,550 sq ft (144 m²) | Staff sell tickets and help passengers find their way. |
+| Station staff room | 1 | 780 sq ft (72 m²) | The station's staff take their breaks here. |
+| Toilets | 1 | 780 sq ft (72 m²) | Public toilets. |
+| Station forecourt (open air) | 1 | 233,000 sq ft (21,650 m²) | Open ground in front of the station where people walk in from the streets. |
 
 ### P1-02 · Crew Gate Hall
 
@@ -303,6 +324,23 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 | Records room | 1 | 410 sq ft (38 m²) | Incident reports, inspection files and maintenance logs. |
 | Offices | 82 | 1,020 sq ft (94 m²) each | Offices for the station's officers and fire safety staff. |
 
+### P1-09 · Gate Pod Stop
+
+**What it is for:** The pod stop that takes crews from the Keelway gate to every rack hall.
+
+16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 61,570 sq ft (5,720 m²) of rooms. Room plan proposed.
+
+**Look:** A long glass-roofed platform between two pod lanes, with blue edge lights and arrival boards.
+
+#### Level 1 · Stop
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Pod platform | 1 | 61,570 sq ft (5,720 m²) | A covered platform with seats and arrival boards, where people wait for and board pods. Inside: Arrival boards. |
+| Pod lane (open air) | 2 | 123,100 sq ft (11,440 m²) each | The lane where pods pull in, stop at the platform and pull away. |
+
 ### P1-10 · Prow Garden
 
 **What it is for:** A small park at the very bow tip of the deck, a green spot for crews near the gate.
@@ -469,6 +507,84 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 | Charging lanes (open air) | 1 | 89,020 sq ft (8,270 m²) | Charging points. |
 | Tug parking (open air) | 1 | 178,000 sq ft (16,540 m²) | Tugs that tow craft. |
 | Access lane (open air) | 1 | 89,020 sq ft (8,270 m²) | Lane in and out. |
+
+### P1-25 · Keelway Gate Neighbourhood Hub 1
+
+**What it is for:** A neighbourhood hub for the homes of Keelway Gate: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
+
+30 ft (9.2 m) tall, 2 above deck, 54,450 sq ft (5,059 m²) of rooms. Room plan proposed.
+
+**Look:** A friendly corner building in pale brick with green awnings, a red fire post door and a lit pharmacy cross.
+
+#### Level 1 · Ground floor
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Grocer and food hall | 1 | 2,620 sq ft (243 m²) | The neighbourhood's grocer and a food hall with hot counters, so fresh food is a short walk from every home. |
+| Café | 1 | 3,150 sq ft (293 m²) | A café and meeting place for the neighbourhood, open from early till late. |
+| Pharmacy and first aid | 1 | 1,910 sq ft (178 m²) | A pharmacist hands out medicines and gives first aid; a defibrillator by the door. |
+| Police post | 1 | 1,910 sq ft (178 m²) | A small police post with a front desk, where two officers are on duty round the clock. |
+| Fire post appliance bay | 1 | 1,890 sq ft (175 m²) | A fire post with one fast rescue appliance and its crew, for fires and rescues in the neighbourhood. |
+| Fire post crew room | 1 | 2,440 sq ft (227 m²) | The fire post crew rest and eat here between calls. |
+| Community and civic desk | 1 | 1,440 sq ft (134 m²) | A city desk where residents register, report problems, book rooms and get help from the city. |
+| Parcel lockers | 1 | 1,420 sq ft (132 m²) | Lockers where residents collect parcels day or night. |
+| Pod stop | 1 | 2,320 sq ft (216 m²) | A covered pod stop at the hub's kerb, with seats and arrival boards, linking the neighbourhood to the Keelway and the rest of the deck. |
+| Toilets | 1 | 940 sq ft (88 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Cleaners' room | 1 | 1,910 sq ft (178 m²) | Cleaning machines, supplies and a sink for the building's cleaning crew. |
+| Shop unit | 3 | 1,750 sq ft (163 m²) each | A small shop: bakery, hairdresser, repairs or flowers. |
+
+#### Level 2 · Upper floor
+
+Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Family clinic | 1 | 1,430 sq ft (133 m²) | A doctors' and nurses' clinic for the neighbourhood: check-ups, vaccinations and minor treatment. |
+| Clinic waiting room | 1 | 1,500 sq ft (140 m²) | Where patients wait to be seen. |
+| Community hall | 1 | 2,830 sq ft (263 m²) | A hall residents book for meetings, classes, parties and the orientation talks for new arrivals. |
+| Meeting room | 2 | 1,910 sq ft (178 m²) each | A small room for meetings and tutoring. |
+| Hub manager's office | 1 | 1,890 sq ft (175 m²) | The hub manager runs the building and the community bookings. |
+| Toilets | 1 | 2,440 sq ft (227 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Plant room | 1 | 1,440 sq ft (134 m²) | Air handling units, pumps and electrical boards that keep this floor running. |
+| Community room | 7 | 1,690 sq ft (157 m²) each | A room residents can book: clubs, classes and children's groups. |
+
+### P1-26 · Keelway Gate Neighbourhood School 1
+
+**What it is for:** A neighbourhood school for the children of Keelway Gate, from nursery to 16, round a sunny playground, within a 10-minute walk of every home near it.
+
+28 ft (8.5 m) tall, 2 above deck, 105,080 sq ft (9,762 m²) of rooms. Room plan proposed.
+
+**Look:** A low teal-trimmed school with big windows round a sunny playground.
+
+#### Level 1 · Ground floor
+
+Floor at deck level; 15 ft (4.5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| School hall | 1 | 9,670 sq ft (899 m²) | The school hall for assemblies, sport, lunch and shows. |
+| Entrance and office | 1 | 830 sq ft (77 m²) | Parents and visitors are met here; the school runs from this office. |
+| Kitchen | 1 | 1,070 sq ft (100 m²) | Cooks school lunches. |
+| Nurse's room | 1 | 340 sq ft (31 m²) | First aid and medicines for pupils. |
+| Toilets | 1 | 640 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Nursery room | 1 | 970 sq ft (90 m²) | Play-based learning for the youngest children. |
+| Classroom | 15 | 2,060 sq ft (192 m²) each | A classroom for 28 children aged 5 to 11. |
+| Small group room | 15 | 860 sq ft (80 m²) each | Teaching small groups. |
+| Playground (open air) | 1 | 6,000 sq ft (557 m²) | A safe playground with a climbing frame, a garden and shade trees. |
+
+#### Level 2 · Upper floor
+
+Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Staff room | 1 | 860 sq ft (80 m²) | Teachers' lounge and workroom. |
+| Library | 1 | 1,290 sq ft (120 m²) | Books, reading corners and computers. |
+| Toilets | 1 | 640 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Classroom | 13 | 1,540 sq ft (143 m²) each | A classroom for 28 children aged 11 to 16. |
+| Specialist room | 12 | 2,080 sq ft (193 m²) each | A room for art, music, science or computing. |
 
 ## P2 · Ordnance Yards
 
@@ -870,6 +986,60 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 | Disposal pit (open air) | 1 | 819,900 sq ft (76,170 m²) | A deep armoured pit where faulty rounds are destroyed safely. |
 | Holding pad (open air) | 1 | 410,100 sq ft (38,100 m²) | Rounds waiting for disposal. |
 | Blast berm (open air) | 1 | 410,100 sq ft (38,100 m²) | An earth berm round the pit. |
+
+### P2-11 · Ordnance Rail Depot
+
+**What it is for:** The depot for the munitions trains that carry ordnance from the magazines to the rack halls.
+
+54 ft (16.5 m) tall, 2 above deck, 1,731,300 sq ft (160,840 m²) of rooms. Room plan proposed.
+
+**Look:** A long steel shed with roller doors along one side and the depot's number in big yellow figures.
+
+#### Level 1 · Depot floor
+
+Floor at deck level; 39 ft (12 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Train road 1 | 1 | 120,700 sq ft (11,210 m²) | One road for a munitions train, inside blast walls. |
+| Train road 2 | 1 | 120,500 sq ft (11,190 m²) | One road for a munitions train, inside blast walls. |
+| Train road 3 | 1 | 120,700 sq ft (11,210 m²) | One road for a munitions train, inside blast walls. |
+| Train road 4 | 1 | 120,700 sq ft (11,210 m²) | One road for a munitions train, inside blast walls. |
+| Train road 5 | 1 | 120,500 sq ft (11,190 m²) | One road for a munitions train, inside blast walls. |
+| Train road 6 | 1 | 120,700 sq ft (11,210 m²) | One road for a munitions train, inside blast walls. |
+| Train road 7 | 1 | 120,700 sq ft (11,210 m²) | One road for a munitions train, inside blast walls. |
+| Train road 8 | 1 | 120,500 sq ft (11,190 m²) | One road for a munitions train, inside blast walls. |
+| Train road 9 | 1 | 120,700 sq ft (11,210 m²) | One road for a munitions train, inside blast walls. |
+| Train road 10 | 1 | 120,700 sq ft (11,210 m²) | One road for a munitions train, inside blast walls. |
+| Train road 11 | 1 | 120,500 sq ft (11,190 m²) | One road for a munitions train, inside blast walls. |
+| Train road 12 | 1 | 120,700 sq ft (11,210 m²) | One road for a munitions train, inside blast walls. |
+| Depot control room | 1 | 650 sq ft (60 m²) | Controllers plan which vehicle goes out next and track each one. |
+| Workshop | 1 | 2,320 sq ft (215 m²) | Fitters repair motors, brakes and doors. |
+| Locker room | 1 | 970 sq ft (90 m²) | Lockers and changing benches for staff arriving for their shift. |
+| Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
+| Parts store | 70 | 1,960 sq ft (182 m²) each | Spare parts on racks. |
+
+#### Level 2 · Gallery floor
+
+Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Train road 1 | 1 | 120,700 sq ft (11,210 m²) | One road for a munitions train, inside blast walls. |
+| Train road 2 | 1 | 120,500 sq ft (11,190 m²) | One road for a munitions train, inside blast walls. |
+| Train road 3 | 1 | 120,700 sq ft (11,210 m²) | One road for a munitions train, inside blast walls. |
+| Train road 4 | 1 | 120,700 sq ft (11,210 m²) | One road for a munitions train, inside blast walls. |
+| Train road 5 | 1 | 120,500 sq ft (11,190 m²) | One road for a munitions train, inside blast walls. |
+| Train road 6 | 1 | 120,700 sq ft (11,210 m²) | One road for a munitions train, inside blast walls. |
+| Train road 7 | 1 | 120,700 sq ft (11,210 m²) | One road for a munitions train, inside blast walls. |
+| Train road 8 | 1 | 120,500 sq ft (11,190 m²) | One road for a munitions train, inside blast walls. |
+| Train road 9 | 1 | 120,700 sq ft (11,210 m²) | One road for a munitions train, inside blast walls. |
+| Train road 10 | 1 | 120,700 sq ft (11,210 m²) | One road for a munitions train, inside blast walls. |
+| Train road 11 | 1 | 120,500 sq ft (11,190 m²) | One road for a munitions train, inside blast walls. |
+| Train road 12 | 1 | 120,700 sq ft (11,210 m²) | One road for a munitions train, inside blast walls. |
+| Crew room | 1 | 750 sq ft (69 m²) | Drivers and fitters rest between shifts. |
+| Tea point | 1 | 490 sq ft (45 m²) | A small kitchen with a sink, fridge and drinks machine for staff on this floor. |
+| Offices | 143 | 980 sq ft (91 m²) each | Depot offices. |
 
 ### P2-12 · Loader Drone Depot
 
@@ -4546,6 +4716,23 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 | Records room | 1 | 410 sq ft (38 m²) | Incident reports, inspection files and maintenance logs. |
 | Offices | 90 | 950 sq ft (88 m²) each | Offices for the station's officers and fire safety staff. |
 
+### P5-21 · Port Pod Stop
+
+**What it is for:** The pod stop on the Keelway serving the port rack halls.
+
+16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 47,360 sq ft (4,400 m²) of rooms. Room plan proposed.
+
+**Look:** A slim steel canopy over a platform of pale paving, lit from below, with a lit stop name at each end.
+
+#### Level 1 · Stop
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Pod platform | 1 | 47,360 sq ft (4,400 m²) | A covered platform with seats and arrival boards, where people wait for and board pods. Inside: Arrival boards. |
+| Pod lane (open air) | 2 | 94,720 sq ft (8,800 m²) each | The lane where pods pull in, stop at the platform and pull away. |
+
 ### P5-22 · Port Racks Utility Plant
 
 **What it is for:** The utility plant for the port rack halls.
@@ -6294,6 +6481,23 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 | Fire safety office | 1 | 740 sq ft (69 m²) | Inspectors who check buildings in the starboard rack halls for fire risks work from here. |
 | Records room | 1 | 500 sq ft (46 m²) | Incident reports, inspection files and maintenance logs. |
 | Offices | 69 | 950 sq ft (89 m²) each | Offices for the station's officers and fire safety staff. |
+
+### P6-22 · Starboard Pod Stop
+
+**What it is for:** The pod stop on the Keelway serving the starboard rack halls.
+
+16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 51,670 sq ft (4,800 m²) of rooms. Room plan proposed.
+
+**Look:** A long glass-roofed platform between two pod lanes, with blue edge lights and arrival boards.
+
+#### Level 1 · Stop
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Pod platform | 1 | 51,670 sq ft (4,800 m²) | A covered platform with seats and arrival boards, where people wait for and board pods. Inside: Arrival boards. |
+| Pod lane (open air) | 2 | 103,330 sq ft (9,600 m²) each | The lane where pods pull in, stop at the platform and pull away. |
 
 ### P6-23 · Starboard Racks Utility Plant
 
@@ -8459,6 +8663,23 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 | Fire safety office | 1 | 430 sq ft (40 m²) | Inspectors who check buildings in Wing Command for fire risks work from here. |
 | Records room | 1 | 340 sq ft (31 m²) | Incident reports, inspection files and maintenance logs. |
 | Offices | 58 | 1,020 sq ft (95 m²) each | Offices for the station's officers and fire safety staff. |
+
+### P8-19 · Command Pod Stop
+
+**What it is for:** The pod stop on the Keelway serving Wing Command.
+
+16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 68,670 sq ft (6,380 m²) of rooms. Room plan proposed.
+
+**Look:** A slim steel canopy over a platform of pale paving, lit from below, with a lit stop name at each end.
+
+#### Level 1 · Stop
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Pod platform | 1 | 68,670 sq ft (6,380 m²) | A covered platform with seats and arrival boards, where people wait for and board pods. Inside: Arrival boards. |
+| Pod lane (open air) | 2 | 137,300 sq ft (12,760 m²) each | The lane where pods pull in, stop at the platform and pull away. |
 
 ### P8-20 · Wing Command Utility Plant
 

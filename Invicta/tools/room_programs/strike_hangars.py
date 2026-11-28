@@ -578,3 +578,7 @@ _MORE = [
 for _p, _i, _rows in _MORE:
     if not callable(_p["rooms"][_i]):
         _p["rooms"][_i] = list(_p["rooms"][_i]) + _rows
+
+# Shared programs for what the Deck 5 systems build adds (28 Nov 2026); this district's own programs win.
+from .systems import SYSTEMS_PROGRAMS  # noqa: E402
+PROGRAMS = list(PROGRAMS) + SYSTEMS_PROGRAMS
