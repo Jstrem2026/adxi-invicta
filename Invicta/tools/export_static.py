@@ -110,6 +110,39 @@ def _publish_model(job):
     return uid, [len(m.get("levels", [])), len(m.get("elements", []))]
 
 
+def _sqmi(km2):
+    return "%s sq mi (%s km²)" % (format(round(km2 * 0.386102, 1), ",g"), format(km2, ",g"))
+
+
+def deck_brief(data):
+    """api/decks.md: every deck and district with its purpose, from the canon data sheets.
+    The Discord assistants read it first (functions/api/discord.js), so broad questions get a quick answer."""
+    out = ["# Decks and districts (canon data sheets; areas US first, metric in brackets)"]
+    for d in data["model"]["decks"]:
+        out.append("\n## Deck %s %s: %s" % (d["n"], d["name"], d.get("role", "")))
+        if d.get("summary"):
+            out.append(d["summary"])
+        bits = ["City assistant: %s" % d["governor"]] if d.get("governor") else []
+        if d.get("landmark"):
+            bits.append("Landmark: %s" % d["landmark"])
+        if d.get("population"):
+            bits.append("Design population: {:,.0f}".format(d["population"]))
+        out.append(". ".join(bits) + ".")
+        for x in d["districts"]:
+            line = "- %s%s: %s." % (x["name"], " (plaza)" if x.get("is_plaza") else "", x.get("what") or "purpose not stated")
+            if x.get("area_km2"):
+                line += " %s" % _sqmi(x["area_km2"])
+            if x.get("people"):
+                line += ", {:,.0f} people".format(x["people"])
+            if x.get("workers"):
+                line += ". Workers: %s" % x["workers"]
+            line += ". Design: %s." % (x.get("design_status") or "not designed yet")
+            if x.get("precinct_set"):
+                line += " Data: %s" % x["precinct_set"]
+            out.append(line)
+    return "\n".join(out) + "\n"
+
+
 def main():
     ap = argparse.ArgumentParser(description="Export the static web copy")
     ap.add_argument("--out", default=os.path.join(APP, "site"))
@@ -172,6 +205,8 @@ def main():
         json.dump(data, f, ensure_ascii=False)
     with open(os.path.join(out, "api", "report.md"), "w", encoding="utf-8") as f:
         f.write(report_md(data))
+    with open(os.path.join(out, "api", "decks.md"), "w", encoding="utf-8") as f:
+        f.write(deck_brief(data))
 
     shutil.copytree(WEB, os.path.join(out, "static"))
     with open(os.path.join(WEB, "index.html"), encoding="utf-8") as f:

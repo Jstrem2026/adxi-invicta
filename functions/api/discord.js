@@ -6,6 +6,8 @@
 //   naming them         "Mira, ...", "..., Avalon?", @Avalon, or a reply to one of them: they answer (needs the
 //                       always-on gateway in discord-gateway/, which passes messages here signed with the bot token)
 //   /submit file note   puts the file in Invicta/inbox/ on a new branch and opens a pull request for Jordan
+//   "Mira, add this"    the same for pasted text (after "add this", a long paste's message.txt, the message replied
+//                       to, or the person's message just before), filed under the forum, post and any map code
 // Answers come from the repo files and the scan (read only). Nothing here changes ship data directly.
 // The city assistants and Sentinel post under their own names through a channel webhook the bot makes ("Invicta Voices").
 //
@@ -18,6 +20,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import AVATARS from "../../Invicta/web/npc/avatars.json";
 
 const BUDGET_MS = 25_000;          // Cloudflare keeps work going about 30 s after the reply to Discord
+const RELAY_BUDGET_MS = 85_000;    // named in a message: the gateway waits for the answer, so there is more time
 const MAX_ROUNDS = 6;
 const MAX_FILE_CHARS = 40_000;
 const MAX_SUBMIT_BYTES = 2_000_000;
@@ -114,16 +117,41 @@ async function relayed(env, request, body) {
   if (speaker === CAST.sentinel && deck === "4") speaker = GOVERNORS[4];
   if (!env.ANTHROPIC_API_KEY || !env.GITHUB_TOKEN) return new Response("Not set up.", { status: 503 });
 
-  await discord(env, "POST", `channels/${m.channel_id}/typing`).catch(() => {});
+  // "Mira, add this": the pasted text goes to Jordan as a pull request, like /submit.
+  if (ADD_THIS.test(String(m.content || ""))) {
+    let reply;
+    try {
+      reply = await addThis(env, m, channel, deck, speaker);
+    } catch (e) {
+      reply = `Sorry, I couldn't send that: ${e.message}`;
+    }
+    if (speaker === CAST.avalon || !(await speakAs(env, channel, speaker, reply))) {
+      await discord(env, "POST", `channels/${m.channel_id}/messages`, { ...msg(reply), message_reference: { message_id: m.message_id, fail_if_not_exists: false } }).catch(() => {});
+    }
+    return new Response("added");
+  }
+
+  // Show who is answering. Discord's "is typing..." always shows the bot (Avalon), so Avalon types, and anyone
+  // else posts a short "looking that up" line under their own name and picture, then swaps in the answer.
+  let typing = null, draft = null;
+  if (speaker === CAST.avalon) {
+    const type = () => discord(env, "POST", `channels/${m.channel_id}/typing`).catch(() => {});
+    type();
+    typing = setInterval(type, 8_000);
+  } else {
+    draft = await speakAs(env, channel, speaker, "*Looking that up...*");
+  }
   const who = String(m.author || "someone").replace(/[\u0000-\u001f@]/g, "").slice(0, 40);
   const said = String(m.content || "").slice(0, 1500);
   const context = m.reply_to ? `[Replying to ${m.reply_to.name}: "${String(m.reply_to.content || "").slice(0, 800)}"]\n` : "";
   let answer;
   try {
-    answer = await ask(env, request, context + said, who, speaker, 55_000);
+    answer = await ask(env, request, context + said, who, speaker, RELAY_BUDGET_MS);
   } catch (e) {
     answer = `Sorry, I couldn't answer that just now (${e.message}).`;
   }
+  if (typing) clearInterval(typing);
+  if (draft && (await editAs(draft, answer))) return new Response("answered");
   if (speaker === CAST.avalon || !(await speakAs(env, channel, speaker, answer))) {
     await discord(env, "POST", `channels/${m.channel_id}/messages`, {
       ...msg(speaker === CAST.avalon ? answer : `**${speaker.name}:** ${answer}`), message_reference: { message_id: m.message_id, fail_if_not_exists: false },
@@ -166,7 +194,7 @@ Answer questions about the ship from the repo files and the scan, using the tool
 Never invent anything that hasn't been designed: if the files don't say, say it isn't designed yet. Say whether something is canon or proposed when it matters.
 Units: every number goes US first with metric in brackets, never metric first. Many files store metric only (km, m, km²): convert them yourself. Examples: 120 ft (36.6 m), 11.6 sq mi (30 km²), 21.1 mi (34.0 km).
 You can't change anything. If they want a change, tell them to ask Claude on the site or in the project, or use /submit for a data file.
-You have about 20 seconds, so read only what you need. Design data: Invicta/data/decks/D<n>/<district>.json. Design docs: Game/Docs/.`;
+Read only what you need. The deck and district list at the end (from the canon data sheets) answers most questions about decks, districts and their purposes straight away: use it first, and open files only for details it doesn't have. Design data: Invicta/data/decks/D<n>/<district>.json. Design docs: Game/Docs/.`;
 
 const ASK_TOOLS = [
   { name: "list_files", description: "List a folder of the repo (main). '' for the top. Folders end with '/'.",
@@ -182,17 +210,19 @@ async function ask(env, request, question, who, speaker, budget = BUDGET_MS) {
   const start = Date.now();
   const gh = github(env);
   const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
-  const system = [{ type: "text", text: ASK_RULES + (await guide(gh)) }, { type: "text", text: `\n\nYou are ${speaker.who}.` }];
+  const system = [{ type: "text", text: ASK_RULES + (await guide(gh)) + (await deckBrief(request)) }, { type: "text", text: `\n\nYou are ${speaker.who}.` }];
   const messages = [{ role: "user", content: `[From ${who}]\n\n${question}` }];
   for (let round = 0; round < MAX_ROUNDS; round++) {
-    const late = Date.now() - start > budget - 8_000;
+    // Near the time limit (or on the last round), answer from what has been read so far, without more tools.
+    const late = Date.now() - start > budget - 15_000 || round === MAX_ROUNDS - 1;
     const m = await client.messages.create({
       model: env.QUESTION_MODEL || "claude-haiku-5-5",
-      max_tokens: 1200,
+      max_tokens: 1500,
       system,
-      tools: late ? undefined : ASK_TOOLS,
+      tools: ASK_TOOLS,
+      tool_choice: late ? { type: "none" } : { type: "auto" },
       messages,
-    }, { timeout: Math.max(4_000, budget - (Date.now() - start)) });
+    }, { timeout: Math.max(8_000, budget - (Date.now() - start)) });
     const uses = m.content.filter((c) => c.type === "tool_use");
     const text = m.content.filter((c) => c.type === "text").map((c) => c.text).join("\n").trim();
     if (!uses.length || late) return text || "I couldn't find an answer in time. Try asking more narrowly.";
@@ -206,6 +236,18 @@ async function ask(env, request, question, who, speaker, budget = BUDGET_MS) {
     messages.push({ role: "user", content: results });
   }
   return "That needed more digging than I can do here. Try a narrower question, or ask Claude on the site.";
+}
+
+// Every deck and district with its purpose (api/decks.md, made at publish time by tools/export_static.py).
+let cachedBrief = null, briefAt = 0;
+async function deckBrief(request) {
+  if (cachedBrief !== null && Date.now() - briefAt < 10 * 60_000) return cachedBrief;
+  try {
+    const r = await fetch(new URL("/api/decks.md", request.url), { signal: AbortSignal.timeout(8_000) });
+    cachedBrief = r.ok ? `\n\n<file path="api/decks.md">\n${(await r.text()).slice(0, 40_000)}\n</file>` : "";
+  } catch { cachedBrief = ""; }
+  briefAt = Date.now();
+  return cachedBrief;
 }
 
 let cachedGuide = null, guideAt = 0;
@@ -243,6 +285,56 @@ async function runTool(gh, name, input, request) {
   throw new Error("Unknown tool " + name);
 }
 
+// ---------- "<assistant>, add this" ----------
+
+// "Mira, add this", "Vector add this:", "Avalon, please add this" (and "add that" / "add it"). What gets added:
+// text written after "add this", else a file attached to the message (Discord turns a long paste into message.txt),
+// else the message it replies to, else the same person's message just before it in the post.
+const ADD_THIS = /^\s*(?:(?:hey|hi|ok|okay)[\s,]+)?@?[a-z]+[\s,:]+(?:please\s+)?add\s+(?:this|that|it)\b/i;
+async function addThis(env, m, channel, deck, speaker) {
+  const full = await discord(env, "GET", `channels/${m.channel_id}/messages/${m.message_id}`);
+  const who = String(m.author || "someone").replace(/[\u0000-\u001f@]/g, "").slice(0, 40);
+  const after = String(full.content || "").replace(ADD_THIS, "").replace(/^[\s:,.\-]+/, "");
+  let text = "", name = "", source = "";
+  const file = (full.attachments || []).find((a) => SUBMIT_TYPES.test(a.filename || ""));
+  if (after.length >= 40) { text = after; source = "the text after \"add this\""; }
+  else if (file) {
+    if (file.size > MAX_SUBMIT_BYTES) throw new Error("the file is over 2 MB.");
+    const r = await fetch(file.url);
+    if (!r.ok) throw new Error(`couldn't download ${file.filename} (${r.status}).`);
+    text = await r.text(); name = file.filename; source = `the attached ${file.filename}`;
+  } else if (full.message_reference?.message_id) {
+    const ref = await discord(env, "GET", `channels/${m.channel_id}/messages/${full.message_reference.message_id}`);
+    text = await messageText(ref); source = "the message it replies to";
+  } else {
+    const before = await discord(env, "GET", `channels/${m.channel_id}/messages?before=${m.message_id}&limit=20`);
+    const prev = (before || []).find((x) => x.author?.id === full.author?.id);
+    if (prev) { text = await messageText(prev); source = "your message just before it"; }
+  }
+  if (!text.trim()) throw new Error("I couldn't find anything to add. Paste the text right after \"add this\", or reply to the message you want added.");
+  if (text.length > MAX_SUBMIT_BYTES) throw new Error("the text is over 2 MB.");
+
+  // Where it goes: the deck forum and the post it was written in, plus any map code in the text (D3F2P1, D5-F43-F).
+  const post = [10, 11, 12].includes(channel.type) ? String(channel.name || "") : "";
+  const codes = [...new Set((`${after} ${text}`.match(/\bD[1-8](?:-?[A-Z]{1,3}\d{1,3}){1,4}(?:-?[A-Z])?\b/g) || []))].slice(0, 5);
+  const city = deck ? DECKS[deck][0] : "";
+  const where = [deck ? `Deck ${deck} ${city}` : "", post ? `post "${post}"` : "", codes.length ? `map code ${codes.join(", ")}` : ""].filter(Boolean).join(", ");
+  const json = (() => { try { JSON.parse(text); return true; } catch { return false; } })();
+  name = name || `${deck ? `deck${deck}-` : ""}${post || "pasted"}.${json ? "json" : "md"}`;
+  const out = await submitText(env, { name, text, note: `${speaker.name}, add this (from ${source})`, who, how: `"${speaker.name}, add this"`, where });
+  return `${out}\nI sent ${source}${where ? `, filed under ${where}` : ""}.`;
+}
+
+// A message's text, or the text file attached to it when the paste was too long for one message.
+async function messageText(x) {
+  const f = (x.attachments || []).find((a) => SUBMIT_TYPES.test(a.filename || ""));
+  if (f && f.size <= MAX_SUBMIT_BYTES) {
+    const r = await fetch(f.url);
+    if (r.ok) return `${x.content ? x.content + "\n\n" : ""}${await r.text()}`;
+  }
+  return String(x.content || "");
+}
+
 // ---------- /submit ----------
 
 async function submit(env, file, note, who) {
@@ -254,7 +346,12 @@ async function submit(env, file, note, who) {
   if (!r.ok) throw new Error(`couldn't download the file (${r.status}).`);
   const text = await r.text();
   if (text.length > MAX_SUBMIT_BYTES) throw new Error("the file is over 2 MB.");
+  return submitText(env, { name, text, note, who, how: "/submit" });
+}
 
+// Puts a file in Invicta/inbox/ on a new branch and opens a pull request for Jordan. Used by /submit
+// and by "<assistant>, add this" (pasted text). Nothing reaches the map until Jordan merges and folds it in.
+async function submitText(env, { name, text, note = "", who, how, where = "" }) {
   // Checks before it goes to Jordan.
   const checks = [];
   if (/\.json$/i.test(name)) {
@@ -276,12 +373,12 @@ async function submit(env, file, note, who) {
   const baseCommit = await gh.get(`git/commits/${base}`);
   const tree = await gh.post("git/trees", { base_tree: baseCommit.tree.sha, tree: [{ path, mode: "100644", type: "blob", content: text }] });
   const title = `From Discord: ${name.slice(0, 60)} (${who})`;
-  const commit = await gh.post("git/commits", { message: `${title}\n\nSent with /submit in the ADXI: Invicta Discord server.`, tree: tree.sha, parents: [base] });
+  const commit = await gh.post("git/commits", { message: `${title}\n\nSent with ${how} in the ADXI: Invicta Discord server.`, tree: tree.sha, parents: [base] });
   const branch = `inbox/${safe(who) || "someone"}-${Date.now().toString(36)}`;
   await gh.post("git/refs", { ref: `refs/heads/${branch}`, sha: commit.sha });
   const pr = await gh.post("pulls", {
     title, head: branch, base: "main",
-    body: `**Sent by:** ${who}, with /submit in Discord\n\n**Note:** ${note.trim() || "(none)"}\n\n**File:** \`${path}\`\n\n` +
+    body: `**Sent by:** ${who}, with ${how} in Discord\n\n${where ? `**Where:** ${where}\n\n` : ""}**Note:** ${note.trim() || "(none)"}\n\n**File:** \`${path}\`\n\n` +
       `**Checks:** ${checks.join(" ")}\n\n` +
       "The file only lands in `Invicta/inbox/`, so merging this changes nothing on the map. " +
       "To build it into the ship, ask Claude in the project to fold this file into the right deck data and design doc.",
@@ -324,11 +421,24 @@ async function speakAs(env, channel, speaker, text) {
       hook = list.find((h) => h.name === "Invicta Voices" && h.token) || (await discord(env, "POST", `channels/${home}/webhooks`, { name: "Invicta Voices" }));
       hooks.set(home, hook);
     }
-    const r = await fetch(`https://discord.com/api/v10/webhooks/${hook.id}/${hook.token}${inThread ? `?thread_id=${channel.id}` : ""}`, {
+    const thread = inThread ? `&thread_id=${channel.id}` : "";
+    const r = await fetch(`https://discord.com/api/v10/webhooks/${hook.id}/${hook.token}?wait=true${thread}`, {
       method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...msg(text), username: speaker.name, avatar_url: avatarOf(speaker) }),
     });
     if (!r.ok) { hooks.delete(home); return false; }
-    return true;
+    const posted = await r.json().catch(() => ({}));
+    return { url: `https://discord.com/api/v10/webhooks/${hook.id}/${hook.token}/messages/${posted.id}${inThread ? `?thread_id=${channel.id}` : ""}` };
+  } catch {
+    return false;
+  }
+}
+
+// Replaces the text of a message posted with speakAs (the "Looking that up..." line).
+async function editAs(posted, text) {
+  if (!posted?.url || /\/messages\/undefined/.test(posted.url)) return false;
+  try {
+    const r = await fetch(posted.url, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify(msg(text)) });
+    return r.ok;
   } catch {
     return false;
   }
