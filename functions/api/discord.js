@@ -21,7 +21,7 @@ import AVATARS from "../../Invicta/web/npc/avatars.json";
 
 const BUDGET_MS = 25_000;          // Cloudflare keeps work going about 30 s after the reply to Discord
 const RELAY_BUDGET_MS = 85_000;    // named in a message: the gateway waits for the answer, so there is more time
-const MAX_ROUNDS = 6;
+const MAX_ROUNDS = 8;
 const MAX_FILE_CHARS = 40_000;
 const MAX_SUBMIT_BYTES = 2_000_000;
 const SUBMIT_TYPES = /\.(json|md|txt|csv)$/i;
@@ -151,11 +151,15 @@ async function relayed(env, request, body) {
     answer = `Sorry, I couldn't answer that just now (${e.message}).`;
   }
   if (typing) clearInterval(typing);
-  if (draft && (await editAs(draft, answer))) return new Response("answered");
-  if (speaker === CAST.avalon || !(await speakAs(env, channel, speaker, answer))) {
+  // A long answer goes out as several messages (Discord allows 2,000 characters in one).
+  const parts = splitMessage(answer);
+  for (let i = 0; i < parts.length; i++) {
+    if (i === 0 && draft && (await editAs(draft, parts[0]))) continue;
+    if (speaker !== CAST.avalon && (await speakAs(env, channel, speaker, parts[i]))) continue;
     await discord(env, "POST", `channels/${m.channel_id}/messages`, {
-      ...msg(speaker === CAST.avalon ? answer : `**${speaker.name}:** ${answer}`), message_reference: { message_id: m.message_id, fail_if_not_exists: false },
-    });
+      ...msg(speaker === CAST.avalon ? parts[i] : `**${speaker.name}:** ${parts[i]}`),
+      ...(i === 0 ? { message_reference: { message_id: m.message_id, fail_if_not_exists: false } } : {}),
+    }).catch(() => {});
   }
   return new Response("answered");
 }
@@ -190,11 +194,11 @@ const GOVERNORS = Object.fromEntries(Object.entries(DECKS).map(([n, [city, gov, 
 
 const ASK_RULES = `You answer in the ADXI: Invicta Discord server, used by Jordan (owner and lead designer) and Kylee (designer). ADXI: Invicta is their design workspace for the Luxuria Invicta, the ship city of the Arcane Drift world. Each deck city is managed by a digital assistant NPC until real people are hired into its career positions; they can manage and run the city's systems on their own, without human interaction. Governor is a real-person job: each deck has a Governor's office (the Governor's Hall), and the eight Governors meet as the Grand Council. Until a real person is hired as a deck's Governor, its assistant acts for the Governor (for example "Aurelia, acting for the Governor of Solenne") but never holds the title; when a real Governor joins, the assistant goes back to running the city's systems. So never call an assistant a Governor. City assistants: ${Object.entries(DECKS).map(([n, d]) => `Deck ${n} ${d[0]}: ${d[1]}`).join("; ")}. Avalon runs the whole ship.
 Speak as your character, lightly: a line of voice is fine, but the facts matter most, because Jordan and Kylee are designing the ship. Don't invent backstory or personality; it isn't designed yet.
-Answer questions about the ship from the repo files and the scan, using the tools. Be plain and brief: a short answer under 1,500 characters, Discord markdown, no tables.
+Answer questions about the ship from the repo files and the scan, using the tools. Be plain and brief: usually under 1,500 characters, longer only when a full list is asked for. Discord markdown, no tables.
 Never invent anything that hasn't been designed: if the files don't say, say it isn't designed yet. Say whether something is canon or proposed when it matters.
 Units: every number goes US first with metric in brackets, never metric first. Many files store metric only (km, m, km²): convert them yourself. Examples: 120 ft (36.6 m), 11.6 sq mi (30 km²), 21.1 mi (34.0 km).
 You can't change anything. If they want a change, tell them to ask Claude on the site or in the project, or use /submit for a data file.
-Read only what you need. The deck and district list at the end (from the canon data sheets) answers most questions about decks, districts and their purposes straight away: use it first, and open files only for details it doesn't have. Design data: Invicta/data/decks/D<n>/<district>.json. Design docs: Game/Docs/.`;
+Read only what you need. The deck and district list at the end (from the canon data sheets) answers most questions about decks, districts and their purposes straight away: use it first, and open files only for details it doesn't have. When asked about every district (or every anything), list them all: never stop part way. Design data: Invicta/data/decks/D<n>/<district>.json. Design docs: Game/Docs/.`;
 
 const ASK_TOOLS = [
   { name: "list_files", description: "List a folder of the repo (main). '' for the top. Folders end with '/'.",
@@ -215,9 +219,13 @@ async function ask(env, request, question, who, speaker, budget = BUDGET_MS) {
   for (let round = 0; round < MAX_ROUNDS; round++) {
     // Near the time limit (or on the last round), answer from what has been read so far, without more tools.
     const late = Date.now() - start > budget - 15_000 || round === MAX_ROUNDS - 1;
+    if (late && round > 0) {
+      const last = messages[messages.length - 1];
+      if (Array.isArray(last.content)) last.content.push({ type: "text", text: "Time is up: no more files. Write your complete answer now from what you have read and the deck list, covering every item asked for." });
+    }
     const m = await client.messages.create({
       model: env.QUESTION_MODEL || "claude-haiku-5-5",
-      max_tokens: 1500,
+      max_tokens: 3000,
       system,
       tools: ASK_TOOLS,
       tool_choice: late ? { type: "none" } : { type: "auto" },
@@ -225,7 +233,10 @@ async function ask(env, request, question, who, speaker, budget = BUDGET_MS) {
     }, { timeout: Math.max(8_000, budget - (Date.now() - start)) });
     const uses = m.content.filter((c) => c.type === "tool_use");
     const text = m.content.filter((c) => c.type === "text").map((c) => c.text).join("\n").trim();
-    if (!uses.length || late) return text || "I couldn't find an answer in time. Try asking more narrowly.";
+    if (!uses.length || late) {
+      if (m.stop_reason === "max_tokens" && text) return text + "\n\n(That's as much as fits. Ask about one part for more.)";
+      return text || "I couldn't find an answer in time. Try asking more narrowly.";
+    }
     messages.push({ role: "assistant", content: m.content });
     const results = [];
     for (const u of uses) {
@@ -244,7 +255,8 @@ async function deckBrief(request) {
   if (cachedBrief !== null && Date.now() - briefAt < 10 * 60_000) return cachedBrief;
   try {
     const r = await fetch(new URL("/api/decks.md", request.url), { signal: AbortSignal.timeout(8_000) });
-    cachedBrief = r.ok ? `\n\n<file path="api/decks.md">\n${(await r.text()).slice(0, 40_000)}\n</file>` : "";
+    const t = r.ok ? await r.text() : "";
+    cachedBrief = t.startsWith("# Decks") ? `\n\n<file path="api/decks.md">\n${t.slice(0, 40_000)}\n</file>` : "";
   } catch { cachedBrief = ""; }
   briefAt = Date.now();
   return cachedBrief;
@@ -507,6 +519,22 @@ function cleanPath(p, allowEmpty = false) {
 
 function encodePath(p) {
   return p.split("/").map(encodeURIComponent).join("/");
+}
+
+// Cuts a long answer into pieces under Discord's limit, at a paragraph or line break where it can.
+function splitMessage(text, limit = 1900) {
+  const parts = [];
+  let rest = String(text || "").trim();
+  while (rest.length > limit) {
+    let cut = rest.lastIndexOf("\n\n", limit);
+    if (cut < limit / 2) cut = rest.lastIndexOf("\n", limit);
+    if (cut < limit / 2) cut = rest.lastIndexOf(" ", limit);
+    if (cut < limit / 2) cut = limit;
+    parts.push(rest.slice(0, cut).trim());
+    rest = rest.slice(cut).trim();
+  }
+  if (rest) parts.push(rest);
+  return parts.length ? parts.slice(0, 5) : [""];
 }
 
 function msg(content) {
