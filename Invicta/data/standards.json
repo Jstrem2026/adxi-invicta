@@ -1,5 +1,5 @@
 {
-  "_about": "Building and city standards for Invicta (Jordan, 28 Nov 2026), from US practice: the International Building Code, ADA accessibility guidelines and AASHTO street design. Values are metres (the data files store metric); 'us' keys give the same size in US units for people. atlaslib/fabric.py reads the doors, windows, walls and stairs under 'building'. 'decks' is canon. 'streets', 'blocks', 'street_furniture', 'civil', 'materials' and 'drafting' are recorded for later steps: nothing reads them yet, and no deck layout changes from them without Jordan's OK.",
+  "_about": "Building and city standards for Invicta (Jordan, 28 Nov 2026), from US practice: the International Building Code, ADA accessibility guidelines and AASHTO street design. Values are metres (the data files store metric); 'us' keys give the same size in US units for people. atlaslib/fabric.py reads the doors, windows, walls and stairs under 'building'. 'decks' is canon. 'streets', 'blocks', 'street_furniture', 'civil', 'materials' and 'drafting' are recorded for later steps: nothing reads them yet, and no deck layout changes from them without Jordan's OK. 'systems' holds the city systems thresholds (population, capacity, structure, utilities, walk) that atlaslib/systems.py checks.",
   "source": [
     "Jordan, 28 Nov 2026: door heights (6 ft 8 in standard, 7 ft under 9-10 ft ceilings, 8 ft grand entrances).",
     "Jordan, 28 Nov 2026: modern city standards (streets, building heights, doors, windows, stairs, blocks, street furniture, materials).",
@@ -408,5 +408,313 @@
       "P plumbing"
     ],
     "note": "Dimension to structural grid lines and rough openings, not paint."
+  },
+  "systems": {
+    "_about": "City systems thresholds (Jordan, 28 Nov 2026: 'Use these exact baseline figures as the validation targets'). Read by atlaslib/systems.py, which builds each deck's four systems layers (capacity, structure, utilities, walkability) into data/systems/D<n>.json. Values are metric; 'us' keys say the same in US units. Population targets per deck are in 'deck_targets'.",
+    "source": "Jordan's engineering spec for Deck 5 Aerion, 28 Nov 2026 (worked out with Gemini), checked against canon Sheet S0 structure and Sheet S5.",
+    "deck_targets": {
+      "5": {
+        "residents": 180000,
+        "daily_transients": 25000,
+        "peak_occupants": 205000,
+        "decided": "Jordan, 28 Nov 2026: 180,000 residents plus about 25,000 daily transients and arrivals.",
+        "canon_sheet_population": 200000,
+        "note": "Sheet S5 lists a design population of 200,000. The target splits it into people who live on the deck and people passing through; both stay on record."
+      }
+    },
+    "capacity": {
+      "residential_gfa_m2_per_resident": 35,
+      "us_residential_gfa": "about 377 sq ft per resident, including corridors, cores and shared rooms",
+      "arrival_peak_hours": [
+        8,
+        10
+      ],
+      "arrivals_per_hour": [
+        2500,
+        3200
+      ],
+      "staging_gfa_m2_per_peak_transient": [
+        12,
+        15
+      ],
+      "us_staging_gfa": "129-161 sq ft per peak arrival",
+      "processing_position_pax_per_hour": 60,
+      "us_processing_position": "one desk, gate or screening lane clears about one person a minute",
+      "occupancy": [
+        [
+          "^(garden court home|terraced house|row house), ground floor",
+          4,
+          "resident"
+        ],
+        [
+          "^(family home|courtyard home), ground floor",
+          5,
+          "resident"
+        ],
+        [
+          "^villa",
+          5,
+          "resident"
+        ],
+        [
+          "^one-bedroom flat",
+          1.5,
+          "resident"
+        ],
+        [
+          "^two-bedroom flat",
+          2.5,
+          "resident"
+        ],
+        [
+          "^three-bedroom flat",
+          3.5,
+          "resident"
+        ],
+        [
+          "^(studio flat|housemaster's flat)",
+          1,
+          "resident"
+        ],
+        [
+          "^flat\\b",
+          2,
+          "resident"
+        ],
+        [
+          "^loft\\b",
+          2,
+          "resident"
+        ],
+        [
+          "^crew suite",
+          2,
+          "resident"
+        ],
+        [
+          "^bunk rooms?\\b",
+          "per_area",
+          "resident",
+          8.5
+        ],
+        [
+          "^dorm room",
+          6,
+          "transient"
+        ],
+        [
+          "^(bedroom|quarter|sleep room)\\b",
+          1,
+          "resident"
+        ],
+        [
+          "^(guest room|double room|twin room)",
+          2,
+          "transient"
+        ],
+        [
+          "^family rooms?\\b",
+          4,
+          "transient"
+        ],
+        [
+          "^capsule room \\((\\d+) capsules\\)",
+          "from_name",
+          "transient"
+        ],
+        [
+          "^cabin wing \\d+ \\((\\d+) cabins",
+          "from_name",
+          "transient"
+        ],
+        [
+          "^sleep cabin",
+          "per_area",
+          "transient",
+          9
+        ],
+        [
+          "^(quiet )?sleep pods",
+          "per_area",
+          "transient",
+          4
+        ]
+      ],
+      "occupancy_note": "Beds per room are planner assumptions (US household sizes: 1.5 people in a one-bedroom flat, 2.5 in two bedrooms, 3.5 in three, 4 to 5 in a house; bunk rooms hold the bunks their description names, otherwise one bunk per 91 sq ft (8.5 m²)). Upper floors of two-storey homes are not counted twice. Change them here.",
+      "transient_buildings": "hotel|hostel|motel|\\binn\\b|transit lounge|capsule",
+      "duty_bed_categories": ["fire", "police", "medical", "offices", "industry", "utilities", "transit"],
+      "duty_bed_note": "Bunks and bedrooms in fire stations, police posts, clinics, offices, hangars and plants are on-duty beds for crews on shift, not homes."
+    },
+    "structure": {
+      "ring_frame_spacing_m": 500,
+      "ring_frame_section_m": [
+        20,
+        20
+      ],
+      "keel_girders": 5,
+      "keel_girder_section_m": [
+        300,
+        100
+      ],
+      "keel_girder_y_km": [
+        -5.0,
+        -2.5,
+        0.0,
+        2.5,
+        5.0
+      ],
+      "keel_girder_note": "Sheet S0: five keel girders run the full 34 km. Their positions across the beam are not drawn on any canon sheet; even spacing at 8,202 ft (2.5 km) is an assumption.",
+      "sky_column_diameter_m": 40,
+      "sky_columns_per_km2": 1,
+      "sector_max_m": 1000,
+      "sector_min_m": 500,
+      "us_sector": "structural sectors 1,640 to 3,281 ft (500 m to 1 km) across",
+      "joint_width_m": 0.6,
+      "us_joint_width": "2 ft movement joint",
+      "heavy_load_words": "hangar|berth|dock|launch|crane|gantry|lift|teleport|freight gate|cargo|tower|beacon|depot|test hall|rack|silo|tank|fuel",
+      "heavy_load_kinds": [
+        "hangar",
+        "bays",
+        "yard"
+      ],
+      "tall_building_m": 60,
+      "us_tall_building": "196 ft (60 m): taller buildings tie into a sky column or stand on a ring frame",
+      "column_tie_reach_m": 250
+    },
+    "utilities": {
+      "air_l_per_s_per_person": [
+        20,
+        25
+      ],
+      "us_air": "42-53 cfm per person",
+      "water_l_per_person_day": 150,
+      "us_water": "40 US gallons per person a day",
+      "washdown_m3_per_day": 15000,
+      "us_washdown": "about 4 million US gallons a day for hangar and port washdown",
+      "power_mw": [
+        450,
+        600
+      ],
+      "power_civic_mw": 180,
+      "power_industrial_mw": [
+        270,
+        420
+      ],
+      "power_note": "Jordan's spec sizes distribution for people and hangars at 450-600 MW. Canon Sheet S5 puts the whole deck's peacetime draw at 22.64 GW (gravity plates 6.26 GW, sky ceilings 5.30 GW, hangar operations 7.00 GW, homes and services 1.98 GW). The canon figures stand; the spec is the floor for the district substations.",
+      "substation_spacing_km": [
+        1.5,
+        2.0
+      ],
+      "substation_reach_km": 1.0,
+      "substation_redundancy": "N+1",
+      "substation_size_m": [
+        60,
+        40
+      ],
+      "us_substation_size": "197 x 131 ft (60 x 40 m)",
+      "critical_words": "flight control|beacon|approach control|traffic|fire|police|medical|clinic|hospital|utility plant|air plant|life support|freight gate|teleport|security|command",
+      "negative_pressure_categories": [
+        "industry"
+      ],
+      "neutral_categories": [
+        "transit",
+        "utilities",
+        "keelway"
+      ],
+      "military_data_words": "flight control|beacon|approach control|sensor|antenna|traffic|launch|strike|ordnance|armou?ry|command|security|guard|radar",
+      "blackwater_to": "Deck 6 Machina Waterworks and Deck 8 treatment, down the service shafts"
+    },
+    "walk": {
+      "near_m": 400,
+      "far_m": 750,
+      "us_near": "1,312 ft (400 m), a 5-minute walk",
+      "us_far": "2,461 ft (750 m), a 10-minute walk",
+      "grid_m": 25,
+      "walk_speed_kmh": [
+        4.5,
+        5.0
+      ],
+      "near_needs": [
+        "food",
+        "cafe",
+        "first_aid",
+        "transit"
+      ],
+      "far_needs": [
+        "clinic",
+        "school",
+        "park",
+        "civic",
+        "fire",
+        "police"
+      ],
+      "hazard_words": "freight|taxiway|apron|transporter|truck|siding|yard road|berth|launch",
+      "needs": {
+        "food": {
+          "name": "food hall or grocer",
+          "words": "food hall|food court|market|grocer|mess|canteen|cafeteria|dining hall|restaurant|noodle|steak|curry|bakery|deli|kitchen and dining|food"
+        },
+        "cafe": {
+          "name": "café or third place",
+          "words": "caf[eé]|coffee|tea room|\\bbar\\b|\\bpub\\b|lounge bar|tavern|bistro"
+        },
+        "first_aid": {
+          "name": "first aid or pharmacy",
+          "words": "first aid|pharmacy|clinic|medical|health|surgery|sick bay",
+          "categories": [
+            "medical"
+          ]
+        },
+        "transit": {
+          "name": "transit stop or lift",
+          "words": "station|pod stop|lift|rank|teleport|stop\\b|keelway|interchange",
+          "categories": [
+            "transit"
+          ]
+        },
+        "clinic": {
+          "name": "medical clinic",
+          "words": "clinic|medical centre|medical center|hospital|surgery|doctor|health centre|port health",
+          "categories": [
+            "medical"
+          ]
+        },
+        "school": {
+          "name": "school or training hall",
+          "words": "school|classroom|training|academy|lecture|college|simulator",
+          "categories": [
+            "schools"
+          ]
+        },
+        "park": {
+          "name": "park or greenway",
+          "categories": [
+            "parks"
+          ],
+          "kinds": [
+            "park",
+            "plaza"
+          ]
+        },
+        "civic": {
+          "name": "civic or orientation office",
+          "words": "admin|civic|council|registry|orientation|visitor|governor|town hall|community|permits|licensing|guild|citizen|harbourmaster|welcome"
+        },
+        "fire": {
+          "name": "fire station or post",
+          "categories": [
+            "fire"
+          ],
+          "words": "fire post|fire station|appliance bay"
+        },
+        "police": {
+          "name": "police post",
+          "categories": [
+            "police"
+          ],
+          "words": "police post|police station|police desk"
+        }
+      }
+    }
   }
 }

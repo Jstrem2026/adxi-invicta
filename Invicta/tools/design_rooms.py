@@ -756,7 +756,7 @@ def load_programs(district):
 def find_program(progs, b):
     for key, prog in progs:
         if re.search(key, b["name"]):
-            return prog
+            return prog(b["name"]) if callable(prog) else prog   # a callable makes the program for this name
     return None
 
 

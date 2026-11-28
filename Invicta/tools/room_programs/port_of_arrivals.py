@@ -806,3 +806,7 @@ DECK_TELEPORT_HALL = {
 PROGRAMS += [
     (r"^Deck Teleport Hall$", DECK_TELEPORT_HALL),
 ]
+
+# Shared programs for what the Deck 5 systems build adds (28 Nov 2026); this district's own programs win.
+from .systems import SYSTEMS_PROGRAMS  # noqa: E402
+PROGRAMS = list(PROGRAMS) + SYSTEMS_PROGRAMS

@@ -229,3 +229,11 @@ img.hull-concept { display: block; width: 100%; height: auto; margin: 8px 0 4px;
 /* Map codes (Jordan, 28 Nov 2026): the address of every place, from deck down to room, with a copy button. */
 .mapcode { font-family: ui-monospace, Consolas, monospace; letter-spacing: .03em; color: var(--accent, #6fd0ff); }
 .mapcode-kv { margin: 8px 0; }
+/* Systems layers button and box (web/systems.js) */
+.sys-wrap { position: relative; display: inline-block; }
+.sys-wrap .sys-box { display: none; position: absolute; right: 0; top: 30px; width: 270px; max-width: 80vw; background: rgba(8,24,43,.97); border: 1px solid var(--line); border-radius: 8px; padding: 8px; z-index: 5; text-align: left; }
+.sys-wrap.open .sys-box { display: block; }
+.sys-row { display: block; padding: 4px 2px; font-size: 13px; cursor: pointer; }
+.sys-row span { display: block; margin-left: 22px; }
+.sys-kv > div:nth-child(odd) { white-space: nowrap; }
+.sev-ok { color: #5fd39a; }

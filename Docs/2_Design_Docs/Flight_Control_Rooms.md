@@ -2,7 +2,7 @@
 
 Deck 5 · Flight Control. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**104 buildings, 37,074 rooms.**
+**106 buildings, 37,090 rooms.**
 
 This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
 
@@ -1739,6 +1739,23 @@ Floor at 15 ft (4.5 m) above the deck; 11 ft (3.4 m) floor to floor.
 | Nap room | 473 | 390 sq ft (36 m²) each | A tiny, dark, soundproof room for a 20-minute nap between sessions. |
 | Showers | 1 | 340 sq ft (31 m²) | Showers. |
 
+### P3-06 · Beacon Pod Stop
+
+**What it is for:** The pod stop on the Keelway beside the Beacon, bringing controllers and visitors to Flight Control.
+
+16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 25,620 sq ft (2,380 m²) of rooms. Room plan proposed.
+
+**Look:** A slim steel canopy over a platform of pale paving, lit from below, with a lit stop name at each end.
+
+#### Level 1 · Stop
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Pod platform | 1 | 25,620 sq ft (2,380 m²) | A covered platform with seats and arrival boards, where people wait for and board pods. Inside: Arrival boards. |
+| Pod lane (open air) | 2 | 51,240 sq ft (4,760 m²) each | The lane where pods pull in, stop at the platform and pull away. |
+
 ### P3-07 · Beacon Utility Plant
 
 **What it is for:** The utility plant for the Beacon precinct, supplying power, air and water.
@@ -1959,6 +1976,47 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 | Water garden (open air) | 1 | 243,400 sq ft (22,620 m²) | A shallow pool with reeds and stepping stones. |
 | Paths and benches (open air) | 1 | 242,900 sq ft (22,570 m²) | Paved paths with benches and lamps that lead through the garden by the Beacon. |
 | Tower view lawn (open air) | 1 | 486,700 sq ft (45,220 m²) | A lawn with the best view up the Beacon tower. |
+
+### P3-15 · Beacon Service Shaft
+
+**What it is for:** The Beacon's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
+
+49 ft (15 m) tall, 2 above deck, 1 below, 69,750 sq ft (6,480 m²) of rooms. Room plan proposed.
+
+**Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
+
+#### Level B1 · Service layer landing
+
+Floor at 20 ft (6 m) below the deck; 20 ft (6 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Service layer landing | 1 | 15,540 sq ft (1,444 m²) | The foot of the shaft in the service layer, where tunnels lead off to the precinct's pipes, cables and plant. |
+| Tunnel portal | 1 | 15,540 sq ft (1,444 m²) | Where the service tunnels meet the shaft. |
+
+#### Level 1 · Lift landing
+
+Floor at deck level; 30 ft (9 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Shaft and lift landing | 1 | 23,250 sq ft (2,160 m²) | The top of the shaft that drops 197 ft (60 m) to the service layer: goods lifts, a crew lift and a stair land here. Inside: Goods lift cage, Crew lift and stair. |
+| Lift control room | 1 | 1,830 sq ft (170 m²) | Operators run the goods lifts and watch the shaft cameras from here. |
+| Loading bay | 1 | 3,230 sq ft (300 m²) | Trucks back in here to load and unload goods going to or from the service layer. |
+| Crew check-in | 1 | 690 sq ft (64 m²) | Crews going down sign out, pick up radios and gas detectors and sign back in when they return. |
+| Tool store | 1 | 860 sq ft (80 m²) | Tools, harnesses and lamps for work in the service layer. |
+| Staff toilets and showers | 1 | 1,100 sq ft (102 m²) | Toilets, showers and changing space for the staff. |
+
+#### Level 2 · Winding room
+
+Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Shaft and lift landing | 1 | 23,250 sq ft (2,160 m²) | The top of the shaft that drops 197 ft (60 m) to the service layer: goods lifts, a crew lift and a stair land here. Inside: Goods lift cage, Crew lift and stair. |
+| Winding machinery | 1 | 1,830 sq ft (170 m²) | The motors, brakes and cables that drive the shaft lifts. |
+| Shaft ventilation fans | 1 | 1,300 sq ft (120 m²) | Fans that push fresh air down the shaft and the service tunnels. |
+| Machine gallery | 5 | 920 sq ft (85 m²) each | Walkways around the lift machinery for inspection. |
 
 ## P4 · Dispatch
 

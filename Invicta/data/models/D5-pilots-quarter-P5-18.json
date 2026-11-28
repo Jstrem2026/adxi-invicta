@@ -1,0 +1,2389 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-pilots-quarter-P5-18",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  72.0,
+  96.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground floor",
+   "z_m": 0.0,
+   "height_m": 4.5,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Upper floor",
+   "z_m": 4.5,
+   "height_m": 4.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "School hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     22.0,
+     54.1
+    ],
+    [
+     22.0,
+     22.0
+    ],
+    [
+     50.0,
+     22.0
+    ],
+    [
+     50.0,
+     54.1
+    ]
+   ],
+   "about": "The school hall for assemblies, sport, lunch and shows.",
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "zone",
+   "name": "Playground",
+   "level": "L1",
+   "outline_m": [
+    [
+     50.0,
+     54.1
+    ],
+    [
+     50.0,
+     74.0
+    ],
+    [
+     22.0,
+     74.0
+    ],
+    [
+     22.0,
+     54.1
+    ]
+   ],
+   "about": "A safe playground with a climbing frame, a garden and shade trees.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     59.5,
+     81.0
+    ],
+    [
+     59.5,
+     12.5
+    ],
+    [
+     12.6,
+     12.5
+    ],
+    [
+     12.6,
+     11.0
+    ],
+    [
+     11.0,
+     11.0
+    ],
+    [
+     11.0,
+     9.5
+    ],
+    [
+     62.5,
+     9.5
+    ],
+    [
+     62.5,
+     81.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     9.5,
+     86.5
+    ],
+    [
+     9.5,
+     19.0
+    ],
+    [
+     12.5,
+     19.0
+    ],
+    [
+     12.5,
+     83.5
+    ],
+    [
+     59.5,
+     83.5
+    ],
+    [
+     59.5,
+     81.0
+    ],
+    [
+     62.5,
+     81.0
+    ],
+    [
+     62.5,
+     86.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     9.5,
+     19.0
+    ],
+    [
+     9.5,
+     11.0
+    ],
+    [
+     12.6,
+     11.0
+    ],
+    [
+     12.6,
+     12.5
+    ],
+    [
+     12.5,
+     12.5
+    ],
+    [
+     12.5,
+     19.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     46.2,
+     12.5
+    ],
+    [
+     54.2,
+     12.5
+    ],
+    [
+     54.2,
+     22.1
+    ],
+    [
+     50.0,
+     22.1
+    ],
+    [
+     50.0,
+     22.0
+    ],
+    [
+     46.2,
+     22.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     50.7,
+     83.5
+    ],
+    [
+     50.7,
+     78.7
+    ],
+    [
+     49.9,
+     78.7
+    ],
+    [
+     49.9,
+     74.7
+    ],
+    [
+     50.7,
+     74.7
+    ],
+    [
+     50.7,
+     73.9
+    ],
+    [
+     54.7,
+     73.9
+    ],
+    [
+     54.7,
+     74.7
+    ],
+    [
+     59.5,
+     74.7
+    ],
+    [
+     59.5,
+     83.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     12.5,
+     54.2
+    ],
+    [
+     12.5,
+     46.2
+    ],
+    [
+     22.0,
+     46.2
+    ],
+    [
+     22.0,
+     54.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "room",
+   "name": "Entrance and office",
+   "level": "L1",
+   "outline_m": [
+    [
+     15.3,
+     0.0
+    ],
+    [
+     15.3,
+     9.5
+    ],
+    [
+     9.6,
+     9.5
+    ],
+    [
+     9.6,
+     4.8
+    ],
+    [
+     4.8,
+     4.8
+    ],
+    [
+     4.8,
+     0.0
+    ]
+   ],
+   "about": "Parents and visitors are met here; the school runs from this office.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "room",
+   "name": "Kitchen",
+   "level": "L1",
+   "outline_m": [
+    [
+     15.3,
+     0.0
+    ],
+    [
+     25.8,
+     0.0
+    ],
+    [
+     25.8,
+     9.5
+    ],
+    [
+     15.3,
+     9.5
+    ]
+   ],
+   "about": "Cooks school lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "room",
+   "name": "Nurse's room",
+   "level": "L1",
+   "outline_m": [
+    [
+     25.8,
+     0.0
+    ],
+    [
+     29.1,
+     0.0
+    ],
+    [
+     29.1,
+     9.5
+    ],
+    [
+     25.8,
+     9.5
+    ]
+   ],
+   "about": "First aid and medicines for pupils.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     29.1,
+     0.0
+    ],
+    [
+     35.4,
+     0.0
+    ],
+    [
+     35.4,
+     9.5
+    ],
+    [
+     29.1,
+     9.5
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "room",
+   "name": "Nursery room",
+   "level": "L1",
+   "outline_m": [
+    [
+     35.4,
+     0.0
+    ],
+    [
+     44.9,
+     0.0
+    ],
+    [
+     44.9,
+     9.5
+    ],
+    [
+     35.4,
+     9.5
+    ]
+   ],
+   "about": "Play-based learning for the youngest children.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L1",
+   "outline_m": [
+    [
+     44.9,
+     0.0
+    ],
+    [
+     65.4,
+     0.0
+    ],
+    [
+     65.4,
+     5.3
+    ],
+    [
+     64.8,
+     4.8
+    ],
+    [
+     62.4,
+     4.8
+    ],
+    [
+     62.4,
+     9.5
+    ],
+    [
+     44.9,
+     9.5
+    ]
+   ],
+   "about": "A classroom for 28 children aged 5 to 11.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "room",
+   "name": "Small group room",
+   "level": "L1",
+   "outline_m": [
+    [
+     62.4,
+     4.8
+    ],
+    [
+     64.8,
+     4.8
+    ],
+    [
+     65.4,
+     5.3
+    ],
+    [
+     65.4,
+     0.0
+    ],
+    [
+     72.0,
+     0.0
+    ],
+    [
+     72.0,
+     10.8
+    ],
+    [
+     62.5,
+     10.8
+    ],
+    [
+     62.5,
+     9.5
+    ],
+    [
+     62.4,
+     9.5
+    ]
+   ],
+   "about": "Teaching small groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.0,
+     10.8
+    ],
+    [
+     72.0,
+     31.4
+    ],
+    [
+     62.5,
+     31.4
+    ],
+    [
+     62.5,
+     10.8
+    ]
+   ],
+   "about": "A classroom for 28 children aged 5 to 11.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Small group room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.0,
+     31.4
+    ],
+    [
+     72.0,
+     39.3
+    ],
+    [
+     62.5,
+     39.3
+    ],
+    [
+     62.5,
+     31.4
+    ]
+   ],
+   "about": "Teaching small groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.0,
+     39.3
+    ],
+    [
+     72.0,
+     59.8
+    ],
+    [
+     62.5,
+     59.8
+    ],
+    [
+     62.5,
+     39.3
+    ]
+   ],
+   "about": "A classroom for 28 children aged 5 to 11.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Small group room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.0,
+     59.8
+    ],
+    [
+     72.0,
+     67.7
+    ],
+    [
+     62.5,
+     67.7
+    ],
+    [
+     62.5,
+     59.8
+    ]
+   ],
+   "about": "Teaching small groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.0,
+     67.7
+    ],
+    [
+     72.0,
+     88.2
+    ],
+    [
+     67.2,
+     88.2
+    ],
+    [
+     67.2,
+     86.4
+    ],
+    [
+     62.5,
+     86.4
+    ],
+    [
+     62.5,
+     67.7
+    ]
+   ],
+   "about": "A classroom for 28 children aged 5 to 11.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Small group room",
+   "level": "L1",
+   "outline_m": [
+    [
+     62.5,
+     86.4
+    ],
+    [
+     67.2,
+     86.4
+    ],
+    [
+     67.2,
+     88.2
+    ],
+    [
+     72.0,
+     88.2
+    ],
+    [
+     72.0,
+     96.0
+    ],
+    [
+     62.4,
+     96.0
+    ],
+    [
+     62.4,
+     86.5
+    ],
+    [
+     62.5,
+     86.5
+    ]
+   ],
+   "about": "Teaching small groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L1",
+   "outline_m": [
+    [
+     62.4,
+     96.0
+    ],
+    [
+     41.9,
+     96.0
+    ],
+    [
+     41.9,
+     86.5
+    ],
+    [
+     62.4,
+     86.5
+    ]
+   ],
+   "about": "A classroom for 28 children aged 5 to 11.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Small group room",
+   "level": "L1",
+   "outline_m": [
+    [
+     41.9,
+     96.0
+    ],
+    [
+     34.0,
+     96.0
+    ],
+    [
+     34.0,
+     86.5
+    ],
+    [
+     41.9,
+     86.5
+    ]
+   ],
+   "about": "Teaching small groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L1",
+   "outline_m": [
+    [
+     34.0,
+     96.0
+    ],
+    [
+     13.5,
+     96.0
+    ],
+    [
+     13.5,
+     86.5
+    ],
+    [
+     34.0,
+     86.5
+    ]
+   ],
+   "about": "A classroom for 28 children aged 5 to 11.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Small group room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     96.0
+    ],
+    [
+     5.6,
+     96.0
+    ],
+    [
+     5.6,
+     86.4
+    ],
+    [
+     9.5,
+     86.4
+    ],
+    [
+     9.5,
+     86.5
+    ],
+    [
+     13.5,
+     86.5
+    ]
+   ],
+   "about": "Teaching small groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L1",
+   "outline_m": [
+    [
+     5.6,
+     86.4
+    ],
+    [
+     5.6,
+     89.7
+    ],
+    [
+     5.6,
+     96.0
+    ],
+    [
+     0.0,
+     96.0
+    ],
+    [
+     0.0,
+     71.5
+    ],
+    [
+     9.5,
+     71.5
+    ],
+    [
+     9.5,
+     86.4
+    ]
+   ],
+   "about": "A classroom for 28 children aged 5 to 11.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Small group room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     71.5
+    ],
+    [
+     0.0,
+     63.6
+    ],
+    [
+     9.5,
+     63.6
+    ],
+    [
+     9.5,
+     71.5
+    ]
+   ],
+   "about": "Teaching small groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     63.6
+    ],
+    [
+     0.0,
+     43.1
+    ],
+    [
+     9.5,
+     43.1
+    ],
+    [
+     9.5,
+     63.6
+    ]
+   ],
+   "about": "A classroom for 28 children aged 5 to 11.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Small group room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     43.1
+    ],
+    [
+     0.0,
+     35.2
+    ],
+    [
+     9.5,
+     35.2
+    ],
+    [
+     9.5,
+     43.1
+    ]
+   ],
+   "about": "Teaching small groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     35.2
+    ],
+    [
+     0.0,
+     14.7
+    ],
+    [
+     9.5,
+     14.7
+    ],
+    [
+     9.5,
+     35.2
+    ]
+   ],
+   "about": "A classroom for 28 children aged 5 to 11.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Small group room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     14.7
+    ],
+    [
+     0.0,
+     4.8
+    ],
+    [
+     9.6,
+     4.8
+    ],
+    [
+     9.6,
+     9.5
+    ],
+    [
+     9.5,
+     9.5
+    ],
+    [
+     9.5,
+     14.7
+    ]
+   ],
+   "about": "Teaching small groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L1",
+   "outline_m": [
+    [
+     37.8,
+     12.5
+    ],
+    [
+     37.8,
+     22.0
+    ],
+    [
+     22.1,
+     22.0
+    ],
+    [
+     22.1,
+     17.2
+    ],
+    [
+     17.2,
+     17.2
+    ],
+    [
+     17.2,
+     12.5
+    ]
+   ],
+   "about": "A classroom for 28 children aged 5 to 11.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Small group room",
+   "level": "L1",
+   "outline_m": [
+    [
+     37.8,
+     12.5
+    ],
+    [
+     46.2,
+     12.5
+    ],
+    [
+     46.2,
+     22.0
+    ],
+    [
+     37.8,
+     22.0
+    ]
+   ],
+   "about": "Teaching small groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L1",
+   "outline_m": [
+    [
+     54.2,
+     22.1
+    ],
+    [
+     54.2,
+     19.2
+    ],
+    [
+     54.2,
+     12.5
+    ],
+    [
+     59.5,
+     12.5
+    ],
+    [
+     59.5,
+     37.3
+    ],
+    [
+     50.0,
+     37.3
+    ],
+    [
+     50.0,
+     22.1
+    ]
+   ],
+   "about": "A classroom for 28 children aged 5 to 11.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Small group room",
+   "level": "L1",
+   "outline_m": [
+    [
+     59.5,
+     37.3
+    ],
+    [
+     59.5,
+     45.2
+    ],
+    [
+     50.0,
+     45.2
+    ],
+    [
+     50.0,
+     37.3
+    ]
+   ],
+   "about": "Teaching small groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L1",
+   "outline_m": [
+    [
+     59.5,
+     45.2
+    ],
+    [
+     59.5,
+     65.7
+    ],
+    [
+     50.0,
+     65.7
+    ],
+    [
+     50.0,
+     45.2
+    ]
+   ],
+   "about": "A classroom for 28 children aged 5 to 11.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Small group room",
+   "level": "L1",
+   "outline_m": [
+    [
+     59.5,
+     65.7
+    ],
+    [
+     59.5,
+     74.7
+    ],
+    [
+     54.7,
+     74.7
+    ],
+    [
+     54.7,
+     73.9
+    ],
+    [
+     50.7,
+     73.9
+    ],
+    [
+     50.7,
+     74.7
+    ],
+    [
+     49.9,
+     74.7
+    ],
+    [
+     49.9,
+     74.0
+    ],
+    [
+     50.0,
+     74.0
+    ],
+    [
+     50.0,
+     65.7
+    ]
+   ],
+   "about": "Teaching small groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L1",
+   "outline_m": [
+    [
+     30.2,
+     83.5
+    ],
+    [
+     30.2,
+     74.0
+    ],
+    [
+     49.9,
+     74.0
+    ],
+    [
+     49.9,
+     74.7
+    ],
+    [
+     49.9,
+     78.7
+    ],
+    [
+     50.7,
+     78.7
+    ],
+    [
+     50.7,
+     83.5
+    ]
+   ],
+   "about": "A classroom for 28 children aged 5 to 11.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Small group room",
+   "level": "L1",
+   "outline_m": [
+    [
+     30.2,
+     83.5
+    ],
+    [
+     22.3,
+     83.5
+    ],
+    [
+     22.3,
+     74.0
+    ],
+    [
+     30.2,
+     74.0
+    ]
+   ],
+   "about": "Teaching small groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.5,
+     83.5
+    ],
+    [
+     12.5,
+     63.3
+    ],
+    [
+     22.0,
+     63.3
+    ],
+    [
+     22.0,
+     74.0
+    ],
+    [
+     22.3,
+     74.0
+    ],
+    [
+     22.3,
+     83.5
+    ]
+   ],
+   "about": "A classroom for 28 children aged 5 to 11.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Small group room",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.5,
+     63.3
+    ],
+    [
+     12.5,
+     54.2
+    ],
+    [
+     22.0,
+     54.2
+    ],
+    [
+     22.0,
+     63.3
+    ]
+   ],
+   "about": "Teaching small groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.5,
+     46.2
+    ],
+    [
+     12.5,
+     25.7
+    ],
+    [
+     22.0,
+     25.7
+    ],
+    [
+     22.0,
+     46.2
+    ]
+   ],
+   "about": "A classroom for 28 children aged 5 to 11.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Small group room",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.5,
+     25.7
+    ],
+    [
+     12.5,
+     17.2
+    ],
+    [
+     22.1,
+     17.2
+    ],
+    [
+     22.1,
+     22.0
+    ],
+    [
+     22.0,
+     22.0
+    ],
+    [
+     22.0,
+     25.7
+    ]
+   ],
+   "about": "Teaching small groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     59.5,
+     81.0
+    ],
+    [
+     59.5,
+     12.5
+    ],
+    [
+     12.6,
+     12.5
+    ],
+    [
+     12.6,
+     11.0
+    ],
+    [
+     11.0,
+     11.0
+    ],
+    [
+     11.0,
+     9.5
+    ],
+    [
+     62.5,
+     9.5
+    ],
+    [
+     62.5,
+     81.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     9.5,
+     86.5
+    ],
+    [
+     9.5,
+     19.0
+    ],
+    [
+     12.5,
+     19.0
+    ],
+    [
+     12.5,
+     83.5
+    ],
+    [
+     59.5,
+     83.5
+    ],
+    [
+     59.5,
+     81.0
+    ],
+    [
+     62.5,
+     81.0
+    ],
+    [
+     62.5,
+     86.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     9.5,
+     19.0
+    ],
+    [
+     9.5,
+     11.0
+    ],
+    [
+     12.6,
+     11.0
+    ],
+    [
+     12.6,
+     12.5
+    ],
+    [
+     12.5,
+     12.5
+    ],
+    [
+     12.5,
+     19.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Staff room",
+   "level": "L2",
+   "outline_m": [
+    [
+     4.8,
+     0.0
+    ],
+    [
+     13.2,
+     0.0
+    ],
+    [
+     13.2,
+     9.5
+    ],
+    [
+     9.5,
+     9.5
+    ],
+    [
+     9.5,
+     9.6
+    ],
+    [
+     4.8,
+     9.6
+    ]
+   ],
+   "about": "Teachers' lounge and workroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Library",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.2,
+     0.0
+    ],
+    [
+     25.8,
+     0.0
+    ],
+    [
+     25.8,
+     9.5
+    ],
+    [
+     13.2,
+     9.5
+    ]
+   ],
+   "about": "Books, reading corners and computers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L2",
+   "outline_m": [
+    [
+     25.8,
+     0.0
+    ],
+    [
+     32.1,
+     0.0
+    ],
+    [
+     32.1,
+     9.5
+    ],
+    [
+     25.8,
+     9.5
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L2",
+   "outline_m": [
+    [
+     32.1,
+     0.0
+    ],
+    [
+     48.7,
+     0.0
+    ],
+    [
+     48.7,
+     9.5
+    ],
+    [
+     32.1,
+     9.5
+    ]
+   ],
+   "about": "A classroom for 28 children aged 11 to 16.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Specialist room",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.0,
+     0.0
+    ],
+    [
+     72.0,
+     6.7
+    ],
+    [
+     66.8,
+     6.7
+    ],
+    [
+     62.4,
+     6.7
+    ],
+    [
+     62.4,
+     9.5
+    ],
+    [
+     48.7,
+     9.5
+    ],
+    [
+     48.7,
+     0.0
+    ]
+   ],
+   "about": "A room for art, music, science or computing.",
+   "status": "proposed"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.0,
+     6.7
+    ],
+    [
+     72.0,
+     23.3
+    ],
+    [
+     62.5,
+     23.3
+    ],
+    [
+     62.5,
+     9.5
+    ],
+    [
+     62.4,
+     9.5
+    ],
+    [
+     62.4,
+     6.7
+    ]
+   ],
+   "about": "A classroom for 28 children aged 11 to 16.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Specialist room",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.0,
+     23.3
+    ],
+    [
+     72.0,
+     43.7
+    ],
+    [
+     62.5,
+     43.7
+    ],
+    [
+     62.5,
+     23.3
+    ]
+   ],
+   "about": "A room for art, music, science or computing.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.0,
+     43.7
+    ],
+    [
+     72.0,
+     60.3
+    ],
+    [
+     62.5,
+     60.3
+    ],
+    [
+     62.5,
+     43.7
+    ]
+   ],
+   "about": "A classroom for 28 children aged 11 to 16.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Specialist room",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.0,
+     60.3
+    ],
+    [
+     72.0,
+     80.8
+    ],
+    [
+     62.5,
+     80.8
+    ],
+    [
+     62.5,
+     60.3
+    ]
+   ],
+   "about": "A room for art, music, science or computing.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.0,
+     96.0
+    ],
+    [
+     61.1,
+     96.0
+    ],
+    [
+     61.1,
+     86.5
+    ],
+    [
+     62.5,
+     86.5
+    ],
+    [
+     62.5,
+     80.8
+    ],
+    [
+     72.0,
+     80.8
+    ]
+   ],
+   "about": "A classroom for 28 children aged 11 to 16.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Specialist room",
+   "level": "L2",
+   "outline_m": [
+    [
+     61.1,
+     96.0
+    ],
+    [
+     40.7,
+     96.0
+    ],
+    [
+     40.7,
+     86.5
+    ],
+    [
+     61.1,
+     86.5
+    ]
+   ],
+   "about": "A room for art, music, science or computing.",
+   "status": "proposed"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L2",
+   "outline_m": [
+    [
+     40.7,
+     96.0
+    ],
+    [
+     24.1,
+     96.0
+    ],
+    [
+     24.1,
+     86.5
+    ],
+    [
+     40.7,
+     86.5
+    ]
+   ],
+   "about": "A classroom for 28 children aged 11 to 16.",
+   "status": "proposed"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "Specialist room",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.1,
+     96.0
+    ],
+    [
+     0.0,
+     96.0
+    ],
+    [
+     0.0,
+     90.1
+    ],
+    [
+     6.0,
+     90.1
+    ],
+    [
+     9.6,
+     90.1
+    ],
+    [
+     9.6,
+     86.5
+    ],
+    [
+     24.1,
+     86.5
+    ]
+   ],
+   "about": "A room for art, music, science or computing.",
+   "status": "proposed"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     90.1
+    ],
+    [
+     0.0,
+     73.5
+    ],
+    [
+     9.5,
+     73.5
+    ],
+    [
+     9.5,
+     86.5
+    ],
+    [
+     9.6,
+     86.5
+    ],
+    [
+     9.6,
+     90.1
+    ]
+   ],
+   "about": "A classroom for 28 children aged 11 to 16.",
+   "status": "proposed"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Specialist room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     73.5
+    ],
+    [
+     0.0,
+     53.1
+    ],
+    [
+     9.5,
+     53.1
+    ],
+    [
+     9.5,
+     73.5
+    ]
+   ],
+   "about": "A room for art, music, science or computing.",
+   "status": "proposed"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     53.1
+    ],
+    [
+     0.0,
+     36.5
+    ],
+    [
+     9.5,
+     36.5
+    ],
+    [
+     9.5,
+     53.1
+    ]
+   ],
+   "about": "A classroom for 28 children aged 11 to 16.",
+   "status": "proposed"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Specialist room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     36.5
+    ],
+    [
+     0.0,
+     16.0
+    ],
+    [
+     9.5,
+     16.0
+    ],
+    [
+     9.5,
+     36.5
+    ]
+   ],
+   "about": "A room for art, music, science or computing.",
+   "status": "proposed"
+  },
+  {
+   "id": "E064",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     16.0
+    ],
+    [
+     0.0,
+     4.8
+    ],
+    [
+     4.8,
+     4.8
+    ],
+    [
+     4.8,
+     9.6
+    ],
+    [
+     9.5,
+     9.6
+    ],
+    [
+     9.5,
+     16.0
+    ]
+   ],
+   "about": "A classroom for 28 children aged 11 to 16.",
+   "status": "proposed"
+  },
+  {
+   "id": "E065",
+   "type": "room",
+   "name": "Specialist room",
+   "level": "L2",
+   "outline_m": [
+    [
+     37.7,
+     12.5
+    ],
+    [
+     37.7,
+     22.0
+    ],
+    [
+     22.1,
+     22.0
+    ],
+    [
+     22.1,
+     17.2
+    ],
+    [
+     17.2,
+     17.2
+    ],
+    [
+     17.2,
+     12.5
+    ]
+   ],
+   "about": "A room for art, music, science or computing.",
+   "status": "proposed"
+  },
+  {
+   "id": "E066",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L2",
+   "outline_m": [
+    [
+     37.7,
+     12.5
+    ],
+    [
+     46.2,
+     12.5
+    ],
+    [
+     46.2,
+     22.0
+    ],
+    [
+     37.7,
+     22.0
+    ]
+   ],
+   "about": "A classroom for 28 children aged 11 to 16.",
+   "status": "proposed"
+  },
+  {
+   "id": "E067",
+   "type": "room",
+   "name": "Specialist room",
+   "level": "L2",
+   "outline_m": [
+    [
+     54.2,
+     22.1
+    ],
+    [
+     54.2,
+     19.2
+    ],
+    [
+     54.2,
+     12.5
+    ],
+    [
+     59.5,
+     12.5
+    ],
+    [
+     59.5,
+     37.2
+    ],
+    [
+     50.0,
+     37.2
+    ],
+    [
+     50.0,
+     22.1
+    ]
+   ],
+   "about": "A room for art, music, science or computing.",
+   "status": "proposed"
+  },
+  {
+   "id": "E068",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L2",
+   "outline_m": [
+    [
+     59.5,
+     37.2
+    ],
+    [
+     59.5,
+     53.8
+    ],
+    [
+     50.0,
+     53.8
+    ],
+    [
+     50.0,
+     37.2
+    ]
+   ],
+   "about": "A classroom for 28 children aged 11 to 16.",
+   "status": "proposed"
+  },
+  {
+   "id": "E069",
+   "type": "room",
+   "name": "Specialist room",
+   "level": "L2",
+   "outline_m": [
+    [
+     59.5,
+     53.8
+    ],
+    [
+     59.5,
+     74.7
+    ],
+    [
+     54.7,
+     74.7
+    ],
+    [
+     54.7,
+     73.9
+    ],
+    [
+     50.7,
+     73.9
+    ],
+    [
+     50.0,
+     73.9
+    ],
+    [
+     50.0,
+     53.8
+    ]
+   ],
+   "about": "A room for art, music, science or computing.",
+   "status": "proposed"
+  },
+  {
+   "id": "E070",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L2",
+   "outline_m": [
+    [
+     50.0,
+     74.0
+    ],
+    [
+     50.0,
+     73.9
+    ],
+    [
+     50.7,
+     73.9
+    ],
+    [
+     50.7,
+     74.7
+    ],
+    [
+     49.9,
+     74.7
+    ],
+    [
+     49.9,
+     78.7
+    ],
+    [
+     50.7,
+     78.7
+    ],
+    [
+     50.7,
+     83.5
+    ],
+    [
+     34.1,
+     83.5
+    ],
+    [
+     34.1,
+     74.0
+    ]
+   ],
+   "about": "A classroom for 28 children aged 11 to 16.",
+   "status": "proposed"
+  },
+  {
+   "id": "E071",
+   "type": "room",
+   "name": "Specialist room",
+   "level": "L2",
+   "outline_m": [
+    [
+     34.1,
+     83.5
+    ],
+    [
+     12.5,
+     83.5
+    ],
+    [
+     12.5,
+     75.2
+    ],
+    [
+     17.2,
+     75.2
+    ],
+    [
+     22.1,
+     75.2
+    ],
+    [
+     22.1,
+     74.0
+    ],
+    [
+     34.1,
+     74.0
+    ]
+   ],
+   "about": "A room for art, music, science or computing.",
+   "status": "proposed"
+  },
+  {
+   "id": "E072",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     75.2
+    ],
+    [
+     12.5,
+     54.2
+    ],
+    [
+     22.0,
+     54.2
+    ],
+    [
+     22.0,
+     74.0
+    ],
+    [
+     22.1,
+     74.0
+    ],
+    [
+     22.1,
+     75.2
+    ]
+   ],
+   "about": "A classroom for 28 children aged 11 to 16.",
+   "status": "proposed"
+  },
+  {
+   "id": "E073",
+   "type": "room",
+   "name": "Specialist room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     46.2
+    ],
+    [
+     12.5,
+     25.8
+    ],
+    [
+     22.0,
+     25.8
+    ],
+    [
+     22.0,
+     46.2
+    ]
+   ],
+   "about": "A room for art, music, science or computing.",
+   "status": "proposed"
+  },
+  {
+   "id": "E074",
+   "type": "room",
+   "name": "Classroom",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     25.8
+    ],
+    [
+     12.5,
+     17.2
+    ],
+    [
+     22.1,
+     17.2
+    ],
+    [
+     22.1,
+     22.0
+    ],
+    [
+     22.0,
+     22.0
+    ],
+    [
+     22.0,
+     25.8
+    ]
+   ],
+   "about": "A classroom for 28 children aged 11 to 16.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

@@ -566,3 +566,7 @@ PROGRAMS = [
     (r"^Atrium Plaza Utility Plant$", utility_plant("the Atrium Plaza", [R("Fountain and lake pump room", 120, "Pumps and filters for the rim gardens' lake and fountains.")], style=3)),
     (r"^Atrium Plaza Service Shaft$", service_shaft("the Atrium Plaza", style=0)),
 ]
+
+# Shared programs for what the Deck 5 systems build adds (28 Nov 2026); this district's own programs win.
+from .systems import SYSTEMS_PROGRAMS  # noqa: E402
+PROGRAMS = list(PROGRAMS) + SYSTEMS_PROGRAMS

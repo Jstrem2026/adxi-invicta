@@ -399,6 +399,33 @@ class Loader:
             p["blocks"] = blocks
         return pset
 
+    # -------------------------------------------------------------- systems layers
+    def systems_layers(self):
+        """Each deck's systems layers (data/systems/D<n>.json, made by tools/systems_layers.py): the file to fetch
+        for the map overlays, the audit report, the pass/fail summary, and whether the data changed since."""
+        out = {}
+        sd = os.path.join(DATA_DIR, "systems")
+        if not os.path.isdir(sd):
+            return out
+        from . import systems as SY
+        for name in sorted(os.listdir(sd)):
+            m = re.match(r"D(\d)\.json$", name)
+            if not m:
+                continue
+            rel = "Invicta/data/systems/" + name
+            self.used[rel] = "Systems layers (capacity, structure, utilities, walkability)"
+            try:
+                with open(os.path.join(sd, name), encoding="utf-8") as f:
+                    L = json.load(f)
+            except (OSError, ValueError) as e:
+                self.fail("error", "Systems layer file does not load", "%s: %s" % (rel, e), rel)
+                continue
+            n = int(m.group(1))
+            city = DECK_NAMES.get(n, "Deck%d" % n)
+            out[str(n)] = {"file": rel, "audit": "Docs/2_Design_Docs/%s_Systems_Audit.md" % city, "made": L.get("made"),
+                           "stale": L.get("inputs") != SY.inputs_hash(n), "summary": _systems_summary(L)}
+        return out
+
     # -------------------------------------------------------------- everything
     def model(self):
         t0 = time.time()
@@ -434,12 +461,26 @@ class Loader:
             "precinct_sets": psets, "zones": zones, "errata": errata, "rules": rules,
             "categories": category_legend(), "load_ms": 0,
         }
+        model["systems"] = self.systems_layers()
         model["sources"] = [{"path": p, "role": role, "exists": self.r.exists(p) or os.path.isfile(_atlas_abs(p)),
                              "mtime": self.r.mtime(p) or _mtime(_atlas_abs(p))} for p, role in sorted(self.used.items())]
         model["load_problems"] = self.problems
         model["_docs"] = docs
         model["load_ms"] = int((time.time() - t0) * 1000)
         return model
+
+
+def _systems_summary(L):
+    """The pass/fail lines of a deck's systems layers, small enough to ship with every page."""
+    out = {}
+    for k in ("capacity", "structure", "utilities", "walk", "flight"):
+        if L.get(k):
+            out[k] = L[k].get("checks")
+    if L.get("capacity"):
+        out["targets"] = L["capacity"].get("targets")
+    if L.get("utilities"):
+        out["totals"] = L["utilities"].get("totals")
+    return out
 
 
 def _glob(d, ext):

@@ -108,6 +108,7 @@ Streets: Keelway, 328 ft (100 m); F57 Street, 98 ft (30 m).
 | Beacon Garden 5 | 1,014 × 2,100 ft (309 × 640 m) | **Canon** · garden by the Beacon · shape: rounded corners | D5F5P3B4A3 |
 | Beacon Garden 6 | 246 × 886 ft (75 × 270 m) | **Canon** · garden by the Beacon · shape: rounded corners | D5F5P3B5A3 |
 | Beacon Garden 7 | 1,493 × 1,480 ft (455 × 451 m) | **Canon** · garden by the Beacon · shape: rounded corners | D5F5P3B6A3 |
+| Beacon Service Shaft | 197 × 164 ft (60 × 50 m) | **Proposed** by the systems build · service shaft and water risers (systems build) |  |
 
 ## P4 · Dispatch — F55 to F58.6, lanes O–S
 
@@ -245,6 +246,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P3-12 Beacon Garden 5**: A garden in the Beacon around the Beacon tower, where controllers and visitors can sit outside.
 - **P3-13 Beacon Garden 6**: A garden in the Beacon around the Beacon tower, where controllers and visitors can sit outside.
 - **P3-14 Beacon Garden 7**: A garden in the Beacon around the Beacon tower, where controllers and visitors can sit outside.
+- **P3-15 Beacon Service Shaft**: The Beacon's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
 
 ### P4 Dispatch
 

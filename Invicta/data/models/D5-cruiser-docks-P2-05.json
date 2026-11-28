@@ -1,0 +1,1609 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-cruiser-docks-P2-05",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  280.0,
+  280.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Lift hall",
+   "z_m": 0.0,
+   "height_m": 12.0,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Machine floor",
+   "z_m": 12.0,
+   "height_m": 6.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Lift car bay 1",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     35.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     264.0,
+     0.0
+    ],
+    [
+     264.0,
+     35.0
+    ]
+   ],
+   "about": "The doors of one lift car and its loading space.",
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Lift car bay 2",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     35.0
+    ],
+    [
+     264.0,
+     35.0
+    ],
+    [
+     264.0,
+     70.0
+    ],
+    [
+     0.0,
+     70.0
+    ]
+   ],
+   "about": "The doors of one lift car and its loading space.",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "room",
+   "name": "Lift car bay 3",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     70.0
+    ],
+    [
+     264.0,
+     70.0
+    ],
+    [
+     264.0,
+     105.0
+    ],
+    [
+     0.0,
+     105.0
+    ]
+   ],
+   "about": "The doors of one lift car and its loading space.",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "room",
+   "name": "Lift car bay 4",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     105.0
+    ],
+    [
+     264.0,
+     105.0
+    ],
+    [
+     264.0,
+     140.0
+    ],
+    [
+     0.0,
+     140.0
+    ]
+   ],
+   "about": "The doors of one lift car and its loading space.",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "room",
+   "name": "Lift car bay 5",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     140.0
+    ],
+    [
+     264.0,
+     140.0
+    ],
+    [
+     264.0,
+     175.0
+    ],
+    [
+     0.0,
+     175.0
+    ]
+   ],
+   "about": "The doors of one lift car and its loading space.",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "room",
+   "name": "Lift car bay 6",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     175.0
+    ],
+    [
+     264.0,
+     175.0
+    ],
+    [
+     264.0,
+     210.0
+    ],
+    [
+     0.0,
+     210.0
+    ]
+   ],
+   "about": "The doors of one lift car and its loading space.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "room",
+   "name": "Lift car bay 7",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     210.0
+    ],
+    [
+     264.0,
+     210.0
+    ],
+    [
+     264.0,
+     245.0
+    ],
+    [
+     0.0,
+     245.0
+    ]
+   ],
+   "about": "The doors of one lift car and its loading space.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "room",
+   "name": "Lift car bay 8",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     245.0
+    ],
+    [
+     264.0,
+     245.0
+    ],
+    [
+     264.0,
+     280.0
+    ],
+    [
+     0.0,
+     280.0
+    ]
+   ],
+   "about": "The doors of one lift car and its loading space.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     280.0,
+     27.0
+    ],
+    [
+     280.0,
+     35.0
+    ],
+    [
+     272.0,
+     35.0
+    ],
+    [
+     272.0,
+     27.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     280.0,
+     97.0
+    ],
+    [
+     280.0,
+     105.0
+    ],
+    [
+     272.0,
+     105.0
+    ],
+    [
+     272.0,
+     97.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     280.0,
+     167.0
+    ],
+    [
+     280.0,
+     175.0
+    ],
+    [
+     272.0,
+     175.0
+    ],
+    [
+     272.0,
+     167.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     280.0,
+     237.0
+    ],
+    [
+     280.0,
+     245.0
+    ],
+    [
+     272.0,
+     245.0
+    ],
+    [
+     272.0,
+     237.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     264.0,
+     253.0
+    ],
+    [
+     264.0,
+     245.0
+    ],
+    [
+     272.0,
+     245.0
+    ],
+    [
+     272.0,
+     253.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     264.0,
+     183.0
+    ],
+    [
+     264.0,
+     175.0
+    ],
+    [
+     272.0,
+     175.0
+    ],
+    [
+     272.0,
+     183.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     264.0,
+     113.0
+    ],
+    [
+     264.0,
+     105.0
+    ],
+    [
+     272.0,
+     105.0
+    ],
+    [
+     272.0,
+     113.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     264.0,
+     43.0
+    ],
+    [
+     264.0,
+     35.0
+    ],
+    [
+     272.0,
+     35.0
+    ],
+    [
+     272.0,
+     43.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Lift control room",
+   "level": "L1",
+   "outline_m": [
+    [
+     268.0,
+     0.0
+    ],
+    [
+     275.5,
+     0.0
+    ],
+    [
+     275.5,
+     8.0
+    ],
+    [
+     272.0,
+     8.0
+    ],
+    [
+     268.0,
+     8.0
+    ]
+   ],
+   "about": "Operators send the lifts and watch every car on screens.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Locker room",
+   "level": "L1",
+   "outline_m": [
+    [
+     275.5,
+     0.0
+    ],
+    [
+     280.0,
+     0.0
+    ],
+    [
+     280.0,
+     14.8
+    ],
+    [
+     272.0,
+     14.8
+    ],
+    [
+     272.0,
+     8.0
+    ],
+    [
+     275.5,
+     8.0
+    ],
+    [
+     275.5,
+     5.5
+    ]
+   ],
+   "about": "Lockers and changing benches for staff arriving for their shift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "level": "L1",
+   "outline_m": [
+    [
+     280.0,
+     14.8
+    ],
+    [
+     280.0,
+     27.0
+    ],
+    [
+     272.0,
+     27.0
+    ],
+    [
+     272.0,
+     14.8
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Holding area",
+   "level": "L1",
+   "outline_m": [
+    [
+     280.0,
+     35.0
+    ],
+    [
+     280.0,
+     64.3
+    ],
+    [
+     272.0,
+     64.3
+    ],
+    [
+     272.0,
+     35.0
+    ]
+   ],
+   "about": "Space for loads or passengers waiting for the next car.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Holding area",
+   "level": "L1",
+   "outline_m": [
+    [
+     280.0,
+     64.3
+    ],
+    [
+     280.0,
+     97.0
+    ],
+    [
+     272.0,
+     97.0
+    ],
+    [
+     272.0,
+     64.3
+    ]
+   ],
+   "about": "Space for loads or passengers waiting for the next car.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Holding area",
+   "level": "L1",
+   "outline_m": [
+    [
+     280.0,
+     105.0
+    ],
+    [
+     280.0,
+     134.3
+    ],
+    [
+     272.0,
+     134.3
+    ],
+    [
+     272.0,
+     105.0
+    ]
+   ],
+   "about": "Space for loads or passengers waiting for the next car.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Holding area",
+   "level": "L1",
+   "outline_m": [
+    [
+     280.0,
+     134.3
+    ],
+    [
+     280.0,
+     167.0
+    ],
+    [
+     272.0,
+     167.0
+    ],
+    [
+     272.0,
+     134.3
+    ]
+   ],
+   "about": "Space for loads or passengers waiting for the next car.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Holding area",
+   "level": "L1",
+   "outline_m": [
+    [
+     280.0,
+     175.0
+    ],
+    [
+     280.0,
+     204.3
+    ],
+    [
+     272.0,
+     204.3
+    ],
+    [
+     272.0,
+     175.0
+    ]
+   ],
+   "about": "Space for loads or passengers waiting for the next car.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Holding area",
+   "level": "L1",
+   "outline_m": [
+    [
+     280.0,
+     204.3
+    ],
+    [
+     280.0,
+     237.0
+    ],
+    [
+     272.0,
+     237.0
+    ],
+    [
+     272.0,
+     204.3
+    ]
+   ],
+   "about": "Space for loads or passengers waiting for the next car.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Holding area",
+   "level": "L1",
+   "outline_m": [
+    [
+     280.0,
+     274.3
+    ],
+    [
+     272.0,
+     274.3
+    ],
+    [
+     272.0,
+     272.0
+    ],
+    [
+     272.0,
+     245.0
+    ],
+    [
+     280.0,
+     245.0
+    ]
+   ],
+   "about": "Space for loads or passengers waiting for the next car.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Holding area",
+   "level": "L1",
+   "outline_m": [
+    [
+     280.0,
+     280.0
+    ],
+    [
+     264.0,
+     280.0
+    ],
+    [
+     264.0,
+     253.0
+    ],
+    [
+     272.0,
+     253.0
+    ],
+    [
+     272.0,
+     272.0
+    ],
+    [
+     272.0,
+     274.3
+    ],
+    [
+     275.7,
+     274.3
+    ],
+    [
+     280.0,
+     274.3
+    ]
+   ],
+   "about": "Space for loads or passengers waiting for the next car.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Holding area",
+   "level": "L1",
+   "outline_m": [
+    [
+     264.0,
+     245.0
+    ],
+    [
+     264.0,
+     215.7
+    ],
+    [
+     272.0,
+     215.7
+    ],
+    [
+     272.0,
+     245.0
+    ]
+   ],
+   "about": "Space for loads or passengers waiting for the next car.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Holding area",
+   "level": "L1",
+   "outline_m": [
+    [
+     264.0,
+     215.7
+    ],
+    [
+     264.0,
+     183.0
+    ],
+    [
+     272.0,
+     183.0
+    ],
+    [
+     272.0,
+     215.7
+    ]
+   ],
+   "about": "Space for loads or passengers waiting for the next car.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Holding area",
+   "level": "L1",
+   "outline_m": [
+    [
+     264.0,
+     175.0
+    ],
+    [
+     264.0,
+     145.7
+    ],
+    [
+     272.0,
+     145.7
+    ],
+    [
+     272.0,
+     175.0
+    ]
+   ],
+   "about": "Space for loads or passengers waiting for the next car.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Holding area",
+   "level": "L1",
+   "outline_m": [
+    [
+     264.0,
+     145.7
+    ],
+    [
+     264.0,
+     113.0
+    ],
+    [
+     272.0,
+     113.0
+    ],
+    [
+     272.0,
+     145.7
+    ]
+   ],
+   "about": "Space for loads or passengers waiting for the next car.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Holding area",
+   "level": "L1",
+   "outline_m": [
+    [
+     264.0,
+     105.0
+    ],
+    [
+     264.0,
+     75.7
+    ],
+    [
+     272.0,
+     75.7
+    ],
+    [
+     272.0,
+     105.0
+    ]
+   ],
+   "about": "Space for loads or passengers waiting for the next car.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Holding area",
+   "level": "L1",
+   "outline_m": [
+    [
+     264.0,
+     75.7
+    ],
+    [
+     264.0,
+     43.0
+    ],
+    [
+     272.0,
+     43.0
+    ],
+    [
+     272.0,
+     75.7
+    ]
+   ],
+   "about": "Space for loads or passengers waiting for the next car.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Holding area",
+   "level": "L1",
+   "outline_m": [
+    [
+     264.0,
+     35.0
+    ],
+    [
+     264.0,
+     4.0
+    ],
+    [
+     268.0,
+     4.0
+    ],
+    [
+     268.0,
+     8.0
+    ],
+    [
+     272.0,
+     8.0
+    ],
+    [
+     272.0,
+     35.0
+    ]
+   ],
+   "about": "Space for loads or passengers waiting for the next car.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Lift machinery",
+   "level": "L2",
+   "outline_m": [
+    [
+     280.0,
+     27.0
+    ],
+    [
+     272.0,
+     27.0
+    ],
+    [
+     272.0,
+     8.0
+    ],
+    [
+     268.0,
+     8.0
+    ],
+    [
+     268.0,
+     0.0
+    ],
+    [
+     280.0,
+     0.0
+    ]
+   ],
+   "about": "The motors, brakes and controls that drive the lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     280.0,
+     35.0
+    ],
+    [
+     280.0,
+     57.5
+    ],
+    [
+     272.0,
+     57.5
+    ],
+    [
+     272.0,
+     35.0
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     280.0,
+     57.5
+    ],
+    [
+     280.0,
+     80.0
+    ],
+    [
+     272.0,
+     80.0
+    ],
+    [
+     272.0,
+     57.5
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     280.0,
+     80.0
+    ],
+    [
+     280.0,
+     97.0
+    ],
+    [
+     272.0,
+     97.0
+    ],
+    [
+     272.0,
+     80.0
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     280.0,
+     105.0
+    ],
+    [
+     280.0,
+     127.5
+    ],
+    [
+     272.0,
+     127.5
+    ],
+    [
+     272.0,
+     105.0
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     280.0,
+     127.5
+    ],
+    [
+     280.0,
+     150.0
+    ],
+    [
+     272.0,
+     150.0
+    ],
+    [
+     272.0,
+     127.5
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     280.0,
+     150.0
+    ],
+    [
+     280.0,
+     167.0
+    ],
+    [
+     272.0,
+     167.0
+    ],
+    [
+     272.0,
+     150.0
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     280.0,
+     175.0
+    ],
+    [
+     280.0,
+     197.5
+    ],
+    [
+     272.0,
+     197.5
+    ],
+    [
+     272.0,
+     175.0
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     280.0,
+     197.5
+    ],
+    [
+     280.0,
+     220.0
+    ],
+    [
+     272.0,
+     220.0
+    ],
+    [
+     272.0,
+     197.5
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     280.0,
+     220.0
+    ],
+    [
+     280.0,
+     237.0
+    ],
+    [
+     272.0,
+     237.0
+    ],
+    [
+     272.0,
+     220.0
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     280.0,
+     245.0
+    ],
+    [
+     280.0,
+     267.5
+    ],
+    [
+     272.0,
+     267.5
+    ],
+    [
+     272.0,
+     245.0
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     264.0,
+     280.0
+    ],
+    [
+     264.0,
+     270.0
+    ],
+    [
+     272.0,
+     270.0
+    ],
+    [
+     272.0,
+     267.5
+    ],
+    [
+     280.0,
+     267.5
+    ],
+    [
+     280.0,
+     280.0
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     264.0,
+     270.0
+    ],
+    [
+     264.0,
+     253.0
+    ],
+    [
+     272.0,
+     253.0
+    ],
+    [
+     272.0,
+     270.0
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     264.0,
+     245.0
+    ],
+    [
+     264.0,
+     222.5
+    ],
+    [
+     272.0,
+     222.5
+    ],
+    [
+     272.0,
+     245.0
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     264.0,
+     222.5
+    ],
+    [
+     264.0,
+     200.0
+    ],
+    [
+     272.0,
+     200.0
+    ],
+    [
+     272.0,
+     222.5
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     264.0,
+     200.0
+    ],
+    [
+     264.0,
+     183.0
+    ],
+    [
+     272.0,
+     183.0
+    ],
+    [
+     272.0,
+     200.0
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     264.0,
+     175.0
+    ],
+    [
+     264.0,
+     152.5
+    ],
+    [
+     272.0,
+     152.5
+    ],
+    [
+     272.0,
+     175.0
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     264.0,
+     152.5
+    ],
+    [
+     264.0,
+     130.0
+    ],
+    [
+     272.0,
+     130.0
+    ],
+    [
+     272.0,
+     152.5
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     264.0,
+     130.0
+    ],
+    [
+     264.0,
+     113.0
+    ],
+    [
+     272.0,
+     113.0
+    ],
+    [
+     272.0,
+     130.0
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     264.0,
+     105.0
+    ],
+    [
+     264.0,
+     82.5
+    ],
+    [
+     272.0,
+     82.5
+    ],
+    [
+     272.0,
+     105.0
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     264.0,
+     82.5
+    ],
+    [
+     264.0,
+     60.0
+    ],
+    [
+     272.0,
+     60.0
+    ],
+    [
+     272.0,
+     82.5
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     264.0,
+     60.0
+    ],
+    [
+     264.0,
+     43.0
+    ],
+    [
+     272.0,
+     43.0
+    ],
+    [
+     272.0,
+     60.0
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     264.0,
+     35.0
+    ],
+    [
+     264.0,
+     4.0
+    ],
+    [
+     268.0,
+     4.0
+    ],
+    [
+     268.0,
+     8.0
+    ],
+    [
+     272.0,
+     8.0
+    ],
+    [
+     272.0,
+     27.0
+    ],
+    [
+     272.0,
+     35.0
+    ]
+   ],
+   "about": "Walkways around the machinery.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

@@ -1,0 +1,262 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-cruiser-docks-P3-01",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  300.0,
+  280.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Station",
+   "z_m": 0.0,
+   "height_m": 12.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Platforms",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     93.3
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     300.0,
+     0.0
+    ],
+    [
+     300.0,
+     93.3
+    ]
+   ],
+   "about": "The covered platforms where trains stop to pick up and drop off passengers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "fixture",
+   "name": "Tracks",
+   "level": "L1",
+   "outline_m": [
+    [
+     6.0,
+     37.3
+    ],
+    [
+     294.0,
+     37.3
+    ],
+    [
+     294.0,
+     56.0
+    ],
+    [
+     6.0,
+     56.0
+    ]
+   ],
+   "about": "The tracks through the station.",
+   "parent": "E001",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "room",
+   "name": "Station hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     93.3
+    ],
+    [
+     300.0,
+     93.3
+    ],
+    [
+     300.0,
+     186.7
+    ],
+    [
+     0.0,
+     186.7
+    ]
+   ],
+   "about": "The station's hall: ticket gates, departure boards and seats while people wait for the next train.",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "fixture",
+   "name": "Departure boards",
+   "level": "L1",
+   "outline_m": [
+    [
+     30.0,
+     102.7
+    ],
+    [
+     270.0,
+     102.7
+    ],
+    [
+     270.0,
+     108.3
+    ],
+    [
+     30.0,
+     108.3
+    ]
+   ],
+   "about": "Boards showing the next trains.",
+   "parent": "E003",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "fixture",
+   "name": "Ticket gates",
+   "level": "L1",
+   "outline_m": [
+    [
+     30.0,
+     168.0
+    ],
+    [
+     270.0,
+     168.0
+    ],
+    [
+     270.0,
+     173.6
+    ],
+    [
+     30.0,
+     173.6
+    ]
+   ],
+   "about": "Gates where passengers tap in and out.",
+   "parent": "E003",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "zone",
+   "name": "Station forecourt",
+   "level": "L1",
+   "outline_m": [
+    [
+     300.0,
+     186.7
+    ],
+    [
+     300.0,
+     280.0
+    ],
+    [
+     0.0,
+     280.0
+    ],
+    [
+     0.0,
+     186.7
+    ]
+   ],
+   "about": "Open ground in front of the station where people walk in from the streets.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "room",
+   "name": "Ticket and information office",
+   "level": "L1",
+   "outline_m": [
+    [
+     111.1,
+     239.7
+    ],
+    [
+     111.1,
+     227.7
+    ],
+    [
+     123.1,
+     227.7
+    ],
+    [
+     123.1,
+     239.7
+    ]
+   ],
+   "about": "Staff sell tickets and help passengers find their way.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "room",
+   "name": "Station staff room",
+   "level": "L1",
+   "outline_m": [
+    [
+     123.1,
+     239.7
+    ],
+    [
+     123.1,
+     227.7
+    ],
+    [
+     129.1,
+     227.7
+    ],
+    [
+     129.1,
+     239.7
+    ]
+   ],
+   "about": "The station's staff take their breaks here.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     129.1,
+     239.7
+    ],
+    [
+     129.1,
+     227.7
+    ],
+    [
+     135.1,
+     227.7
+    ],
+    [
+     135.1,
+     239.7
+    ]
+   ],
+   "about": "Public toilets.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

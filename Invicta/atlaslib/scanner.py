@@ -62,7 +62,7 @@ class Scan:
         checks = [self.ship_checks, self.deck_checks, self.district_checks, self.transit_checks,
                   self.zone_checks, self.game_checks, self.precinct_checks, self.building_checks,
                   self.docs_vs_data, self.reference_checks, self.unit_checks, self.mirror_checks,
-                  self.link_checks, self.term_checks, self.decision_checks, self.block_checks, self.room_checks, self.gap_checks]
+                  self.link_checks, self.term_checks, self.decision_checks, self.block_checks, self.room_checks, self.gap_checks, self.systems_checks]
         for c in checks:
             try:
                 c()
@@ -689,6 +689,19 @@ class Scan:
                     self.add("warning", "units", "Measurement without US units",
                              "%s line %d gives metric only: %s" % (os.path.basename(rel), ln_no, line.strip()[:140]), None, rel)
 
+    # ------------------------------------------------------------------ systems layers
+    def systems_checks(self):
+        """Deck systems layers (Jordan, 28 Nov 2026). The layer file must match the data it was made from; what the
+        audit finds missing is listed as not designed yet, so it stays visible until it is built."""
+        for n, info in sorted((self.m.get("systems") or {}).items()):
+            ent = "D%s" % n
+            if info.get("stale"):
+                self.add("warning", "systems", "Systems layers are out of date",
+                         "Deck %s's design data changed after its systems layers were made. Run python tools/systems_layers.py %s --write." % (n, n),
+                         ent, info["file"], fix="python Invicta/tools/systems_layers.py %s --write" % n)
+            for title, detail in _systems_gaps(info.get("summary") or {}):
+                self.add("gap", "systems", title, "Deck %s: %s See %s." % (n, detail, info["audit"]), ent, info["audit"])
+
     # ------------------------------------------------------------------ mirrored docs
     def mirror_checks(self):
         for mr in self.rules.get("mirrors", []):
@@ -899,6 +912,39 @@ def _digest(path):
         for chunk in iter(lambda: f.read(1 << 16), b""):
             h.update(chunk)
     return h.hexdigest()
+
+
+def _systems_gaps(sm):
+    """Plain-words lines for each systems check that does not pass yet."""
+    out = []
+    c = sm.get("capacity") or {}
+    if c.get("residents") and not c["residents"]["ok"]:
+        out.append(("Not enough homes for the population target", "%s residents' beds for a target of %s (short by %s)." % (
+            "{:,}".format(c["residents"]["have"]), "{:,}".format(c["residents"]["want"]), "{:,}".format(c["residents"]["want"] - c["residents"]["have"]))))
+    if c.get("heights") and not c["heights"]["ok"]:
+        out.append(("Stations and depots with no height yet", "%d buildings (roads stay at deck level)." % c["heights"]["missing"]))
+    u = sm.get("utilities") or {}
+    if u.get("substation_reach") and not u["substation_reach"]["ok"]:
+        out.append(("Places too far from a substation", "%.2f km² is more than 1 km (0.62 mi) from a substation." % u["substation_reach"]["gap_km2"]))
+    if u.get("n_plus_1") and not u["n_plus_1"]["ok"]:
+        out.append(("Places with only one substation in reach (N+1)", "%.2f km² has no second substation within 2 km (1.24 mi)." % u["n_plus_1"]["single_feed_km2"]))
+    if u.get("risers_per_precinct") and not u["risers_per_precinct"]["ok"]:
+        out.append(("Precincts with no service shaft", ", ".join(u["risers_per_precinct"]["missing"]) + "."))
+    if u.get("mains_clear_of_berths") and not u["mains_clear_of_berths"]["ok"]:
+        out.append(("Street mains that cross a berth", ", ".join(u["mains_clear_of_berths"]["bad"]) + "."))
+    w = sm.get("walk") or {}
+    if w and not w.get("ok", True):
+        out.append(("Homes without every need in a 5 and 10 minute walk", "%d of %d home buildings pass (%s of %s residents)." % (
+            w["homes_ok"], w["homes"], "{:,}".format(w["residents_ok"]), "{:,}".format(w["residents"]))))
+    s = sm.get("structure") or {}
+    for k, t in (("heavy_on_frames", "Heavy loads not on the main structure"), ("tall_tied", "Tall buildings not tied to the structure")):
+        if s.get(k) and not s[k]["ok"]:
+            out.append((t, "%d of %d pass." % (s[k]["have"], s[k]["of"])))
+    f = sm.get("flight") or {}
+    for k, t in (("in_berths", "Buildings standing in a berth or hull door"), ("too_high", "Buildings within 197 ft (60 m) of the ceiling")):
+        if f.get(k) and not f[k]["ok"]:
+            out.append((t, "%d buildings." % f[k]["count"]))
+    return out
 
 
 def scan(model, root):

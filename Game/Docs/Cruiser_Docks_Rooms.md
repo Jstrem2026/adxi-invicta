@@ -2,7 +2,7 @@
 
 Deck 5 · Cruiser Docks. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**169 buildings, 56,487 rooms.**
+**179 buildings, 56,840 rooms.**
 
 This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
 
@@ -330,6 +330,23 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 | Fire safety office | 1 | 690 sq ft (64 m²) | Inspectors who check buildings in the cruiser berths for fire risks work from here. |
 | Records room | 1 | 410 sq ft (38 m²) | Incident reports, inspection files and maintenance logs. |
 | Offices | 82 | 1,020 sq ft (94 m²) each | Offices for the station's officers and fire safety staff. |
+
+### P1-14 · Quay Pod Stop
+
+**What it is for:** The pod stop linking the quays to the Keelway.
+
+16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 47,360 sq ft (4,400 m²) of rooms. Room plan proposed.
+
+**Look:** A slim steel canopy over a platform of pale paving, lit from below, with a lit stop name at each end.
+
+#### Level 1 · Stop
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Pod platform | 1 | 47,360 sq ft (4,400 m²) | A covered platform with seats and arrival boards, where people wait for and board pods. Inside: Arrival boards. |
+| Pod lane (open air) | 2 | 94,720 sq ft (8,800 m²) each | The lane where pods pull in, stop at the platform and pull away. |
 
 ### P1-15 · Berth Utility Plant
 
@@ -960,6 +977,42 @@ Floor at 66 ft (20 m) above the deck; 15 ft (4.5 m) floor to floor.
 | Ferrum liaison office | 1 | 640 sq ft (60 m²) | Orders parts from the Deck 8 foundries. |
 | Tea point | 1 | 420 sq ft (39 m²) | A small kitchen with a sink, fridge and drinks machine for staff on this floor. |
 | Records room | 60 | 1,760 sq ft (164 m²) each | Part test papers and histories. |
+
+### P2-05 · Freight Lift to Ferrum
+
+**What it is for:** Heavy-goods lifts carrying parts and stores between the Cruiser Docks and Ferrum on Deck 8.
+
+59 ft (18 m) tall, 2 above deck, 880,700 sq ft (81,820 m²) of rooms. Room plan proposed.
+
+**Look:** A tall concrete hall with a row of big lift doors, each with a lit car number above it.
+
+#### Level 1 · Lift hall
+
+Floor at deck level; 39 ft (12 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Lift car bay 1 | 1 | 99,460 sq ft (9,240 m²) | The doors of one lift car and its loading space. |
+| Lift car bay 2 | 1 | 99,460 sq ft (9,240 m²) | The doors of one lift car and its loading space. |
+| Lift car bay 3 | 1 | 99,460 sq ft (9,240 m²) | The doors of one lift car and its loading space. |
+| Lift car bay 4 | 1 | 99,460 sq ft (9,240 m²) | The doors of one lift car and its loading space. |
+| Lift car bay 5 | 1 | 99,460 sq ft (9,240 m²) | The doors of one lift car and its loading space. |
+| Lift car bay 6 | 1 | 99,460 sq ft (9,240 m²) | The doors of one lift car and its loading space. |
+| Lift car bay 7 | 1 | 99,460 sq ft (9,240 m²) | The doors of one lift car and its loading space. |
+| Lift car bay 8 | 1 | 99,460 sq ft (9,240 m²) | The doors of one lift car and its loading space. |
+| Lift control room | 1 | 650 sq ft (60 m²) | Operators send the lifts and watch every car on screens. |
+| Locker room | 1 | 970 sq ft (90 m²) | Lockers and changing benches for staff arriving for their shift. |
+| Staff toilets and showers | 1 | 1,050 sq ft (98 m²) | Toilets, showers and changing space for the staff. |
+| Holding area | 15 | 2,660 sq ft (247 m²) each | Space for loads or passengers waiting for the next car. |
+
+#### Level 2 · Machine floor
+
+Floor at 39 ft (12 m) above the deck; 20 ft (6 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Lift machinery | 1 | 2,670 sq ft (248 m²) | The motors, brakes and controls that drive the lifts. |
+| Machine gallery | 22 | 1,810 sq ft (168 m²) each | Walkways around the machinery. |
 
 ### P2-06 · Stores Control
 
@@ -1676,6 +1729,27 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 Module repairs, turrets, engines, armour plate; cross-line Dockside stop
 
+### P3-01 · Dockside Station
+
+**What it is for:** The Dockside stop on the cross-line, bringing workers to the cruiser repair yards.
+
+39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 606,000 sq ft (56,300 m²) of rooms. Room plan proposed.
+
+**Look:** A tall station hall of white steel arches and glass, with the line colours running along its eaves.
+
+#### Level 1 · Station
+
+Floor at deck level; 39 ft (12 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Platforms | 1 | 301,300 sq ft (27,990 m²) | The covered platforms where trains stop to pick up and drop off passengers. Inside: Tracks. |
+| Station hall | 1 | 301,600 sq ft (28,020 m²) | The station's hall: ticket gates, departure boards and seats while people wait for the next train. Inside: Departure boards, Ticket gates. |
+| Ticket and information office | 1 | 1,550 sq ft (144 m²) | Staff sell tickets and help passengers find their way. |
+| Station staff room | 1 | 780 sq ft (72 m²) | The station's staff take their breaks here. |
+| Toilets | 1 | 780 sq ft (72 m²) | Public toilets. |
+| Station forecourt (open air) | 1 | 301,300 sq ft (27,990 m²) | Open ground in front of the station where people walk in from the streets. |
+
 ### P3-02 · Module Repair Hall
 
 **What it is for:** The hall where engines, turrets and shield modules lifted out of the cruisers are repaired.
@@ -1926,6 +2000,60 @@ Floor at 20 ft (6 m) above the deck; 15 ft (4.5 m) floor to floor.
 | Tea point | 1 | 650 sq ft (61 m²) | A small kitchen with a sink, fridge and drinks machine for staff on this floor. |
 | Staff toilets and showers | 1 | 750 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
 | Lab | 224 | 2,720 sq ft (253 m²) each | A lab bench room for one test team. |
+
+### P3-07 · Heavy Transporter Depot
+
+**What it is for:** The depot for the heavy carriers that move modules between the berths and the repair yards.
+
+74 ft (22.5 m) tall, 2 above deck, 1,420,200 sq ft (131,940 m²) of rooms. Room plan proposed.
+
+**Look:** A grey ribbed depot hall with clerestory windows and floodlit aprons.
+
+#### Level 1 · Depot floor
+
+Floor at deck level; 59 ft (18 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Transporter bay 1 | 1 | 104,130 sq ft (9,674 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 2 | 1 | 103,880 sq ft (9,651 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 3 | 1 | 104,130 sq ft (9,674 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 4 | 1 | 104,130 sq ft (9,674 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 5 | 1 | 103,880 sq ft (9,651 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 6 | 1 | 104,130 sq ft (9,674 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 7 | 1 | 104,130 sq ft (9,674 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 8 | 1 | 103,880 sq ft (9,651 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 9 | 1 | 104,130 sq ft (9,674 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 10 | 1 | 104,130 sq ft (9,674 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 11 | 1 | 103,880 sq ft (9,651 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 12 | 1 | 104,130 sq ft (9,674 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Depot control room | 1 | 650 sq ft (60 m²) | Controllers plan which vehicle goes out next and track each one. |
+| Workshop | 1 | 2,420 sq ft (225 m²) | Fitters repair motors, brakes and doors. |
+| Locker room | 1 | 970 sq ft (90 m²) | Lockers and changing benches for staff arriving for their shift. |
+| Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
+| Parts store | 40 | 2,030 sq ft (188 m²) each | Spare parts on racks. |
+
+#### Level 2 · Gallery floor
+
+Floor at 59 ft (18 m) above the deck; 15 ft (4.5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Transporter bay 1 | 1 | 104,130 sq ft (9,674 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 2 | 1 | 103,880 sq ft (9,651 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 3 | 1 | 104,130 sq ft (9,674 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 4 | 1 | 104,130 sq ft (9,674 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 5 | 1 | 103,880 sq ft (9,651 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 6 | 1 | 104,130 sq ft (9,674 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 7 | 1 | 104,130 sq ft (9,674 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 8 | 1 | 103,880 sq ft (9,651 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 9 | 1 | 104,130 sq ft (9,674 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 10 | 1 | 104,130 sq ft (9,674 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 11 | 1 | 103,880 sq ft (9,651 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Transporter bay 12 | 1 | 104,130 sq ft (9,674 m²) | One bay for a heavy carrier that moves modules to and from the berths. |
+| Crew room | 1 | 750 sq ft (69 m²) | Drivers and fitters rest between shifts. |
+| Tea point | 1 | 490 sq ft (45 m²) | A small kitchen with a sink, fridge and drinks machine for staff on this floor. |
+| Offices | 83 | 1,020 sq ft (95 m²) each | Depot offices. |
 
 ### P3-08 · Yard Crane Depot
 
@@ -4434,6 +4562,27 @@ Floor at 26 ft (8 m) above the deck; 15 ft (4.5 m) floor to floor.
 | Tea point | 1 | 410 sq ft (38 m²) | A small kitchen with a sink, fridge and drinks machine for staff on this floor. |
 | Offices | 90 | 970 sq ft (90 m²) each | Offices. |
 
+### P5-04 · Dock Station Entrance
+
+**What it is for:** The starboard entrance to Keelway Port station.
+
+39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 417,700 sq ft (38,810 m²) of rooms. Room plan proposed.
+
+**Look:** A gunmetal station shed with a long glazed roof over the platforms and a lit name band over the forecourt.
+
+#### Level 1 · Station
+
+Floor at deck level; 39 ft (12 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Platforms | 1 | 207,500 sq ft (19,280 m²) | The covered platforms where trains stop to pick up and drop off passengers. Inside: Tracks. |
+| Station hall | 1 | 207,100 sq ft (19,240 m²) | The station's hall: ticket gates, departure boards and seats while people wait for the next train. Inside: Departure boards, Ticket gates. |
+| Ticket and information office | 1 | 1,550 sq ft (144 m²) | Staff sell tickets and help passengers find their way. |
+| Station staff room | 1 | 780 sq ft (72 m²) | The station's staff take their breaks here. |
+| Toilets | 1 | 780 sq ft (72 m²) | Public toilets. |
+| Station forecourt (open air) | 1 | 207,500 sq ft (19,280 m²) | Open ground in front of the station where people walk in from the streets. |
+
 ### P5-05 · Fleet Plaza
 
 **What it is for:** The square in front of the Fleet Admiral's Office.
@@ -5558,6 +5707,23 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 | Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
 | Consulting room | 320 | 580 sq ft (54 m²) each | A doctor's room for appointments and check-ups. |
 
+### P6-08 · Dockside Pod Stop
+
+**What it is for:** The pod stop serving Dockside and the plaza.
+
+16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 45,210 sq ft (4,200 m²) of rooms. Room plan proposed.
+
+**Look:** A long glass-roofed platform between two pod lanes, with blue edge lights and arrival boards.
+
+#### Level 1 · Stop
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Pod platform | 1 | 45,210 sq ft (4,200 m²) | A covered platform with seats and arrival boards, where people wait for and board pods. Inside: Arrival boards. |
+| Pod lane (open air) | 2 | 90,420 sq ft (8,400 m²) each | The lane where pods pull in, stop at the platform and pull away. |
+
 ### P6-09 · Dockside Utility Plant
 
 **What it is for:** The utility plant for Dockside.
@@ -6188,3 +6354,165 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 | Play area (open air) | 1 | 544,000 sq ft (50,540 m²) | Swings and climbing frames. |
 | Paths and benches (open air) | 1 | 543,400 sq ft (50,480 m²) | Paved paths with benches and lamps that lead through the small dockside park. |
 | Seating corner (open air) | 1 | 543,500 sq ft (50,490 m²) | Benches under trees. |
+
+### P6-29 · Dockside Neighbourhood Hub 1
+
+**What it is for:** A neighbourhood hub for the homes of Dockside: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
+
+30 ft (9.2 m) tall, 2 above deck, 54,450 sq ft (5,059 m²) of rooms. Room plan proposed.
+
+**Look:** A friendly corner building in pale brick with green awnings, a red fire post door and a lit pharmacy cross.
+
+#### Level 1 · Ground floor
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Grocer and food hall | 1 | 3,150 sq ft (293 m²) | The neighbourhood's grocer and a food hall with hot counters, so fresh food is a short walk from every home. |
+| Café | 1 | 2,640 sq ft (245 m²) | A café and meeting place for the neighbourhood, open from early till late. |
+| Pharmacy and first aid | 1 | 2,470 sq ft (230 m²) | A pharmacist hands out medicines and gives first aid; a defibrillator by the door. |
+| Police post | 1 | 1,330 sq ft (124 m²) | A small police post with a front desk, where two officers are on duty round the clock. |
+| Fire post appliance bay | 1 | 1,890 sq ft (176 m²) | A fire post with one fast rescue appliance and its crew, for fires and rescues in the neighbourhood. |
+| Fire post crew room | 1 | 2,440 sq ft (227 m²) | The fire post crew rest and eat here between calls. |
+| Community and civic desk | 1 | 1,440 sq ft (134 m²) | A city desk where residents register, report problems, book rooms and get help from the city. |
+| Parcel lockers | 1 | 1,830 sq ft (170 m²) | Lockers where residents collect parcels day or night. |
+| Pod stop | 1 | 1,910 sq ft (178 m²) | A covered pod stop at the hub's kerb, with seats and arrival boards, linking the neighbourhood to the Keelway and the rest of the deck. |
+| Toilets | 1 | 970 sq ft (90 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Cleaners' room | 1 | 2,470 sq ft (230 m²) | Cleaning machines, supplies and a sink for the building's cleaning crew. |
+| Shop unit | 3 | 1,560 sq ft (145 m²) each | A small shop: bakery, hairdresser, repairs or flowers. |
+
+#### Level 2 · Upper floor
+
+Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Family clinic | 1 | 1,430 sq ft (133 m²) | A doctors' and nurses' clinic for the neighbourhood: check-ups, vaccinations and minor treatment. |
+| Clinic waiting room | 1 | 1,910 sq ft (178 m²) | Where patients wait to be seen. |
+| Community hall | 1 | 2,450 sq ft (227 m²) | A hall residents book for meetings, classes, parties and the orientation talks for new arrivals. |
+| Meeting room | 2 | 1,900 sq ft (177 m²) each | A small room for meetings and tutoring. |
+| Hub manager's office | 1 | 1,890 sq ft (176 m²) | The hub manager runs the building and the community bookings. |
+| Toilets | 1 | 2,440 sq ft (227 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Plant room | 1 | 1,440 sq ft (134 m²) | Air handling units, pumps and electrical boards that keep this floor running. |
+| Community room | 7 | 1,690 sq ft (157 m²) each | A room residents can book: clubs, classes and children's groups. |
+
+### P6-30 · Dockside Neighbourhood Hub 2
+
+**What it is for:** A neighbourhood hub for the homes of Dockside: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
+
+30 ft (9.2 m) tall, 2 above deck, 54,450 sq ft (5,059 m²) of rooms. Room plan proposed.
+
+**Look:** A warm two-storey hub in tan stone and glass, its café spilling into a planted courtyard, with a blue police lamp and a red fire bay door at one corner.
+
+#### Level 1 · Ground floor
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Grocer and food hall | 1 | 2,620 sq ft (243 m²) | The neighbourhood's grocer and a food hall with hot counters, so fresh food is a short walk from every home. |
+| Café | 1 | 3,150 sq ft (293 m²) | A café and meeting place for the neighbourhood, open from early till late. |
+| Pharmacy and first aid | 1 | 1,910 sq ft (178 m²) | A pharmacist hands out medicines and gives first aid; a defibrillator by the door. |
+| Police post | 1 | 1,910 sq ft (178 m²) | A small police post with a front desk, where two officers are on duty round the clock. |
+| Fire post appliance bay | 1 | 1,890 sq ft (175 m²) | A fire post with one fast rescue appliance and its crew, for fires and rescues in the neighbourhood. |
+| Fire post crew room | 1 | 2,440 sq ft (227 m²) | The fire post crew rest and eat here between calls. |
+| Community and civic desk | 1 | 1,440 sq ft (134 m²) | A city desk where residents register, report problems, book rooms and get help from the city. |
+| Parcel lockers | 1 | 1,420 sq ft (132 m²) | Lockers where residents collect parcels day or night. |
+| Pod stop | 1 | 2,320 sq ft (216 m²) | A covered pod stop at the hub's kerb, with seats and arrival boards, linking the neighbourhood to the Keelway and the rest of the deck. |
+| Toilets | 1 | 940 sq ft (88 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Cleaners' room | 1 | 1,910 sq ft (178 m²) | Cleaning machines, supplies and a sink for the building's cleaning crew. |
+| Shop unit | 3 | 1,750 sq ft (163 m²) each | A small shop: bakery, hairdresser, repairs or flowers. |
+
+#### Level 2 · Upper floor
+
+Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Family clinic | 1 | 1,430 sq ft (133 m²) | A doctors' and nurses' clinic for the neighbourhood: check-ups, vaccinations and minor treatment. |
+| Clinic waiting room | 1 | 1,500 sq ft (140 m²) | Where patients wait to be seen. |
+| Community hall | 1 | 2,830 sq ft (263 m²) | A hall residents book for meetings, classes, parties and the orientation talks for new arrivals. |
+| Meeting room | 2 | 1,910 sq ft (178 m²) each | A small room for meetings and tutoring. |
+| Hub manager's office | 1 | 1,890 sq ft (175 m²) | The hub manager runs the building and the community bookings. |
+| Toilets | 1 | 2,440 sq ft (227 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Plant room | 1 | 1,440 sq ft (134 m²) | Air handling units, pumps and electrical boards that keep this floor running. |
+| Community room | 7 | 1,690 sq ft (157 m²) each | A room residents can book: clubs, classes and children's groups. |
+
+### P6-31 · Dockside Neighbourhood Hub 3
+
+**What it is for:** A neighbourhood hub for the homes of Dockside: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
+
+30 ft (9.2 m) tall, 2 above deck, 54,450 sq ft (5,059 m²) of rooms. Room plan proposed.
+
+**Look:** A warm two-storey hub in tan stone and glass, its café spilling into a planted courtyard, with a blue police lamp and a red fire bay door at one corner.
+
+#### Level 1 · Ground floor
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Grocer and food hall | 1 | 3,150 sq ft (293 m²) | The neighbourhood's grocer and a food hall with hot counters, so fresh food is a short walk from every home. |
+| Café | 1 | 2,640 sq ft (245 m²) | A café and meeting place for the neighbourhood, open from early till late. |
+| Pharmacy and first aid | 1 | 2,470 sq ft (230 m²) | A pharmacist hands out medicines and gives first aid; a defibrillator by the door. |
+| Police post | 1 | 1,330 sq ft (124 m²) | A small police post with a front desk, where two officers are on duty round the clock. |
+| Fire post appliance bay | 1 | 1,890 sq ft (176 m²) | A fire post with one fast rescue appliance and its crew, for fires and rescues in the neighbourhood. |
+| Fire post crew room | 1 | 2,440 sq ft (227 m²) | The fire post crew rest and eat here between calls. |
+| Community and civic desk | 1 | 1,440 sq ft (134 m²) | A city desk where residents register, report problems, book rooms and get help from the city. |
+| Parcel lockers | 1 | 1,830 sq ft (170 m²) | Lockers where residents collect parcels day or night. |
+| Pod stop | 1 | 1,910 sq ft (178 m²) | A covered pod stop at the hub's kerb, with seats and arrival boards, linking the neighbourhood to the Keelway and the rest of the deck. |
+| Toilets | 1 | 970 sq ft (90 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Cleaners' room | 1 | 2,470 sq ft (230 m²) | Cleaning machines, supplies and a sink for the building's cleaning crew. |
+| Shop unit | 3 | 1,560 sq ft (145 m²) each | A small shop: bakery, hairdresser, repairs or flowers. |
+
+#### Level 2 · Upper floor
+
+Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Family clinic | 1 | 1,430 sq ft (133 m²) | A doctors' and nurses' clinic for the neighbourhood: check-ups, vaccinations and minor treatment. |
+| Clinic waiting room | 1 | 1,910 sq ft (178 m²) | Where patients wait to be seen. |
+| Community hall | 1 | 2,450 sq ft (227 m²) | A hall residents book for meetings, classes, parties and the orientation talks for new arrivals. |
+| Meeting room | 2 | 1,900 sq ft (177 m²) each | A small room for meetings and tutoring. |
+| Hub manager's office | 1 | 1,890 sq ft (176 m²) | The hub manager runs the building and the community bookings. |
+| Toilets | 1 | 2,440 sq ft (227 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Plant room | 1 | 1,440 sq ft (134 m²) | Air handling units, pumps and electrical boards that keep this floor running. |
+| Community room | 7 | 1,690 sq ft (157 m²) each | A room residents can book: clubs, classes and children's groups. |
+
+### P6-32 · Dockside Neighbourhood School 1
+
+**What it is for:** A neighbourhood school for the children of Dockside, from nursery to 16, round a sunny playground, within a 10-minute walk of every home near it.
+
+28 ft (8.5 m) tall, 2 above deck, 105,100 sq ft (9,764 m²) of rooms. Room plan proposed.
+
+**Look:** A two-storey school in pale brick with a planted roof and a colourful entrance canopy.
+
+#### Level 1 · Ground floor
+
+Floor at deck level; 15 ft (4.5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| School hall | 1 | 9,670 sq ft (899 m²) | The school hall for assemblies, sport, lunch and shows. |
+| Entrance and office | 1 | 830 sq ft (77 m²) | Parents and visitors are met here; the school runs from this office. |
+| Kitchen | 1 | 1,070 sq ft (100 m²) | Cooks school lunches. |
+| Nurse's room | 1 | 340 sq ft (31 m²) | First aid and medicines for pupils. |
+| Toilets | 1 | 640 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Nursery room | 1 | 970 sq ft (90 m²) | Play-based learning for the youngest children. |
+| Classroom | 15 | 2,060 sq ft (192 m²) each | A classroom for 28 children aged 5 to 11. |
+| Small group room | 15 | 860 sq ft (80 m²) each | Teaching small groups. |
+| Playground (open air) | 1 | 6,000 sq ft (557 m²) | A safe playground with a climbing frame, a garden and shade trees. |
+
+#### Level 2 · Upper floor
+
+Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Staff room | 1 | 860 sq ft (80 m²) | Teachers' lounge and workroom. |
+| Library | 1 | 1,290 sq ft (120 m²) | Books, reading corners and computers. |
+| Toilets | 1 | 640 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Classroom | 13 | 1,550 sq ft (144 m²) each | A classroom for 28 children aged 11 to 16. |
+| Specialist room | 12 | 2,070 sq ft (192 m²) each | A room for art, music, science or computing. |

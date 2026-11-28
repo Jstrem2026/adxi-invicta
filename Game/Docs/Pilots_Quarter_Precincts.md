@@ -162,6 +162,8 @@ Streets: Keelway, 328 ft (100 m); Port Commons Road, 131 ft (40 m); Starboard Co
 | Commons Shops 11 | 1,132 × 883 ft (345 × 269 m) | **Canon** · shops with flats above · shape: L-shape | D5F6P3B18A3 |
 | Pocket Park 11 | 469 × 1,378 ft (143 × 420 m) | **Canon** · small park · shape: rounded corners | D5F6P3B19A2 |
 | Commons Shops 12 | 1,444 × 991 ft (440 × 302 m) | **Canon** · shops with flats above · shape: courtyard | D5F6P3B20A3 |
+| Pilots' Commons Neighbourhood Hub 1 | 210 × 157 ft (64 × 48 m) | **Proposed** by the systems build · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
+| Pilots' Commons Neighbourhood Hub 2 | 157 × 210 ft (48 × 64 m) | **Proposed** by the systems build · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
 
 ## P4 · Port Homes — F63 to F67, lanes A–L
 
@@ -232,6 +234,11 @@ Streets: Keelway, 328 ft (100 m); F64 Street, 98 ft (30 m).
 | Station Garden 3 | 1,394 × 292 ft (425 × 89 m) | **Canon** · garden by the station · shape: rounded corners | D5F6P5B1A2 |
 | Station Garden 4 | 2,090 × 2,100 ft (637 × 640 m) | **Canon** · garden by the station · shape: rounded corners | D5F6P5B5A3 |
 | Station Garden 5 | 1,178 × 1,499 ft (359 × 457 m) | **Canon** · garden by the station · shape: rounded corners | D5F6P5B6A3 |
+| Quarter Station Service Shaft | 197 × 164 ft (60 × 50 m) | **Proposed** by the systems build · service shaft and water risers (systems build) |  |
+| Quarter Station Neighbourhood Hub 1 | 210 × 157 ft (64 × 48 m) | **Proposed** by the systems build · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
+| Quarter Station Neighbourhood Hub 2 | 210 × 157 ft (64 × 48 m) | **Proposed** by the systems build · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
+| Quarter Station Neighbourhood School 1 | 236 × 315 ft (72 × 96 m) | **Proposed** by the systems build · neighbourhood school (systems build: a school within a 10-minute walk) |  |
+| Quarter Station Neighbourhood School 2 | 236 × 315 ft (72 × 96 m) | **Proposed** by the systems build · neighbourhood school (systems build: a school within a 10-minute walk) |  |
 
 ## P6 · Starboard Homes — F63 to F67, lanes N–Y
 
@@ -405,6 +412,8 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P3-40 Commons Shops 11**: A block in the Pilots' Commons with shops at street level and flats above, part of the Quarter's busy town centre.
 - **P3-41 Pocket Park 11**: A small park in the Pilots' Commons with seating and greenery, a quiet spot between the streets.
 - **P3-42 Commons Shops 12**: A block in the Pilots' Commons with shops at street level and flats above, part of the Quarter's busy town centre.
+- **P3-43 Pilots' Commons Neighbourhood Hub 1**: A neighbourhood hub for the homes of Pilots' Commons: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
+- **P3-44 Pilots' Commons Neighbourhood Hub 2**: A neighbourhood hub for the homes of Pilots' Commons: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
 
 ### P4 Port Homes
 
@@ -463,6 +472,11 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P5-11 Station Garden 3**: A garden by the station in the Quarter Station, a green place to wait or meet.
 - **P5-12 Station Garden 4**: A garden by the station in the Quarter Station, a green place to wait or meet.
 - **P5-13 Station Garden 5**: A garden by the station in the Quarter Station, a green place to wait or meet.
+- **P5-14 Quarter Station Service Shaft**: The Quarter Station's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
+- **P5-15 Quarter Station Neighbourhood Hub 1**: A neighbourhood hub for the homes of Quarter Station: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
+- **P5-16 Quarter Station Neighbourhood Hub 2**: A neighbourhood hub for the homes of Quarter Station: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
+- **P5-17 Quarter Station Neighbourhood School 1**: A neighbourhood school for the children of Quarter Station, from nursery to 16, round a sunny playground, within a 10-minute walk of every home near it.
+- **P5-18 Quarter Station Neighbourhood School 2**: A neighbourhood school for the children of Quarter Station, from nursery to 16, round a sunny playground, within a 10-minute walk of every home near it.
 
 ### P6 Starboard Homes
 

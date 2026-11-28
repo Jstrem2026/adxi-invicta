@@ -38,6 +38,7 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Rim Garden 1 | 545 × 1,050 ft (166 × 320 m) | **Canon** · garden on the plaza ring · shape: rounded corners | D5F1P1B3A2 |
 | Plaza Pavilion 1 | 974 × 531 ft (297 × 162 m) | **Canon** · kiosks and seating · shape: oval | D5F1P1B4A2 |
 | Rim Garden 2 | 778 × 1,148 ft (237 × 350 m) | **Canon** · garden on the plaza ring · shape: rounded corners | D5F1P1B5A2 |
+| Governor's Quarter Service Shaft | 164 × 197 ft (50 × 60 m) | **Proposed** by the systems build · service shaft and water risers (systems build) |  |
 
 ## P2 · Station Quarter — F48.4 to F52, lanes M–Q
 
@@ -56,6 +57,7 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Plaza Pavilion 1 | 892 × 1,237 ft (272 × 377 m) | **Canon** · kiosks and seating · shape: rounded corners | D5F1P2B5A2 |
 | Rim Garden 2 | 653 × 312 ft (199 × 95 m) | **Canon** · garden on the plaza ring · shape: rounded corners | D5F1P2B7A2 |
 | Plaza Pavilion 2 | 1,362 × 1,549 ft (415 × 472 m) | **Canon** · kiosks and seating · shape: rounded corners | D5F1P2B8A1 |
+| Station Quarter Service Shaft | 197 × 164 ft (60 × 50 m) | **Proposed** by the systems build · service shaft and water risers (systems build) |  |
 
 ## P3 · Guild Quarter — F52 to F55.6, lanes I–M
 
@@ -72,6 +74,7 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Guild Court | 341 × 1,444 ft (104 × 440 m) | **Canon** · the guild's courtyard · shape: rounded corners | D5F1P3B5A1 |
 | Rim Garden 1 | 656 × 719 ft (200 × 219 m) | **Canon** · garden on the plaza ring · shape: rounded corners | D5F1P3B2A2 |
 | Plaza Pavilion 1 | 2,362 × 2,100 ft (720 × 640 m) | **Canon** · kiosks and seating · shape: rounded corners | D5F1P3B6A1 |
+| Guild Quarter Service Shaft | 197 × 164 ft (60 × 50 m) | **Proposed** by the systems build · service shaft and water risers (systems build) |  |
 
 ## P4 · Rim Gardens — F52 to F55.6, lanes M–Q
 
@@ -108,6 +111,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P1-07 Rim Garden 1**: A garden on the ring around the Spine Atrium in the Governor's Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
 - **P1-08 Plaza Pavilion 1**: A light pavilion with kiosks and seating in the Governor's Quarter, where people buy a drink or snack and rest while crossing the plaza.
 - **P1-09 Rim Garden 2**: A garden on the ring around the Spine Atrium in the Governor's Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
+- **P1-10 Governor's Quarter Service Shaft**: The Governor's Quarter's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
 
 ### P2 Station Quarter
 
@@ -120,6 +124,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P2-07 Plaza Pavilion 1**: A light pavilion with kiosks and seating in the Station Quarter, where people buy a drink or snack and rest while crossing the plaza.
 - **P2-08 Rim Garden 2**: A garden on the ring around the Spine Atrium in the Station Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
 - **P2-09 Plaza Pavilion 2**: A light pavilion with kiosks and seating in the Station Quarter, where people buy a drink or snack and rest while crossing the plaza.
+- **P2-10 Station Quarter Service Shaft**: The Station Quarter's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
 
 ### P3 Guild Quarter
 
@@ -130,6 +135,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P3-05 Guild Court**: The guild's open courtyard, used for gatherings, ceremonies and as a quiet place for members.
 - **P3-06 Rim Garden 1**: A garden on the ring around the Spine Atrium in the Guild Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
 - **P3-07 Plaza Pavilion 1**: A light pavilion with kiosks and seating in the Guild Quarter, where people buy a drink or snack and rest while crossing the plaza.
+- **P3-08 Guild Quarter Service Shaft**: The Guild Quarter's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
 
 ### P4 Rim Gardens
 
