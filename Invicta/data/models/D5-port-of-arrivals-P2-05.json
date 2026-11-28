@@ -1,0 +1,184 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-port-of-arrivals-P2-05",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  1140.0,
+  113.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. Canon (Jordan, 28 Nov 2026).",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Apron",
+   "z_m": 0.0,
+   "height_m": 4.0,
+   "status": "canon"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Gate service stands",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     1140.0,
+     0.0
+    ],
+    [
+     1140.0,
+     48.4
+    ],
+    [
+     0.0,
+     48.4
+    ]
+   ],
+   "about": "The stands behind each gate where ground crews meet a docked shuttle: baggage off and on, fuel, water, power and cleaning.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E002",
+   "type": "fixture",
+   "name": "Ground power and water points",
+   "level": "L1",
+   "outline_m": [
+    [
+     22.8,
+     4.8
+    ],
+    [
+     1117.2,
+     4.8
+    ],
+    [
+     1117.2,
+     8.7
+    ],
+    [
+     22.8,
+     8.7
+    ]
+   ],
+   "about": "Power, water and air hook-ups for the shuttles at each gate.",
+   "parent": "E001",
+   "status": "canon"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Baggage cart lanes",
+   "level": "L1",
+   "outline_m": [
+    [
+     1140.0,
+     48.4
+    ],
+    [
+     1140.0,
+     80.7
+    ],
+    [
+     0.0,
+     80.7
+    ],
+    [
+     0.0,
+     48.4
+    ]
+   ],
+   "about": "Lanes where baggage tugs pull carts between the gates and the Baggage Hall.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E004",
+   "type": "room",
+   "name": "Ground crew shelter",
+   "level": "L1",
+   "outline_m": [
+    [
+     7.5,
+     75.3
+    ],
+    [
+     7.5,
+     67.3
+    ],
+    [
+     16.8,
+     67.3
+    ],
+    [
+     16.8,
+     75.3
+    ]
+   ],
+   "about": "Ground crews wait here between shuttles, out of the way.",
+   "status": "canon"
+  },
+  {
+   "id": "E005",
+   "type": "room",
+   "name": "Apron supervisor's booth",
+   "level": "L1",
+   "outline_m": [
+    [
+     16.8,
+     75.3
+    ],
+    [
+     16.8,
+     67.3
+    ],
+    [
+     21.5,
+     67.3
+    ],
+    [
+     21.5,
+     75.3
+    ]
+   ],
+   "about": "The apron supervisor sends crews and tugs to each gate.",
+   "status": "canon"
+  },
+  {
+   "id": "E006",
+   "type": "zone",
+   "name": "Fuel and service truck lanes",
+   "level": "L1",
+   "outline_m": [
+    [
+     1140.0,
+     80.7
+    ],
+    [
+     1140.0,
+     113.0
+    ],
+    [
+     0.0,
+     113.0
+    ],
+    [
+     0.0,
+     80.7
+    ]
+   ],
+   "about": "Lanes for fuel trucks, catering vans and cleaning carts, kept apart from baggage.",
+   "outdoor": true,
+   "status": "canon"
+  }
+ ],
+ "updated": "2026-11-28"
+}

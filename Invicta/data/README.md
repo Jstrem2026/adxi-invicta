@@ -94,8 +94,8 @@ The website and the exports get the plan with its fabric added (`"schema": "invi
 | `walls` | one per floor and kind: `kind` (`exterior` 1 ft (0.30 m), `core` 10 in (0.25 m), `interior` 4-7/8 in (0.12 m)), `thickness_m`, `height_m`, `lines_m` = `[[x1, y1, x2, y2], ...]` (centre lines) |
 | `door`, `opening` | `line_m` (where it sits in its wall), `width_m`, `height_m`, `name` (`Door`, `Stair door`, `Entrance`, `Outside door`, `Opening`). Doors 3 ft x 6 ft 8 in (0.91 x 2.03 m), 7 ft (2.13 m) under 9 ft ceilings; double doors 6 x 7 ft (1.83 x 2.13 m); entrances 6 x 8 ft (1.83 x 2.44 m), facing the street |
 | `windows` | one per floor: `sill_m`, `head_m`, `pane_width_m`, `spacing_m`, `lines_m` = `[[x1, y1, x2, y2, panes], ...]` |
-| `stair` | `level` to `to_level`, `outline_m`, `risers`, `riser_m` (at most 7 in (0.178 m)), `tread_m` 11 in (0.279 m), no flight climbing more than 12 ft (3.66 m), `turns` (half-turns within the floor: 1 normally, more for a tall floor), `flights` (2 per turn, at least 3 risers each), `flight_width_m` (3 ft 11 in (1.2 m), down to 44 in (1.12 m) in a tight core), `landing_m`, `fits`, `core` |
-| `lift` | `levels`, `outline_m` (8 ft 6 in (2.6 m) square), `core` |
+| `stair` | `open_side`, `open_end`, `open_start` (sides open to the core floor, not against a core wall), `guards` (`[{level, line_m}]`: guard lines round the well, the open sides and the stairwell on the top floor; Walk mode can't pass them), `level` to `to_level`, `outline_m`, `risers`, `riser_m` (at most 7 in (0.178 m)), `tread_m` 11 in (0.279 m), no flight climbing more than 12 ft (3.66 m), `turns` (half-turns within the floor: 1 normally, more for a tall floor), `flights` (2 per turn, at least 3 risers each), `flight_width_m` (3 ft 11 in (1.2 m), down to 44 in (1.12 m) in a tight core), `landing_m`, `fits`, `core` |
+| `lift` | `levels`, `outline_m` (8 ft 6 in (2.6 m) square), `core`, `door_m` (where its sliding doors sit, 42 in (1.07 m) wide, on the side facing the core floor), `door_height_m` 7 ft (2.13 m) |
 | `slab` | `level`, `z_m`, `outline_m`, `holes_m` (stairs and lifts), `thickness_m` 1 ft (0.30 m) |
 
 Sizes come from `data/standards.json` (Jordan, 28 Nov 2026: US building standards from the IBC, ADA and AASHTO,
@@ -105,6 +105,14 @@ between decks; people and vehicles go deck to deck by fast elevators and telepor
 
 The 3D view's Walk mode (`web/walk.js`) walks these plans as a person: walls and windows stop you, doors and
 openings let you through, gravity keeps you on the floor, stairs carry you up and down, and lifts change floors.
+
+Stairs and lifts in 3D (Jordan, 28 Nov 2026: "fucked up stairs. fix them", "that should look and work like an elevator"):
+each flight is a sloping concrete slab with its steps on top; landings that stand free of the core walls sit on columns;
+a handrail runs 36 in (0.914 m) above the nosings, fixed to the wall or on a 42 in (1.067 m) guard of balusters 4 in
+(0.1 m) apart at every open side. A lift is a shaft with walls, sliding steel doors and a lit call button on every
+floor, and a cab that moves: stand at the doors to call it, step in, pick a floor on the panel, and it rides there at
+350 ft a minute (1.75 m/s). Closed doors are solid. Sizes and speed are in `data/standards.json` (`building.lifts`).
+Roads, streets and lanes with no plan are drawn as paving and walked on; Walk mode names the ground you stand on.
 
 The plan also gets `fabric`: how many elements were worked out, the entrances, and how many spaces can't be
 reached or stairs don't fit (the scan lists those by building).

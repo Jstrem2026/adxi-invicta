@@ -2,7 +2,7 @@
 
 Deck 5 · Port of Arrivals. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**131 buildings, 12,096 rooms.**
+**139 buildings, 12,112 rooms.**
 
 This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
@@ -131,6 +131,42 @@ Floor at deck level; 49 ft (15 m) floor to floor.
 | Gate G16 | 2 | 19,380 sq ft (1,800 m²) each | A covered gate where one passenger shuttle docks; its passengers step off and walk to the Hall of Arrivals. Inside: Craft door, Tool room, Staff door. |
 | Row end (open air) | 4 | 22,600 sq ft (2,100 m²) each | Open ground at the end of the row, kept clear for walkways and fire access. |
 | Gate gap (open air) | 14 | 12,920 sq ft (1,200 m²) each | A 66 ft (20 m) gap between two gate sheds, kept clear for walkways, fire access and service cables. |
+
+### P2-04 · Gate Concourse
+
+**What it is for:** A covered walkway running behind all sixteen gates. Passengers walk along it from their shuttle to the Hall of Arrivals, and staff use it to move between gates without crossing the aprons.
+
+20 ft (6 m) tall, 1 (covered walkway, 20 ft (6 m) clear), 368,100 sq ft (34,200 m²) of rooms. Room plan canon.
+
+**Look:** A long, light covered walkway with a glazed roof on slim steel frames, two moving walkways down its length and white light lines along the edges. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
+
+#### Level 1 · Concourse
+
+Floor at deck level; 20 ft (6 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Gate Concourse walkway | 1 | 368,100 sq ft (34,200 m²) | The covered walkway behind all sixteen gates: passengers walk from their shuttle to the Hall of Arrivals, and staff move between gates without crossing the aprons. Inside: Moving walkway (to the Hall), Moving walkway (to the gates). |
+
+### P2-05 · Apron yards
+
+**What it is for:** The working ground behind the gates where baggage carts, fuel trucks and ground crews serve each docked shuttle. Passengers never come here; it keeps the turnaround work off the concourse.
+
+13 ft (4 m) tall, open apron (no roof); one crew shelter, 1,210 sq ft (112 m²) of rooms. Room plan canon.
+
+**Look:** Grey working aprons with yellow lane lines and stand markings, floodlit, with a small lit crew shelter.
+
+#### Level 1 · Apron
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Ground crew shelter | 1 | 800 sq ft (74 m²) | Ground crews wait here between shuttles, out of the way. |
+| Apron supervisor's booth | 1 | 400 sq ft (38 m²) | The apron supervisor sends crews and tugs to each gate. |
+| Gate service stands (open air) | 1 | 593,900 sq ft (55,180 m²) | The stands behind each gate where ground crews meet a docked shuttle: baggage off and on, fuel, water, power and cleaning. Inside: Ground power and water points. |
+| Baggage cart lanes (open air) | 1 | 396,300 sq ft (36,820 m²) | Lanes where baggage tugs pull carts between the gates and the Baggage Hall. |
+| Fuel and service truck lanes (open air) | 1 | 396,300 sq ft (36,820 m²) | Lanes for fuel trucks, catering vans and cleaning carts, kept apart from baggage. |
 
 ### P2-07 · Arrivals Forecourt
 
@@ -1809,6 +1845,23 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 | Water garden (open air) | 1 | 424,000 sq ft (39,390 m²) | Shallow pools and fountains with stepping stones. |
 | Promenade (open air) | 1 | 848,600 sq ft (78,840 m²) | A wide tree-lined walk through the park for travellers stretching their legs between flights. |
 
+### P6-09 · Pod Stop
+
+**What it is for:** The local pod stop serving the concourse's hotels and shops.
+
+16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 310,000 sq ft (28,800 m²) of rooms. Room plan canon.
+
+**Look:** A long glass-roofed platform between two pod lanes, with blue edge lights and arrival boards. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
+
+#### Level 1 · Stop
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Pod platform | 1 | 310,000 sq ft (28,800 m²) | A covered platform with seats and arrival boards, where people from the hotels and shops wait for and board pods. Inside: Arrival boards. |
+| Pod lane (open air) | 2 | 620,000 sq ft (57,600 m²) each | The lane where pods pull in, stop at the platform and pull away. |
+
 ### P6-10 · Grand Port Hotel
 
 **What it is for:** The port's flagship hotel, where important visitors, officials and wealthy travellers stay when they arrive aboard.
@@ -2350,6 +2403,27 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 | Pod parking and charging 3 | 1 | 361,700 sq ft (33,600 m²) | Pods park and charge. |
 | Pod parking and charging 4 | 1 | 361,700 sq ft (33,600 m²) | Pods park and charge. |
 
+### P7-08 · Pod & Taxi Rank
+
+**What it is for:** The rank where pods and taxis queue to pick up travellers leaving the station.
+
+16 ft (5 m) tall, 1 (covered pickup island) and open queue lanes, 829,300 sq ft (77,050 m²) of rooms. Room plan canon.
+
+**Look:** Wide rows of queue lanes with lane lights leading to a long glass-roofed pickup island. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
+
+#### Level 1 · Rank
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Pickup island | 1 | 828,300 sq ft (76,950 m²) | A covered island where travellers leaving the station line up and get into the next pod or taxi. Inside: Queue rails. |
+| Rank dispatcher's booth | 1 | 690 sq ft (64 m²) | The dispatcher keeps the lines moving and helps travellers with bags. |
+| Drivers' rest room | 1 | 340 sq ft (32 m²) | Taxi drivers rest here between fares. |
+| Pod queue lanes (open air) | 1 | 2,486,800 sq ft (231,030 m²) | Lanes where empty pods queue in line, moving up as each one fills. |
+| Taxi queue lanes (open air) | 1 | 2,486,800 sq ft (231,030 m²) | Lanes where taxis queue in line for the pickup island. |
+| Exit lanes (open air) | 1 | 1,657,500 sq ft (153,990 m²) | Lanes that carry full pods and taxis out of the rank to the street. |
+
 ### P7-09 · Station Utility Plant
 
 **What it is for:** The station's utility plant, supplying power, fresh air and cooling to the platforms and halls.
@@ -2444,6 +2518,22 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 | Event lawn (open air) | 1 | 762,900 sq ft (70,870 m²) | Grass for markets, music and gatherings in the square. |
 | Tree-lined edge (open air) | 1 | 762,900 sq ft (70,870 m²) | A row of trees and benches along the edge of the square. |
 | Bike and scooter racks (open air) | 1 | 762,600 sq ft (70,850 m²) | Racks and charging points for bikes and scooters. |
+
+### P7-12 · Station Walk
+
+**What it is for:** A covered moving walkway linking the station to the port's terminals and concourse.
+
+20 ft (6 m) tall, 1 (covered walkway, 20 ft (6 m) clear), 258,300 sq ft (24,000 m²) of rooms. Room plan canon.
+
+**Look:** A glazed covered walkway with two moving walkways and white light lines. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
+
+#### Level 1 · Walk
+
+Floor at deck level; 20 ft (6 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Station Walk walkway | 1 | 258,300 sq ft (24,000 m²) | The covered walkway between the Keelway Port Station and the port's terminals and concourse. Inside: Moving walkway (to the station), Moving walkway (to the terminals). |
 
 ### P7-13 · Keelway Port Station
 
@@ -3290,6 +3380,26 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 Flank berths for civilian and private ships; cross-line Flight Control stop
 
+### P3-01 · Cross-Line Stop
+
+**What it is for:** The cross-line stop at the stern docks, where the line across the deck to Flight Control picks up and drops off passengers.
+
+33 ft (10 m) tall, 1 (station hall and platforms, 33 ft (10 m) clear) and an open forecourt, 648,000 sq ft (60,200 m²) of rooms. Room plan canon.
+
+**Look:** A gunmetal station shed with a long glazed roof over the platforms and a lit name band over the forecourt. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
+
+#### Level 1 · Station
+
+Floor at deck level; 33 ft (10 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Cross-line platforms | 1 | 322,900 sq ft (30,000 m²) | The covered platforms where the cross-line to Flight Control stops to pick up and drop off passengers. Inside: Cross-line tracks. |
+| Station hall | 1 | 322,900 sq ft (30,000 m²) | The station's hall: tickets, departure boards and seats while people wait for the next train. Inside: Departure boards. |
+| Ticket and information office | 1 | 1,430 sq ft (133 m²) | Staff sell tickets and help passengers find their way. |
+| Station staff room | 1 | 720 sq ft (67 m²) | The station's staff take their breaks here. |
+| Station forecourt (open air) | 1 | 322,900 sq ft (30,000 m²) | Open ground in front of the station where people walk in from the stern docks. |
+
 ### P3-02 · Stern Docks Private Flights Lounge
 
 **What it is for:** A lounge with its own check-in for passengers of private flights berthed at the stern docks.
@@ -3946,6 +4056,44 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 | Frigate berth 3 (open air) | 1 | 645,800 sq ft (60,000 m²) | An open berth for one frigate, with mooring arms and shore connections. Inside: Mooring arms, Mooring arms (far side), Shore connection post. |
 | Frigate berth 4 (open air) | 1 | 645,800 sq ft (60,000 m²) | An open berth for one frigate, with mooring arms and shore connections. Inside: Mooring arms, Mooring arms (far side), Shore connection post. |
 | Frigate berth 5 (open air) | 1 | 645,800 sq ft (60,000 m²) | An open berth for one frigate, with mooring arms and shore connections. Inside: Mooring arms, Mooring arms (far side), Shore connection post. |
+
+### P3-17 · Yard Locks
+
+**What it is for:** Locks where ships pass between the berths and the repair yards.
+
+131 ft (40 m) tall, 1 (two lock chambers, 131 ft (40 m) clear), 919,200 sq ft (85,390 m²) of rooms. Room plan canon.
+
+**Look:** Two gunmetal lock boxes with yellow-and-black striped gates and red and green lights. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
+
+#### Level 1 · Lock floor
+
+Floor at deck level; 131 ft (40 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Yard lock 1 | 1 | 459,200 sq ft (42,660 m²) | A sealed lock where a ship waits while the air is matched before it moves between the berths and the repair yards. |
+| Lock control room | 1 | 520 sq ft (48 m²) | Lock keepers open and close the gates and pump the locks from here. |
+| Lock keepers' rest room | 1 | 260 sq ft (24 m²) | Lock keepers rest here between ships. |
+| Yard lock 2 | 1 | 459,200 sq ft (42,660 m²) | A second lock, so one ship can go in while another comes out. |
+| Lock control strip (open air) | 1 | 50,380 sq ft (4,680 m²) | A strip between the two locks, with the lock control room. |
+
+### P3-18 · Yard Taxiway
+
+**What it is for:** The taxiway that ships use to move between the berths and the yards.
+
+13 ft (4 m) tall, open taxiway (no roof). Room plan canon.
+
+**Look:** A wide floodlit taxiway with yellow centre lines and blue edge lights.
+
+#### Level 1 · Taxiway
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Taxi lane (to the yards) (open air) | 1 | 1,410,500 sq ft (131,040 m²) | The lane ships taxi along from the berths to the repair yards. |
+| Centre strip (open air) | 1 | 313,400 sq ft (29,120 m²) | A marked strip between the two lanes, with lights and marshal posts. Inside: Taxiway lights and marshal posts. |
+| Taxi lane (to the berths) (open air) | 1 | 1,410,500 sq ft (131,040 m²) | The lane ships taxi along from the repair yards back to the berths. |
 
 ### P3-19 · Stern Guard Berth
 

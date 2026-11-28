@@ -65,6 +65,8 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 
 - **Arrivals Crew Airlocks** (D5F3P2B1A6): 13 ft (4 m) tall, 1 (single chamber each). Void-ore pressure shell set into the hull, with two sealed doors and air pumps; each airlock sits in its own pressure zone. Airlock floor (L1): Airlock F41, airlock F42, airlock F43, airlock F44, airlock F45. Capacity: 5 airlocks; up to 4 suited crew in each at a time.
 - **Port Security Command** (D5F3P2B5A4): 50 ft (15.2 m) tall, 3 above deck, 1 below. Hardened reinforced concrete frame with blast-resistant glazing; raised floors for cables; duplicate power and data feeds. Secure basement (LB1): Backup command room, server room, battery room, secure store. Ground floor (L1): Port command room, secure courtyard, entrance and screening, guard room, armoury, duty officer's office, briefing room, lockdown drill room, locker room and 2 more rooms. Command floor (L2): Port command room, liaison room, crisis room, communications room, quiet room, tea point, staff toilets and showers, watch offices. Office floor (L3): Commander's office, intelligence room, records room, training room, mess, staff toilets and showers, offices. Capacity: About 3,970 staff over three watches; the command room seats about 40 watch officers.
+- **Gate Concourse** (D5F3P2B1A4): 20 ft (6 m) tall, 1 (covered walkway, 20 ft (6 m) clear). Steel portal frames on the deck with a glazed roof; open to each gate along its hull side. Concourse (L1): Gate concourse walkway. Capacity: About 6,840 people walking at once.
+- **Apron yards** (D5F3P2B1A5): 13 ft (4 m) tall, Open apron (no roof); one crew shelter. Heavy-duty deck paving with fuel, power and water lines in covered trenches. Apron (L1): Gate service stands, baggage cart lanes, ground crew shelter, apron supervisor's booth, fuel and service truck lanes. Capacity: Ground crews for all sixteen gates at once.
 
 <!-- designs P2 end -->
 
@@ -153,6 +155,10 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 - **Concourse Utility Plant** (D5F3P6B10A1): 46 ft (14 m) tall, 2 above deck. Concrete plant floors with blast walls; steel roof. A substation, a plant hall with chillers, air handling and water pumps, and a water tank. Capacity Power, cooling and water for P6; about 25 staff per shift..
 - **Concourse Service Shaft** (D5F3P6B10A2): 43 ft (13 m) tall, 2 above deck, 1 below. Concrete shaft walls down to the 60 m (197 ft) service layer; steel head house. A control house and a shaft hall with three lifts down to the service layer. Capacity A vehicle lift, a goods lift and a hotel supplies lift..
 
+**Completed 28 Nov 2026 (Jordan: "complete every inch of Port of Arrivals", canon):**
+
+- **Pod Stop** (D5F3P6B2A2): 16 ft (5 m) tall, 1 (covered platform) and open pod lanes. Steel canopy on slim columns over the platform; pod lanes in the deck. Stop (L1): Pod lane, pod platform. Capacity: About 5,760 people waiting at once.
+
 <!-- designs P6 end -->
 
 ## P7 · Station — F39 to F48, lanes J–M
@@ -190,6 +196,11 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 - **Station Utility Plant** (D5F3P7B3A1): 46 ft (14 m) tall, 2 above deck. Concrete plant floors with blast walls; steel roof. A substation with transformer bays and a Keelway traction power room, and a plant hall with chillers, air handling and water pumps. Capacity Power for P7 and Keelway traction power; about 30 staff per shift..
 - **Station Service Shaft** (D5F3P7B3A2): 43 ft (13 m) tall, 2 above deck, 1 below. Concrete shaft walls down to the 60 m (197 ft) service layer; steel head house. A control house and a shaft hall with two vehicle lifts and a goods lift down to the service layer. Capacity Two vehicle lifts and a goods lift..
 - **Keelway Port Station** (D5F3P7B5A3): 85 ft (26 m) tall, 3 above deck, 1 below. A steel arched train shed, 26 m (85 ft) high and 420 m (1,378 ft) deep, over the Keelway platforms; concrete concourse. A forecourt, a two-level concourse with ticket hall, gate lines, waiting hall, shops, cafés, food hall and first-class lounge, and the train shed with twelve platforms, a freight through-line and a maintenance siding; platform access halls below. Capacity 12 platforms; about 40,000 passengers an hour..
+
+**Completed 28 Nov 2026 (Jordan: "complete every inch of Port of Arrivals", canon):**
+
+- **Pod & Taxi Rank** (D5F3P7B2A1): 16 ft (5 m) tall, 1 (covered pickup island) and open queue lanes. Steel canopy over the pickup island; queue lanes in the deck with charging points. Rank (L1): Pod queue lanes, pickup island, taxi queue lanes, rank dispatcher's booth, drivers' rest room, exit lanes. Capacity: About 1,930 travellers waiting at once.
+- **Station Walk** (D5F3P7B5A2): 20 ft (6 m) tall, 1 (covered walkway, 20 ft (6 m) clear). Steel portal frames with a glazed roof. Walk (L1): Station walk walkway. Capacity: About 4,800 people walking at once.
 
 <!-- designs P7 end -->
 
@@ -300,6 +311,9 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 
 - **Stern Guard Berth** (D5F3P3B14A2): 13 ft (4 m) tall, Open berth (no roof); one guard booth. Reinforced deck with mooring-arm foundations; shore lines in trenches; blast-rated guard booth. Berth floor (L1): Stern guard berth, guard apron, berth guard booth, search room. Capacity: One patrol cutter, military transport or official ship.
 - **Stern Docks Crew Airlocks** (D5F3P3B1A3): 13 ft (4 m) tall, 1 (single chamber each). Void-ore pressure shell set into the hull, with two sealed doors and air pumps; each airlock sits in its own pressure zone. Airlock floor (L1): Airlock F46, airlock F47, airlock F48, airlock F49, airlock F50, airlock F51, airlock F52, airlock F53, airlock F54 and 1 more rooms. Capacity: 10 airlocks; up to 4 suited crew in each at a time.
+- **Cross-Line Stop** (D5F3P3B9A1): 33 ft (10 m) tall, 1 (station hall and platforms, 33 ft (10 m) clear) and an open forecourt. Steel-framed station shed over the platforms and hall. Station (L1): Cross-line platforms, station hall, station forecourt, ticket and information office, station staff room. Capacity: About 4,010 passengers at once.
+- **Yard Locks** (D5F3P3B1A2): 131 ft (40 m) tall, 1 (two lock chambers, 131 ft (40 m) clear). Void-ore lock chambers with pressure gates at each end. Lock floor (L1): Yard lock 1, lock control strip, lock control room, lock keepers' rest room, yard lock 2. Capacity: Two ships at a time.
+- **Yard Taxiway** (D5F3P3): 13 ft (4 m) tall, Open taxiway (no roof). Reinforced deck rated for ships under tow. Taxiway (L1): Taxi lane (to the yards), centre strip, taxi lane (to the berths). Capacity: Two ships moving at once, one each way.
 
 <!-- designs P3 end -->
 

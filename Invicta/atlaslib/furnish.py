@@ -13,9 +13,14 @@ How a room is furnished:
   3. "grid" fills set groups (a desk and chair, a table and four chairs, a pallet rack) in rows along the room's
      long side, inside a clear strip along every wall, so every door and walkway stays open.
   4. "center" puts one group in the middle (a teleport pad).
-  5. Nothing overlaps: every item is checked against the room's outline and everything already placed, with
+  5. Doors and walkways stay open (Jordan, 28 Nov 2026: a counter stood "right in front of the door"). Before anything is
+     placed, each door gets a clear zone on both sides, 5 ft (1.52 m) deep (the ADA turning circle) and 1 ft (0.3 m)
+     wider than the door each side, and the doors of a room are joined by 4 ft (1.22 m) wide aisles. Nothing is put
+     in them. Afterwards every door of the room must be reachable from every other by a person, walking round the
+     furniture; if not, the pieces in the way are taken out. check() tests the same rules for the scan.
+  6. Nothing overlaps: every item is checked against the room's outline and everything already placed, with
      exact geometry (Shapely).
-  6. A building gets at most MAX_ITEMS items; past that the big repeated rows (racks, seats, desks) are spaced
+  7. A building gets at most MAX_ITEMS items; past that the big repeated rows (racks, seats, desks) are spaced
      further apart, so the 3D view stays smooth on phones.
 
 Output: one "furniture" element per room and floor group, {"type": "furniture", "room": <room id>, "level"/"levels",
@@ -34,6 +39,10 @@ from shapely.geometry import Polygon
 DATA_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "furniture.json")
 MAX_ITEMS = 60000
 DOOR_CLEAR = 1.2   # 4 ft: no wall item this close to a door
+DOOR_DEPTH = 1.52  # 5 ft (60 in): clear floor in front of a door, on both sides (ADA turning space)
+DOOR_SIDE = 0.3    # 1 ft beyond each side of the door
+AISLE = 1.22       # 4 ft (48 in): aisle joining the doors of a room
+PERSON = 0.25      # a walker's radius, as in web/walk.js
 
 
 _cache = {"mtime": None, "data": None}
@@ -45,7 +54,8 @@ def load():
     except OSError:
         return None
     if _cache["mtime"] != mt:
-        d = json.load(open(DATA_FILE, encoding="utf-8"))
+        with open(DATA_FILE, encoding="utf-8") as f:
+            d = json.load(f)
         d["groups"] = dict(d.get("groups", {}), **d.get("extra_groups", {}))
         for r in d["rules"]:
             r["_re"] = re.compile(r["match"], re.I)
@@ -97,14 +107,77 @@ def _orientation(P):
     return a
 
 
+def door_zone(line, width=None):
+    """The clear floor in front of a door, both sides: a rectangle along the door line."""
+    (x1, y1), (x2, y2) = line[0], line[-1]
+    L = math.hypot(x2 - x1, y2 - y1)
+    if L < 1e-6:
+        return None
+    a = math.atan2(y2 - y1, x2 - x1)
+    w = max(L, width or 0) + 2 * DOOR_SIDE
+    return Polygon(_rect((x1 + x2) / 2, (y1 + y2) / 2, w, 2 * DOOR_DEPTH, a))
+
+
+def _door_point(line, P):
+    """A point just inside room P in front of the door (None when the door is not on this room)."""
+    (x1, y1), (x2, y2) = line[0], line[-1]
+    L = math.hypot(x2 - x1, y2 - y1)
+    if L < 1e-6:
+        return None
+    mx, my, nx, ny = (x1 + x2) / 2, (y1 + y2) / 2, -(y2 - y1) / L, (x2 - x1) / L
+    for k in (1, -1):
+        q = shapely.Point(mx + nx * k * 0.75, my + ny * k * 0.75)
+        if P.contains(q):
+            return q
+    return None
+
+
+def room_doors(P, doors):
+    """The doors of the level that open into room P: [(line, width, zone, point inside)]."""
+    out = []
+    edge = P.exterior.buffer(0.5)
+    for line, width in doors:
+        seg = shapely.LineString([line[0], line[-1]])
+        if not seg.intersects(edge):
+            continue
+        pt = _door_point(line, P)
+        z = door_zone(line, width)
+        if pt is None or z is None:
+            continue
+        out.append((line, width, z, pt))
+    return out
+
+
+def _aisles(P, pts):
+    """4 ft aisles joining the doors (a shortest tree of straight runs; a run that would leave the room goes by
+    the middle of the room instead)."""
+    if len(pts) < 2:
+        return []
+    mid = P.representative_point() if not P.centroid.within(P) else P.centroid
+    room = P.buffer(0.05)
+    inn, todo, out = [0], set(range(1, len(pts))), []
+    while todo:
+        best = min(((pts[i].distance(pts[j]), i, j) for i in inn for j in todo))
+        _, i, j = best
+        for path in ([pts[i], pts[j]], [pts[i], mid, pts[j]]):
+            ln = shapely.LineString([(q.x, q.y) for q in path])
+            if room.contains(ln):
+                out.append(ln.buffer(AISLE / 2, cap_style="flat").intersection(P))
+                break
+        inn.append(j)
+        todo.discard(j)
+    return out
+
+
 class Room:
-    def __init__(self, P, doors):
+    def __init__(self, P, doors, keep=()):
         self.P = P
         self.inner = P.buffer(-0.05)
         shapely.prepare(self.inner)
         self.doors = doors
-        self.placed = []
+        self.placed = [k for k in keep if not k.is_empty]
         self.items = []
+        self.polys = []    # each item's footprint, in step with items
 
     def free(self, polys):
         """Which of the candidate footprints are clear of everything already placed."""
@@ -235,6 +308,81 @@ def _wall(room, d, spec):
             break
 
 
+_foot_cache = {}
+
+
+def footprints(d):
+    """Per item: (whole footprint box, the part people bump into or None). The bump part matches web/furnish3d.js:
+    parts below 1.0 m, only for items over 0.5 m tall and 0.3 m² (chairs and low things are stepped round)."""
+    key = id(d)
+    if key in _foot_cache:
+        return _foot_cache[key]
+    out = {}
+    for k, it in d["items"].items():
+        X0 = Y0 = math.inf
+        X1 = Y1 = -math.inf
+        x0 = y0 = math.inf
+        x1 = y1 = -math.inf
+        hi = 0.0
+        for p in it["parts"]:
+            shape, w, dp, h, px, py, pz = p[:7]
+            if shape == "c":
+                dp = w
+            X0, X1, Y0, Y1 = min(X0, px - w / 2), max(X1, px + w / 2), min(Y0, py - dp / 2), max(Y1, py + dp / 2)
+            if pz > 1.0:
+                continue
+            x0, x1, y0, y1 = min(x0, px - w / 2), max(x1, px + w / 2), min(y0, py - dp / 2), max(y1, py + dp / 2)
+            hi = max(hi, pz + h)
+        bump = (x0, x1, y0, y1) if math.isfinite(x0) and hi > 0.5 and (x1 - x0) * (y1 - y0) > 0.3 else None
+        out[k] = ((X0, X1, Y0, Y1), bump)
+    _foot_cache.clear()
+    _foot_cache[key] = out
+    return out
+
+
+def _box(b, x, y, rot):
+    a = math.radians(rot)
+    return Polygon([(x + u * math.cos(a) - v * math.sin(a), y + u * math.sin(a) + v * math.cos(a))
+                    for u, v in ((b[0], b[2]), (b[1], b[2]), (b[1], b[3]), (b[0], b[3]))])
+
+
+def walk_check(P, items, rd, d):
+    """Can a person get from every door of room P to every other, round the furniture? Returns the groups of door
+    indexes that can't reach each other ([] when all is well), and the free floor."""
+    if len(rd) < 2:
+        return [], None
+    fp = footprints(d)
+    bumps = [_box(fp[k][1], x, y, r) for k, x, y, r in items if k in fp and fp[k][1]]
+    free = P.buffer(-PERSON)
+    if bumps:
+        free = free.difference(shapely.union_all(bumps).buffer(PERSON))
+    parts = list(free.geoms) if hasattr(free, "geoms") else [free]
+    comp = []
+    for _, _, _, pt in rd:
+        c = next((n for n, g in enumerate(parts) if g.distance(pt) < 0.3), None)
+        comp.append(c)
+    groups = {}
+    for i, c in enumerate(comp):
+        groups.setdefault(c, []).append(i)
+    return ([] if len(groups) == 1 else list(groups.values())), free
+
+
+def _repair(P, room, rd, d):
+    """Take out the pieces that cut a door off from the others, a straight 4 ft run at a time."""
+    fp = footprints(d)
+    for _ in range(6):
+        groups, _ = walk_check(P, room.items, rd, d)
+        if not groups:
+            return
+        a, b = groups[0], [i for g in groups[1:] for i in g]
+        i, j = min(((i, j) for i in a for j in b), key=lambda ij: rd[ij[0]][3].distance(rd[ij[1]][3]))
+        lane = shapely.LineString([(rd[i][3].x, rd[i][3].y), (rd[j][3].x, rd[j][3].y)]).buffer(AISLE / 2)
+        keep = [n for n, (k, x, y, r) in enumerate(room.items) if not (k in fp and _box(fp[k][0], x, y, r).intersects(lane))]
+        if len(keep) == len(room.items):
+            return
+        room.items = [room.items[n] for n in keep]
+
+
 def _size(it):
     """Footprint (width, depth) of an item from its parts."""
     xs, ys = [], []
@@ -249,17 +397,53 @@ def _size(it):
 
 # ------------------------------------------------------------------ the building
 
+def _door_lines(m, extra):
+    out = {}
+    for e in list(m.get("elements", [])) + list(extra or []):
+        if e.get("type") in ("door", "opening") and e.get("line_m"):
+            for lv in e.get("levels") or [e.get("level")]:
+                out.setdefault(lv, []).append((e["line_m"], e.get("width_m")))
+    return out
+
+
+def check(m, extra, furn, d=None):
+    """For the scan: furniture in a door's clear zone, and rooms where furniture cuts one door off from another.
+    Returns ([room names with a blocked door], [room names cut in two])."""
+    d = d or load()
+    fp = footprints(d)
+    lines = _door_lines(m, extra)
+    byid = {e.get("id"): e for e in m.get("elements", [])}
+    blocked, cut = [], []
+    for f in furn:
+        e = byid.get(f.get("room"))
+        if not e:
+            continue
+        P = Polygon(e["outline_m"])
+        if not P.is_valid:
+            P = P.buffer(0)
+        if P.geom_type != "Polygon":
+            P = max(P.geoms, key=lambda g: g.area)
+        lvs = f.get("levels") or [f.get("level")]
+        rd = room_doors(P, [x for lv in lvs for x in lines.get(lv, [])])
+        if not rd:
+            continue
+        zones = shapely.union_all([z for _, _, z, _ in rd])
+        boxes = [_box(fp[k][0], x, y, r) for k, x, y, r in f["items"] if k in fp]
+        if boxes and shapely.intersects(zones.buffer(-0.02), shapely.union_all(boxes)):
+            blocked.append(e.get("name"))
+        if walk_check(P, f["items"], rd, d)[0]:
+            cut.append(e.get("name"))
+    return blocked, cut
+
+
 def furnish(m, extra=None, d=None):
     """Furniture elements for plan m (extra: the fabric worked out for it, for the doors). Returns (elements, report)."""
     d = d or load()
     if not d:
         return [], {"items": 0, "rooms": 0}
-    doors = {}
-    for e in list(m.get("elements", [])) + list(extra or []):
-        if e.get("type") in ("door", "opening") and e.get("line_m"):
-            (x1, y1), (x2, y2) = e["line_m"][0], e["line_m"][-1]
-            for lv in e.get("levels") or [e.get("level")]:
-                doors.setdefault(lv, []).append(((x1 + x2) / 2, (y1 + y2) / 2))
+    doors, lines = {}, _door_lines(m, extra)
+    for lv, ls in lines.items():
+        doors[lv] = [((l[0][0] + l[-1][0]) / 2, (l[0][1] + l[-1][1]) / 2) for l, _ in ls]
     order = [l["id"] for l in sorted(m.get("levels", []), key=lambda l: l.get("z_m", 0))]
     rooms = []
     for e in m.get("elements", []):
@@ -289,7 +473,8 @@ def furnish(m, extra=None, d=None):
         out, total = [], 0
         for e, r, lvs, P in rooms:
             dl = [p for lv in lvs for p in doors.get(lv, [])]
-            room = Room(P, dl)
+            rd = room_doors(P, [x for lv in lvs for x in lines.get(lv, [])])
+            room = Room(P, dl, [z for _, _, z, _ in rd] + _aisles(P, [pt for _, _, _, pt in rd]))
             for spec in r["fill"]:
                 if spec["type"] == "wall":
                     _wall(room, d, spec)
@@ -297,6 +482,8 @@ def furnish(m, extra=None, d=None):
                     _center(room, d, spec)
                 else:
                     _grid(room, d, spec, scale)
+            if room.items:
+                _repair(P, room, rd, d)
             if not room.items:
                 continue
             el = {"type": "furniture", "name": "Furniture", "room": e.get("id")}

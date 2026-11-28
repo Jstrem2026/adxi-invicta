@@ -16,6 +16,7 @@
   let T = null;   // the look in use (web/look3d.js): Realistic, Balanced or Simple
   let FURN = false;   // furnish the rooms (web/furnish3d.js): one building at a time, so precinct views stay light
   const LOOK = () => window.adxiLook;
+  const isGround = (b) => !!(window.adxiWalk && window.adxiWalk.isGround(b));
 
   async function lib() {
     if (THREE) return;
@@ -112,46 +113,111 @@
     im.instanceMatrix.needsUpdate = true;
     return im;
   }
-  // The treads of a half-turn stair (plan step 3): two flights side by side in the stair's outline. A tall floor's
-  // stair makes several half-turns ("turns") on the way up, one above the other.
-  const WAIST = 0.25;   // the stair slab's thickness under the steps and landings
-  function stairTreads(e, z0) {
-    const o = e.outline_m, out = [];
+  // Sloping boxes (stair slabs, handrails) in one draw call: each item is {p: [x, y, z], q: [x, y, z], w, h} — a box
+  // whose top edge runs from p to q (plan x, y and height z), w wide across and h deep, measured straight down.
+  function slopes(items, mat) {
+    if (!items.length) return null;
+    const im = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), mat, items.length);
+    const o = new THREE.Object3D();
+    o.rotation.order = "YZX";
+    items.forEach((it, i) => {
+      const dx = it.q[0] - it.p[0], dy = it.q[1] - it.p[1], dz = it.q[2] - it.p[2], run = Math.hypot(dx, dy) || 1e-6;
+      const pitch = Math.atan2(dz, run);
+      o.position.set((it.p[0] + it.q[0]) / 2, (it.p[2] + it.q[2]) / 2 - it.h / 2, (it.p[1] + it.q[1]) / 2);
+      o.rotation.set(0, -Math.atan2(dy, dx), pitch);
+      o.scale.set(Math.hypot(run, dz), Math.max(it.h * Math.cos(pitch), 0.01), Math.max(it.w, 0.01));
+      o.updateMatrix();
+      im.setMatrixAt(i, o.matrix);
+    });
+    im.instanceMatrix.needsUpdate = true;
+    return im;
+  }
+
+  // A half-turn stair (plan step 3; rebuilt 28 Nov 2026 after Jordan: "fucked up stairs. fix them"): two flights side
+  // by side in the stair's outline, a half landing at the far end, and a landing at the foot and the top. A tall
+  // floor's stair makes several half-turns ("turns"), one above the other. Built like a real concrete stair:
+  // - each flight is one sloping concrete slab, 10 in (0.25 m) thick, with the steps on top (no saw-tooth underside);
+  // - landings are slabs as thick as the flights; where a landing stands free of the core walls, square columns carry
+  //   it down to the floor;
+  // - a handrail 36 in (0.914 m) above the nosings runs the whole flight; against a wall it is fixed to the wall, and on
+  //   an open side (the well between the flights, a side open to the core, the end of the half landing, the stairwell
+  //   at the top floor) it sits on a 42 in (1.067 m) guard of balusters 4 in (0.1 m) apart (data/standards.json);
+  // - the floor above has a hole the size of the stair (atlaslib/fabric.py), so the upper flight rises into it.
+  // Returns {treads: [box], slabs: [slope], rails: [slope], posts: [box]} in the plan's metres.
+  const WAIST = 0.25, HAND = 0.914, GUARD = 1.067, BAL = 0.1;
+  function stairParts(e, z0) {
+    const o = e.outline_m, out = { treads: [], slabs: [], rails: [], posts: [] };
     const u = [o[1][0] - o[0][0], o[1][1] - o[0][1]], v = [o[3][0] - o[0][0], o[3][1] - o[0][1]];
     const Lu = Math.hypot(...u), Lv = Math.hypot(...v);
     if (!Lu || !Lv) return out;
     const uu = [u[0] / Lu, u[1] / Lu], vv = [v[0] / Lv, v[1] / Lv];
     const at = (s, t) => [o[0][0] + uu[0] * s + vv[0] * t, o[0][1] + uu[1] * s + vv[1] * t];
+    const P3 = (s, t, z) => { const q = at(s, t); return [q[0], q[1], z]; };
+    const r = e.riser_m, tr = e.tread_m, land = e.landing_m;
     const turns = e.turns || 1, perTurn = Math.ceil(e.risers / turns);
-    const w = Math.min(e.flight_width_m, Lv / 2), land = e.landing_m;
-    let i = 0;
-    for (let tn = 0; tn < turns && i < e.risers; tn++) {
-      const n = Math.min(perTurn, e.risers - i), per = Math.ceil(n / 2);
-      for (let j = 0; j < n; j++, i++) {
-        const up = j < per;                       // first flight runs along u, the second comes back
-        const k = up ? j : j - per;
-        if (k === (up ? per : n - per) - 1) continue;   // a flight of N risers has N-1 treads: its top step is the landing, drawn below
-        const s0 = up ? land + k * e.tread_m : Lu - land - (k + 1) * e.tread_m;
-        const t0 = up ? w / 2 : Lv - w / 2;
-        // a solid concrete step: tread on top, riser in front, and a 10 in (0.25 m) waist under it down to the start of
-        // its flight, so each flight is one sloping slab and never floats as loose blocks (Jordan, 28 Nov 2026)
-        const top = z0 + (i + 1) * e.riser_m, base = z0 + (up ? i - j : i - k) * e.riser_m, bot = Math.max(base, top - e.riser_m - WAIST);
-        out.push({ a: at(Math.max(0, s0), t0), b: at(Math.min(Lu, s0 + e.tread_m), t0), z: bot, h: top - bot, t: w });
-        // guard rails on the left and right of the flight: a post at every tread and a handrail on top
-        const zt = z0 + i * e.riser_m + e.riser_m, sa = Math.max(0, s0), sb = Math.min(Lu, s0 + e.tread_m);
-        for (const side of [-1, 1]) {
-          const tt = t0 + side * (w / 2 - 0.03);
-          out.push({ a: at(sa, tt), b: at(Math.min(Lu, sa + 0.05), tt), z: zt, h: 0.9, t: 0.05, rail: true });
-          out.push({ a: at(sa, tt), b: at(sb, tt), z: zt + 0.9, h: 0.05, t: 0.06, rail: true });
-        }
+    const w = Math.min(e.flight_width_m, Lv / 2);
+    // a guard along a line: balusters 4 in apart under a rail; zA / zB the walking surface at each end
+    const guard = (sa, ta, za, sb, tb, zb, hgt) => {
+      const L = Math.hypot(sb - sa, tb - ta), n = Math.max(1, Math.round(L / BAL));
+      out.rails.push({ p: P3(sa, ta, za + hgt), q: P3(sb, tb, zb + hgt), w: 0.05, h: 0.05 });       // top rail
+      out.rails.push({ p: P3(sa, ta, za + 0.1), q: P3(sb, tb, zb + 0.1), w: 0.03, h: 0.03 });       // bottom rail
+      for (let k = 0; k <= n; k++) {
+        const f = k / n, s = sa + (sb - sa) * f, t = ta + (tb - ta) * f, z = za + (zb - za) * f;
+        out.posts.push({ a: at(s - 0.008, t), b: at(s + 0.008, t), z, h: hgt, t: 0.016 });
       }
-      const zl = z0 + (i - n + per) * e.riser_m;
-      out.push({ a: at(Lu - land, Lv / 2), b: at(Lu, Lv / 2), z: zl - WAIST, h: WAIST, t: Lv });  // half landing, as thick as the flights
-      out.push({ a: at(0, Lv / 2), b: at(land, Lv / 2), z: z0 + i * e.riser_m - WAIST, h: WAIST, t: Lv });  // landing at the end of the turn (the upper floor, on the last one)
-      // an odd number of risers gives the return flight one step fewer: carry the landing out to meet its top step,
-      // so there is no gap between the last step and the landing (Jordan, 28 Nov 2026: "why the gap?")
-      const reach = Lu - land - (n - per - 1) * e.tread_m;
-      if (reach > land + 0.01) out.push({ a: at(land, Lv - w / 2), b: at(Math.min(Lu, reach), Lv - w / 2), z: z0 + i * e.riser_m - WAIST, h: WAIST, t: w });
+    };
+    let i = 0, zTurn = z0;
+    for (let tn = 0; tn < turns && i < e.risers; tn++) {
+      const n = Math.min(perTurn, e.risers - i), per = Math.ceil(n / 2), back = n - per;
+      const zHalf = zTurn + per * r, zTop = zTurn + n * r;
+      // flight 1 runs along u from the foot landing (s = land) up to the half landing; flight 2 comes back
+      const flights = [
+        { m: per, s0: land, dir: 1, t: w / 2, z: zTurn, inner: w, outer: 0, open: false },
+        { m: back, s0: Lu - land, dir: -1, t: Lv - w / 2, z: zHalf, inner: Lv - w, outer: Lv, open: !!e.open_side },
+      ];
+      for (const F of flights) {
+        if (F.m < 1) continue;
+        const run = (F.m - 1) * tr, sEnd = F.s0 + F.dir * run;
+        // the steps: the top of each tread down to the slab's top line (each step a solid block, riser in front)
+        for (let k = 0; k < F.m - 1; k++) {
+          const sa = F.s0 + F.dir * k * tr, sb = sa + F.dir * tr, top = F.z + (k + 1) * r;
+          out.treads.push({ a: at(Math.min(sa, sb), F.t), b: at(Math.max(sa, sb), F.t), z: F.z + k * r, h: r, t: w });
+        }
+        // the sloping slab under the steps, from the landing below to the landing above
+        out.slabs.push({ p: P3(F.s0, F.t, F.z), q: P3(sEnd, F.t, F.z + (F.m - 1) * r), w, h: WAIST });
+        // handrail line: 36 in above the nosings, from the first nosing to the last
+        const zn0 = F.z + r, zn1 = F.z + (F.m - 1) * r;
+        const s1 = F.s0 + F.dir * Math.max(0, run - tr);
+        // well side: a guard; outer side: a guard if open, else a rail fixed to the core wall
+        const ti = F.inner + (F.dir > 0 ? -0.03 : 0.03), to = F.outer + (F.dir > 0 ? 0.06 : -0.06);
+        guard(F.s0, ti, zn0, s1, ti, zn1, HAND);
+        if (F.open) guard(F.s0, F.outer - 0.03, zn0, s1, F.outer - 0.03, zn1, HAND);
+        else out.rails.push({ p: P3(F.s0 - F.dir * 0.3, to, zn0 + HAND - r), q: P3(s1 + F.dir * 0.3, to, zn1 + HAND), w: 0.05, h: 0.05 });
+      }
+      // half landing (as thick as the flights), with a guard round its open sides and columns under its free corners
+      out.treads.push({ a: at(Lu - land, Lv / 2), b: at(Lu, Lv / 2), z: zHalf - WAIST, h: WAIST, t: Lv });
+      // the well guard turns round at the half landing
+      guard(Lu - land, w - 0.03, zHalf, Lu - land, Lv - w + 0.03, zHalf, HAND);
+      if (e.open_end) {
+        guard(Lu - 0.03, 0.03, zHalf, Lu - 0.03, Lv - 0.03, zHalf, GUARD);
+        for (const tt of [0.15, Lv - 0.15]) out.posts.push({ a: at(Lu - 0.3, tt), b: at(Lu, tt), z: z0, h: zHalf - WAIST - z0, t: 0.3 });
+      }
+      if (e.open_side) guard(Lu - land, Lv - 0.03, zHalf, Lu, Lv - 0.03, zHalf, GUARD);
+      // the landing at the end of the turn: the upper floor on the last turn; between turns, one more landing
+      out.treads.push({ a: at(0, Lv / 2), b: at(land, Lv / 2), z: zTop - WAIST, h: WAIST, t: Lv });
+      if (tn < turns - 1 && e.open_start) for (const tt of [0.15, Lv - 0.15]) out.posts.push({ a: at(0, tt), b: at(0.3, tt), z: z0, h: zTop - WAIST - z0, t: 0.3 });
+      // an odd number of risers gives the return flight one step fewer: carry the landing out to meet its top step
+      const reach = Lu - land - (back - 1) * tr;
+      if (back >= 1 && reach > land + 0.01) out.treads.push({ a: at(land, Lv - w / 2), b: at(Math.min(Lu, reach), Lv - w / 2), z: zTop - WAIST, h: WAIST, t: w });
+      i += n; zTurn = zTop;
+    }
+    // the top floor: a 42 in guard round the open edges of the stairwell (from atlaslib/fabric.py's guard lines)
+    const z1 = z0 + e.risers * r;
+    for (const g of e.guards || []) {
+      if (g.level !== e.to_level) continue;
+      const A = g.line_m[0], B = g.line_m[1];
+      const s = (p) => (p[0] - o[0][0]) * uu[0] + (p[1] - o[0][1]) * uu[1], t = (p) => (p[0] - o[0][0]) * vv[0] + (p[1] - o[0][1]) * vv[1];
+      guard(s(A), t(A), z1, s(B), t(B), z1, GUARD);
     }
     return out;
   }
@@ -162,6 +228,18 @@
     g.position.set((r[0] - origin[0]) * 1000, 0, (r[2] - origin[1]) * 1000);
     const f = finishes(b.look);
     const info = { levels: [], designed: !!(model && model.levels && model.levels.length), finishes: f };
+    if (!info.designed && isGround(b)) {
+      // A road, street or lane (Jordan, 28 Nov 2026: "what is this thing I'm walking through?"): not a building but
+      // paving, drawn flat on the deck in its map colour with a kerb line, and walked on (web/walk.js names it).
+      const cat = window.adxiCat ? window.adxiCat(b) : null;
+      const mat = T.simple || !LOOK() ? new THREE.MeshStandardMaterial({ color: cat ? new THREE.Color(cat.fill) : 0x4a4f57, roughness: 1 })
+        : LOOK().surface(THREE, new THREE.MeshStandardMaterial({ color: cat ? new THREE.Color(cat.fill) : 0x4a4f57 }), "paving", T);
+      const loc = (q) => [(q[0] - r[0]) * 1000, (q[1] - r[2]) * 1000];
+      const parts = b.outline_km && !b.bays_km ? b.outline_km.map((o) => o.map(loc)) : (b.bays_km || [r]).map((q) => [[q[0], q[2]], [q[1], q[2]], [q[1], q[3]], [q[0], q[3]]].map(loc));
+      for (const pts of parts) g.add(prism(pts, -0.03, 0.06, mat, new THREE.LineBasicMaterial({ color: 0xd8dde2 })));
+      info.ground = true;
+      return { group: g, info };
+    }
     if (!info.designed) {
       // Not designed: its footprint (shaped outline with courtyards, or its box), in its map colour, dashed edges.
       const Lm = (r[1] - r[0]) * 1000, Wm = (r[3] - r[2]) * 1000;
@@ -199,15 +277,110 @@
     const matGreen = new THREE.MeshStandardMaterial({ color: 0x4f7a45, roughness: 1 });
     const edge = new THREE.LineBasicMaterial({ color: 0x1b2633, transparent: true, opacity: 0.45 });
     const matRail = new THREE.MeshStandardMaterial({ color: 0x2b323a, roughness: 0.4, metalness: 0.6 });
+    // lifts (Jordan, 28 Nov 2026: "that should look and work like an elevator"): concrete shaft, steel doors and cab
+    const matLiftShaft = new THREE.MeshStandardMaterial({ color: 0xb9b4aa, roughness: 0.85 });
+    const matLiftDoor = new THREE.MeshStandardMaterial({ color: 0xc9ced4, roughness: 0.25, metalness: 0.85 });
+    const matLiftCab = new THREE.MeshStandardMaterial({ color: 0x9aa2ab, roughness: 0.35, metalness: 0.7, side: THREE.DoubleSide });
+    const matLiftPanel = new THREE.MeshStandardMaterial({ color: 0x1d2630, emissive: 0x3fa9ff, emissiveIntensity: 0.8, roughness: 0.4 });
     matRoom.opacity = 0.85;
     // Realistic and Balanced looks: textured, physically based versions of the same materials (web/look3d.js)
     if (LOOK()) LOOK().dress(THREE, { wall: matWall, room: matRoom, glass: matGlass, core: matCore, slab: matSlab, frame: matFrame, entrance: matEntrance,
-      lift: matLift, fix: matFix, roof: matRoof, yard: matYard, green: matGreen, rail: matRail }, f, T);
+      lift: matLift, fix: matFix, roof: matRoof, yard: matYard, green: matGreen, rail: matRail,
+      liftShaft: matLiftShaft, liftDoor: matLiftDoor, liftCab: matLiftCab, liftPanel: matLiftPanel }, f, T);
     const roomMat = matRoom, massMat = f.glass ? matGlass : matRoom;
     const fab = !!model.fabric;  // walls, doors, windows, stairs and slabs worked out from the rooms
     // Walls with their doorways cut out (the same walls Walk mode bumps into, web/walk.js).
     const cut = fab && window.adxiWalk ? window.adxiWalk.cutWalls(model) : {};
+    // A lift: its shaft walls (static), and the parts that move: the cab, and two sliding door leaves on every floor.
+    // Returns a rig whose set(z, at, open) moves them; web/walk.js runs the lifts and the viewer calls set() each frame.
+    function liftRig(e, lg, byId, key) {
+      const o = e.outline_m, ls = e.levels.map((id) => byId[id]).filter(Boolean).sort((a, c) => a.z_m - c.z_m);
+      const cx = o.reduce((a, p) => a + p[0], 0) / o.length, cy = o.reduce((a, p) => a + p[1], 0) / o.length;
+      const D = e.door_m, dh = e.door_height_m || 2.134, T_ = 0.15;
+      const z0 = ls[0].z_m, zTop = ls[ls.length - 1].z_m + ls[ls.length - 1].height_m;
+      const inward = (A, B) => { const mx = (A[0] + B[0]) / 2, my = (A[1] + B[1]) / 2, L = Math.hypot(cx - mx, cy - my) || 1; return [(cx - mx) / L, (cy - my) / L]; };
+      const shaft = [], panels = [];
+      let front = null;
+      for (let i = 0; i < o.length; i++) {
+        const A = o[i], B = o[(i + 1) % o.length], n = inward(A, B);
+        const a = [A[0] + n[0] * T_ / 2, A[1] + n[1] * T_ / 2], b2 = [B[0] + n[0] * T_ / 2, B[1] + n[1] * T_ / 2];
+        const onEdge = D && D.every((p) => Math.abs((B[0] - A[0]) * (p[1] - A[1]) - (B[1] - A[1]) * (p[0] - A[0])) / (Math.hypot(B[0] - A[0], B[1] - A[1]) || 1) < 0.05);
+        if (!onEdge) { shaft.push({ a, b: b2, z: z0, h: zTop - z0, t: T_ }); continue; }
+        front = { A, B, n };
+      }
+      const G = new THREE.Group();
+      G.userData = { lift: key };
+      const leaves = [];
+      if (front && D) {
+        const { A, B, n } = front, L = Math.hypot(B[0] - A[0], B[1] - A[1]), ux = (B[0] - A[0]) / L, uy = (B[1] - A[1]) / L;
+        const pos = (p) => (p[0] - A[0]) * ux + (p[1] - A[1]) * uy, d0 = Math.min(pos(D[0]), pos(D[1])), d1 = Math.max(pos(D[0]), pos(D[1]));
+        const at = (u, off) => [A[0] + ux * u + n[0] * off, A[1] + uy * u + n[1] * off];
+        for (const [k, l] of ls.entries()) {
+          const zf = l.z_m + 0.3, h = l.height_m;
+          shaft.push({ a: at(0, T_ / 2), b: at(d0, T_ / 2), z: l.z_m, h, t: T_ }, { a: at(d1, T_ / 2), b: at(L, T_ / 2), z: l.z_m, h, t: T_ });
+          shaft.push({ a: at(d0, T_ / 2), b: at(d1, T_ / 2), z: zf + dh, h: h - 0.3 - dh, t: T_ });                       // over the doors
+          shaft.push({ a: at(d0 - 0.06, -0.02), b: at(d1 + 0.06, -0.02), z: zf + dh, h: 0.08, t: 0.06 });                  // steel head trim
+          // the call button beside the doors, 42 in up, lit
+          panels.push({ a: at(d1 + 0.18, -0.03), b: at(d1 + 0.3, -0.03), z: zf + 0.95, h: 0.22, t: 0.03 });
+          // two leaves meeting in the middle; each slides back over the wall beside it as the doors open
+          const half = (d1 - d0) / 2;
+          leaves.push({ k, z: zf, h: dh, base: [at(d0, T_ / 2), at(d0 + half, T_ / 2)], dir: [-ux * half, -uy * half] });
+          leaves.push({ k, z: zf, h: dh, base: [at(d0 + half, T_ / 2), at(d1, T_ / 2)], dir: [ux * half, uy * half] });
+        }
+      }
+      const sm = boxes(shaft, matLiftShaft), pm = boxes(panels, matLiftPanel);
+      if (sm) lg.add(sm);
+      if (pm) lg.add(pm);
+      // the cab: floor, ceiling, back and side walls, a handrail and the floor panel, all as one moving group
+      const cab = new THREE.Group();
+      const inner = o.map((p) => [cx + (p[0] - cx) * 0.86, cy + (p[1] - cy) * 0.86]);
+      const parts = [];
+      for (let i = 0; i < inner.length; i++) {
+        const A = inner[i], B = inner[(i + 1) % inner.length];
+        const isFront = front && Math.hypot((A[0] + B[0]) / 2 - (front.A[0] + front.B[0]) / 2, (A[1] + B[1]) / 2 - (front.A[1] + front.B[1]) / 2) < 0.6;
+        if (!isFront) parts.push({ a: [A[0] - cx, A[1] - cy], b: [B[0] - cx, B[1] - cy], z: 0, h: 2.4, t: 0.05 });
+      }
+      const cabFloor = prism(inner.map((p) => [p[0] - cx, p[1] - cy]), -0.12, 0.12, matLiftCab, null);
+      const cabRoof = prism(inner.map((p) => [p[0] - cx, p[1] - cy]), 2.4, 0.08, matLiftCab, null);
+      const walls = boxes(parts, matLiftCab);
+      cab.add(cabFloor, cabRoof);
+      if (walls) cab.add(walls);
+      if (front) {   // the floor panel on the wall beside the doors, inside
+        const { n } = front, mx = (front.A[0] + front.B[0]) / 2 - cx, my = (front.A[1] + front.B[1]) / 2 - cy;
+        const pn = boxes([{ a: [mx * 0.8 + n[0] * 0.15 + (front.B[0] - front.A[0]) * 0.32, my * 0.8 + n[1] * 0.15 + (front.B[1] - front.A[1]) * 0.32],
+          b: [mx * 0.8 + n[0] * 0.15 + (front.B[0] - front.A[0]) * 0.38, my * 0.8 + n[1] * 0.15 + (front.B[1] - front.A[1]) * 0.38], z: 0.9, h: 0.5, t: 0.04 }], matLiftPanel);
+        if (pn) cab.add(pn);
+      }
+      cab.position.set(cx, ls[0].z_m + 0.3, cy);
+      G.add(cab);
+      const lm = leaves.length ? new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), matLiftDoor, leaves.length) : null;
+      if (lm) G.add(lm);
+      lg.add(G);
+      const tops = ls.map((l) => l.z_m + 0.3), o3 = new THREE.Object3D();
+      let last = "";
+      const set = (z, at, open) => {
+        const sig = z.toFixed(3) + "|" + at + "|" + open.toFixed(2);
+        if (sig === last) return;
+        last = sig;
+        cab.position.y = z;
+        if (!lm) return;
+        leaves.forEach((lv2, i) => {
+          const f = lv2.k === at ? open : 0, a = lv2.base[0], b3 = lv2.base[1];
+          const ax = a[0] + lv2.dir[0] * f, ay = a[1] + lv2.dir[1] * f, bx = b3[0] + lv2.dir[0] * f, by = b3[1] + lv2.dir[1] * f;
+          o3.position.set((ax + bx) / 2, lv2.z + lv2.h / 2, (ay + by) / 2);
+          o3.rotation.set(0, -Math.atan2(by - ay, bx - ax), 0);
+          o3.scale.set(Math.max(Math.hypot(bx - ax, by - ay), 0.01), lv2.h, 0.05);
+          o3.updateMatrix();
+          lm.setMatrixAt(i, o3.matrix);
+        });
+        lm.instanceMatrix.needsUpdate = true;
+        lm.computeBoundingSphere();
+      };
+      set(tops[0], 0, 0);
+      return { key, set, tops };
+    }
     info.entrances = 0;
+    const liftEls = [];
     for (const l of lv) {
       const lg = new THREE.Group();
       lg.userData = { id: l.id, name: l.name, z: l.z_m, h: l.height_m };
@@ -215,7 +388,7 @@
       const els = (model.elements || []).filter(on);
       if (fab) {
         // A building with its fabric: floors, walls, doors, window panes and stairs instead of room volumes.
-        const wallIt = [], frameIt = [], entIt = [], paneIt = [], treadIt = [], railIt = [];
+        const wallIt = [], frameIt = [], entIt = [], paneIt = [], treadIt = [], railIt = [], stairSlab = [], stairRail = [];
         const fl = l.z_m + 0.3, c = cut[l.id] || { walls: [], gaps: [] };
         for (const s of c.walls) wallIt.push({ a: [s.ax, s.ay], b: [s.bx, s.by], z: fl, h: Math.max((s.h || l.height_m) - 0.3, 0.1), t: s.t });
         for (const gp of c.gaps) {
@@ -260,15 +433,25 @@
               if (!inDoorway(pa, pb)) paneIt.push({ a: pa, b: pb, z: l.z_m + 0.3 + e.sill_m, h: e.head_m - e.sill_m, t: 0.36 });
             }
           }
-          else if (e.type === "stair") for (const it of stairTreads(e, l.z_m + 0.3)) (it.rail ? railIt : treadIt).push(it);
-          else if (e.type === "lift" && e.levels && e.levels[0] === l.id) {
-            const ls = e.levels.map((id) => byId[id]).filter(Boolean), top = ls[ls.length - 1];
-            lg.add(prism(e.outline_m, l.z_m, top.z_m + top.height_m - l.z_m, matLift, edge));   // see-through shaft
+          else if (e.type === "stair") {
+            const sp = stairParts(e, l.z_m + 0.3);
+            treadIt.push(...sp.treads, ...sp.posts.filter((x) => x.t > 0.1));
+            railIt.push(...sp.posts.filter((x) => x.t <= 0.1));
+            stairSlab.push(...sp.slabs); stairRail.push(...sp.rails);
           }
+          else if (e.type === "lift" && e.levels && e.levels[0] === l.id) liftEls.push([e, lg]);
           else if (e.outdoor) lg.add(prism(e.outline_m, l.z_m - 0.02, 0.12, /garden|park|courtyard|green/i.test(e.name) ? matGreen : matYard, null));
-          else if (e.type === "fixture" && e.outline_m) lg.add(prism(e.outline_m, l.z_m + 0.3, Math.min(e.height_m || 1.1, l.height_m), matFix, edge));
+          else if (e.type === "fixture" && e.outline_m) {
+            // pads and markings flush with the floor, doors and gates full height, counters and machines waist high (web/walk.js)
+            const fh = window.adxiWalk ? window.adxiWalk.fixtureHeight(e, l.height_m) : Math.min(e.height_m || 1.1, l.height_m);
+            const fr = window.adxiWalk && window.adxiWalk.isDoorFixture(e) && window.adxiWalk.doorFrame(e);
+            if (fr) {   // a door standing open: jambs and a head, in steel
+              for (const j of fr.jambs) lg.add(prism(j, l.z_m + 0.3, fh, matLiftDoor, edge));
+              lg.add(prism(fr.head, l.z_m + 0.3 + fh - Math.min(0.6, fh * 0.1), Math.min(0.6, fh * 0.1), matLiftDoor, edge));
+            } else lg.add(prism(e.outline_m, l.z_m + 0.3, fh, matFix, fh > 0.1 ? edge : null));
+          }
         }
-        for (const m of [boxes(wallIt, matWall), boxes(frameIt, matFrame), boxes(entIt, matEntrance), boxes(paneIt, matGlass), boxes(treadIt, matCore), boxes(railIt, matRail)]) if (m) lg.add(m);
+        for (const m of [boxes(wallIt, matWall), boxes(frameIt, matFrame), boxes(entIt, matEntrance), boxes(paneIt, matGlass), boxes(treadIt, matCore), boxes(railIt, matRail), slopes(stairSlab, matCore), slopes(stairRail, matRail)]) if (m) lg.add(m);
         g.add(lg);
         info.levels.push(lg);
         continue;
@@ -294,7 +477,8 @@
         } else if (e.type === "core") {
           lg.add(prism(e.outline_m, l.z_m, l.height_m, matCore, edge));
         } else if (e.type === "fixture" && e.outline_m) {
-          lg.add(prism(e.outline_m, l.z_m + 0.3, Math.min(e.height_m || 1.1, l.height_m), matFix, edge));
+          const fh = window.adxiWalk ? window.adxiWalk.fixtureHeight(e, l.height_m) : Math.min(e.height_m || 1.1, l.height_m);
+          lg.add(prism(e.outline_m, l.z_m + 0.3, fh, matFix, fh > 0.1 ? edge : null));
         } else if (e.type === "wall" && e.line_m) {
           lg.add(wallBox(e.line_m, l.z_m, e.height_m || l.height_m, e.thickness_m || 0.3, matWall));
         } else if ((e.type === "door" || e.type === "opening") && e.line_m) {
@@ -304,6 +488,7 @@
       g.add(lg);
       info.levels.push(lg);
     }
+    if (liftEls.length) info.lifts = liftEls.map(([e, lg]) => liftRig(e, lg, byId, (b.uid || b.id) + "|" + e.id));
     // Roof: on top of every element's highest level.
     const tops = {};
     for (const e of model.elements || []) {
@@ -469,12 +654,14 @@
     }
 
     // Key: what the colours mean, and what is missing.
-    const designed = built.filter((x) => x.info.designed), notDesigned = built.filter((x) => !x.info.designed);
+    const designed = built.filter((x) => x.info.designed), notDesigned = built.filter((x) => !x.info.designed && !x.info.ground);
+    const roads = built.filter((x) => x.info.ground);
     const f = built[0] ? built[0].info.finishes : null;
     ov.querySelector(".v3d-key").innerHTML = [
       sc.kind === "building" && f ? (f.fromLook ? `Finishes from the Architecture "look": ${esc(f.names.join(", "))}.` : `No finishes in the Architecture "look" yet, so walls are plain grey.`) : "",
       designed.length ? `${T.simple ? `<span class="sw core"></span>stairs and lifts` : `<span class="sw core"></span>lifts (stairs are concrete)`} <span class="sw door"></span>doors${built.some((x) => x.info.entrances) ? ` <span class="sw entrance"></span>entrances (${built.reduce((n, x) => n + (x.info.entrances || 0), 0)})` : ""}` : "",
-      notDesigned.length ? `Footprints are coloured by use, as on the map legend. <span class="sw none"></span>${notDesigned.length === built.length && sc.kind === "building" ? "No plan yet: footprint only" : `${notDesigned.length} of ${built.length} buildings have no plan yet (footprint only)`}${notDesigned.some((x) => x.info.placeholderHeight) ? ", flat where no height is set" : ""}.` : "",
+      notDesigned.length ? `Footprints are coloured by use, as on the map legend. <span class="sw none"></span>${notDesigned.length === built.length && sc.kind === "building" ? "No plan yet: footprint only" : `${notDesigned.length} of ${built.length - roads.length} buildings have no plan yet (footprint only)`}${notDesigned.some((x) => x.info.placeholderHeight) ? ", flat where no height is set" : ""}.` : "",
+      roads.length ? `Roads, streets and lanes are paving (${roads.length}).` : "",
     ].filter(Boolean).join(" · ");
 
     // Camera and controls.
@@ -492,7 +679,7 @@
     // you down, stairs carry you up and down, lifts change floors. Orbit stays the free camera.
     let mode = "orbit", walker = null, liftNote = 0;
     state.walker = () => walker;
-    state.scene = scene; state.camera = camera;   // for tests and screenshots
+    state.scene = scene; state.camera = camera; state.orbit = orbit;   // for tests and screenshots
     const hud = ov.querySelector(".v3d-hud");
     const startWalk = () => {
       if (!walker && window.adxiWalk) walker = window.adxiWalk.make(built.map((x) => ({ b: x.b, model: x.model, gx: x.group.position.x, gz: x.group.position.z, furniture: !!x.info.furniture })));
@@ -538,11 +725,31 @@
       bt.onpointerdown = () => (state.keys[k] = true);
       bt.onpointerup = bt.onpointerleave = bt.onpointercancel = () => (state.keys[k] = false);
     });
+    // the lift's floor panel, shown while you stand in a cab: one lit button per floor it serves
+    const panel = document.createElement("div");
+    panel.className = "v3d-liftpanel";
+    panel.hidden = true;
+    hud.after(panel);
+    let panelSig = "";
+    const showPanel = () => {
+      const pnl = walker.liftPanel();
+      const sig = pnl ? pnl.key + "|" + pnl.at + "|" + pnl.target : "";
+      if (sig === panelSig) return;
+      panelSig = sig;
+      panel.hidden = !pnl;
+      if (!pnl) { panel.innerHTML = ""; return; }
+      panel.innerHTML = `<div class="v3d-liftpanel-h">Lift · pick a floor</div>` + pnl.floors.map((f, i) => ({ f, i })).reverse().map(({ f, i }) =>
+        `<button data-f="${i}" class="${i === pnl.target ? "go" : ""}${i === pnl.at && pnl.target === null ? " here" : ""}">${esc(f.replace(/^Level\s*/i, ""))}</button>`).join("");
+      panel.querySelectorAll("button").forEach((bt) => (bt.onclick = () => walker.goFloor(+bt.dataset.f)));
+    };
     const showHud = (now) => {
-      const L = walker.where(), inLift = walker.inLift();
-      const where = L ? esc(String(L.name).split("·")[0].trim()) : "Outside";
-      const tip = inLift ? "In a lift: E (or Lift ↑) goes up a floor, Q (or Lift ↓) down"
-        : now - liftNote < 2500 ? "Stand in a lift to use it (the see-through orange shafts), or walk up the stairs"
+      showPanel();
+      const L = walker.where(), inLift = walker.inLift(), call = walker.liftCall(), pnl = walker.liftPanel();
+      const ground = L ? null : walker.ground && walker.ground();
+      const where = L ? esc(String(L.name).split("·")[0].trim()) : "Outside" + (ground ? " · " + esc(ground) : "");
+      const tip = inLift ? (pnl && pnl.moving ? `Going to ${esc(pnl.floors[pnl.target])}…` : "In the lift: pick a floor on the panel (or E up, Q down)")
+        : call ? (call.here ? "The lift is here: step in" : "Lift called: the doors open when it arrives")
+        : now - liftNote < 2500 ? "Step into a lift to use it, or walk up the stairs"
         : L ? "Walls and windows stop you. Walk through doors (green frames); take the stairs or a lift to change floors"
         : "Walk to a bright green entrance to go in";
       const html = `<b>${where}</b> · ${tip}`;
@@ -557,6 +764,10 @@
     const tick = (now) => {
       if (!state || state.ov !== ov) { if (look) look.dispose(); renderer.dispose(); return; }
       const dt = Math.min(0.1, (now - last) / 1000); last = now;
+      if (walker) {   // the lifts: where each cab is and how far its doors are open (web/walk.js runs them)
+        const st = walker.lifts();
+        for (const x of built) for (const rg of x.info.lifts || []) { const q = st[rg.key]; if (q) rg.set(q.z, q.at, q.open); }
+      }
       if (mode === "walk" && walker) {
         const k = state.keys, me = walker.step(dt, { f: k.f, b: k.b, l: k.l, r: k.r, run: k.shift || state.runLock, speed: state.speed });
         camera.position.set(me.x, walker.eye(), me.z);
@@ -599,5 +810,5 @@
     tools.prepend(bt);
   }
   new MutationObserver(addButton).observe(document.documentElement, { childList: true, subtree: true });
-  window.adxi3D = { open, close, walker: () => state && state.walker && state.walker(), scene: () => state && state.scene, camera: () => state && state.camera };
+  window.adxi3D = { open, close, walker: () => state && state.walker && state.walker(), scene: () => state && state.scene, camera: () => state && state.camera, controls: () => state && state.orbit };
 })();

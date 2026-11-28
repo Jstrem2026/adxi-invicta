@@ -184,14 +184,15 @@ def check_plan(m, b=None):
     return out
 
 
-CHECK_VERSION = 7  # raise when a check changes, so cached results are redone
+CHECK_VERSION = 8  # raise when a check changes, so cached results are redone
 
 
 def _version():
     """Saved results are redone when CHECK_VERSION or the code of the checks or the fabric rules changes."""
     h = hashlib.sha1(str(CHECK_VERSION).encode())
     here = os.path.dirname(os.path.abspath(__file__))
-    for name in ("rooms.py", "fabric.py", "geometry.py", os.path.join("..", "data", "standards.json")):
+    for name in ("rooms.py", "fabric.py", "furnish.py", "geometry.py", os.path.join("..", "data", "standards.json"),
+                 os.path.join("..", "data", "furniture.json")):
         with open(os.path.join(here, name), "rb") as f:
             h.update(f.read().replace(b"\r\n", b"\n"))
     return h.hexdigest()
@@ -309,6 +310,21 @@ def _check_file(path, name, buildings):
                        "%s: %d flight(s) of stairs don't fit their core: %s." % (
                            who, len(rep["stairs_not_fitting"]), _examples(rep["stairs_not_fitting"])), uid if b else None,
                        "Make the core bigger, or the floor lower."])
+    # Furniture (atlaslib/furnish.py): never in front of a door, never cutting one door of a room off from another
+    from . import furnish as FU
+    if FU.applies(uid):
+        furn, _ = FU.furnish(m, extra)
+        blocked, cut = FU.check(m, extra, furn)
+        if blocked:
+            issues.append(["warning", "Furniture in front of a door",
+                           "%s: furniture stands in the 5 ft (1.52 m) clear space at a door in %d room(s): %s." % (
+                               who, len(blocked), _examples(blocked)), uid if b else None,
+                           "Change the room's furniture rule in data/furniture.json (atlaslib/furnish.py keeps door zones clear)."])
+        if cut:
+            issues.append(["warning", "Furniture blocks the way between doors",
+                           "%s: in %d room(s) a person can't walk from one door to another round the furniture: %s." % (
+                               who, len(cut), _examples(cut)), uid if b else None,
+                           "Space the room's furniture further apart in data/furniture.json."])
     count = {}
     for e in extra:
         count[e["type"]] = count.get(e["type"], 0) + 1
