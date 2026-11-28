@@ -143,10 +143,59 @@ def deck_brief(data):
     return "\n".join(out) + "\n"
 
 
+def map_codes(data):
+    """api/codes.json: every map code down to the building (D5F3P2B5A4) and the place it names, worked out
+    the same way as the app's designation() in web/app.js. The Discord assistants look codes up here."""
+    out = {}
+    decks = {str(d["n"]): d for d in data["model"]["decks"]}
+    fnum = {}
+    for n, d in decks.items():
+        out["D%s" % n] = "Deck %s %s (%s)" % (n, d["name"], d.get("role", ""))
+        for i, x in enumerate(d["districts"], 1):
+            fnum[x["id"]] = (n, i)
+            out["D%sF%d" % (n, i)] = "Deck %s %s, district %d: %s (%s). Design: %s." % (
+                n, d["name"], i, x["name"], x.get("what", ""), x.get("design_status") or "not designed yet")
+    for did, ps in data["model"]["precinct_sets"].items():
+        if did not in fnum:
+            continue
+        n, f = fnum[did]
+        dname = ps.get("district")
+        for pr in ps.get("precincts", []):
+            pnum = str(pr.get("id", "")).lstrip("P")
+            pc = "D%sF%dP%s" % (n, f, pnum)
+            where = "Deck %s, %s, precinct %s %s" % (n, dname, pr.get("id"), pr.get("name"))
+            out[pc] = "%s (frames %s, lanes %s). Data: %s" % (where, pr.get("frames", ""), pr.get("lanes", ""), ps.get("file", ""))
+            by_id = {b.get("id"): b for b in pr.get("buildings", [])}
+            for blk in pr.get("blocks", []):
+                m = re.search(r"(\d+)", blk.get("name") or "")
+                if not m:
+                    continue
+                bc = "%sB%s" % (pc, m.group(1))
+                ids = [c.get("uid") or c.get("id") if isinstance(c, dict) else c for c in blk.get("contents", [])]
+                out[bc] = "%s, %s (grid id %s, frames F%s to F%s, lanes %s to %s), holds: %s" % (
+                    where, blk.get("name"), blk.get("id"), blk.get("frame"), blk.get("frame_end"), blk.get("lane"),
+                    blk.get("lane_end"), ", ".join("%s %s" % (i, by_id[i].get("name", "")) if i in by_id else str(i) for i in ids) or "nothing yet")
+                for k, i in enumerate(ids, 1):
+                    b = by_id.get(i)
+                    if not b or (b.get("blocks") or [None])[0] != blk.get("id"):
+                        continue
+                    plan = "Invicta/data/models/%s.json" % b.get("uid")
+                    has = os.path.isfile(os.path.join(APP, "data", "models", "%s.json" % b.get("uid")))
+                    out["%sA%d" % (bc, k)] = "%s, %s, building %d: %s %s (%s, %s). %s" % (
+                        where, blk.get("name"), k, b.get("id"), b.get("name", ""), b.get("status", "?"), b.get("category", "?"),
+                        ("Plan with levels and rooms: " + plan) if has else "No room plan yet.")
+    return out
+
+
 def progress_brief(data, planned):
     """The second half of api/decks.md: for each district with precinct plans, its precincts, buildings by
     status, room plans, and every open scan item, including accepted ones with Jordan's note on what is left."""
     out = ["\n# What is designed and what is left (scan of the design data, published with the site)"]
+    open_ = [i for i in data.get("issues", []) if not i.get("known")]
+    cnt = lambda sev: sum(1 for i in open_ if i["severity"] == sev)
+    out.append("- Scan totals (the numbers on the site's Issues page): %d errors, %d warnings, %d waiting on Jordan, %d not designed yet (gaps)."
+               " The not-designed-yet items are listed below as Open (gap), together with items already accepted (with a Note)." % (
+                   cnt("error"), cnt("warning"), cnt("decision"), cnt("gap")))
     for lv in (data.get("progress") or {}).get("levels", []):
         out.append("- %s: %s%s (%s). %s" % (lv["level"], lv["have"], " of %s" % lv["of"] if lv.get("of") else "", lv["state"], lv.get("note", "")))
     by_entity = {}
@@ -236,6 +285,8 @@ def main():
         json.dump(data, f, ensure_ascii=False)
     with open(os.path.join(out, "api", "report.md"), "w", encoding="utf-8") as f:
         f.write(report_md(data))
+    with open(os.path.join(out, "api", "codes.json"), "w", encoding="utf-8") as f:
+        json.dump(map_codes(data), f, ensure_ascii=False, separators=(",", ":"))
     with open(os.path.join(out, "api", "decks.md"), "w", encoding="utf-8") as f:
         f.write(deck_brief(data))
         f.write(progress_brief(data, set((data.get("model_index") or {}).keys())))

@@ -196,15 +196,17 @@ const ASK_RULES = `You answer in the ADXI: Invicta Discord server, used by Jorda
 Speak as your character, lightly: a line of voice is fine, but the facts matter most, because Jordan and Kylee are designing the ship. Don't invent backstory or personality; it isn't designed yet.
 Answer questions about the ship from the deck list below first, then the repo files, using the tools. Be plain and brief: usually under 1,500 characters, longer only when a full list is asked for. Discord markdown, no tables.
 Never invent anything that hasn't been designed: if the files don't say, say it isn't designed yet. Say whether something is canon or proposed when it matters.
-Units: every number goes US first with metric in brackets, never metric first. Many files store metric only (km, m, km²): convert them yourself. Examples: 120 ft (36.6 m), 11.6 sq mi (30 km²), 21.1 mi (34.0 km).
+Units: every number goes US first with metric in brackets, never metric first. Many files and the deck list give metric only (km, m, km², "2 km escort cruisers"): convert every one yourself. Examples: 120 ft (36.6 m), 11.6 sq mi (30 km²), 21.1 mi (34.0 km).
 You can't change anything. If they want a change, tell them to ask Claude on the site or in the project, or use /submit for a data file.
-Read only what you need. The deck and district list at the end (from the canon data sheets) answers most questions about decks, districts and their purposes straight away: use it first, and open files only for details it doesn't have. When asked about every district (or every anything), list them all: never stop part way. For what is designed or left to build in a district, use the "What is designed and what is left" part of that list (its notes say what waits on Jordan). Design data: Invicta/data/decks/D<n>/<district>.json. Design docs: Game/Docs/.`;
+Read only what you need. The deck and district list at the end (from the canon data sheets) answers most questions about decks, districts and their purposes straight away: use it first, and open files only for details it doesn't have. When asked about every district (or every anything), list them all: never stop part way. Map codes like D5F3P2B5A4 are the site's addresses (F is the district's number, not a frame): look them up with lookup_code, never guess. Grid ids like D5-F43-F are a different thing (frame and lane). For what is designed or left to build in a district, use the "What is designed and what is left" part of that list (its notes say what waits on Jordan). Design data: Invicta/data/decks/D<n>/<district>.json. Design docs: Game/Docs/.`;
 
 const ASK_TOOLS = [
   { name: "list_files", description: "List a folder of the repo (main). '' for the top. Folders end with '/'.",
     input_schema: { type: "object", properties: { path: { type: "string" } }, required: ["path"], additionalProperties: false } },
   { name: "read_file", description: "Read a text file from the repo (main). Long files are cut; use start_line to read on.",
     input_schema: { type: "object", properties: { path: { type: "string" }, start_line: { type: "integer" } }, required: ["path"], additionalProperties: false } },
+  { name: "lookup_code", description: "Find the place a map code names, from the site's code list. Map codes are addresses with no dashes: D<deck> F<district number in the deck's list> P<precinct> B<block> A<building in the block> L<level> R<room>, e.g. D5F3P2B5A4L2R9. F here is NOT a frame. Always use this for any code like that.",
+    input_schema: { type: "object", properties: { code: { type: "string" } }, required: ["code"], additionalProperties: false } },
 ];
 
 async function ask(env, request, question, who, speaker, budget = BUDGET_MS) {
@@ -247,6 +249,34 @@ async function ask(env, request, question, who, speaker, budget = BUDGET_MS) {
   return "That needed more digging than I can do here. Try a narrower question, or ask Claude on the site.";
 }
 
+// Map codes (D5F3P2B5A4L2R9), from api/codes.json made at publish time by tools/export_static.py (down to the
+// building); the level (L2, LB1) and room (R9) parts are explained here and found in the building's plan file.
+let cachedCodes = null, codesAt = 0;
+async function lookupCode(request, raw) {
+  const grid = /^D(\d)-F(\d+)-([A-Z])/i.exec(raw.trim());
+  if (grid) return `${raw} is a grid id, not a map code: Deck ${grid[1]}, frame F${grid[2]}, lane ${grid[3].toUpperCase()} (frames are 1,640 ft (500 m) apart from the prow; lanes are 1,640 ft (500 m) bands across, M on the centreline).`;
+  const code = raw.toUpperCase().replace(/[^A-Z0-9]/g, "");
+  if (!/^D\d/.test(code)) return `"${raw}" isn't a map code. Map codes look like D5F3P2B5A4.`;
+  if (!cachedCodes || Date.now() - codesAt > 10 * 60_000) {
+    const r = await fetch(new URL("/api/codes.json", request.url), { signal: AbortSignal.timeout(10_000) });
+    if (!r.ok) return "The map code list isn't available right now.";
+    cachedCodes = await r.json(); codesAt = Date.now();
+  }
+  const m = /^(D\d+(?:F\d+(?:P\d+(?:B\d+(?:A\d+)?)?)?)?)(L(B?)(\d+))?(R(\d+))?$/.exec(code);
+  if (!m) return `${code} doesn't follow the map code pattern D<deck>F<district>P<precinct>B<block>A<building>L<level>R<room>.`;
+  let base = m[1], found = cachedCodes[base], cut = "";
+  while (!found && base.length > 2) {   // say how far the code matches
+    const shorter = base.replace(/[A-Z]\d+$/, "");
+    cut = base.slice(shorter.length) + cut; base = shorter; found = cachedCodes[base];
+  }
+  if (!found) return `No place has the code ${code}.`;
+  let out = `${base}: ${found}`;
+  if (cut) out += `\nThe rest of the code (${cut}) doesn't match anything there yet.`;
+  if (m[2]) out += `\nLevel: ${m[3] ? `basement level ${m[4]} (below deck)` : `level ${m[4]} above deck`}.`;
+  if (m[5]) out += ` Room ${m[6]}: the ${m[6]}th room listed on that level of the building's plan file.`;
+  return out;
+}
+
 // Every deck and district with its purpose (api/decks.md, made at publish time by tools/export_static.py).
 let cachedBrief = null, briefAt = 0;
 async function deckBrief(request) {
@@ -285,6 +315,7 @@ async function runTool(gh, name, input, request) {
     for (; n <= lines.length && out.length < MAX_FILE_CHARS; n++) out += `${n}\t${lines[n - 1]}\n`;
     return out + (n <= lines.length ? `\n[Cut at line ${n - 1} of ${lines.length}. Use start_line ${n}.]` : "");
   }
+  if (name === "lookup_code") return lookupCode(request, String(input.code || ""));
   throw new Error("Unknown tool " + name);
 }
 
