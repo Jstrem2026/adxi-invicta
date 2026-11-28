@@ -162,14 +162,18 @@ async function relayed(env, request, body) {
     draft = await speakAs(env, channel, speaker, "*Looking that up...*");
   }
   const who = String(m.author || "someone").replace(/[\u0000-\u001f@]/g, "").slice(0, 40);
-  const said = String(m.content || "").slice(0, 1500);
   const context = m.reply_to ? `[Replying to ${m.reply_to.name}: "${String(m.reply_to.content || "").slice(0, 800)}"]\n` : "";
-  // The full message, for who sent it (changes are for Jordan and Kylee only) and any images attached.
+  // The full message: who sent it (changes are for Jordan and Kylee only), all of its text (the gateway passes
+  // only the first 2,000 characters) and any images.
   const full = await discord(env, "GET", `channels/${m.channel_id}/messages/${m.message_id}`).catch(() => ({}));
-  const images = (full.attachments || []).filter((a) => IMAGE_TYPES.test(a.filename || "") || /^image\/(jpeg|png|webp)/.test(a.content_type || ""));
+  const said = String(full.content || m.content || "").slice(0, 6000);
+  // Images the assistant can see (Jordan, 28 Nov 2026: Mira couldn't see Kylee's blueprint): those on this message,
+  // else on the message it replies to, else the newest ones posted in this channel or post just before it.
+  const images = await gatherImages(env, m, full);
   const ctx = { env, request, deck, speaker, who, said, images, embeds: [], prs: [], author: full.author || null };
-  const note = images.length ? `\n[${images.length} image${images.length > 1 ? "s" : ""} attached: ${images.map((a, n) => `${n + 1}. ${a.filename}`).join(", ")}]` : "";
+  const note = images.length ? `\n[You can see ${images.length} image${images.length > 1 ? "s" : ""}, shown below in order: ${images.map((a, n) => `${n + 1}. ${a.filename} (${a.where})`).join("; ")}]` : "";
   const changing = images.length > 0 || CHANGE_WORDS.test(said.replace(new RegExp(`^\\W*${speaker.name}\\W*`, "i"), "").split(/[.?!\n]/)[0]);
+  ctx.imageBlocks = await imageBlocks(images);
   let answer;
   try {
     answer = await ask(env, request, context + said + note, who, speaker, RELAY_BUDGET_MS, ctx, changing);
@@ -227,6 +231,7 @@ Never invent anything that hasn't been designed: if the files don't say, say it 
 Units: every number goes US first with metric in brackets, never metric first. Many files and the deck list give metric only (km, m, km², "2 km escort cruisers"): convert every one yourself. Examples: 120 ft (36.6 m), 11.6 sq mi (30 km²), 21.1 mi (34.0 km).
 Making changes (Jordan, 28 Nov 2026: an assistant acts on a direct fix request): when Jordan or Kylee tells you to fix, change, add, remove, rename or mark something in the design, do it yourself, don't send them elsewhere. Find the exact text with search_file (then read_file around it if needed), and call propose_change once with every edit. That opens a pull request; nothing changes until Jordan or Kylee merges it with /merge after the scan passes, so act rather than ask when the request is clear. Rules: change a precinct's data file (Invicta/data/decks/D<n>/<district>.json) and the matching row of its design doc (Game/Docs/<District>_Precincts.md) together; the copy in Docs/2_Design_Docs/ is updated for you. Never touch Docs/1_Canon_Source (canon): a canon change is an erratum added to Game/Docs/02_Canon_Errata.md. Accepted scan items live in Invicta/data/rules.json ("acknowledged"). Don't invent design: if the fix needs a choice nobody has made, make the smallest change that fits canon and say the choice in "why", or ask which option they want if it's a real design decision. New or changed buildings are "proposed" unless Jordan has approved them. Data files store metric (_m, _km); docs give US first with metric in brackets. After propose_change, reply in a few lines: what you changed, the pull request link, and "merge it with /merge pr:<number> once the checks pass". If propose_change fails, fix the edit and try again. A question is not a change request: just answer it.
 Maps: when asked to show a district or precinct, what it looks like, or its progress on a map, call show_map with its map code (D5F1 or D5F1P2; use find_place or the deck list to get it). The picture and any concept art are attached to your reply for you: describe them briefly.
+Images: you can see images posted with the message, on the message it replies to, or just before it in the thread (blueprints, sketches, concept art). Read them closely (labels, sizes, areas) and use them. To place what a blueprint shows into the design data, work out positions from the image's dimensions and the block's real geometry in the data file, mark everything proposed, and say in "why" how you measured it.
 Concept images: when someone posts an image and says it is the concept (art, look, picture) for a place, find the building with find_place or lookup_code and call add_concept. Concept art goes on a building; for a whole precinct or district, ask which building.
 Read only what you need. The deck and district list at the end (from the canon data sheets) answers most questions about decks, districts and their purposes straight away: use it first, and open files only for details it doesn't have. When asked about every district (or every anything), list them all: never stop part way. Map codes like D5F3P2B5A4 are the site's addresses (F is the district's number, not a frame): look them up with lookup_code, never guess. Grid ids like D5-F43-F are a different thing (frame and lane). To find a place by name, use find_place. For what is designed or left to build in a district, use the "What is designed and what is left" part of that list (its notes say what waits on Jordan). Design data: Invicta/data/decks/D<n>/<district>.json. Design docs: Game/Docs/.`;
 
@@ -263,7 +268,8 @@ async function ask(env, request, question, who, speaker, budget = BUDGET_MS, ctx
   const rounds = changing ? MAX_ROUNDS + 4 : MAX_ROUNDS;
   const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
   const system = [{ type: "text", text: ASK_RULES + (await guide(gh)) + (await deckBrief(request)) }, { type: "text", text: `\n\nYou are ${speaker.who}.` }];
-  const messages = [{ role: "user", content: `[From ${who}]\n\n${question}` }];
+  const asked = `[From ${who}]\n\n${question}`;
+  const messages = [{ role: "user", content: ctx?.imageBlocks?.length ? [{ type: "text", text: asked }, ...ctx.imageBlocks] : asked }];
   for (let round = 0; round < rounds; round++) {
     // Near the time limit (or on the last round), answer from what has been read so far, without more tools.
     const late = Date.now() - start > budget - 15_000 || round === rounds - 1;
@@ -399,7 +405,54 @@ async function runTool(gh, name, input, request, ctx) {
   throw new Error("Unknown tool " + name);
 }
 
-// ---------- maps, changes and concept art (named in a message) ----------
+// ---------- images, maps, changes and concept art (named in a message) ----------
+
+const isImage = (a) => IMAGE_TYPES.test(a.filename || "") || /^image\/(jpeg|png|webp|gif)/.test(a.content_type || "");
+async function gatherImages(env, m, full) {
+  const pick = (msgObj, where) => (msgObj?.attachments || []).filter(isImage).map((a) => ({ ...a, where }));
+  let found = pick(full, "on this message");
+  if (!found.length && full.message_reference?.message_id) {
+    const ref = full.referenced_message || await discord(env, "GET", `channels/${m.channel_id}/messages/${full.message_reference.message_id}`).catch(() => null);
+    found = pick(ref, `on the message it replies to, from ${ref?.author?.global_name || ref?.author?.username || "someone"}`);
+  }
+  if (!found.length) {
+    const before = await discord(env, "GET", `channels/${m.channel_id}/messages?before=${m.message_id}&limit=15`).catch(() => []);
+    for (const x of before || []) {  // newest first
+      found.push(...pick(x, `posted earlier in this thread by ${x.author?.global_name || x.author?.username || "someone"}`));
+      if (found.length >= 3) break;
+    }
+  }
+  return found.slice(0, 4);
+}
+
+// The images as Claude image blocks, shrunk by Discord's media proxy to at most 1,568 px a side (what Claude reads best).
+async function imageBlocks(images) {
+  const out = [];
+  for (const a of images) {
+    try {
+      let url = a.url;
+      if (a.proxy_url && a.width && a.height) {
+        const k = Math.min(1, 1568 / Math.max(a.width, a.height));
+        url = `${a.proxy_url}${a.proxy_url.includes("?") ? "&" : "?"}format=png&width=${Math.round(a.width * k)}&height=${Math.round(a.height * k)}`;
+      }
+      let r = await fetch(url, { signal: AbortSignal.timeout(15_000) });
+      if (!r.ok && url !== a.url) r = await fetch(a.url, { signal: AbortSignal.timeout(15_000) });
+      if (!r.ok) continue;
+      const bytes = new Uint8Array(await r.arrayBuffer());
+      if (bytes.length > 4_500_000) continue;
+      const type = (r.headers.get("content-type") || "").split(";")[0];
+      const media = /^image\/(jpeg|png|webp|gif)$/.test(type) ? type : /\.png$/i.test(a.filename) ? "image/png" : /\.webp$/i.test(a.filename) ? "image/webp" : "image/jpeg";
+      out.push({ type: "image", source: { type: "base64", media_type: media, data: b64(bytes) } });
+    } catch { /* an image that won't load is left out */ }
+  }
+  return out;
+}
+
+function b64(bytes) {
+  let bin = "";
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  return btoa(bin);
+}
 
 // Only Jordan and Kylee ask for changes: the same people who may merge (server owner, "Can merge" role, DISCORD_MERGERS).
 async function mayChange(ctx) {
@@ -506,10 +559,8 @@ async function addConceptFromDiscord(ctx, input) {
   const r = await fetch(img.url);
   if (!r.ok) return `Couldn't download the image (${r.status}).`;
   const bytes = new Uint8Array(await r.arrayBuffer());
-  let bin = "";
-  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
   const title = String(input.title || "Concept").slice(0, 120);
-  const out = await addConcept(ctx.env, { uid, label: uid, title, name: ctx.who, b64: btoa(bin) }, false);  // a pull request, never merged here
+  const out = await addConcept(ctx.env, { uid, label: uid, title, name: ctx.who, b64: b64(bytes) }, false);  // a pull request, never merged here
   ctx.prs.push({ number: out.number, url: out.url });
   return `Opened pull request #${out.number}: ${out.url} (concept art "${title}" on ${uid}). Merge it with /merge pr:${out.number} once the checks pass.`;
 }
