@@ -9,7 +9,12 @@
 //   /merge pr           Jordan or Kylee merges a pull request once its checks pass, after a Merge button
 //   "Mira, add this"    the same for pasted text (after "add this", a long paste's message.txt, the message replied
 //                       to, or the person's message just before), filed under the forum, post and any map code
-// Answers come from the repo files and the scan (read only). Nothing here changes ship data directly.
+//   "Vector, fix ..."   a change request from Jordan or Kylee: the assistant edits the design files and opens a pull
+//                       request (never merged here; they merge it with /merge once the scan passes)
+//   "show me ..."       a status map of a district or precinct (made at publish time by tools/district_maps.py),
+//                       with any concept art already added for its buildings
+//   image + "Vector, this is the concept for ..."   saves the image as concept art on that building (pull request)
+// Answers come from the repo files and the scan. Changes only ever arrive as pull requests.
 // The city assistants and Sentinel post under their own names through a channel webhook the bot makes ("Invicta Voices").
 //
 // Settings: DISCORD_PUBLIC_KEY, DISCORD_APP_ID and DISCORD_GUILD_ID in wrangler.toml [vars] (none are secret).
@@ -19,6 +24,7 @@
 
 import Anthropic from "@anthropic-ai/sdk";
 import AVATARS from "../../Invicta/web/npc/avatars.json";
+import { addConcept, UID_RE } from "../_lib/concepts.js";
 
 const BUDGET_MS = 25_000;          // Cloudflare keeps work going about 30 s after the reply to Discord
 const RELAY_BUDGET_MS = 85_000;    // named in a message: the gateway waits for the answer, so there is more time
@@ -26,6 +32,10 @@ const MAX_ROUNDS = 8;
 const MAX_FILE_CHARS = 20_000;
 const MAX_SUBMIT_BYTES = 2_000_000;
 const SUBMIT_TYPES = /\.(json|md|txt|csv)$/i;
+const IMAGE_TYPES = /\.(jpe?g|png|webp)$/i;
+const MAX_IMAGE_BYTES = 4_000_000;
+// A change request ("Vector, fix the frame ranges", "Mira, rename Block 3 to ..."): uses the stronger model.
+const CHANGE_WORDS = /\b(fix|change|update|correct|rename|remove|delete|move|replace|set|mark|make|add|swap|resize|widen|shrink|approve)\b/i;
 
 export async function onRequestPost({ request, env, waitUntil }) {
   const body = await request.text();
@@ -154,20 +164,28 @@ async function relayed(env, request, body) {
   const who = String(m.author || "someone").replace(/[\u0000-\u001f@]/g, "").slice(0, 40);
   const said = String(m.content || "").slice(0, 1500);
   const context = m.reply_to ? `[Replying to ${m.reply_to.name}: "${String(m.reply_to.content || "").slice(0, 800)}"]\n` : "";
+  // The full message, for who sent it (changes are for Jordan and Kylee only) and any images attached.
+  const full = await discord(env, "GET", `channels/${m.channel_id}/messages/${m.message_id}`).catch(() => ({}));
+  const images = (full.attachments || []).filter((a) => IMAGE_TYPES.test(a.filename || "") || /^image\/(jpeg|png|webp)/.test(a.content_type || ""));
+  const ctx = { env, request, deck, speaker, who, said, images, embeds: [], prs: [], author: full.author || null };
+  const note = images.length ? `\n[${images.length} image${images.length > 1 ? "s" : ""} attached: ${images.map((a, n) => `${n + 1}. ${a.filename}`).join(", ")}]` : "";
+  const changing = images.length > 0 || CHANGE_WORDS.test(said.replace(new RegExp(`^\\W*${speaker.name}\\W*`, "i"), "").split(/[.?!\n]/)[0]);
   let answer;
   try {
-    answer = await ask(env, request, context + said, who, speaker, RELAY_BUDGET_MS);
+    answer = await ask(env, request, context + said + note, who, speaker, RELAY_BUDGET_MS, ctx, changing);
   } catch (e) {
     answer = `Sorry, I couldn't answer that just now (${e.message}).`;
   }
   if (typing) clearInterval(typing);
-  // A long answer goes out as several messages (Discord allows 2,000 characters in one).
+  // A long answer goes out as several messages (Discord allows 2,000 characters in one). Maps and concept art
+  // (show_map) go with the first one.
   const parts = splitMessage(answer);
   for (let i = 0; i < parts.length; i++) {
-    if (i === 0 && draft && (await editAs(draft, parts[0]))) continue;
-    if (speaker !== CAST.avalon && (await speakAs(env, channel, speaker, parts[i]))) continue;
+    const embeds = i === 0 ? ctx.embeds.slice(0, 10) : [];
+    if (i === 0 && draft && (await editAs(draft, parts[0], embeds))) continue;
+    if (speaker !== CAST.avalon && (await speakAs(env, channel, speaker, parts[i], embeds))) continue;
     await discord(env, "POST", `channels/${m.channel_id}/messages`, {
-      ...msg(speaker === CAST.avalon ? parts[i] : `**${speaker.name}:** ${parts[i]}`),
+      ...msg(speaker === CAST.avalon ? parts[i] : `**${speaker.name}:** ${parts[i]}`), embeds,
       ...(i === 0 ? { message_reference: { message_id: m.message_id, fail_if_not_exists: false } } : {}),
     }).catch(() => {});
   }
@@ -207,37 +225,57 @@ Speak as your character, lightly: a line of voice is fine, but the facts matter 
 Answer questions about the ship from the deck list below first, then the repo files, using the tools. Be plain and brief: usually under 1,500 characters, longer only when a full list is asked for. Discord markdown, no tables.
 Never invent anything that hasn't been designed: if the files don't say, say it isn't designed yet. Say whether something is canon or proposed when it matters.
 Units: every number goes US first with metric in brackets, never metric first. Many files and the deck list give metric only (km, m, km², "2 km escort cruisers"): convert every one yourself. Examples: 120 ft (36.6 m), 11.6 sq mi (30 km²), 21.1 mi (34.0 km).
-You can't change anything. If they want a change, tell them to ask Claude on the site or in the project, or use /submit for a data file.
-Read only what you need. The deck and district list at the end (from the canon data sheets) answers most questions about decks, districts and their purposes straight away: use it first, and open files only for details it doesn't have. When asked about every district (or every anything), list them all: never stop part way. Map codes like D5F3P2B5A4 are the site's addresses (F is the district's number, not a frame): look them up with lookup_code, never guess. Grid ids like D5-F43-F are a different thing (frame and lane). For what is designed or left to build in a district, use the "What is designed and what is left" part of that list (its notes say what waits on Jordan). Design data: Invicta/data/decks/D<n>/<district>.json. Design docs: Game/Docs/.`;
+Making changes (Jordan, 28 Nov 2026: an assistant acts on a direct fix request): when Jordan or Kylee tells you to fix, change, add, remove, rename or mark something in the design, do it yourself, don't send them elsewhere. Find the exact text with search_file (then read_file around it if needed), and call propose_change once with every edit. That opens a pull request; nothing changes until Jordan or Kylee merges it with /merge after the scan passes, so act rather than ask when the request is clear. Rules: change a precinct's data file (Invicta/data/decks/D<n>/<district>.json) and the matching row of its design doc (Game/Docs/<District>_Precincts.md) together; the copy in Docs/2_Design_Docs/ is updated for you. Never touch Docs/1_Canon_Source (canon): a canon change is an erratum added to Game/Docs/02_Canon_Errata.md. Accepted scan items live in Invicta/data/rules.json ("acknowledged"). Don't invent design: if the fix needs a choice nobody has made, make the smallest change that fits canon and say the choice in "why", or ask which option they want if it's a real design decision. New or changed buildings are "proposed" unless Jordan has approved them. Data files store metric (_m, _km); docs give US first with metric in brackets. After propose_change, reply in a few lines: what you changed, the pull request link, and "merge it with /merge pr:<number> once the checks pass". If propose_change fails, fix the edit and try again. A question is not a change request: just answer it.
+Maps: when asked to show a district or precinct, what it looks like, or its progress on a map, call show_map with its map code (D5F1 or D5F1P2; use find_place or the deck list to get it). The picture and any concept art are attached to your reply for you: describe them briefly.
+Concept images: when someone posts an image and says it is the concept (art, look, picture) for a place, find the building with find_place or lookup_code and call add_concept. Concept art goes on a building; for a whole precinct or district, ask which building.
+Read only what you need. The deck and district list at the end (from the canon data sheets) answers most questions about decks, districts and their purposes straight away: use it first, and open files only for details it doesn't have. When asked about every district (or every anything), list them all: never stop part way. Map codes like D5F3P2B5A4 are the site's addresses (F is the district's number, not a frame): look them up with lookup_code, never guess. Grid ids like D5-F43-F are a different thing (frame and lane). To find a place by name, use find_place. For what is designed or left to build in a district, use the "What is designed and what is left" part of that list (its notes say what waits on Jordan). Design data: Invicta/data/decks/D<n>/<district>.json. Design docs: Game/Docs/.`;
 
 const ASK_TOOLS = [
   { name: "list_files", description: "List a folder of the repo (main). '' for the top. Folders end with '/'.",
     input_schema: { type: "object", properties: { path: { type: "string" } }, required: ["path"], additionalProperties: false } },
   { name: "read_file", description: "Read a text file from the repo (main). Long files are cut; use start_line to read on.",
     input_schema: { type: "object", properties: { path: { type: "string" }, start_line: { type: "integer" } }, required: ["path"], additionalProperties: false } },
+  { name: "search_file", description: "Find lines in a repo file that contain some text (not case sensitive). Gives line numbers to read_file from, and the exact text to use in propose_change.",
+    input_schema: { type: "object", properties: { path: { type: "string" }, text: { type: "string" } }, required: ["path", "text"], additionalProperties: false } },
+  { name: "find_place", description: "Find places by name (district, precinct, block or building) and get their map codes, data file and building uid. Example: 'Port Security Command'.",
+    input_schema: { type: "object", properties: { name: { type: "string" } }, required: ["name"], additionalProperties: false } },
   { name: "lookup_code", description: "Find the place a map code names, from the site's code list. Map codes are addresses with no dashes: D<deck> F<district number in the deck's list> P<precinct> B<block> A<building in the block> L<level> R<room>, e.g. D5F3P2B5A4L2R9. F here is NOT a frame. Always use this for any code like that.",
     input_schema: { type: "object", properties: { code: { type: "string" } }, required: ["code"], additionalProperties: false } },
+  { name: "show_map", description: "Attach the status map of a district (D5F1) or precinct (D5F1P2) to your reply: green built (canon), yellow proposed, grey open ground, plus concept art already added for its buildings. Returns the counts.",
+    input_schema: { type: "object", properties: { code: { type: "string" } }, required: ["code"], additionalProperties: false } },
+  { name: "propose_change", description: "Open a pull request with edits to the design files. Each edit replaces text that appears exactly once in the file (copy it exactly from read_file or search_file, without the line numbers). Allowed files: Invicta/data/decks/D<n>/*.json, Invicta/data/rules.json, Invicta/data/city_programs.json, Game/Docs/*.md. Use once, with all the edits.",
+    input_schema: { type: "object", properties: {
+      title: { type: "string", description: "Short pull request title, plain words." },
+      why: { type: "string", description: "What was asked, what you changed and any choice you made." },
+      edits: { type: "array", items: { type: "object", properties: { path: { type: "string" }, find: { type: "string" }, replace: { type: "string" } }, required: ["path", "find", "replace"], additionalProperties: false } },
+    }, required: ["title", "why", "edits"], additionalProperties: false } },
+  { name: "add_concept", description: "Save an image attached to the message as concept art on a building (a pull request). place: the building's map code (D5F1P2B5A4) or uid (D5-port-of-arrivals-P2-25).",
+    input_schema: { type: "object", properties: { place: { type: "string" }, title: { type: "string", description: "e.g. 'Port Security Command concept'" }, image: { type: "integer", description: "Which attached image, from 1. Default 1." } }, required: ["place", "title"], additionalProperties: false } },
 ];
+// Tools a slash command (/ask) gets: answering only.
+const READ_TOOLS = ASK_TOOLS.filter((t) => !["show_map", "propose_change", "add_concept"].includes(t.name));
 
-async function ask(env, request, question, who, speaker, budget = BUDGET_MS) {
+async function ask(env, request, question, who, speaker, budget = BUDGET_MS, ctx = null, changing = false) {
   if (!question) return "Ask me something about the ship.";
   const start = Date.now();
   const gh = github(env);
+  const tools = ctx ? ASK_TOOLS : READ_TOOLS;
+  const rounds = changing ? MAX_ROUNDS + 4 : MAX_ROUNDS;
   const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
   const system = [{ type: "text", text: ASK_RULES + (await guide(gh)) + (await deckBrief(request)) }, { type: "text", text: `\n\nYou are ${speaker.who}.` }];
   const messages = [{ role: "user", content: `[From ${who}]\n\n${question}` }];
-  for (let round = 0; round < MAX_ROUNDS; round++) {
+  for (let round = 0; round < rounds; round++) {
     // Near the time limit (or on the last round), answer from what has been read so far, without more tools.
-    const late = Date.now() - start > budget - 15_000 || round === MAX_ROUNDS - 1;
+    const late = Date.now() - start > budget - 15_000 || round === rounds - 1;
     if (late && round > 0) {
       const last = messages[messages.length - 1];
       if (Array.isArray(last.content)) last.content.push({ type: "text", text: "Time is up: no more files. Write your complete answer now from what you have read and the deck list, covering every item asked for." });
     }
     const m = await client.messages.create({
-      model: env.QUESTION_MODEL || "claude-haiku-5-5",
-      max_tokens: 3000,
+      model: changing ? env.CHANGE_MODEL || "claude-sonnet-5-5" : env.QUESTION_MODEL || "claude-haiku-5-5",
+      max_tokens: changing ? 8000 : 3000,
       system,
-      tools: ASK_TOOLS,
+      tools,
       tool_choice: late ? { type: "none" } : { type: "auto" },
       messages,
     }, { timeout: Math.max(8_000, budget - (Date.now() - start)) });
@@ -245,33 +283,52 @@ async function ask(env, request, question, who, speaker, budget = BUDGET_MS) {
     const text = m.content.filter((c) => c.type === "text").map((c) => c.text).join("\n").trim();
     if (!uses.length || late) {
       if (m.stop_reason === "max_tokens" && text) return text + "\n\n(That's as much as fits. Ask about one part for more.)";
-      return text || "I couldn't find an answer in time. Try asking more narrowly.";
+      const made = ctx?.prs.find((p) => !text.includes(String(p.number)));
+      const tail = made ? `\n\nPull request #${made.number}: <${made.url}> (merge it with \`/merge pr:${made.number}\` once the checks pass).` : "";
+      return (text || (made ? "Done." : "I couldn't find an answer in time. Try asking more narrowly.")) + tail;
     }
     messages.push({ role: "assistant", content: m.content });
     const results = [];
     for (const u of uses) {
       let out;
-      try { out = await runTool(gh, u.name, u.input || {}, request); } catch (e) { out = "Error: " + e.message; }
+      try { out = await runTool(gh, u.name, u.input || {}, request, ctx); } catch (e) { out = "Error: " + e.message; }
       results.push({ type: "tool_result", tool_use_id: u.id, content: String(out) });
     }
     messages.push({ role: "user", content: results });
   }
+  if (ctx?.prs.length) return `I opened pull request #${ctx.prs[0].number}: <${ctx.prs[0].url}>\nMerge it with \`/merge pr:${ctx.prs[0].number}\` once the checks pass.`;
   return "That needed more digging than I can do here. Try a narrower question, or ask Claude on the site.";
 }
 
 // Map codes (D5F3P2B5A4L2R9), from api/codes.json made at publish time by tools/export_static.py (down to the
 // building); the level (L2, LB1) and room (R9) parts are explained here and found in the building's plan file.
 let cachedCodes = null, codesAt = 0;
+async function loadCodes(request) {
+  if (!cachedCodes || Date.now() - codesAt > 10 * 60_000) {
+    const r = await fetch(new URL("/api/codes.json", request.url), { signal: AbortSignal.timeout(10_000) });
+    if (!r.ok) return null;
+    cachedCodes = await r.json(); codesAt = Date.now();
+  }
+  return cachedCodes;
+}
+
+// Places by name: every word asked for must be in the code list's description. Shortest codes first.
+async function findPlace(request, name) {
+  const codes = await loadCodes(request);
+  if (!codes) return "The map code list isn't available right now.";
+  const words = name.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 1);
+  if (!words.length) return "Give a name to look for.";
+  const hits = Object.entries(codes).filter(([, v]) => { const t = v.toLowerCase(); return words.every((w) => t.includes(w)); });
+  hits.sort((a, b) => a[0].length - b[0].length);
+  return hits.length ? hits.slice(0, 12).map(([k, v]) => `${k}: ${v}`).join("\n") + (hits.length > 12 ? `\n[${hits.length - 12} more; be more exact.]` : "") : `Nothing named "${name}" in the code list.`;
+}
+
 async function lookupCode(request, raw) {
   const grid = /^D(\d)-F(\d+)-([A-Z])/i.exec(raw.trim());
   if (grid) return `${raw} is a grid id, not a map code: Deck ${grid[1]}, frame F${grid[2]}, lane ${grid[3].toUpperCase()} (frames are 1,640 ft (500 m) apart from the prow; lanes are 1,640 ft (500 m) bands across, M on the centreline).`;
   const code = raw.toUpperCase().replace(/[^A-Z0-9]/g, "");
   if (!/^D\d/.test(code)) return `"${raw}" isn't a map code. Map codes look like D5F3P2B5A4.`;
-  if (!cachedCodes || Date.now() - codesAt > 10 * 60_000) {
-    const r = await fetch(new URL("/api/codes.json", request.url), { signal: AbortSignal.timeout(10_000) });
-    if (!r.ok) return "The map code list isn't available right now.";
-    cachedCodes = await r.json(); codesAt = Date.now();
-  }
+  if (!(await loadCodes(request))) return "The map code list isn't available right now.";
   const m = /^(D\d+(?:F\d+(?:P\d+(?:B\d+(?:A\d+)?)?)?)?)(L(B?)(\d+))?(R(\d+))?$/.exec(code);
   if (!m) return `${code} doesn't follow the map code pattern D<deck>F<district>P<precinct>B<block>A<building>L<level>R<room>.`;
   let base = m[1], found = cachedCodes[base], cut = "";
@@ -311,7 +368,7 @@ async function guide(gh) {
   return out;
 }
 
-async function runTool(gh, name, input, request) {
+async function runTool(gh, name, input, request, ctx) {
   if (name === "list_files") {
     const items = await gh.get(`contents/${encodePath(cleanPath(input.path || "", true))}?ref=main`);
     if (!Array.isArray(items)) return "That is a file. Use read_file.";
@@ -326,7 +383,135 @@ async function runTool(gh, name, input, request) {
     return out + (n <= lines.length ? `\n[Cut at line ${n - 1} of ${lines.length}. Use start_line ${n}.]` : "");
   }
   if (name === "lookup_code") return lookupCode(request, String(input.code || ""));
+  if (name === "search_file") {
+    const want = String(input.text || "").toLowerCase();
+    if (!want) return "Give some text to look for.";
+    const lines = (await gh.raw(cleanPath(input.path))).split("\n");
+    const hits = [];
+    for (let n = 0; n < lines.length && hits.length < 40; n++) if (lines[n].toLowerCase().includes(want)) hits.push(`${n + 1}\t${lines[n].slice(0, 600)}`);
+    return hits.length ? hits.join("\n") + (hits.length === 40 ? "\n[First 40 matches only.]" : "") : "No line has that text.";
+  }
+  if (name === "find_place") return findPlace(request, String(input.name || ""));
+  if (!ctx) throw new Error("That only works when you name me in a message.");
+  if (name === "show_map") return showMap(ctx, String(input.code || ""));
+  if (name === "propose_change") return proposeChange(gh, ctx, input);
+  if (name === "add_concept") return addConceptFromDiscord(ctx, input);
   throw new Error("Unknown tool " + name);
+}
+
+// ---------- maps, changes and concept art (named in a message) ----------
+
+// Only Jordan and Kylee ask for changes: the same people who may merge (server owner, "Can merge" role, DISCORD_MERGERS).
+async function mayChange(ctx) {
+  if (ctx.allowed !== undefined) return ctx.allowed;
+  ctx.allowed = false;
+  if (ctx.author?.id) {
+    const member = await discord(ctx.env, "GET", `guilds/${ctx.env.DISCORD_GUILD_ID}/members/${ctx.author.id}`).catch(() => null);
+    ctx.allowed = await mayMerge(ctx.env, ctx.author, member).catch(() => false);
+  }
+  return ctx.allowed;
+}
+
+// A city assistant works on its own deck; Avalon and Sentinel on any.
+const anyDeck = (ctx) => ctx.speaker === CAST.avalon || ctx.speaker.name === "Sentinel";
+
+let cachedMaps = null, mapsAt = 0;
+async function showMap(ctx, raw) {
+  const code = raw.toUpperCase().replace(/[^A-Z0-9]/g, "");
+  if (!cachedMaps || Date.now() - mapsAt > 10 * 60_000) {
+    const r = await fetch(new URL("/api/maps/index.json", ctx.request.url), { signal: AbortSignal.timeout(10_000) });
+    if (!r.ok) return "The maps aren't published yet.";
+    cachedMaps = await r.json(); mapsAt = Date.now();
+  }
+  const key = (/^D\d+F\d+(P\d+)?/.exec(code) || [""])[0];
+  const map = cachedMaps[key] || cachedMaps[key.replace(/P\d+$/, "")];
+  if (!map) return `No map for ${raw}. Maps exist only for districts with precinct plans: ${Object.keys(cachedMaps).filter((k) => !/P/.test(k)).join(", ")}.`;
+  const site = new URL("/", ctx.request.url).origin;
+  if (ctx.embeds.length < 10) {
+    ctx.embeds.push({ title: map.title, url: site, color: 0x3cb043, image: { url: `${site}/${map.png}?v=${mapsAt}` },
+      footer: { text: `Green built (canon) ${map.counts.built} · Yellow proposed ${map.counts.proposed} · Grey open ground` } });
+  }
+  for (const c of map.concepts.slice(0, 9 - ctx.embeds.length + 1)) {
+    if (ctx.embeds.length >= 10) break;
+    ctx.embeds.push({ title: `Concept: ${c.building}`, description: c.title || undefined, image: { url: `${site}/${c.url.split("/").map(encodeURIComponent).join("/")}` } });
+  }
+  return `Attached the map of ${map.title}: ${map.counts.built} buildings built (canon), ${map.counts.proposed} proposed, the rest open ground. ` +
+    (map.concepts.length ? `Concept art attached: ${map.concepts.map((c) => `${c.building}${c.title ? ` (${c.title})` : ""}`).join("; ")}.` : "No concept art has been added for this place yet.");
+}
+
+const CHANGE_PATHS = [/^Invicta\/data\/decks\/D(\d)\/[a-z0-9-]+\.json$/, /^Invicta\/data\/(rules|city_programs)\.json$/, /^Game\/Docs\/[A-Za-z0-9_-]+\.md$/];
+async function proposeChange(gh, ctx, input) {
+  if (!(await mayChange(ctx))) return "Only Jordan and Kylee can ask for changes. Tell them what you'd like changed.";
+  if (ctx.prs.length) return `Already opened pull request #${ctx.prs[0].number} for this message.`;
+  const edits = Array.isArray(input.edits) ? input.edits : [];
+  if (!edits.length) return "No edits given.";
+  const files = new Map();
+  for (const e of edits) {
+    const path = cleanPath(e.path);
+    const rule = CHANGE_PATHS.find((r) => r.test(path));
+    if (!rule) return `I can't change ${path}. Allowed: deck data files, rules.json, city_programs.json and the design docs in Game/Docs/ (canon in Docs/1_Canon_Source never).`;
+    const dm = /^Invicta\/data\/decks\/D(\d)\//.exec(path);
+    if (dm && !anyDeck(ctx) && String(dm[1]) !== String(ctx.speaker.deck)) return `${path} is another deck's file. I only change Deck ${ctx.speaker.deck}; ask that deck's assistant, Avalon or Sentinel.`;
+    if (!files.has(path)) files.set(path, await gh.raw(path).catch(() => { throw new Error(`${path} isn't in the repo.`); }));
+    const text = files.get(path);
+    const find = String(e.find || "");
+    if (!find) return `An edit to ${path} has no "find" text.`;
+    const at = text.indexOf(find);
+    if (at < 0) return `This text isn't in ${path} (copy it exactly, without line numbers): ${find.slice(0, 200)}`;
+    if (text.indexOf(find, at + 1) >= 0) return `This text appears more than once in ${path}; include more of the lines around it: ${find.slice(0, 200)}`;
+    files.set(path, text.slice(0, at) + String(e.replace ?? "") + text.slice(at + find.length));
+  }
+  for (const [path, text] of files) {
+    if (path.endsWith(".json")) { try { JSON.parse(text); } catch (err) { return `After the edits ${path} is no longer valid JSON (${err.message}). Fix the edit.`; } }
+  }
+  // Every changed design doc is copied to its mirror in Docs/2_Design_Docs/ (the scan checks they match).
+  const tree = [];
+  for (const [path, content] of files) {
+    tree.push({ path, mode: "100644", type: "blob", content });
+    if (path.startsWith("Game/Docs/")) tree.push({ path: path.replace(/^Game\/Docs\//, "Docs/2_Design_Docs/"), mode: "100644", type: "blob", content });
+  }
+  const title = String(input.title || "Change from Discord").replace(/\s+/g, " ").slice(0, 90);
+  const base = (await gh.get("git/ref/heads/main")).object.sha;
+  const baseCommit = await gh.get(`git/commits/${base}`);
+  const t = await gh.post("git/trees", { base_tree: baseCommit.tree.sha, tree });
+  const commit = await gh.post("git/commits", { message: `${title}\n\nAsked by ${ctx.who} in Discord; made by ${ctx.speaker.name}.`, tree: t.sha, parents: [base] });
+  const branch = `discord/${ctx.speaker.name.toLowerCase()}-${Date.now().toString(36)}`;
+  await gh.post("git/refs", { ref: `refs/heads/${branch}`, sha: commit.sha });
+  const pr = await gh.post("pulls", {
+    title: `${title} (${ctx.speaker.name}, asked by ${ctx.who})`, head: branch, base: "main",
+    body: `**Asked by:** ${ctx.who}, in Discord\n\n> ${ctx.said.replace(/\n/g, "\n> ").slice(0, 1500)}\n\n**Made by:** ${ctx.speaker.name}\n\n**What changed:** ${String(input.why || "").slice(0, 3000)}\n\n` +
+      `**Files:** ${tree.map((x) => `\`${x.path}\``).join(", ")}\n\nThe scan runs on this pull request. Merge it from Discord with \`/merge pr:<number>\` once every check has passed, or close it to drop the change.`,
+  });
+  ctx.prs.push({ number: pr.number, url: pr.html_url });
+  return `Opened pull request #${pr.number}: ${pr.html_url} (files: ${tree.map((x) => x.path).join(", ")}). The scan runs on it now; tell them to merge it with /merge pr:${pr.number} once the checks pass.`;
+}
+
+async function addConceptFromDiscord(ctx, input) {
+  if (!(await mayChange(ctx))) return "Only Jordan and Kylee can add concept art here.";
+  if (!ctx.images.length) return "No image is attached to this message. Ask them to post the image with the message.";
+  const img = ctx.images[Math.max(1, input.image || 1) - 1];
+  if (!img) return `There are only ${ctx.images.length} images.`;
+  if (img.size > MAX_IMAGE_BYTES) return "That image is over 4 MB. Ask for a smaller copy.";
+  let uid = String(input.place || "").trim();
+  if (!UID_RE.test(uid)) {
+    const codes = await loadCodes(ctx.request);
+    const code = uid.toUpperCase().replace(/[^A-Z0-9]/g, "");
+    const found = codes && codes[code];
+    const m = found && /Building uid: (\S+?)\.?$/.exec(found);
+    if (!m) return `${input.place} isn't a building. Use find_place to get the building's map code (ending in A<number>) or uid.`;
+    uid = m[1];
+  }
+  const deck = /^D(\d)/.exec(uid)[1];
+  if (!anyDeck(ctx) && deck !== String(ctx.speaker.deck)) return `That building is on Deck ${deck}. I only add concept art for Deck ${ctx.speaker.deck}; post it in that deck's forum.`;
+  const r = await fetch(img.url);
+  if (!r.ok) return `Couldn't download the image (${r.status}).`;
+  const bytes = new Uint8Array(await r.arrayBuffer());
+  let bin = "";
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  const title = String(input.title || "Concept").slice(0, 120);
+  const out = await addConcept(ctx.env, { uid, label: uid, title, name: ctx.who, b64: btoa(bin) }, false);  // a pull request, never merged here
+  ctx.prs.push({ number: out.number, url: out.url });
+  return `Opened pull request #${out.number}: ${out.url} (concept art "${title}" on ${uid}). Merge it with /merge pr:${out.number} once the checks pass.`;
 }
 
 // ---------- "<assistant>, add this" ----------
@@ -549,7 +734,7 @@ const avatarOf = (speaker) => (AVATARS.includes(speaker.name.toLowerCase()) ? `$
 
 // Posts as the speaker through the "Invicta Voices" webhook of the channel (or of the forum, for a post in it).
 const hooks = new Map();
-async function speakAs(env, channel, speaker, text) {
+async function speakAs(env, channel, speaker, text, embeds = []) {
   try {
     const inThread = [10, 11, 12].includes(channel.type) && channel.parent_id;
     const home = inThread ? channel.parent_id : channel.id;
@@ -561,7 +746,7 @@ async function speakAs(env, channel, speaker, text) {
     }
     const thread = inThread ? `&thread_id=${channel.id}` : "";
     const r = await fetch(`https://discord.com/api/v10/webhooks/${hook.id}/${hook.token}?wait=true${thread}`, {
-      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...msg(text), username: speaker.name, avatar_url: avatarOf(speaker) }),
+      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...msg(text), embeds, username: speaker.name, avatar_url: avatarOf(speaker) }),
     });
     if (!r.ok) { hooks.delete(home); return false; }
     const posted = await r.json().catch(() => ({}));
@@ -572,10 +757,10 @@ async function speakAs(env, channel, speaker, text) {
 }
 
 // Replaces the text of a message posted with speakAs (the "Looking that up..." line).
-async function editAs(posted, text) {
+async function editAs(posted, text, embeds = []) {
   if (!posted?.url || /\/messages\/undefined/.test(posted.url)) return false;
   try {
-    const r = await fetch(posted.url, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify(msg(text)) });
+    const r = await fetch(posted.url, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...msg(text), embeds }) });
     return r.ok;
   } catch {
     return false;
