@@ -91,6 +91,12 @@ to keep in sync and no build step.
   code, so no image files or licences. It never changes shapes or Walk mode; finishes still come only from the "look" text.
   Trim (baseboards, recessed ceiling lights, steel stair-tread plates, a framed glass lift enclosure) is drawn there too, as
   decoration only: it is not design data and Walk mode never bumps into it.
+- Fast mode (Jordan, 28 Nov 2026: "I want everything FAST. I dont care about textures and things that bog it down. You can do 3D
+  concept art for reference. Disable the walk-through."): the 3D view is a light reference model, Orbit only. Walk, the Realistic
+  and Balanced looks (textures, shadows, glow, trim) and drawn furniture are switched off by `FAST_DEFAULT` in `web/view3d.js`.
+  Nothing was deleted and the data (rooms, furniture) is unchanged. To bring it back: set `FAST_DEFAULT = false`, or in one
+  browser run `localStorage.setItem("adxi.fast", "off")`. Door fixtures (an airlock's inner door, a craft door) are not drawn
+  as separate frames; the green door the fabric cuts in the wall is the door.
 - City planner (Jordan, 28 Nov 2026: every deck is a working city built around its purpose): a district's program is in
   `data/city_programs.json`; `python tools/city_planner.py <deck-district> --apply` checks it and adds what is missing as
   `proposed` (additive only, backups in `backups/`). Then run `tools/purposes.py`, `tools/doc_codes.py` and the scan.
