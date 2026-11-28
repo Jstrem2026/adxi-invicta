@@ -284,6 +284,12 @@
     if (m.entrance) { Object.assign(m.entrance, { emissiveIntensity: 1.6, roughness: 0.3, metalness: 0.3 }); triplanar(THREE, m.entrance, tx("wear"), { colour: 0.3, bump: 0.002, bevel: 0.01 }); }   // glows through the bloom
     if (m.rail) { Object.assign(m.rail, { roughness: 0.3, metalness: 0.9 }); triplanar(THREE, m.rail, tx("wear"), { colour: 0.4, bump: 0.002, bevel: 0.008 }); }
     if (m.lift && !m.lift.isMeshPhysicalMaterial && m.lift.color.getHex() === 0xe0a24a) Object.assign(m.lift, { roughness: 0.15, metalness: 0.2, opacity: 0.3 });
+    // working lifts (the stairs and lifts work, PR 93): a framed glass shaft (Jordan, 28 Nov 2026), a brushed-steel cab and
+    // doors, a lit call panel; the steel corner posts and floor bands are added by trim()
+    if (m.liftShaft) Object.assign(m.liftShaft, { color: new THREE.Color(0xd4e4ea), roughness: 0.05, metalness: 0, transparent: true, opacity: 0.22, depthWrite: false, side: THREE.DoubleSide, envMapIntensity: 1.2 });
+    if (m.liftCab) { Object.assign(m.liftCab, { roughness: 0.3, metalness: 1 }); triplanar(THREE, m.liftCab, tx("metal"), { colour: 0.35, bump: 0.002, bevel: 0.006 }); }
+    if (m.liftDoor) { Object.assign(m.liftDoor, { roughness: 0.25, metalness: 1 }); triplanar(THREE, m.liftDoor, tx("metal"), { colour: 0.3, bump: 0.002, bevel: 0.004 }); }
+    if (m.liftPanel) m.liftPanel.emissiveIntensity = 1.6;   // glows through the bloom
     if (m.glass) {
       // glass: clear, a little blue-green, mostly reflection (scene.environment); physically refracting on Realistic
       Object.assign(m.glass, { color: new THREE.Color(0xb9d3dc), roughness: 0.04, metalness: 0.1, opacity: 0.32, envMapIntensity: 0.9, depthWrite: false });
