@@ -99,6 +99,12 @@ to keep in sync and no build step.
   worked out from the rooms by `atlaslib/furnish.py` from the rules in `data/furniture.json` (pieces, groups, and which rooms get
   what) and drawn by `web/furnish3d.js` with instancing; solid in Walk mode. To add a district, add it to `districts` there;
   to change what a room gets, change the rules.
+- Stairs, lifts and roads in 3D (Jordan, 28 Nov 2026): stairs are drawn as real concrete stairs (sloping slabs, landings on
+  columns where they stand free, handrails and 42 in guards with 4 in balusters); lifts are real elevators (shaft, sliding
+  doors, call button, a cab that rides; `web/walk.js` runs them); roads, streets and lanes with no plan are paving, not
+  blocks. Guard lines and lift doors are worked out in `atlaslib/fabric.py`; sizes and lift speed in `data/standards.json`.
+- Furniture and doors (Jordan, 28 Nov 2026): nothing stands in a door's 5 ft (1.52 m) clear space, and every door of a
+  room is reachable from the others round the furniture; the scan checks both.
 - Label everything. Anything without its own name gets a generic one: Street A, Warehouse 3,
   Berth 2. Real names always win.
 - Keep game data separate from website data.

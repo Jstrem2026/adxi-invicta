@@ -58,9 +58,19 @@ out.stairLevel = w.where() && w.where().id;
 const lf = model.elements.find((e) => e.type === 'lift');
 const c = lf.outline_m.reduce((a, q) => [a[0] + q[0] / 4, a[1] + q[1] / 4], [0, 0]);
 w.place(c[0], c[1], 0);
-out.lift = [w.me.feet, (w.lift(1), w.me.feet), (w.lift(1), w.me.feet), (w.lift(-1), w.me.feet)];
+const f0 = w.me.feet; w.goFloor(1); const mid = walk(1.5, {}).feet; const f1 = walk(8, {}).feet;
+w.lift(1); const f2 = walk(8, {}).feet; w.lift(-1); const f3 = walk(8, {}).feet;
+out.lift = [f0, f1, f2, f3];
+out.liftMid = mid;
 w.place(3, 2, 0);
 out.noLift = w.lift(1);
+// the cab is on L1 now: from L2, walk at the closed doors: they stop you, and standing there calls the lift up
+const D = lf.door_m, dm = [(D[0][0] + D[1][0]) / 2, (D[0][1] + D[1][1]) / 2], n = [dm[0] - c[0], dm[1] - c[1]], nl = Math.hypot(...n);
+w.place(dm[0] + n[0] / nl * 1.2, dm[1] + n[1] / nl * 1.2, Math.atan2(-n[0], -n[1]));
+w.me.feet = 4.3;
+out.shut = walk(0.5, {f: true});
+out.called = (walk(8, {}), Object.values(w.lifts())[0]);
+out.inAfterCall = (walk(2, {f: true}), w.inLift());
 console.log(JSON.stringify(out));
 """
 
@@ -96,9 +106,21 @@ class Walk(unittest.TestCase):
         self.assertAlmostEqual(self.out["stair"]["feet"], 4.3, delta=0.05)
         self.assertEqual(self.out["stairLevel"], "L2")
 
-    def test_a_lift_goes_floor_to_floor_only_when_you_are_in_it(self):
-        self.assertEqual(self.out["lift"], [0.3, 4.3, 4.3, 0.3])
+    def test_a_lift_rides_floor_to_floor_only_when_you_are_in_it(self):
+        # Jordan, 28 Nov 2026: "that should look and work like an elevator": the doors close, the cab rides, it doesn't jump
+        f0, f1, f2, f3 = self.out["lift"]
+        self.assertAlmostEqual(f0, 0.3, places=3)
+        self.assertAlmostEqual(f1, 4.3, places=3)
+        self.assertAlmostEqual(f2, 4.3, places=3)               # no floor above L2: it stays
+        self.assertAlmostEqual(f3, 0.3, places=3)
+        self.assertLess(self.out["liftMid"], 4.3 - 0.5)         # partway there after 1.5 s: a ride, not a jump
         self.assertFalse(self.out["noLift"])
+
+    def test_closed_lift_doors_stop_you_and_standing_at_them_calls_the_lift(self):
+        D = next(e for e in self.model["elements"] if e["type"] == "lift")["door_m"]
+        self.assertTrue(D)
+        self.assertGreater(self.out["called"]["at"], 0)          # the cab came up to L2
+        self.assertTrue(self.out["inAfterCall"])                  # and you can step in
 
     def test_doorways_are_cut_out_of_the_walls(self):
         r = subprocess.run(["node", "-e", "const W=require(process.argv[1]);const m=JSON.parse(require('fs').readFileSync(0,'utf8'));"

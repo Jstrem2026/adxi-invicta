@@ -1,0 +1,104 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-port-of-arrivals-P2-04",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  1140.0,
+  30.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. Canon.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Concourse",
+   "z_m": 0.0,
+   "height_m": 6.0,
+   "status": "canon"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Gate Concourse walkway",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     30.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     1140.0,
+     0.0
+    ],
+    [
+     1140.0,
+     30.0
+    ]
+   ],
+   "about": "The covered walkway behind all sixteen gates: passengers walk from their shuttle to the Hall of Arrivals, and staff move between gates without crossing the aprons.",
+   "status": "canon"
+  },
+  {
+   "id": "E002",
+   "type": "fixture",
+   "name": "Moving walkway (to the Hall)",
+   "level": "L1",
+   "outline_m": [
+    [
+     22.8,
+     6.0
+    ],
+    [
+     1117.2,
+     6.0
+    ],
+    [
+     1117.2,
+     10.5
+    ],
+    [
+     22.8,
+     10.5
+    ]
+   ],
+   "about": "A moving walkway carrying arriving passengers toward the Hall of Arrivals.",
+   "parent": "E001",
+   "status": "canon"
+  },
+  {
+   "id": "E003",
+   "type": "fixture",
+   "name": "Moving walkway (to the gates)",
+   "level": "L1",
+   "outline_m": [
+    [
+     22.8,
+     19.5
+    ],
+    [
+     1117.2,
+     19.5
+    ],
+    [
+     1117.2,
+     24.0
+    ],
+    [
+     22.8,
+     24.0
+    ]
+   ],
+   "about": "A moving walkway carrying staff and departing passengers back along the gates.",
+   "parent": "E001",
+   "status": "canon"
+  }
+ ],
+ "updated": "2026-11-28"
+}
