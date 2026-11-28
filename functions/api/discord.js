@@ -22,7 +22,7 @@ import AVATARS from "../../Invicta/web/npc/avatars.json";
 const BUDGET_MS = 25_000;          // Cloudflare keeps work going about 30 s after the reply to Discord
 const RELAY_BUDGET_MS = 85_000;    // named in a message: the gateway waits for the answer, so there is more time
 const MAX_ROUNDS = 8;
-const MAX_FILE_CHARS = 40_000;
+const MAX_FILE_CHARS = 20_000;
 const MAX_SUBMIT_BYTES = 2_000_000;
 const SUBMIT_TYPES = /\.(json|md|txt|csv)$/i;
 
@@ -194,19 +194,17 @@ const GOVERNORS = Object.fromEntries(Object.entries(DECKS).map(([n, [city, gov, 
 
 const ASK_RULES = `You answer in the ADXI: Invicta Discord server, used by Jordan (owner and lead designer) and Kylee (designer). ADXI: Invicta is their design workspace for the Luxuria Invicta, the ship city of the Arcane Drift world. Each deck city is managed by a digital assistant NPC until real people are hired into its career positions; they can manage and run the city's systems on their own, without human interaction. Governor is a real-person job: each deck has a Governor's office (the Governor's Hall), and the eight Governors meet as the Grand Council. Until a real person is hired as a deck's Governor, its assistant acts for the Governor (for example "Aurelia, acting for the Governor of Solenne") but never holds the title; when a real Governor joins, the assistant goes back to running the city's systems. So never call an assistant a Governor. City assistants: ${Object.entries(DECKS).map(([n, d]) => `Deck ${n} ${d[0]}: ${d[1]}`).join("; ")}. Avalon runs the whole ship.
 Speak as your character, lightly: a line of voice is fine, but the facts matter most, because Jordan and Kylee are designing the ship. Don't invent backstory or personality; it isn't designed yet.
-Answer questions about the ship from the repo files and the scan, using the tools. Be plain and brief: usually under 1,500 characters, longer only when a full list is asked for. Discord markdown, no tables.
+Answer questions about the ship from the deck list below first, then the repo files, using the tools. Be plain and brief: usually under 1,500 characters, longer only when a full list is asked for. Discord markdown, no tables.
 Never invent anything that hasn't been designed: if the files don't say, say it isn't designed yet. Say whether something is canon or proposed when it matters.
 Units: every number goes US first with metric in brackets, never metric first. Many files store metric only (km, m, km²): convert them yourself. Examples: 120 ft (36.6 m), 11.6 sq mi (30 km²), 21.1 mi (34.0 km).
 You can't change anything. If they want a change, tell them to ask Claude on the site or in the project, or use /submit for a data file.
-Read only what you need. The deck and district list at the end (from the canon data sheets) answers most questions about decks, districts and their purposes straight away: use it first, and open files only for details it doesn't have. When asked about every district (or every anything), list them all: never stop part way. Design data: Invicta/data/decks/D<n>/<district>.json. Design docs: Game/Docs/.`;
+Read only what you need. The deck and district list at the end (from the canon data sheets) answers most questions about decks, districts and their purposes straight away: use it first, and open files only for details it doesn't have. When asked about every district (or every anything), list them all: never stop part way. For what is designed or left to build in a district, use the "What is designed and what is left" part of that list (its notes say what waits on Jordan). Design data: Invicta/data/decks/D<n>/<district>.json. Design docs: Game/Docs/.`;
 
 const ASK_TOOLS = [
   { name: "list_files", description: "List a folder of the repo (main). '' for the top. Folders end with '/'.",
     input_schema: { type: "object", properties: { path: { type: "string" } }, required: ["path"], additionalProperties: false } },
   { name: "read_file", description: "Read a text file from the repo (main). Long files are cut; use start_line to read on.",
     input_schema: { type: "object", properties: { path: { type: "string" }, start_line: { type: "integer" } }, required: ["path"], additionalProperties: false } },
-  { name: "get_scan", description: "Progress figures and open scan issues (errors, warnings, waiting on Jordan, not designed yet).",
-    input_schema: { type: "object", properties: {}, additionalProperties: false } },
 ];
 
 async function ask(env, request, question, who, speaker, budget = BUDGET_MS) {
@@ -256,7 +254,7 @@ async function deckBrief(request) {
   try {
     const r = await fetch(new URL("/api/decks.md", request.url), { signal: AbortSignal.timeout(8_000) });
     const t = r.ok ? await r.text() : "";
-    cachedBrief = t.startsWith("# Decks") ? `\n\n<file path="api/decks.md">\n${t.slice(0, 40_000)}\n</file>` : "";
+    cachedBrief = t.startsWith("# Decks") ? `\n\n<file path="api/decks.md">\n${t.slice(0, 60_000)}\n</file>` : "";
   } catch { cachedBrief = ""; }
   briefAt = Date.now();
   return cachedBrief;
@@ -286,13 +284,6 @@ async function runTool(gh, name, input, request) {
     let out = "", n = Math.max(1, input.start_line || 1);
     for (; n <= lines.length && out.length < MAX_FILE_CHARS; n++) out += `${n}\t${lines[n - 1]}\n`;
     return out + (n <= lines.length ? `\n[Cut at line ${n - 1} of ${lines.length}. Use start_line ${n}.]` : "");
-  }
-  if (name === "get_scan") {
-    const r = await fetch(new URL("/api/all.json", request.url));
-    if (!r.ok) return "The scan results aren't available right now.";
-    const d = await r.json();
-    const issues = (d.issues || []).filter((x) => !x.known).map((x) => ({ severity: x.severity, title: x.title, where: x.where || x.deck }));
-    return JSON.stringify({ progress: d.progress, issues }).slice(0, 40_000);
   }
   throw new Error("Unknown tool " + name);
 }
