@@ -1,6 +1,6 @@
 # Flight Control — Precinct Plans (✅ canon, approved by Jordan)
 
-Laid out 27 Nov 2026 following the Port of Arrivals pattern (`Port_of_Arrivals_Precincts.md`). Flight Control is the band across the whole deck from F55 to F59, between the Port of Arrivals and Cruiser Docks (bow) and the Pilots' Quarter (stern). Canon (Sheet S5): 7.7 sq mi (20.0 km²), the Beacon tower, traffic control, briefing halls, 15,000 people (controllers, flight officers, dispatchers, analysts), centre address D5-F57-M. The Keelway runs through the middle; the Atrium Plaza (canon) just touches the bow edge. Jordan approved this plan as canon. Plans are true top views: **bow right, port up**.
+Laid out 27 Nov 2026 following the Port of Arrivals pattern (`Port_of_Arrivals_Precincts.md`). Flight Control is the band across the whole deck from F55 to F58.6, between the Port of Arrivals and Cruiser Docks (bow) and the Pilots' Quarter (stern). Canon (Sheet S5): 7.7 sq mi (20.0 km²), the Beacon tower, traffic control, briefing halls, 15,000 people (controllers, flight officers, dispatchers, analysts), centre address D5-F57-M. The Keelway runs through the middle; the Atrium Plaza (canon) just touches the bow edge. Jordan approved this plan as canon. Plans are true top views: **bow right, port up**.
 
 Layout rule: approach control and sensors at both hull ends, where the docks and gates are; briefings on the port side, dispatch on the starboard side, and the Beacon with the master traffic room in the middle beside the Keelway. The Beacon's height is not designed yet (errata D1 allows one landmark per city up to 1,181 ft / 360 m).
 
@@ -12,15 +12,17 @@ Building shapes (Jordan, 27 Nov 2026): buildings follow their blocks. Each block
 
 | # | Precinct | Frames | Lanes | Size | Area | What is there |
 |---|---|---|---|---|---|---|
-| P1 | Port Approach | F55–F59 | A–F | 5,435 × 9,262 ft (1.66 × 2.82 km) | 1.81 sq mi (4.68 km²) | Approach control and sensors for the port docks and the Hall of Arrivals |
-| P2 | Briefing Halls | F55–F59 | G–L | 5,435 × 8,202 ft (1.66 × 2.50 km) | 1.60 sq mi (4.14 km²) | Main briefing hall, flight plans, space weather, investigations |
-| P3 | Beacon | F55–F59 | L–N | 5,435 × 4,921 ft (1.66 × 1.50 km) | 0.90 sq mi (2.32 km²) | The Beacon tower (canon), master traffic control room, Keelway |
-| P4 | Dispatch | F55–F59 | O–S | 5,435 × 8,202 ft (1.66 × 2.50 km) | 1.60 sq mi (4.14 km²) | Dispatch centre, schedules, analysts, controller training |
-| P5 | Starboard Approach | F55–F59 | T–Y | 5,435 × 9,262 ft (1.66 × 2.82 km) | 1.81 sq mi (4.68 km²) | Approach control for the Cruiser Gates, rescue coordination, evacuation craft |
+| P1 | Port Approach | F55–F58.6 | A–F | 5,435 × 9,262 ft (1.66 × 2.82 km) | 1.81 sq mi (4.68 km²) | Approach control and sensors for the port docks and the Hall of Arrivals |
+| P2 | Briefing Halls | F55–F58.6 | G–L | 5,435 × 8,202 ft (1.66 × 2.50 km) | 1.60 sq mi (4.14 km²) | Main briefing hall, flight plans, space weather, investigations |
+| P3 | Beacon | F55–F58.6 | L–N | 5,435 × 4,921 ft (1.66 × 1.50 km) | 0.90 sq mi (2.32 km²) | The Beacon tower (canon), master traffic control room, Keelway |
+| P4 | Dispatch | F55–F58.6 | O–S | 5,435 × 8,202 ft (1.66 × 2.50 km) | 1.60 sq mi (4.14 km²) | Dispatch centre, schedules, analysts, controller training |
+| P5 | Starboard Approach | F55–F58.6 | T–Y | 5,435 × 9,262 ft (1.66 × 2.82 km) | 1.81 sq mi (4.68 km²) | Approach control for the Cruiser Gates, rescue coordination, evacuation craft |
 
 Total 7.71 sq mi (19.96 km²).
 
-## P1 · Port Approach — F55 to F59, lanes A–F
+Frame ranges (28 Nov 2026): Flight Control's stern edge on Sheet S5 (canon) is 18.19 mi (29.28 km) from the prow, between F58 and F59, so the precincts run F55 to F58.6. The edge itself is unchanged.
+
+## P1 · Port Approach — F55 to F58.6, lanes A–F
 
 5,435 × 9,262 ft (1.66 × 2.82 km), 1.81 sq mi (4.68 km²). Controllers who bring every ship into the port docks and the Hall of Arrivals. Status: canon.
 
@@ -52,7 +54,7 @@ Streets: Approach Road, 98 ft (30 m); F57 Street, 98 ft (30 m).
 | Antenna Field 14 | 1,818 × 1,886 ft (554 × 575 m) | **Canon** · ground antennas and sensor masts | D5F5P1B7A3 |
 | Antenna Field 15 | 2,313 × 1,844 ft (705 × 562 m) | **Canon** · ground antennas and sensor masts | D5F5P1B8A3 |
 
-## P2 · Briefing Halls — F55 to F59, lanes G–L
+## P2 · Briefing Halls — F55 to F58.6, lanes G–L
 
 5,435 × 8,202 ft (1.66 × 2.50 km), 1.60 sq mi (4.14 km²). Every flight on and off the ship is briefed and filed here. Status: canon.
 
@@ -84,7 +86,7 @@ Streets: Briefing Road, 98 ft (30 m); F57 Street, 98 ft (30 m).
 | Quiet Garden 6 | 1,870 × 2,215 ft (570 × 675 m) | **Canon** · garden for staff on breaks · shape: rounded corners | D5F5P2B7A3 |
 | Briefing Annex 7 | 1,939 × 2,215 ft (591 × 675 m) | **Canon** · more briefing rooms · shape: courtyard | D5F5P2B8A3 |
 
-## P3 · Beacon — F55 to F59, lanes L–N
+## P3 · Beacon — F55 to F58.6, lanes L–N
 
 5,435 × 4,921 ft (1.66 × 1.50 km), 0.90 sq mi (2.32 km²). The Beacon (canon), the deck's control tower, stands at F57 beside the Keelway with the master traffic room next to it. Status: canon.
 
@@ -107,7 +109,7 @@ Streets: Keelway, 328 ft (100 m); F57 Street, 98 ft (30 m).
 | Beacon Garden 6 | 246 × 886 ft (75 × 270 m) | **Canon** · garden by the Beacon · shape: rounded corners | D5F5P3B5A3 |
 | Beacon Garden 7 | 1,493 × 1,480 ft (455 × 451 m) | **Canon** · garden by the Beacon · shape: rounded corners | D5F5P3B6A3 |
 
-## P4 · Dispatch — F55 to F59, lanes O–S
+## P4 · Dispatch — F55 to F58.6, lanes O–S
 
 5,435 × 8,202 ft (1.66 × 2.50 km), 1.60 sq mi (4.14 km²). Dispatchers give every craft its crew, slot and route; analysts study the traffic. Status: canon.
 
@@ -139,7 +141,7 @@ Streets: Dispatch Road, 98 ft (30 m); F57 Street, 98 ft (30 m).
 | Staff Garden 6 | 1,880 × 2,215 ft (573 × 675 m) | **Canon** · garden for staff on breaks · shape: rounded corners | D5F5P4B7A3 |
 | Dispatch Annex 7 | 1,932 × 2,215 ft (589 × 675 m) | **Canon** · more dispatch desks · shape: courtyard | D5F5P4B8A3 |
 
-## P5 · Starboard Approach — F55 to F59, lanes T–Y
+## P5 · Starboard Approach — F55 to F58.6, lanes T–Y
 
 5,435 × 9,262 ft (1.66 × 2.82 km), 1.81 sq mi (4.68 km²). Approach control for the three Cruiser Gates and the starboard side, and the rescue centre. Status: canon.
 

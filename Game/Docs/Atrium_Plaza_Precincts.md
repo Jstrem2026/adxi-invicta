@@ -12,14 +12,16 @@ Building shapes (Jordan, 27 Nov 2026): buildings follow their blocks. Each block
 
 | # | Precinct | Frames | Lanes | Size | Area | What is there |
 |---|---|---|---|---|---|---|
-| P1 | Governor's Quarter | F48–F52 | I–M | 5,856 × 5,856 ft (1.79 × 1.78 km) | 0.77 sq mi (2.00 km²) | Governor's Hall (canon), City Council, Deck Chief, records |
-| P2 | Station Quarter | F48–F52 | M–Q | 5,856 × 5,856 ft (1.79 × 1.79 km) | 0.77 sq mi (2.00 km²) | Atrium Central station (canon), interchange, transit crews |
-| P3 | Guild Quarter | F52–F56 | I–M | 5,856 × 5,856 ft (1.79 × 1.79 km) | 0.77 sq mi (2.00 km²) | The pilots' guild (canon), licensing, guild archive |
-| P4 | Rim Gardens | F52–F56 | M–Q | 5,856 × 5,856 ft (1.79 × 1.79 km) | 0.77 sq mi (2.00 km²) | Gardens and overlook on the rim of the Spine Atrium, cafés |
+| P1 | Governor's Quarter | F48.4–F52 | I–M | 5,856 × 5,856 ft (1.79 × 1.78 km) | 0.77 sq mi (2.00 km²) | Governor's Hall (canon), City Council, Deck Chief, records |
+| P2 | Station Quarter | F48.4–F52 | M–Q | 5,856 × 5,856 ft (1.79 × 1.79 km) | 0.77 sq mi (2.00 km²) | Atrium Central station (canon), interchange, transit crews |
+| P3 | Guild Quarter | F52–F55.6 | I–M | 5,856 × 5,856 ft (1.79 × 1.79 km) | 0.77 sq mi (2.00 km²) | The pilots' guild (canon), licensing, guild archive |
+| P4 | Rim Gardens | F52–F55.6 | M–Q | 5,856 × 5,856 ft (1.79 × 1.79 km) | 0.77 sq mi (2.00 km²) | Gardens and overlook on the rim of the Spine Atrium, cafés |
 
 Total 3.09 sq mi (7.99 km²).
 
-## P1 · Governor's Quarter — F48 to F52, lanes I–M
+Frame ranges (28 Nov 2026): the plaza circle (canon, radius 1.11 mi (1.785 km)) starts at 15.05 mi (24.215 km) and ends at 17.26 mi (27.785 km) from the prow, between frame lines, so the bow quarters are F48.4 to F52 and the stern quarters F52 to F55.6. The circle itself is unchanged.
+
+## P1 · Governor's Quarter — F48.4 to F52, lanes I–M
 
 5,856 × 5,856 ft (1.79 × 1.78 km), 0.77 sq mi (2.00 km²). The seat of Aerion's government: Vector's Governor's Hall (canon) and the elected City Council (errata G1). Status: canon.
 
@@ -37,7 +39,7 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Plaza Pavilion 1 | 974 × 531 ft (297 × 162 m) | **Canon** · kiosks and seating · shape: oval | D5F1P1B4A2 |
 | Rim Garden 2 | 778 × 1,148 ft (237 × 350 m) | **Canon** · garden on the plaza ring · shape: rounded corners | D5F1P1B5A2 |
 
-## P2 · Station Quarter — F48 to F52, lanes M–Q
+## P2 · Station Quarter — F48.4 to F52, lanes M–Q
 
 5,856 × 5,856 ft (1.79 × 1.79 km), 0.77 sq mi (2.00 km²). Atrium Central (canon), where the Keelway meets the cross-line. Status: canon.
 
@@ -55,7 +57,7 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Rim Garden 2 | 653 × 312 ft (199 × 95 m) | **Canon** · garden on the plaza ring · shape: rounded corners | D5F1P2B7A2 |
 | Plaza Pavilion 2 | 1,362 × 1,549 ft (415 × 472 m) | **Canon** · kiosks and seating · shape: rounded corners | D5F1P2B8A1 |
 
-## P3 · Guild Quarter — F52 to F56, lanes I–M
+## P3 · Guild Quarter — F52 to F55.6, lanes I–M
 
 5,856 × 5,856 ft (1.79 × 1.79 km), 0.77 sq mi (2.00 km²). Home of the pilots' guild (canon): licences, ratings and the guild lodge. Status: canon.
 
@@ -71,7 +73,7 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Rim Garden 1 | 656 × 719 ft (200 × 219 m) | **Canon** · garden on the plaza ring · shape: rounded corners | D5F1P3B2A2 |
 | Plaza Pavilion 1 | 2,362 × 2,100 ft (720 × 640 m) | **Canon** · kiosks and seating · shape: rounded corners | D5F1P3B6A1 |
 
-## P4 · Rim Gardens — F52 to F56, lanes M–Q
+## P4 · Rim Gardens — F52 to F55.6, lanes M–Q
 
 5,856 × 5,856 ft (1.79 × 1.79 km), 0.77 sq mi (2.00 km²). Gardens and cafés along the rim of the Spine Atrium, with a terrace looking into the shaft. Status: canon.
 

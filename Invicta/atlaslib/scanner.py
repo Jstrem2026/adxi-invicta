@@ -430,10 +430,10 @@ class Scan:
                     if frac is not None and frac < 0.97:
                         self.add("warning", "geometry", "Precinct reaches outside its district",
                                  "%s %s: only %.0f%% of it lies inside the %s shape on sheet S%d (canon, Rev A)." % (p["id"], p["name"], frac * 100, dist["name"], deck["n"]), p["uid"], ps["file"])
-                fl = re.match(r"F(\d+)–F(\d+)", p.get("frames", ""))
+                fl = re.match(r"F(\d+(?:\.\d+)?)–F(\d+(?:\.\d+)?)", p.get("frames", ""))
                 bx = p.get("bounds_km")
                 if fl and bx and bx[0] is not None:
-                    if abs(bx[1] - int(fl.group(2)) * 0.5) > 0.2 or abs(bx[0] - int(fl.group(1)) * 0.5) > 0.2:
+                    if abs(bx[1] - float(fl.group(2)) * 0.5) > 0.2 or abs(bx[0] - float(fl.group(1)) * 0.5) > 0.2:
                         self.add("warning", "continuity", "Precinct frame range differs from its drawing",
                                  "%s %s: named %s, drawn from %.2f to %.2f km (F%.1f to F%.1f)." % (p["id"], p["name"], p["frames"], bx[0], bx[1], bx[0] / 0.5, bx[1] / 0.5), p["uid"], ps["file"])
             ps_list = ps["precincts"]
@@ -563,11 +563,11 @@ class Scan:
             secs = {}
             # A precinct section counts even before it has a building table ("What it holds is not designed yet").
             for n, ln in enumerate(text.splitlines(), 1):
-                hm = re.match(r"#+\s*((P\d+) · (.+?) — (F\d+) to (F\d+), lanes ([A-Y])–([A-Y]))", ln)
+                hm = re.match(r"#+\s*((P\d+) · (.+?) — (F\d+(?:\.\d+)?) to (F\d+(?:\.\d+)?), lanes ([A-Y])–([A-Y]))", ln)
                 if hm:
-                    secs.setdefault(hm.group(2), (re.match(r"(P\d+) · (.+?) — (F\d+) to (F\d+), lanes ([A-Y])–([A-Y])", hm.group(1)), [], n))
+                    secs.setdefault(hm.group(2), (re.match(r"(P\d+) · (.+?) — (F\d+(?:\.\d+)?) to (F\d+(?:\.\d+)?), lanes ([A-Y])–([A-Y])", hm.group(1)), [], n))
             for heading, header, rows, line in P.md_tables(text):
-                m = re.match(r"(P\d+) · (.+?) — (F\d+) to (F\d+), lanes ([A-Y])–([A-Y])", heading)
+                m = re.match(r"(P\d+) · (.+?) — (F\d+(?:\.\d+)?) to (F\d+(?:\.\d+)?), lanes ([A-Y])–([A-Y])", heading)
                 if m:
                     secs[m.group(1)] = (m, rows, line)
             for p in ps["precincts"]:
