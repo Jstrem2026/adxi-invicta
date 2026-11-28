@@ -109,6 +109,23 @@ openings let you through, gravity keeps you on the floor, stairs carry you up an
 The plan also gets `fabric`: how many elements were worked out, the entrances, and how many spaces can't be
 reached or stairs don't fit (the scan lists those by building).
 
+### Furniture (`furniture` elements, `data/furniture.json`)
+
+Jordan, 28 Nov 2026: "Furnish the rooms with any three.js abilities." Furniture is worked out from the rooms the same
+way as the fabric (`atlaslib/furnish.py`), never written into a plan file, and added to the model@2 plan for the
+districts listed in `data/furniture.json` (`districts`; the Port of Arrivals first). `data/furniture.json` holds:
+
+- `items`: each piece once, as boxes (`b`) and cylinders (`c`): `[shape, width_m, depth_m, height_m, x_m, y_m, z_m, material]`;
+- `groups`: pieces set out together (a desk with its chair, a bed with its nightstand);
+- `rules`: in order, the first whose `match` fits the room's name (and `about`) wins; each says what to set out, in a
+  `grid`, along the `wall`s (kept 4 ft (1.2 m) clear of doors) or in the `center`, with spacing and a clear border.
+  Rooms people move through (corridors, berths, gates, airlocks) get nothing.
+
+The plan gets `{"type": "furniture", "room": <room id>, "level"|"levels", "items": [[item, x_m, y_m, turn_deg], ...],
+"derived": true}` per room, `furniture_catalog` (the parts and materials of the items used) and `furniture` (how many
+items and rooms). `web/furnish3d.js` draws it with three.js instancing (one draw call per material and shape on each
+floor), and Walk mode treats it as solid. The "Furniture" button in the 3D bar shows or hides it.
+
 Architecture fields, left out until designed (the app shows "not designed yet"):
 `height_m`, `floors`, `structure`, `entrances`, `look`, `capacity`, `services`, `interior`.
 

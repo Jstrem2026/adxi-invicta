@@ -2,9 +2,9 @@
 
 Deck 5 · Port of Arrivals. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**129 buildings, 10,103 rooms.**
+**131 buildings, 12,096 rooms.**
 
-This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
+This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
 ## P2 · Arrivals
 
@@ -14,7 +14,7 @@ Hall of Arrivals, arrival hangar, shuttle pads
 
 **What it is for:** The front door of the Invicta. Every shuttle passenger steps off into this great hall, is greeted, and is sent on to customs, the terminals or the Keelway. It is the landmark of Deck 5 and the first room most visitors ever see aboard.
 
-98 ft (30 m) tall, 5 above deck, 2,090,500 sq ft (194,210 m²) of rooms. Room plan proposed.
+98 ft (30 m) tall, 5 above deck, 2,090,500 sq ft (194,210 m²) of rooms. Room plan canon.
 
 **Look:** A vast hall of polished dark stone with amber light lines every 20 ft (6 m) storey and bronze trim, its whole hull side a 1,969 ft (600 m) Skyglass wall onto space (canon look).
 
@@ -68,7 +68,7 @@ Floor at 20 ft (6 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A single covered bay on the bow side of the Hall where an arriving shuttle can be parked indoors, unloaded under cover and turned around without blocking the open gates.
 
-49 ft (15 m) tall, 3 above deck, 74,570 sq ft (6,928 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 3 above deck, 74,570 sq ft (6,928 m²) of rooms. Room plan canon.
 
 **Look:** A gunmetal hangar against the hull beside the Hall, with an orange-lit dock door and a marked pad inside. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
 
@@ -103,7 +103,7 @@ Floor at 16 ft (5 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** Sixteen gates along the hull where passenger shuttles dock. Each gate has its own door to the apron, so a shuttle can open up, let its passengers walk into the concourse and leave again while the next one waits.
 
-49 ft (15 m) tall, 1 (single high bay each), 600,600 sq ft (55,800 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 1 (single high bay each), 600,600 sq ft (55,800 m²) of rooms. Room plan canon.
 
 **Look:** Gunmetal sheds with full-width bay doors and a light strip over each door. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
 
@@ -136,7 +136,7 @@ Floor at deck level; 49 ft (15 m) floor to floor.
 
 **What it is for:** The open plaza at the Hall's main doors. Arriving travellers come out here to meet friends, find their pod or taxi, and get their first look down the boulevard into the port.
 
-33 ft (10 m) tall, open ground; one small kiosk, 2,150 sq ft (200 m²) of rooms. Room plan proposed.
+33 ft (10 m) tall, open ground; one small kiosk, 2,150 sq ft (200 m²) of rooms. Room plan canon.
 
 **Look:** A wide square of pale paving in front of the Hall's main doors, with a lit ship map and rows of young trees.
 
@@ -157,7 +157,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The port's health checkpoint. Arrivals who need it are screened here for disease and contamination, and anyone who must be kept apart is cared for in its quarantine ward before entering the ship.
 
-46 ft (14 m) tall, 3 above deck, 1 below. Room plan proposed.
+46 ft (14 m) tall, 3 above deck, 1 below. Room plan canon.
 
 **Look:** A clean white building of frosted glass and pale ceramic panels in a U around a healing garden, with a soft green light line marking the screening entrance.
 
@@ -198,7 +198,7 @@ Floor at 16 ft (5 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The fire and rescue station for the shuttle gates. Its crash crews stand ready for a fire, fuel spill or hard landing on the aprons and reach any gate within minutes.
 
-43 ft (13 m) tall, 3 above deck. Room plan proposed.
+43 ft (13 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A compact station of red-framed glass bay doors under a dark crew block with a single lit red stripe, facing the arrival gates.
 
@@ -247,7 +247,7 @@ Floor at 30 ft (9 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** Where arrivals collect their luggage from the reclaim belts. It also runs the lost-luggage desk and hands bags on to the baggage system in the Freight precinct.
 
-44 ft (13.5 m) tall, 2 above deck, 1 below. Room plan proposed.
+44 ft (13.5 m) tall, 2 above deck, 1 below. Room plan canon.
 
 **Look:** A bright hall under a white folded roof with long rooflights, glass walls on the forecourt side so arrivals can see their way out.
 
@@ -292,7 +292,7 @@ Floor at 30 ft (9 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The welcome desk for newcomers. Guides hand out maps, explain how the ship works, book tours and help visitors find where they are staying.
 
-49 ft (15 m) tall, 3 above deck. Room plan proposed.
+49 ft (15 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A welcoming glass pavilion under a wide wave-shaped timber roof, with a giant lit model of the Invicta inside visible from the forecourt.
 
@@ -336,7 +336,7 @@ Floor at 36 ft (11 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The police and security post for the arrivals area. Officers here patrol the Hall and gates, handle lost people and trouble on arrival, and work with customs and port health.
 
-28 ft (8.4 m) tall, 2 above deck. Room plan proposed.
+28 ft (8.4 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A small two-storey block in charcoal panels with a blue light band, tucked beside the gate road.
 
@@ -368,7 +368,7 @@ Floor at 14 ft (4.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The control room for the sixteen shuttle gates. Staff here assign gates, schedule docking and departures, and dispatch the ground crews that serve each shuttle.
 
-66 ft (20 m) tall, 4 above deck. Room plan proposed.
+66 ft (20 m) tall, 4 above deck. Room plan canon.
 
 **Look:** A four-storey block of dark glass and gunmetal fins topped by a glass gate control floor that looks out over all sixteen shuttle gates, with a ground equipment hall behind.
 
@@ -427,7 +427,7 @@ Floor at 46 ft (14 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The staff building for everyone who works in Arrivals: canteen, locker rooms and rest areas where gate, baggage and hall staff take their breaks and change shifts.
 
-43 ft (13 m) tall, 3 above deck. Room plan proposed.
+43 ft (13 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A three-sided staff building in warm grey metal and timber around a green garden, with big canteen windows facing it.
 
@@ -479,7 +479,7 @@ Floor at 30 ft (9 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** Rooms for shuttle crews between flights. Pilots and cabin crew sleep and rest here close to the gates instead of travelling to homes elsewhere in the ship.
 
-125 ft (38 m) tall, level −1 (below deck); levels 1–3 in the main block, 79 ft (24 m); levels 4–5 in the towers, to 125 ft (38 m). Room plan proposed.
+125 ft (38 m) tall, level −1 (below deck); levels 1–3 in the main block, 79 ft (24 m); levels 4–5 in the towers, to 125 ft (38 m). Room plan canon.
 
 **Look:** Graphite and gunmetal metal cladding, titanium composite, smart glass and silver structural accents; ice-blue and white exterior lighting; warm amber and soft-white interiors; polished stone composite in public areas, warm wood-tone and acoustic finishes in residential areas.
 
@@ -595,7 +595,7 @@ Floor at 79 ft (24 m) above the deck; 23 ft (7 m) floor to floor.
 
 **What it is for:** The local utility plant for the arrivals precinct. It steps down power, moves fresh air and supplies water and cooling to the Hall, the gates and the buildings around them.
 
-46 ft (14 m) tall, 2 above deck. Room plan proposed.
+46 ft (14 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A plain graphite plant house with three louvred chiller boxes beside it.
 
@@ -626,7 +626,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A lift shaft down to the service layer under the deck at the bow end of the precinct. Maintenance crews and goods move up and down here without using the streets.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan proposed.
+43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
 
 **Look:** A narrow graphite head house with yellow-striped lift doors beside Street 1.
 
@@ -664,7 +664,7 @@ Floor at 23 ft (7 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The stern-end shaft to the service layer under the precinct. Its vehicle and goods lifts let crews bring heavy equipment up to Arrivals and take waste down.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan proposed.
+43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
 
 **Look:** A tall graphite head house with big louvres and yellow-striped lift doors.
 
@@ -708,7 +708,7 @@ Floor at 23 ft (7 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Two parks either side of the boulevard where travellers can sit in green space after their flight, wait for friends, or take a first walk before heading on.
 
-39 ft (12 m) tall, open ground; one small pavilion, 6,200 sq ft (576 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 6,200 sq ft (576 m²) of rooms. Room plan canon.
 
 **Look:** A forecourt garden of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -731,13 +731,87 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Small airlocks in the hull, one in each pressure zone, so crews, inspectors and suited workers can step outside or come in without opening a ship-sized door. Each is a chamber with a door at each end.
 
-_No room plan yet._
+13 ft (4 m) tall, 1 (single chamber each), 4,310 sq ft (400 m²) of rooms. Room plan canon.
+
+**Look:** A small gunmetal chamber in the hull wall with yellow-and-black striped door frames and a red and green light over each door. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
+
+#### Level 1 · Airlock floor
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Airlock F41 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Arrivals hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
+| Airlock F42 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Arrivals hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
+| Airlock F43 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Arrivals hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
+| Airlock F44 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Arrivals hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
+| Airlock F45 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Arrivals hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
 
 ### P2-25 · Port Security Command
 
 **What it is for:** The one room that watches every hull door of the port. It sees every gate, berth, lock and airlock, can lock them all down at once, runs the port guard and works with Customs & Border Hq, the harbourmasters and Gate Operations.
 
-_No room plan yet._
+50 ft (15.2 m) tall, 3 above deck, 1 below, 1,068,700 sq ft (99,280 m²) of rooms. Room plan canon.
+
+**Look:** A low, solid command block in charcoal panels with a blue light band and narrow tinted windows, with radio masts on its roof and a walled courtyard. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
+
+#### Level B1 · Secure basement
+
+Floor at 15 ft (4.5 m) below the deck; 15 ft (4.5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Backup command room | 5 | 26,190 sq ft (2,433 m²) each | A second command room below deck that takes over if the main one is lost. |
+| Server room | 2 | 66,370 sq ft (6,166 m²) each | The computers and recorders behind every camera, lock and screen in the port. |
+| Battery room | 2 | 66,690 sq ft (6,196 m²) each | Batteries that keep the command room and every door lock working if the power fails. |
+| Secure store | 4 | 32,770 sq ft (3,044 m²) each | Locked stores for spares, radios and emergency kit. |
+
+#### Level 1 · Ground floor
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Port command room | 1 | 27,980 sq ft (2,599 m²) | The one room that watches every hull door of the port: every gate, berth, lock and airlock. From here the duty commander can lock them all down at once. Inside: Hull door wall, Commander's platform, Watch desks. |
+| Entrance and screening | 1 | 1,000 sq ft (93 m²) | Everyone passes a guard desk and a scanner before going any further. |
+| Guard room | 1 | 860 sq ft (80 m²) | The guards who protect the building itself. |
+| Armoury | 1 | 640 sq ft (60 m²) | Locked store for the port guard's weapons and armour. |
+| Duty officer's office | 1 | 420 sq ft (39 m²) | The duty officer runs the shift and answers to the commander. |
+| Briefing room | 1 | 970 sq ft (90 m²) | Each watch is briefed here before it takes over the command room. |
+| Lockdown drill room | 1 | 1,290 sq ft (120 m²) | A copy of the command desks where watch officers practise lockdowns and breaches. |
+| Locker room | 1 | 970 sq ft (90 m²) | Lockers and changing benches for staff arriving for their shift. |
+| Staff toilets and showers | 1 | 750 sq ft (69 m²) | Toilets, showers and changing space for the staff. |
+| Guard offices | 171 | 960 sq ft (89 m²) each | Offices for the port guard's officers and planners. |
+| Secure courtyard (open air) | 1 | 302,500 sq ft (28,100 m²) | A walled courtyard inside the building, with no way in from the street. |
+
+#### Level 2 · Command floor
+
+Floor at 16 ft (5 m) above the deck; 20 ft (6 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Port command room | 1 | 27,980 sq ft (2,599 m²) | The one room that watches every hull door of the port: every gate, berth, lock and airlock. From here the duty commander can lock them all down at once. Inside: Hull door wall, Commander's platform, Watch desks. |
+| Liaison room | 1 | 570 sq ft (53 m²) | Officers from Customs & Border Hq, the harbourmasters and Gate Operations sit here beside the guard. |
+| Crisis room | 1 | 750 sq ft (69 m²) | A closed room where the commander and the liaisons decide what to do in a serious incident. |
+| Communications room | 1 | 640 sq ft (60 m²) | Radio, phone and data links to every guard post, berth, harbourmaster and the ship's command. |
+| Quiet room | 2 | 420 sq ft (39 m²) each | A dark room where a watch officer can step away for a few minutes. |
+| Tea point | 1 | 420 sq ft (39 m²) | A small kitchen with a sink, fridge and drinks machine for staff on this floor. |
+| Staff toilets and showers | 1 | 750 sq ft (69 m²) | Toilets, showers and changing space for the staff. |
+| Watch offices | 174 | 960 sq ft (89 m²) each | Offices for watch officers writing up their logs. |
+
+#### Level 3 · Office floor
+
+Floor at 36 ft (11 m) above the deck; 14 ft (4.2 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Commander's office | 1 | 350 sq ft (33 m²) | The office of the Port Security commander. |
+| Intelligence room | 1 | 960 sq ft (89 m²) | Analysts study ship lists, warnings and patterns to spot trouble before it arrives. |
+| Records room | 1 | 640 sq ft (60 m²) | Logs of every door opening, lockdown and incident, kept for inquiries. |
+| Training room | 1 | 970 sq ft (90 m²) | Classes for new watch officers and the port guard. |
+| Mess | 1 | 1,290 sq ft (120 m²) | Meals for the staff of every watch. |
+| Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
+| Offices | 173 | 960 sq ft (89 m²) each | Offices for the port security staff. |
 
 ## P5 · Terminals
 
@@ -747,7 +821,7 @@ Departure and arrival halls, check-in, customs, security
 
 **What it is for:** The hall for travellers changing between the shuttles and the rest of the ship. People arriving from other decks or going on to another shuttle check bookings and wait here.
 
-105 ft (32 m) tall, 4 above deck, 1 below. Room plan proposed.
+105 ft (32 m) tall, 4 above deck, 1 below. Room plan canon.
 
 **Look:** A cross-shaped terminal with a great shallow dome of triangulated glass and titanium at its centre, glowing amber at night like a beacon for travellers from other decks; the four arms are low and dark.
 
@@ -813,7 +887,7 @@ Floor at 49 ft (15 m) above the deck; 23 ft (7 m) floor to floor.
 
 **What it is for:** Where arriving passengers go through passport and customs control and collect checked baggage before entering the ship proper.
 
-49 ft (15 m) tall, 2 above deck, 1 below. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below. Room plan canon.
 
 **Look:** A long, calm terminal under a rippling white roof held up by branching steel columns; glass walls along the kerb, warm timber ceilings and a lit wall of welcome messages in many languages.
 
@@ -872,7 +946,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Where travellers leaving the Invicta check in, pass security screening and wait in lounges until their shuttle is called at the gates.
 
-72 ft (22 m) tall, 3 above deck, 1 below. Room plan proposed.
+72 ft (22 m) tall, 3 above deck, 1 below. Room plan canon.
 
 **Look:** A soaring wave-shaped roof that rises over the check-in hall and dips toward the gates, clad in titanium with a sawtooth of rooflights; the kerb front is a 760 m (2,493 ft) glass wall.
 
@@ -943,7 +1017,7 @@ Floor at 52 ft (16 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The customs post for cargo. Incoming freight is inspected, scanned and held in bond here until its declarations are cleared and duties are paid.
 
-62 ft (19 m) tall, 3 above deck. Room plan proposed.
+62 ft (19 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A long low inspection shed in customs-blue metal with numbered lanes lit above each door, a heavy concrete scanner hall at one end and a three-storey office block along the landside.
 
@@ -986,7 +1060,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A private lounge for passengers of private and charter flights docking at the Stern Docks, with its own quiet check-in away from the main terminals.
 
-48 ft (14.5 m) tall, 3 above deck. Room plan proposed.
+48 ft (14.5 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A long low house of honey-coloured stone and bronze-framed glass between a garden court and a car court, with a roof bar under a light canopy.
 
@@ -1028,7 +1102,7 @@ Floor at 34 ft (10.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The ticket and information office for travel to, from and around the ship. Travellers book shuttles, change bookings and ask for help here.
 
-43 ft (13 m) tall, 3 above deck. Room plan proposed.
+43 ft (13 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A three-storey block of cream panels with a glass-roofed arcade running through it and big departure boards visible from the street.
 
@@ -1062,7 +1136,7 @@ Floor at 16 ft (5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The depot where the terminals' ground pods and taxis are parked, charged and dispatched to pick up travellers.
 
-54 ft (16.5 m) tall, 4 above deck. Room plan proposed.
+54 ft (16.5 m) tall, 4 above deck. Room plan canon.
 
 **Look:** A four-deck pod garage with angled gunmetal screens and green charging lights.
 
@@ -1097,7 +1171,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** Headquarters for customs and border control in the port and the main police station for the terminals. Officers who staff passport desks and cargo inspection are based here.
 
-82 ft (25 m) tall, 6 above deck. Room plan proposed.
+82 ft (25 m) tall, 6 above deck. Room plan canon.
 
 **Look:** An H-shaped six-storey headquarters in dark granite-coloured panels with deep narrow windows, the link block glowing behind a glass front with the border service crest.
 
@@ -1161,7 +1235,7 @@ Floor at 56 ft (17 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The open square in front of the terminals where travellers meet, wait between connections and find their way to the halls around it.
 
-33 ft (10 m) tall, open ground; one small kiosk, 2,150 sq ft (200 m²) of rooms. Room plan proposed.
+33 ft (10 m) tall, open ground; one small kiosk, 2,150 sq ft (200 m²) of rooms. Room plan canon.
 
 **Look:** A busy square between the terminals, with a round fountain and tall lit signposts.
 
@@ -1182,7 +1256,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The permits office. Pilots, shipping firms and travellers come here to apply for flight licences, cargo permits and travel papers.
 
-59 ft (18 m) tall, 4 above deck. Room plan proposed.
+59 ft (18 m) tall, 4 above deck. Room plan canon.
 
 **Look:** A four-storey ring of pale terracotta-coloured panels around a courtyard, fronted by a single-storey public hall with a sweeping timber roof and a clear queue display wall.
 
@@ -1218,7 +1292,7 @@ Floor at 20 ft (6 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The port authority's offices. The people who run the Port of Arrivals, from planning to finance and staffing, work here.
 
-171 ft (52 m) tall, 12 above deck. Room plan proposed.
+171 ft (52 m) tall, 12 above deck. Room plan canon.
 
 **Look:** A slim 12-storey tower of pale glass with vertical bronze ribs rising from a stone podium, its top floor ringed with a gold light band; the port authority seal over the entrance.
 
@@ -1269,7 +1343,7 @@ Floor at 154 ft (47 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** The terminals' own utility plant, supplying power, fresh air, cooling and water to the passenger halls around it.
 
-46 ft (14 m) tall, 2 above deck. Room plan proposed.
+46 ft (14 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A plain graphite plant house with louvred walls.
 
@@ -1300,7 +1374,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A service shaft from the terminals to the layer under the deck, with a lift for vehicles, one for goods and one dedicated to moving baggage.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan proposed.
+43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
 
 **Look:** A narrow graphite head house with yellow-striped lift doors.
 
@@ -1341,7 +1415,7 @@ Floor at 23 ft (7 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The main medical centre for the terminals, with a clinic, beds and operating theatres for travellers and port staff who fall ill or are hurt.
 
-84 ft (25.5 m) tall, 6 above deck, 1 below. Room plan proposed.
+84 ft (25.5 m) tall, 6 above deck, 1 below. Room plan canon.
 
 **Look:** A white clinic podium with a slim ward slab above it, its windows shaded by pale vertical fins; a red-and-white lit emergency canopy facing the ambulance court.
 
@@ -1399,7 +1473,7 @@ Transit lounges, travellers' hotels, shops, greeters
 
 **What it is for:** The meeting place where friends and family wait for arriving travellers, with welcome desks and a big arrivals board.
 
-69 ft (21 m) tall, 3 above deck. Room plan proposed.
+69 ft (21 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A tall, airy hall under a glowing white space-frame roof with big arrival boards, glass on all sides; meeting crowds are visible from the street.
 
@@ -1442,7 +1516,7 @@ Floor at 43 ft (13 m) above the deck; 26 ft (8 m) floor to floor.
 
 **What it is for:** A covered shopping street for travellers selling travel goods, souvenirs and duty-free items between the terminals and the hotels.
 
-51 ft (15.5 m) tall, 3 above deck. Room plan proposed.
+51 ft (15.5 m) tall, 3 above deck. Room plan canon.
 
 **Look:** Two three-storey shop bars with glass barrel roofs over their arcades, warm shopfront light spilling out, linked by bridges across an open middle court.
 
@@ -1492,7 +1566,7 @@ Floor at 34 ft (10.5 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** Rest areas for travellers between connections, with seating, sleep pods and showers so long waits are comfortable.
 
-43 ft (13 m) tall, 3 above deck. Room plan proposed.
+43 ft (13 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A long building that steps back in three planted terraces toward the garden courts, with timber screens and soft lighting; quiet and calm after the terminals.
 
@@ -1538,7 +1612,7 @@ Floor at 30 ft (9 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The concourse's indoor market and food court, where travellers and port workers buy meals, groceries and everyday goods.
 
-69 ft (21 m) tall, 3 above deck. Room plan proposed.
+69 ft (21 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A great vaulted market hall of arched steel ribs and timber panels with a long glass roof, flanked by two lines of small shops; busy, warm and noisy.
 
@@ -1598,7 +1672,7 @@ Floor at 43 ft (13 m) above the deck; 26 ft (8 m) floor to floor.
 
 **What it is for:** A street of restaurants and cafés serving travellers, hotel guests and port staff.
 
-44 ft (13.5 m) tall, 3 above deck. Room plan proposed.
+44 ft (13.5 m) tall, 3 above deck. Room plan canon.
 
 **Look:** Two long rows of restaurants facing each other across a terrace and a lit water channel, each with its own coloured awning and roof garden bar.
 
@@ -1638,7 +1712,7 @@ Floor at 31 ft (9.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A clinic for travellers staying in the concourse hotels, treating illness and minor injuries without a trip to the terminals' medical centre.
 
-46 ft (14 m) tall, 3 above deck. Room plan proposed.
+46 ft (14 m) tall, 3 above deck. Room plan canon.
 
 **Look:** An L-shaped white clinic with green-tinted glass and a small healing garden in its corner.
 
@@ -1682,7 +1756,7 @@ Floor at 31 ft (9.5 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The police post for the hotels, shops and lounges of the concourse, keeping the busy public areas safe day and night.
 
-28 ft (8.4 m) tall, 2 above deck. Room plan proposed.
+28 ft (8.4 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A long two-storey charcoal block with a blue light band and a glass front desk facing the concourse.
 
@@ -1715,7 +1789,7 @@ Floor at 14 ft (4.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A large park running through the concourse where travellers walk, rest and stretch their legs between flights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A park through the concourse of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1739,7 +1813,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The port's flagship hotel, where important visitors, officials and wealthy travellers stay when they arrive aboard.
 
-263 ft (80.2 m) tall, 20 above deck. Room plan proposed.
+263 ft (80.2 m) tall, 20 above deck. Room plan canon.
 
 **Look:** The port's flagship: two slim 80 m (263 ft) towers of champagne-tinted glass with bronze fins rising from a long white stone podium, joined at the top by lit sky lounges; a grand entrance court with a fountain on Hotel Row.
 
@@ -1795,7 +1869,7 @@ Floor at 243 ft (74.2 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A mid-range hotel for ordinary travellers staying a few nights near the port.
 
-100 ft (30.5 m) tall, 8 above deck. Room plan proposed.
+100 ft (30.5 m) tall, 8 above deck. Room plan canon.
 
 **Look:** A mid-range courtyard hotel in white render and blue-grey metal balconies, wrapped around a big garden with a pool; striped awnings on the ground-floor restaurant.
 
@@ -1835,7 +1909,7 @@ Floor at 77 ft (23.5 m) above the deck; 11 ft (3.5 m) floor to floor.
 
 **What it is for:** A large hotel for shuttle and ship crews on layover, close to the gates and docks.
 
-117 ft (35.6 m) tall, 10 above deck. Room plan proposed.
+117 ft (35.6 m) tall, 10 above deck. Room plan canon.
 
 **Look:** Two plain, neat ten-storey slabs in pale grey with coloured window panels for each airline crew floor, joined by a glass link.
 
@@ -1878,7 +1952,7 @@ Floor at 28 ft (8.4 m) above the deck; 11 ft (3.4 m) floor to floor.
 
 **What it is for:** A budget hostel with capsule rooms for travellers on a tight budget or a short stopover.
 
-69 ft (21 m) tall, 6 above deck. Room plan proposed.
+69 ft (21 m) tall, 6 above deck. Room plan canon.
 
 **Look:** A bright, cheerful six-storey block in orange and white panels with a lit roof deck and a courtyard full of tables.
 
@@ -1918,7 +1992,7 @@ Floor at 56 ft (17 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The utility plant for the concourse, supplying power, air, water and cooling to its hotels, shops and halls.
 
-46 ft (14 m) tall, 2 above deck. Room plan proposed.
+46 ft (14 m) tall, 2 above deck. Room plan canon.
 
 **Look:** Plain graphite sheds with tall louvres and a round-topped water tank.
 
@@ -1951,7 +2025,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The concourse's shaft down to the service layer, used to bring in supplies for the hotels and shops and take waste away.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan proposed.
+43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
 
 **Look:** A tall graphite head house with yellow-striped lift doors.
 
@@ -1998,7 +2072,7 @@ Keelway Port station (F46), interchange, deck-transfer lifts
 
 **What it is for:** The porters' base at the Keelway station. Porters carry luggage for travellers between the station and the port, and the lost and found office is here.
 
-49 ft (15 m) tall, 3 above deck. Room plan proposed.
+49 ft (15 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A three-storey brick-red building with a wide glazed trolley street through the middle and a windowless luggage tower behind, its sides lit with a moving light strip.
 
@@ -2050,7 +2124,7 @@ Floor at 34 ft (10.5 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Everyday shops at the station, such as a grocery and a pharmacy, for travellers and commuters passing through.
 
-31 ft (9.5 m) tall, 2 above deck. Room plan proposed.
+31 ft (9.5 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A square two-storey shop hall with a long rooflight over its shop street and a bright supermarket front onto the Station Road.
 
@@ -2087,7 +2161,7 @@ Floor at 16 ft (5 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The hall where travellers change from the Keelway to pods, taxis and other ground transport across the port.
 
-66 ft (20 m) tall, 3 above deck. Room plan proposed.
+66 ft (20 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A long concourse under a sawtooth roof of white steel and glass, opening onto twelve drive-through bays where pods and buses pull up under lit bay numbers.
 
@@ -2163,7 +2237,7 @@ Floor at 46 ft (14 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A clinic at the station for travellers and commuters who are taken ill or hurt on their journey.
 
-31 ft (9.5 m) tall, 2 above deck. Room plan proposed.
+31 ft (9.5 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A low white clinic with a green cross lit over the door and a garden behind.
 
@@ -2194,7 +2268,7 @@ Floor at 16 ft (5 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The station's offices and transit control room, which run the Keelway Port station, its platforms and lifts.
 
-82 ft (25 m) tall, 6 above deck. Room plan proposed.
+82 ft (25 m) tall, 6 above deck. Room plan canon.
 
 **Look:** A six-storey L of graphite glass with a glass-walled transit control room on level 2 showing the live Keelway map.
 
@@ -2245,7 +2319,7 @@ Floor at 43 ft (13 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The depot where the station's ground pods are parked, charged and sent out to waiting travellers.
 
-41 ft (12.5 m) tall, 3 above deck. Room plan proposed.
+41 ft (12.5 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A three-deck pod garage with perforated gunmetal screens and green charging lights.
 
@@ -2280,7 +2354,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The station's utility plant, supplying power, fresh air and cooling to the platforms and halls.
 
-46 ft (14 m) tall, 2 above deck. Room plan proposed.
+46 ft (14 m) tall, 2 above deck. Room plan canon.
 
 **Look:** Plain graphite sheds with tall louvres and a heavy cable gallery running to the Keelway.
 
@@ -2313,7 +2387,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The station's shaft to the service layer, used by maintenance crews and for deliveries.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan proposed.
+43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
 
 **Look:** A wide graphite head house with yellow-striped lift doors.
 
@@ -2353,7 +2427,7 @@ Floor at 23 ft (7 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The open square outside Keelway Port station where travellers gather, meet and set off into the port.
 
-33 ft (10 m) tall, open ground; one small kiosk, 2,150 sq ft (200 m²) of rooms. Room plan proposed.
+33 ft (10 m) tall, open ground; one small kiosk, 2,150 sq ft (200 m²) of rooms. Room plan canon.
 
 **Look:** A large square in front of the station, with broad steps, a lawn in the middle and lights strung between the trees.
 
@@ -2375,7 +2449,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The Port of Arrivals stop on the Keelway, the ship's main rail line. Trains from every part of the deck stop at its platforms on F46.
 
-85 ft (26 m) tall, 3 above deck, 1 below. Room plan proposed.
+85 ft (26 m) tall, 3 above deck, 1 below. Room plan canon.
 
 **Look:** The port's railway cathedral: a long arched train shed of steel ribs and glass over the Keelway platforms, fronted by a broad glass concourse with a lit clock and the Keelway sign over the forecourt.
 
@@ -2458,7 +2532,7 @@ Flank berths for civilian and private ships
 
 **What it is for:** The control office for the bow docks. Harbourmaster staff assign berths, guide ships in and out, and keep the docks running safely.
 
-154 ft (47 m) tall, 11 above deck. Room plan proposed.
+154 ft (47 m) tall, 11 above deck. Room plan canon.
 
 **Look:** A four-storey horseshoe of pale stone-coloured panels and tall windows, open toward the docks, with a slim 154 ft (47 m) harbour tower standing in front; the tower cab is ringed with green and red navigation lights.
 
@@ -2542,7 +2616,7 @@ Floor at 135 ft (41 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The fire and rescue station for the bow docks, ready for ship fires, fuel spills and accidents at the berths.
 
-64 ft (19.5 m) tall, 4 above deck. Room plan proposed.
+64 ft (19.5 m) tall, 4 above deck. Room plan canon.
 
 **Look:** An L of red-framed glass bay doors along the dock with a taller graphite crew wing turning inland; a lattice drill tower stands in the yard.
 
@@ -2608,7 +2682,7 @@ Floor at 44 ft (13.5 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A ship supply store where crews of docked ships buy spare parts, tools and supplies.
 
-36 ft (11 m) tall, 2 above deck. Room plan proposed.
+36 ft (11 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A tall trade hall with a saw-tooth roof of north lights and a glazed front full of goods on display, in weathered bronze and dark metal; the warehouse behind is plain ribbed steel.
 
@@ -2651,7 +2725,7 @@ Floor at 20 ft (6 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** The security post for the bow docks, patrolling the berths and checking people and goods coming off the ships.
 
-28 ft (8.4 m) tall, 2 above deck. Room plan proposed.
+28 ft (8.4 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A two-storey T in dark basalt panels with a long ribbon window over the dock and a blue light band at the entrance.
 
@@ -2690,7 +2764,7 @@ Floor at 14 ft (4.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A repair yard with covered dry bays and open cradles where small ships are lifted out of their berths for repairs.
 
-98 ft (30 m) tall, 5 above deck. Room plan proposed.
+98 ft (30 m) tall, 5 above deck. Room plan canon.
 
 **Look:** Two big pitched sheds in rust-red and graphite ribbed steel with giant doors toward the berths and crane rails running out over the open cradles; the workshop row behind has a long line of yellow-lit windows.
 
@@ -2746,7 +2820,7 @@ Floor at 39 ft (12 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The fuel depot that fills the tanks of ships berthed at the bow docks.
 
-59 ft (18 m) tall, 2 above deck. Room plan proposed.
+59 ft (18 m) tall, 2 above deck. Room plan canon.
 
 **Look:** Two rows of tall grey tanks with orange hazard bands, a pipe bridge running out to the berths, and small dark pump and control houses.
 
@@ -2797,7 +2871,7 @@ Floor at 30 ft (9 m) above the deck; 30 ft (9 m) floor to floor.
 
 **What it is for:** A rest stop for ship pilots and crews at the bow docks, with rooms and a canteen.
 
-26 ft (7.9 m) tall, 2 above deck. Room plan proposed.
+26 ft (7.9 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A long, low timber-and-glass lounge with a planted roof and deep overhangs, warmly lit inside; a calm place on the edge of the docks.
 
@@ -2831,7 +2905,7 @@ Floor at 15 ft (4.5 m) above the deck; 11 ft (3.4 m) floor to floor.
 
 **What it is for:** The utility plant for the bow docks, supplying power, water and cooling to the berths and buildings.
 
-46 ft (14 m) tall, 2 above deck. Room plan proposed.
+46 ft (14 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A small plain graphite plant house with two louvred cooling towers that breathe white vapour.
 
@@ -2863,7 +2937,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The bow docks' shaft down to the service layer, used for vehicles and goods.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan proposed.
+43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
 
 **Look:** A narrow windowless head house in graphite metal with yellow-striped lift doors.
 
@@ -2901,7 +2975,7 @@ Floor at 23 ft (7 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A small park beside the bow docks where dock workers and visiting crews can take a break outdoors.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A park beside the bow docks of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -2924,7 +2998,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Berths for medium-sized civilian and private ships along the bow flank of the port.
 
-13 ft (4 m) tall, open berths (no roof). Room plan proposed.
+13 ft (4 m) tall, open berths (no roof). Room plan canon.
 
 **Look:** A row of open floodlit berths along the hull, striped at the edges, each with yellow mooring arms.
 
@@ -2955,7 +3029,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A marina for small skiffs and private craft at the bow docks, in a basin just inland of the hull. Skiffs come in through the Skiff Lock and taxi up its channel to their slips.
 
-13 ft (4 m) tall, open marina; one small office, 1,400 sq ft (130 m²) of rooms. Room plan proposed.
+13 ft (4 m) tall, open marina; one small office, 1,400 sq ft (130 m²) of rooms. Room plan canon.
 
 **Look:** A floodlit marina of small craft in neat numbered slips, with a little lit office at the back.
 
@@ -2975,37 +3049,242 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A secure berth in the hull for the port guard's patrol cutters, military transports and official arrivals. Ships here are met by the guard and cleared on the spot, away from the passenger gates.
 
-_No room plan yet._
+13 ft (4 m) tall, open berth (no roof); one guard booth, 1,210 sq ft (112 m²) of rooms. Room plan canon.
+
+**Look:** An open floodlit berth along the hull, striped in police blue, with yellow mooring arms and a fenced apron with a small blue-lit guard booth.
+
+#### Level 1 · Berth floor
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Berth guard booth | 1 | 810 sq ft (75 m²) | Guards check papers and passengers of every ship at the berth and call Port Security Command. |
+| Search room | 1 | 400 sq ft (37 m²) | A private room where the guard searches people or bags taken off a ship. |
+| Bow Guard Berth (open air) | 1 | 77,500 sq ft (7,200 m²) | A secure open berth at the bow end of the port for the port guard's patrol cutters, military transports and official arrivals, with mooring arms and shore connections. Inside: Mooring arms, Mooring arms (far side), Shore connection post. |
+| Guard apron (open air) | 1 | 25,830 sq ft (2,400 m²) | A fenced apron behind the berth where arrivals are met by the guard and cleared on the spot. |
 
 ### P1-14 · Port Guard Station
 
 **What it is for:** Home of the port guard, the armed security force for the hull doors. Guard crews for the cutters, a ready room, an armoury and a holding area sit beside the guard berths, so the guard can close and hold any door in minutes.
 
-_No room plan yet._
+44 ft (13.4 m) tall, 3 above deck, 544,800 sq ft (50,620 m²) of rooms. Room plan canon.
+
+**Look:** A three-storey guard station in charcoal panels with a blue light band, a row of garage doors onto the street and a walled drill yard behind. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
+
+#### Level 1 · Ground floor
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Patrol bay 1 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 2 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 3 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 4 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 5 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 6 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 7 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 8 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 9 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 10 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 11 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 12 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 13 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 14 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 15 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 16 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 17 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 18 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Patrol bay 19 | 1 | 1,700 sq ft (158 m²) | One parking bay for a patrol car or van, with a charger and kit locker. |
+| Front desk | 1 | 560 sq ft (52 m²) | Where the public and ship crews report trouble and ask for the guard. |
+| Guard room | 1 | 1,290 sq ft (120 m²) | Guards on duty wait here for calls from Port Security Command. |
+| Cutter crews' ready room | 1 | 1,290 sq ft (120 m²) | The crews of the patrol cutters at the Bow Guard Berth wait here in their kit. |
+| Armoury | 1 | 860 sq ft (80 m²) | Locked store for the guard's weapons, armour and ammunition. |
+| Holding cells | 1 | 1,300 sq ft (121 m²) | Short-stay cells for people held by the guard until police or customs take over. |
+| Interview rooms | 2 | 410 sq ft (38 m²) each | Rooms where the guard talks to people it has stopped. |
+| Locker room | 1 | 970 sq ft (90 m²) | Lockers and changing benches for staff arriving for their shift. |
+| Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
+| Guard offices | 170 | 960 sq ft (89 m²) each | Offices for sergeants and the station's staff. |
+| Drill yard (open air) | 1 | 298,300 sq ft (27,710 m²) | An open yard for parade, drills and vehicle checks. |
+
+#### Level 2 to Level 3 · Upper floor (2 identical floors)
+
+Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Bunk rooms | 10 | 420 sq ft (39 m²) each | Rooms with bunks where guards on long shifts sleep between calls. |
+| Mess | 1 | 1,620 sq ft (150 m²) | Hot meals at any hour for guards and cutter crews. |
+| Kitchen | 1 | 860 sq ft (80 m²) | Cooks for the mess. |
+| Gym | 1 | 1,620 sq ft (150 m²) | Weights and machines to keep the guard fit. |
+| Briefing room | 1 | 970 sq ft (90 m²) | Each shift is briefed here on ships arriving and any warnings. |
+| Shower room | 2 | 410 sq ft (38 m²) each | Showers and changing space. |
+| Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
+| Offices | 167 | 960 sq ft (89 m²) each | Offices for the guard's officers, training and planning. |
 
 ### P1-15 · Bow Docks Crew Airlocks
 
 **What it is for:** Small airlocks in the hull, one in each pressure zone, so crews, inspectors and suited workers can step outside or come in without opening a ship-sized door. Each is a chamber with a door at each end.
 
-_No room plan yet._
+13 ft (4 m) tall, 1 (single chamber each), 4,310 sq ft (400 m²) of rooms. Room plan canon.
+
+**Look:** A small gunmetal chamber in the hull wall with yellow-and-black striped door frames and a red and green light over each door. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
+
+#### Level 1 · Airlock floor
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Airlock F36 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Bow Docks hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
+| Airlock F37 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Bow Docks hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
+| Airlock F38 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Bow Docks hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
+| Airlock F39 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Bow Docks hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
+| Airlock F40 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Bow Docks hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
 
 ### P1-16 · Freight Gate
 
 **What it is for:** The port's gate for cargo ships. Freighters berth here with their own doors in the hull, unload onto the freight apron, and their cargo goes by the Freight Road to Cargo Customs, the bonded warehouses and the Cargo Teleport Hall for Deck 8.
 
-_No room plan yet._
+13 ft (4 m) tall, open berths (no roof). Room plan canon.
+
+**Look:** Three open floodlit berths stepping along the tapering hull, striped at the edges, with yellow mooring arms and tall gantry cranes over each.
+
+#### Level 1 · Berth floor
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Cargo Berth 1 (open air) | 1 | 645,800 sq ft (60,000 m²) | An open cargo berth, 1,312 × 492 ft (400 × 150 m), for one freighter, with its own 919 ft (280 m) door in the hull, mooring arms, shore connections and two gantry cranes. Inside: Mooring arms, Mooring arms (far side), Shore connection post, Cargo crane (bow), Cargo crane (stern). |
+| Cargo Berth 2 (open air) | 1 | 645,800 sq ft (60,000 m²) | An open cargo berth, 1,312 × 492 ft (400 × 150 m), for one freighter, with its own 919 ft (280 m) door in the hull, mooring arms, shore connections and two gantry cranes. Inside: Mooring arms, Mooring arms (far side), Shore connection post, Cargo crane (bow), Cargo crane (stern). |
+| Cargo Berth 3 (open air) | 1 | 645,800 sq ft (60,000 m²) | An open cargo berth, 1,312 × 492 ft (400 × 150 m), for one freighter, with its own 919 ft (280 m) door in the hull, mooring arms, shore connections and two gantry cranes. Inside: Mooring arms, Mooring arms (far side), Shore connection post, Cargo crane (bow), Cargo crane (stern). |
+
+### P1-17 · Freight Apron
+
+**What it is for:** Open apron behind the cargo berths where containers and loads come off the freighters onto trucks and tugs.
+
+13 ft (4 m) tall, open apron (no roof); one control booth, 5,170 sq ft (480 m²) of rooms. Room plan canon.
+
+**Look:** Wide floodlit aprons of grey paving with yellow lane lines, rows of stacked containers and a small lit booth.
+
+#### Level 1 · Apron
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Apron control booth | 3 | 1,140 sq ft (106 m²) each | The apron foreman plans which truck takes which load and keeps the cranes and tugs moving. |
+| Drivers' shelter | 3 | 580 sq ft (54 m²) each | Truck and tug drivers wait here, out of the way, while they are loaded. |
+| Unloading strip (open air) | 3 | 315,900 sq ft (29,350 m²) each | Where the gantry cranes set loads down from the freighter at Apron 1. |
+| Container stacks (open air) | 3 | 473,700 sq ft (44,010 m²) each | Containers and crates stacked in numbered rows, waiting to be checked and moved on. Inside: Container rows. |
+| Truck lanes (open air) | 3 | 315,900 sq ft (29,350 m²) each | Lanes where trucks and tugs pick up loads and drive off to the Freight Road. |
+
+### P1-19 · Skiff Lock
+
+**What it is for:** The skiffs' own way in and out of the ship: a 131 ft (40 m) lock in the hull and a short channel up to the Skiff Marina basin, between the Freight Gate and the Medium Berths.
+
+33 ft (10 m) tall, 1 (lock chamber, 33 ft (10 m) clear) and an open channel, 31,040 sq ft (2,884 m²) of rooms. Room plan canon.
+
+**Look:** A gunmetal lock box in the hull with yellow-and-black striped gates and red and green lights, and a floodlit channel with blue edge lights up to the marina. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
+
+#### Level 1 · Lock floor
+
+Floor at deck level; 33 ft (10 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Outer lock gate | 1 | 2,580 sq ft (240 m²) | The lock's outer gate: the 131 ft (40 m) hull door skiffs fly in and out through. |
+| Lock chamber | 1 | 25,880 sq ft (2,404 m²) | A sealed chamber, 131 × 197 ft (40 × 60 m), that holds two skiffs while the air is pumped out or back in. |
+| Inner lock gate | 1 | 2,580 sq ft (240 m²) | The inner gate between the lock chamber and the channel to the marina. |
+| Skiff channel (open air) | 1 | 77,110 sq ft (7,164 m²) | The channel skiffs taxi along from the lock to the Skiff Marina basin. Inside: Lock control booth. |
 
 ### P1-20 · Bow Docks Border Post
 
 **What it is for:** A border post beside the docks. Crews and passengers of ships berthed here show their passports, declare goods and are health-checked before they walk into the port, and departing crews are checked out here.
 
-_No room plan yet._
+30 ft (9.2 m) tall, 2 above deck, 423,400 sq ft (39,340 m²) of rooms. Room plan canon.
+
+**Look:** A long two-storey clearance building in graphite panels with a lit glass front onto the dock road and a slim blue light band. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
+
+#### Level 1 · Clearance floor
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Passport control hall | 1 | 37,630 sq ft (3,496 m²) | Crews and passengers from the bow berths queue here to show their papers and be cleared into the ship. Inside: Passport desks, Queue lanes, Scan gates. |
+| Customs counters | 1 | 1,860 sq ft (172 m²) | Crews and travellers declare goods and pay any duty. |
+| Baggage search room | 1 | 1,620 sq ft (150 m²) | Customs officers open and search bags picked out by the scanners. |
+| Health check room | 1 | 860 sq ft (80 m²) | Port Health staff check anyone who looks unwell and send them on to Port Health if needed. |
+| Interview rooms | 3 | 410 sq ft (38 m²) each | Private rooms where officers question travellers. |
+| Holding room | 1 | 640 sq ft (60 m²) | A secure room where people refused entry wait for the guard or a ship back. |
+| Red and green channels | 1 | 2,160 sq ft (201 m²) | The way out: green with nothing to declare, red to see a customs officer. |
+| Security desk | 1 | 430 sq ft (40 m²) | Guards watch the cameras and the doors from here. |
+| Toilets | 1 | 640 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
+| Officers' room | 148 | 1,230 sq ft (115 m²) each | Desks and lockers for the border and customs officers on duty. |
+| Light court (open air) | 1 | 374,700 sq ft (34,810 m²) | An open court in the middle of the building that brings light and air to the inner rooms. |
+
+#### Level 2 · Office floor
+
+Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Chief officer's office | 1 | 440 sq ft (41 m²) | The officer in charge of the post. |
+| Records room | 1 | 650 sq ft (60 m²) | Papers and logs of everyone cleared here. |
+| Training room | 1 | 860 sq ft (80 m²) | Classes for border and customs officers. |
+| Mess | 1 | 1,070 sq ft (100 m²) | Meals and a rest area for the officers. |
+| Tea point | 1 | 420 sq ft (39 m²) | A small kitchen with a sink, fridge and drinks machine for staff on this floor. |
+| Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
+| Offices | 192 | 980 sq ft (91 m²) each | Offices for the border and customs staff. |
 
 ### P1-21 · Bow Docks First Aid Post
 
 **What it is for:** A first aid post close to the far berths, with paramedics, a treatment room and an ambulance bay, for injured crews and sick arrivals before they go on to a clinic.
 
-_No room plan yet._
+28 ft (8.5 m) tall, 2 above deck, 161,700 sq ft (15,020 m²) of rooms. Room plan canon.
+
+**Look:** A small two-storey post in white panels with a red edge band and a red-lit ambulance bay door. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
+
+#### Level 1 · Ground floor
+
+Floor at deck level; 15 ft (4.5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Ambulance stall 1 | 1 | 2,690 sq ft (250 m²) | One parking stall for an ambulance or rescue cart, with a charger and kit locker. |
+| Ambulance stall 2 | 1 | 2,690 sq ft (250 m²) | One parking stall for an ambulance or rescue cart, with a charger and kit locker. |
+| Ambulance stall 3 | 1 | 2,690 sq ft (250 m²) | One parking stall for an ambulance or rescue cart, with a charger and kit locker. |
+| Ambulance stall 4 | 1 | 2,690 sq ft (250 m²) | One parking stall for an ambulance or rescue cart, with a charger and kit locker. |
+| Ambulance stall 5 | 1 | 2,690 sq ft (250 m²) | One parking stall for an ambulance or rescue cart, with a charger and kit locker. |
+| Ambulance stall 6 | 1 | 2,690 sq ft (250 m²) | One parking stall for an ambulance or rescue cart, with a charger and kit locker. |
+| Triage desk and waiting | 1 | 1,100 sq ft (102 m²) | Patients are checked here and seen in order of need. |
+| Treatment bays | 6 | 320 sq ft (30 m²) each | Curtained bays with a trolley, oxygen and monitors. |
+| Resuscitation room | 1 | 650 sq ft (60 m²) | For the most serious cases: a ventilator, defibrillator and full emergency kit. |
+| Decontamination room | 1 | 540 sq ft (50 m²) | Showers and kit to clean off fuel, chemicals or vacuum frost before treatment. |
+| Pharmacy store | 1 | 320 sq ft (30 m²) | Locked store of medicines and dressings. |
+| Nurses' station | 1 | 320 sq ft (30 m²) | Nurses watch every bay from here. |
+| Toilets | 1 | 650 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Cleaners' room | 1 | 270 sq ft (26 m²) | Cleaning machines, supplies and a sink for the building's cleaning crew. |
+| Treatment room | 85 | 790 sq ft (73 m²) each | A private room with a couch and equipment for stitching, burns and minor injuries. |
+| Garden court (open air) | 1 | 54,900 sq ft (5,100 m²) | A small garden where staff and patients get some air. |
+
+#### Level 2 · Upper floor
+
+Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Crew rest room | 1 | 650 sq ft (61 m²) | Paramedics and nurses rest here between calls. |
+| Bunk rooms | 4 | 270 sq ft (26 m²) each | Rooms with bunks for crews on night shifts. |
+| Training room | 1 | 650 sq ft (60 m²) | Classes in first aid, rescue and suited-casualty care. |
+| Manager's office | 1 | 270 sq ft (26 m²) | The post's manager plans rotas and supplies. |
+| Tea point | 1 | 270 sq ft (26 m²) | A small kitchen with a sink, fridge and drinks machine for staff on this floor. |
+| Staff toilets and showers | 1 | 750 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
+| Medical store | 70 | 990 sq ft (92 m²) each | Spare stretchers, oxygen, dressings and suits. |
 
 ## P3 · Stern Docks
 
@@ -3015,7 +3294,7 @@ Flank berths for civilian and private ships; cross-line Flight Control stop
 
 **What it is for:** A lounge with its own check-in for passengers of private flights berthed at the stern docks.
 
-34 ft (10.5 m) tall, 2 above deck. Room plan proposed.
+34 ft (10.5 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A low floating roof of brushed titanium over full-height glass, with a reflecting water garden behind; warm amber light inside and a single gold line along the roof edge.
 
@@ -3051,7 +3330,7 @@ Floor at 20 ft (6 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The main fire and rescue station for the stern docks, which also trains new port firefighters.
 
-69 ft (21 m) tall, 5 above deck. Room plan proposed.
+69 ft (21 m) tall, 5 above deck. Room plan canon.
 
 **Look:** A long glass-doored appliance hall on the Dock Road, red-framed, with a slim five-storey crew tower at its bow end; a burnt-black training rig shaped like a corvette stands in the yard.
 
@@ -3113,7 +3392,7 @@ Floor at 43 ft (13 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The security post for the stern docks, with patrol teams covering the corvette and frigate berths.
 
-41 ft (12.6 m) tall, 3 above deck. Room plan proposed.
+41 ft (12.6 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A three-storey block in charcoal panels with a deep-set ribbon window on every floor and a blue light band; the launch shed beside it has a big blue-striped door.
 
@@ -3159,7 +3438,7 @@ Floor at 28 ft (8.4 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A ship supply store at the stern docks selling parts and supplies to the crews of docked ships.
 
-36 ft (11 m) tall, 2 above deck. Room plan proposed.
+36 ft (11 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A long trade building with a deep timber canopy facing the road and, behind it, a windowless bonded store in dark blue-grey metal with a single row of red security lights.
 
@@ -3199,7 +3478,7 @@ Floor at 20 ft (6 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** A covered yard where corvettes are repaired and refitted.
 
-105 ft (32 m) tall, 5 above deck. Room plan proposed.
+105 ft (32 m) tall, 5 above deck. Room plan canon.
 
 **Look:** A broad shed in navy-grey ribbed steel with one huge sliding door toward the berths, crowned with a strip of white light; secure systems shop on the stern side with no windows at all.
 
@@ -3250,7 +3529,7 @@ Floor at 39 ft (12 m) above the deck; 23 ft (7 m) floor to floor.
 
 **What it is for:** The fuel depot that refuels ships berthed at the stern docks.
 
-59 ft (18 m) tall, 2 above deck. Room plan proposed.
+59 ft (18 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A square grid of nine tall tanks banded in grey and orange, linked by silver pipe bridges to the berths; a small dark pump house with red safety lights.
 
@@ -3297,7 +3576,7 @@ Floor at 30 ft (9 m) above the deck; 30 ft (9 m) floor to floor.
 
 **What it is for:** A heavy repair yard with cranes where frigates are worked on, one under cover and one in the open yard.
 
-138 ft (42 m) tall, 6 above deck. Room plan proposed.
+138 ft (42 m) tall, 6 above deck. Room plan canon.
 
 **Look:** The biggest shed in the docks: a tall pitched hall in dark steel with a door the full width of a frigate, and two yellow gantry cranes striding over the open crane yard beside it.
 
@@ -3343,7 +3622,7 @@ Floor at 39 ft (12 m) above the deck; 26 ft (8 m) floor to floor.
 
 **What it is for:** Offices for the shipping companies that lease berths at the stern docks, where berth rights and contracts are handled.
 
-141 ft (43 m) tall, 10 above deck. Room plan proposed.
+141 ft (43 m) tall, 10 above deck. Room plan canon.
 
 **Look:** Three slim towers of dark mirrored glass rising in steps (10, 8 and 6 storeys) from a stone-clad podium, each with a company crest lit in gold at the top; the plaza in front faces the Dock Road.
 
@@ -3408,7 +3687,7 @@ Floor at 115 ft (35 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The control office for the stern docks, assigning berths and guiding ships in and out.
 
-167 ft (51 m) tall, 12 above deck. Room plan proposed.
+167 ft (51 m) tall, 12 above deck. Room plan canon.
 
 **Look:** A long, low three-storey building of pale stone and dark glass running along the docks, ending in a 167 ft (51 m) tower at the stern end with a ringed glass cab; it mirrors the Bow Docks harbourmaster from the other end of the port.
 
@@ -3493,7 +3772,7 @@ Floor at 148 ft (45 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A park beside the stern docks for dock workers and visiting crews.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A park beside the stern docks of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -3515,7 +3794,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The utility plant for the stern docks, supplying power, cooling and water to the berths and yards.
 
-46 ft (14 m) tall, 2 above deck. Room plan proposed.
+46 ft (14 m) tall, 2 above deck. Room plan canon.
 
 **Look:** Plain graphite sheds with tall louvres and a single long water tank, lit only by small amber lights.
 
@@ -3549,7 +3828,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The stern docks' shaft to the service layer, with one lift strong enough for heavy loads.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan proposed.
+43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
 
 **Look:** A tall windowless head house in graphite metal with big louvres and yellow-striped lift doors.
 
@@ -3593,7 +3872,7 @@ Floor at 23 ft (7 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Rest rooms, a canteen and lockers for corvette and frigate crews while their ships are berthed.
 
-71 ft (21.5 m) tall, 6 above deck. Room plan proposed.
+71 ft (21.5 m) tall, 6 above deck. Room plan canon.
 
 **Look:** A six-storey ring of rest rooms in pale timber and copper-coloured metal around one big quiet garden, with lit window boxes facing inward.
 
@@ -3627,7 +3906,7 @@ Floor at 15 ft (4.5 m) above the deck; 11 ft (3.4 m) floor to floor.
 
 **What it is for:** Berths for corvettes along the stern flank of the port.
 
-13 ft (4 m) tall, open berths (no roof). Room plan proposed.
+13 ft (4 m) tall, open berths (no roof). Room plan canon.
 
 **Look:** A row of open floodlit berths along the hull, striped at the edges, each with yellow mooring arms.
 
@@ -3651,7 +3930,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Berths for frigates, the largest civilian ships the stern docks take.
 
-13 ft (4 m) tall, open berths (no roof). Room plan proposed.
+13 ft (4 m) tall, open berths (no roof). Room plan canon.
 
 **Look:** A row of open floodlit berths along the hull, striped at the edges, each with yellow mooring arms.
 
@@ -3672,13 +3951,45 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A secure berth in the hull for the port guard's patrol cutters, military transports and official arrivals. Ships here are met by the guard and cleared on the spot, away from the passenger gates.
 
-_No room plan yet._
+13 ft (4 m) tall, open berth (no roof); one guard booth, 1,210 sq ft (112 m²) of rooms. Room plan canon.
+
+**Look:** An open floodlit berth along the hull, striped in police blue, with yellow mooring arms and a fenced apron with a small blue-lit guard booth.
+
+#### Level 1 · Berth floor
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Berth guard booth | 1 | 810 sq ft (75 m²) | Guards check papers and passengers of every ship at the berth and call Port Security Command. |
+| Search room | 1 | 400 sq ft (37 m²) | A private room where the guard searches people or bags taken off a ship. |
+| Stern Guard Berth (open air) | 1 | 77,500 sq ft (7,200 m²) | A secure open berth at the stern end of the port for the port guard's patrol cutters, military transports and official arrivals, with mooring arms and shore connections. Inside: Mooring arms, Mooring arms (far side), Shore connection post. |
+| Guard apron (open air) | 1 | 25,830 sq ft (2,400 m²) | A fenced apron behind the berth where arrivals are met by the guard and cleared on the spot. |
 
 ### P3-20 · Stern Docks Crew Airlocks
 
 **What it is for:** Small airlocks in the hull, one in each pressure zone, so crews, inspectors and suited workers can step outside or come in without opening a ship-sized door. Each is a chamber with a door at each end.
 
-_No room plan yet._
+13 ft (4 m) tall, 1 (single chamber each), 8,610 sq ft (800 m²) of rooms. Room plan canon.
+
+**Look:** A small gunmetal chamber in the hull wall with yellow-and-black striped door frames and a red and green light over each door. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
+
+#### Level 1 · Airlock floor
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Airlock F46 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Stern Docks hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
+| Airlock F47 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Stern Docks hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
+| Airlock F48 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Stern Docks hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
+| Airlock F49 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Stern Docks hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
+| Airlock F50 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Stern Docks hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
+| Airlock F51 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Stern Docks hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
+| Airlock F52 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Stern Docks hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
+| Airlock F53 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Stern Docks hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
+| Airlock F54 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Stern Docks hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
+| Airlock F55 | 1 | 860 sq ft (80 m²) | A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Stern Docks hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door. Inside: Outer door (hull), Inner door, Suit lockers and bench, Pressure control panel. |
 
 ## P4 · Freight
 
@@ -3688,7 +3999,7 @@ Cargo, baggage, ground-vehicle depots, warehouses
 
 **What it is for:** A secure warehouse where imported goods are stored in bond until customs clears them.
 
-59 ft (18 m) tall, 3 above deck. Room plan proposed.
+59 ft (18 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A very long sealed shed in blue-grey ribbed steel with customs seals painted at every dock door and a lit band of numbers along the stern side.
 
@@ -3745,7 +4056,7 @@ Floor at 39 ft (12 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A second bonded warehouse split into many bays, rented to different importers to store their goods until they are cleared.
 
-52 ft (16 m) tall, 2 above deck. Room plan proposed.
+52 ft (16 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A two-storey concrete warehouse with long horizontal bands of louvres and a sweeping truck ramp on the stern side; numbered bay doors on both decks.
 
@@ -3780,7 +4091,7 @@ Floor at 26 ft (8 m) above the deck; 26 ft (8 m) floor to floor.
 
 **What it is for:** The hub where all incoming and outgoing freight is sorted and sent on to its destination.
 
-66 ft (20 m) tall, 3 above deck. Room plan proposed.
+66 ft (20 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A huge square hall in white and grey panels, ringed by dock doors on both long sides, with a glass control room at the top of the office block looking down into the sorting floor.
 
@@ -3825,7 +4136,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The baggage system behind the terminals. It moves, sorts and stores every passenger's luggage between the shuttles, Arrivals and the Terminals.
 
-62 ft (19 m) tall, 3 above deck. Room plan proposed.
+62 ft (19 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A long low hall of graphite panels with a lit strip showing the sorter loops inside, a taller windowless block for the early bag store, and tunnel mouths at the starboard end.
 
@@ -3888,7 +4199,7 @@ Floor at 43 ft (13 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The fire station for the freight precinct, with crews trained to deal with chemical and hazardous cargo fires.
 
-44 ft (13.5 m) tall, 3 above deck. Room plan proposed.
+44 ft (13.5 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A square station of red-trimmed graphite wings around a drill courtyard, with yellow hazmat markings on the decontamination wing.
 
@@ -3940,7 +4251,7 @@ Floor at 30 ft (9 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The yard where tugs and haulers are parked between jobs moving cargo around the port.
 
-49 ft (15 m) tall, 2 above deck. Room plan proposed.
+49 ft (15 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A low gunmetal hangar with six tall roller doors striped yellow and black, and a yard of haulers under floodlights.
 
@@ -3975,7 +4286,7 @@ Floor at 33 ft (10 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** A refrigerated warehouse for food and medical supplies that must be kept frozen or chilled.
 
-59 ft (18 m) tall, 3 above deck. Room plan proposed.
+59 ft (18 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A white, almost windowless block with a frosted blue light line along the top, and a long chilled dock with sealed doors on the starboard side.
 
@@ -4031,7 +4342,7 @@ Floor at 39 ft (12 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A general warehouse split into units rented by businesses that need storage near the port.
 
-39 ft (12 m) tall, 2 above deck. Room plan proposed.
+39 ft (12 m) tall, 2 above deck. Room plan canon.
 
 **Look:** Six warehouse units under one long roof in alternating light and dark grey bands, each with its own lit unit number and office front.
 
@@ -4075,7 +4386,7 @@ Floor at 23 ft (7 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** Where the district's waste is collected, sorted and recycled before being sent on.
 
-46 ft (14 m) tall, 2 above deck. Room plan proposed.
+46 ft (14 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A long green-grey shed with two round digester tanks and a short exhaust stack; trucks run down a lane along its stern side.
 
@@ -4117,7 +4428,7 @@ Floor at 23 ft (7 m) above the deck; 23 ft (7 m) floor to floor.
 
 **What it is for:** The utility plant for the freight precinct, supplying power, cooling and heat.
 
-46 ft (14 m) tall, 2 above deck. Room plan proposed.
+46 ft (14 m) tall, 2 above deck. Room plan canon.
 
 **Look:** Plain graphite sheds with tall louvres and two water tanks, lit by small amber lights.
 
@@ -4152,7 +4463,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The freight precinct's shaft to the service layer, with lifts big enough for containers and heavy freight.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan proposed.
+43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
 
 **Look:** A tall graphite head house with heavy louvres and yellow-striped lift doors big enough for containers.
 
@@ -4196,7 +4507,7 @@ Floor at 23 ft (7 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A plant that pumps water and handles air for the service layer under the whole Port of Arrivals.
 
-79 ft (24 m) tall, 3 above deck, 1 below. Room plan proposed.
+79 ft (24 m) tall, 3 above deck, 1 below. Room plan canon.
 
 **Look:** Four tall plant halls with giant louvred walls that breathe air for the service layer below, beside a lower water treatment hall; the whole block is graphite with slow-pulsing white light bands.
 
@@ -4260,7 +4571,7 @@ Floor at 52 ft (16 m) above the deck; 26 ft (8 m) floor to floor.
 
 **What it is for:** The depot for the port's own vehicles: trucks, ground pods and service vehicles are parked and dispatched from here.
 
-66 ft (20 m) tall, 4 above deck. Room plan proposed.
+66 ft (20 m) tall, 4 above deck. Room plan canon.
 
 **Look:** A low truck hall and a four-deck pod garage side by side, wrapped in perforated gunmetal screens with green charging lights showing through.
 
@@ -4309,7 +4620,7 @@ Floor at 39 ft (12 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices for freight forwarding firms that book and arrange cargo shipments through the port.
 
-54 ft (16.5 m) tall, 4 above deck. Room plan proposed.
+54 ft (16.5 m) tall, 4 above deck. Room plan canon.
 
 **Look:** A small campus of four office blocks in brick-red metal and glass around a shared garden, each with a forwarder's sign lit on its gable.
 
@@ -4356,7 +4667,7 @@ Floor at 41 ft (12.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A workshop where the port's trucks, pods and service vehicles are maintained and repaired.
 
-39 ft (12 m) tall, 2 above deck. Room plan proposed.
+39 ft (12 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A wide gunmetal workshop with a row of roller doors, each numbered and lit, and a red-painted heavy truck hall at the stern end.
 
@@ -4415,7 +4726,7 @@ Floor at 20 ft (6 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A container yard beside the Keelway freight siding, where containers are stacked and loaded on and off trains.
 
-82 ft (25 m) tall, 2 above deck. Room plan proposed.
+82 ft (25 m) tall, 2 above deck. Room plan canon.
 
 **Look:** Rows of containers stacked five high in every colour, with two tall yellow gantry cranes straddling the Keelway siding at the starboard end; a small glass gate house at the front.
 
@@ -4453,7 +4764,50 @@ Floor at 43 ft (13 m) above the deck; 39 ft (12 m) floor to floor.
 
 **What it is for:** Cargo teleport pads that send freight straight down to Deck 8, landing near the Deep Holds, and bring ore, parts and stores back up. Cargo only, never people. Loads arrive from the Freight Gate, bonded warehouses and Cargo Customs.
 
-_No room plan yet._
+56 ft (17 m) tall, 2 above deck, 702,500 sq ft (65,270 m²) of rooms. Room plan canon.
+
+**Look:** A tall windowless hall in gunmetal panels with a band of pale blue light round its top, six round pads glowing faintly inside, and a glazed control gallery overlooking them. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
+
+#### Level 1 · Pad floor
+
+Floor at deck level; 39 ft (12 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Cargo teleport pad 1 | 1 | 91,490 sq ft (8,500 m²) | One cargo teleport pad, ringed by a safety rail, sized for a full container. Sends cargo to Deck 8 and receives cargo from it. |
+| Cargo teleport pad 2 | 1 | 91,490 sq ft (8,500 m²) | One cargo teleport pad, ringed by a safety rail, sized for a full container. Sends cargo to Deck 8 and receives cargo from it. |
+| Cargo teleport pad 3 | 1 | 91,490 sq ft (8,500 m²) | One cargo teleport pad, ringed by a safety rail, sized for a full container. Sends cargo to Deck 8 and receives cargo from it. |
+| Cargo teleport pad 4 | 1 | 91,490 sq ft (8,500 m²) | One cargo teleport pad, ringed by a safety rail, sized for a full container. Sends cargo to Deck 8 and receives cargo from it. |
+| Cargo teleport pad 5 | 1 | 91,490 sq ft (8,500 m²) | One cargo teleport pad, ringed by a safety rail, sized for a full container. Sends cargo to Deck 8 and receives cargo from it. |
+| Cargo teleport pad 6 | 1 | 91,490 sq ft (8,500 m²) | One cargo teleport pad, ringed by a safety rail, sized for a full container. Sends cargo to Deck 8 and receives cargo from it. |
+| Load reception dock | 1 | 3,820 sq ft (355 m²) | Trucks and tugs from the Freight Gate, the bonded warehouses and Cargo Customs drop their loads here. |
+| Customs seal check | 1 | 2,150 sq ft (200 m²) | Customs officers check the seal and papers of every load before it may be sent. |
+| Load scanners | 1 | 2,170 sq ft (201 m²) | Scanners look inside every load, so nothing living and nothing forbidden goes on a pad. |
+| Load staging | 1 | 4,300 sq ft (400 m²) | Loads wait in numbered lanes for their turn on a pad. |
+| Received cargo hall | 1 | 6,470 sq ft (601 m²) | Cargo arriving from Deck 8 is checked and handed to trucks here. |
+| Locker room | 1 | 970 sq ft (90 m²) | Lockers and changing benches for staff arriving for their shift. |
+| Staff toilets and showers | 1 | 1,190 sq ft (111 m²) | Toilets, showers and changing space for the staff. |
+| Store | 26 | 2,140 sq ft (199 m²) each | Spare straps, pallets and pad parts. |
+
+#### Level 2 · Control gallery
+
+Floor at 39 ft (12 m) above the deck; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Cargo teleport pad 1 | 1 | 91,490 sq ft (8,500 m²) | One cargo teleport pad, ringed by a safety rail, sized for a full container. Sends cargo to Deck 8 and receives cargo from it. |
+| Cargo teleport pad 2 | 1 | 91,490 sq ft (8,500 m²) | One cargo teleport pad, ringed by a safety rail, sized for a full container. Sends cargo to Deck 8 and receives cargo from it. |
+| Cargo teleport pad 3 | 1 | 91,490 sq ft (8,500 m²) | One cargo teleport pad, ringed by a safety rail, sized for a full container. Sends cargo to Deck 8 and receives cargo from it. |
+| Cargo teleport pad 4 | 1 | 91,490 sq ft (8,500 m²) | One cargo teleport pad, ringed by a safety rail, sized for a full container. Sends cargo to Deck 8 and receives cargo from it. |
+| Cargo teleport pad 5 | 1 | 91,490 sq ft (8,500 m²) | One cargo teleport pad, ringed by a safety rail, sized for a full container. Sends cargo to Deck 8 and receives cargo from it. |
+| Cargo teleport pad 6 | 1 | 91,490 sq ft (8,500 m²) | One cargo teleport pad, ringed by a safety rail, sized for a full container. Sends cargo to Deck 8 and receives cargo from it. |
+| Teleport control room | 1 | 2,210 sq ft (205 m²) | Operators line up each send and receive with Deck 8 and stop a pad if anything is wrong. |
+| Pad power room | 1 | 1,610 sq ft (150 m²) | The converters that feed each pad its burst of power. |
+| Customs liaison office | 1 | 680 sq ft (63 m²) | The customs officer who signs off every load sent. |
+| Engineers' workshop | 1 | 1,610 sq ft (150 m²) | Engineers test and repair the pads and their power. |
+| Tea point | 1 | 700 sq ft (65 m²) | A small kitchen with a sink, fridge and drinks machine for staff on this floor. |
+| Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
+| Offices | 72 | 960 sq ft (89 m²) each | Offices for the hall's planners and managers. |
 
 ## P8 · Shuttle Yards
 
@@ -4463,7 +4817,7 @@ Public small-craft hangars, shuttle depot, maintenance, fuel
 
 **What it is for:** Workshops where shuttles and small craft have their engines, avionics and safety inspections done.
 
-79 ft (24 m) tall, 4 above deck. Room plan proposed.
+79 ft (24 m) tall, 4 above deck. Room plan canon.
 
 **Look:** Four barrel-vaulted halls in ribbed gunmetal steel, each with a 300 m glazed folding door facing the taxiway that glows amber at night; behind them a low dark workshop spine with a continuous strip of high windows.
 
@@ -4533,7 +4887,7 @@ Floor at 39 ft (12 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The operations centre for the shuttle service, setting schedules and dispatching shuttles.
 
-139 ft (42.5 m) tall, 9 above deck. Room plan proposed.
+139 ft (42.5 m) tall, 9 above deck. Room plan canon.
 
 **Look:** A three-storey ring of smoked glass and brushed titanium around a planted courtyard, with a slim 42 m (138 ft) tower rising on the airside edge; the tower ends in a faceted glass cab that is lit blue-white so pilots can find it from anywhere in the yards.
 
@@ -4604,7 +4958,7 @@ Floor at 120 ft (36.5 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The fuel depot for the shuttle yards, refuelling shuttles and small craft.
 
-52 ft (16 m) tall, 2 above deck. Room plan proposed.
+52 ft (16 m) tall, 2 above deck. Room plan canon.
 
 **Look:** Twelve squat white-banded steel tanks in a neat grid behind a low concrete wall, with a pipe rack running out to the apron; small graphite pump and control houses with red safety lighting.
 
@@ -4662,7 +5016,7 @@ Floor at 26 ft (8 m) above the deck; 26 ft (8 m) floor to floor.
 
 **What it is for:** Rows of hangar bays leased to private owners who keep their small craft aboard.
 
-56 ft (17 m) tall, 2 above deck. Room plan proposed.
+56 ft (17 m) tall, 2 above deck. Room plan canon.
 
 **Look:** Long low rows of gunmetal hangars with numbered roller doors, each lit by its own white door light; the clubhouse is warm timber and glass with a deep roof terrace looking over the taxilanes.
 
@@ -4957,7 +5311,7 @@ Floor at 39 ft (12 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** The fire and rescue station for the shuttle yards, with crash tenders ready for craft accidents.
 
-59 ft (18 m) tall, 4 above deck. Room plan proposed.
+59 ft (18 m) tall, 4 above deck. Room plan canon.
 
 **Look:** A long low hall of glass bay doors framed in red-trimmed graphite panels, with a slim 18 m (59 ft) watch tower at one end lit red at the top; the crew block above has deep-set windows.
 
@@ -5031,7 +5385,7 @@ Floor at 44 ft (13.5 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The security post for the shuttle yards, guarding the hangars and checking who comes and goes.
 
-28 ft (8.4 m) tall, 2 above deck. Room plan proposed.
+28 ft (8.4 m) tall, 2 above deck. Room plan canon.
 
 **Look:** A compact two-storey block of dark basalt-grey panels with narrow vertical windows and a lit blue band over the glass entrance.
 
@@ -5070,7 +5424,7 @@ Floor at 14 ft (4.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A store for craft spare parts and avionics, kept in robot-served aisles for the yard's workshops.
 
-66 ft (20 m) tall, 4 above deck. Room plan proposed.
+66 ft (20 m) tall, 4 above deck. Room plan canon.
 
 **Look:** A tall, almost windowless box in silver-grey ribbed metal with a band of white light around the top; beside it a glass-fronted lab wing showing the benches inside.
 
@@ -5146,7 +5500,7 @@ Floor at 49 ft (15 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** Halls where small craft are repainted and refitted.
 
-72 ft (22 m) tall, 4 above deck. Room plan proposed.
+72 ft (22 m) tall, 4 above deck. Room plan canon.
 
 **Look:** Two smooth white sealed paint halls and a darker refit hangar side by side, their doors striped with colour test panels; filter stacks and the air treatment plant behind.
 
@@ -5209,7 +5563,7 @@ Floor at 36 ft (11 m) above the deck; 18 ft (5.5 m) floor to floor.
 
 **What it is for:** Offices for the staff who run the shuttle yards.
 
-69 ft (21 m) tall, 5 above deck. Room plan proposed.
+69 ft (21 m) tall, 5 above deck. Room plan canon.
 
 **Look:** An L-shaped five-storey office with full-height smart glass behind slim bronze-coloured fins, wrapped around a sunken garden; the top floor steps back for a roof terrace.
 
@@ -5260,7 +5614,7 @@ Floor at 56 ft (17 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The utility plant for the shuttle yards, supplying power, cooling and water.
 
-46 ft (14 m) tall, 2 above deck. Room plan proposed.
+46 ft (14 m) tall, 2 above deck. Room plan canon.
 
 **Look:** Plain graphite metal sheds with louvred walls and two round-topped water tanks, lit only by small amber service lights.
 
@@ -5297,7 +5651,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The shuttle yards' shaft to the service layer for vehicles and goods.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan proposed.
+43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
 
 **Look:** A tall windowless head house in graphite metal with big louvres and yellow-striped lift doors.
 
@@ -5341,7 +5695,7 @@ Floor at 23 ft (7 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Rest rooms for yard crews between shifts.
 
-48 ft (14.7 m) tall, 4 above deck. Room plan proposed.
+48 ft (14.7 m) tall, 4 above deck. Room plan canon.
 
 **Look:** Three timber-clad sleeping wings reaching toward the taxiway with planted gardens between them, joined by a glazed road-side block; deep window reveals and blackout shutters for day sleepers.
 
@@ -5377,7 +5731,7 @@ Floor at 15 ft (4.5 m) above the deck; 11 ft (3.4 m) floor to floor.
 
 **What it is for:** A large park at the edge of the Atrium Plaza, separating the busy shuttle yards from the plaza and giving yard workers green space.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A long park at the edge of the Atrium Plaza of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -5401,7 +5755,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The depot where the yards' ground pods are parked and charged.
 
-41 ft (12.5 m) tall, 3 above deck. Room plan proposed.
+41 ft (12.5 m) tall, 3 above deck. Room plan canon.
 
 **Look:** Open-sided parking decks with perforated gunmetal screens and lines of green charging lights; a small glass dispatch office at the front.
 
@@ -5459,7 +5813,7 @@ Floor at 28 ft (8.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of public hangar bays for small craft, one craft to a bay.
 
-33 ft (10 m) tall, 1 (single high bay each), 533,900 sq ft (49,600 m²) of rooms. Room plan proposed.
+33 ft (10 m) tall, 1 (single high bay each), 533,900 sq ft (49,600 m²) of rooms. Room plan canon.
 
 **Look:** Gunmetal sheds with full-width bay doors and a light strip over each door. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
 
@@ -5506,7 +5860,7 @@ Floor at deck level; 33 ft (10 m) floor to floor.
 
 **What it is for:** The depot where the port's own passenger shuttles are kept and readied between flights.
 
-49 ft (15 m) tall, 1 (single high bay each), 826,700 sq ft (76,800 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 1 (single high bay each), 826,700 sq ft (76,800 m²) of rooms. Room plan canon.
 
 **Look:** Gunmetal sheds with full-width bay doors and a light strip over each door. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
 
@@ -5538,7 +5892,7 @@ Floor at deck level; 49 ft (15 m) floor to floor.
 
 **What it is for:** A long row of public hangar bays for small craft.
 
-33 ft (10 m) tall, 1 (single high bay each), 1,067,800 sq ft (99,200 m²) of rooms. Room plan proposed.
+33 ft (10 m) tall, 1 (single high bay each), 1,067,800 sq ft (99,200 m²) of rooms. Room plan canon.
 
 **Look:** Gunmetal sheds with full-width bay doors and a light strip over each door. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
 
@@ -5616,7 +5970,7 @@ Floor at deck level; 33 ft (10 m) floor to floor.
 
 **What it is for:** A training centre for shuttle pilots and ground crews, with simulators and classrooms.
 
-52 ft (16 m) tall, 3 above deck. Room plan proposed.
+52 ft (16 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A crisp white box for the simulators with a glass classroom block in front, its stair towers lit blue; the training hangar behind has a full-glass door so the practice craft can be seen.
 
@@ -5676,7 +6030,7 @@ Floor at 39 ft (12 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A hall with test cells where repaired engines are run and checked before going back into a craft.
 
-59 ft (18 m) tall, 3 above deck. Room plan proposed.
+59 ft (18 m) tall, 3 above deck. Room plan canon.
 
 **Look:** Three heavy concrete blocks with tall square exhaust stacks, their sides lined with acoustic louvres; a slim glass control block at the end where engineers watch the runs.
 
@@ -5723,7 +6077,7 @@ Floor at 39 ft (12 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The stores building that keeps the yards supplied with spares and consumables.
 
-59 ft (18 m) tall, 3 above deck. Room plan proposed.
+59 ft (18 m) tall, 3 above deck. Room plan canon.
 
 **Look:** A long ribbed gunmetal store with one band of high windows and a yellow-lit receiving canopy at the end.
 
@@ -5781,4 +6135,43 @@ Floor at 39 ft (12 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A first aid post close to the far berths, with paramedics, a treatment room and an ambulance bay, for injured crews and sick arrivals before they go on to a clinic.
 
-_No room plan yet._
+28 ft (8.5 m) tall, 2 above deck, 161,700 sq ft (15,020 m²) of rooms. Room plan canon.
+
+**Look:** A small two-storey post in white panels with a red edge band and a red-lit ambulance bay door. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
+
+#### Level 1 · Ground floor
+
+Floor at deck level; 15 ft (4.5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Ambulance stall 1 | 1 | 2,690 sq ft (250 m²) | One parking stall for an ambulance or rescue cart, with a charger and kit locker. |
+| Ambulance stall 2 | 1 | 2,690 sq ft (250 m²) | One parking stall for an ambulance or rescue cart, with a charger and kit locker. |
+| Ambulance stall 3 | 1 | 2,690 sq ft (250 m²) | One parking stall for an ambulance or rescue cart, with a charger and kit locker. |
+| Ambulance stall 4 | 1 | 2,690 sq ft (250 m²) | One parking stall for an ambulance or rescue cart, with a charger and kit locker. |
+| Ambulance stall 5 | 1 | 2,690 sq ft (250 m²) | One parking stall for an ambulance or rescue cart, with a charger and kit locker. |
+| Ambulance stall 6 | 1 | 2,690 sq ft (250 m²) | One parking stall for an ambulance or rescue cart, with a charger and kit locker. |
+| Triage desk and waiting | 1 | 1,100 sq ft (102 m²) | Patients are checked here and seen in order of need. |
+| Treatment bays | 6 | 320 sq ft (30 m²) each | Curtained bays with a trolley, oxygen and monitors. |
+| Resuscitation room | 1 | 650 sq ft (60 m²) | For the most serious cases: a ventilator, defibrillator and full emergency kit. |
+| Decontamination room | 1 | 540 sq ft (50 m²) | Showers and kit to clean off fuel, chemicals or vacuum frost before treatment. |
+| Pharmacy store | 1 | 320 sq ft (30 m²) | Locked store of medicines and dressings. |
+| Nurses' station | 1 | 320 sq ft (30 m²) | Nurses watch every bay from here. |
+| Toilets | 1 | 650 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Cleaners' room | 1 | 270 sq ft (26 m²) | Cleaning machines, supplies and a sink for the building's cleaning crew. |
+| Treatment room | 85 | 790 sq ft (73 m²) each | A private room with a couch and equipment for stitching, burns and minor injuries. |
+| Garden court (open air) | 1 | 54,900 sq ft (5,100 m²) | A small garden where staff and patients get some air. |
+
+#### Level 2 · Upper floor
+
+Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Crew rest room | 1 | 650 sq ft (61 m²) | Paramedics and nurses rest here between calls. |
+| Bunk rooms | 4 | 270 sq ft (26 m²) each | Rooms with bunks for crews on night shifts. |
+| Training room | 1 | 650 sq ft (60 m²) | Classes in first aid, rescue and suited-casualty care. |
+| Manager's office | 1 | 270 sq ft (26 m²) | The post's manager plans rotas and supplies. |
+| Tea point | 1 | 270 sq ft (26 m²) | A small kitchen with a sink, fridge and drinks machine for staff on this floor. |
+| Staff toilets and showers | 1 | 750 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
+| Medical store | 70 | 990 sq ft (92 m²) each | Spare stretchers, oxygen, dressings and suits. |

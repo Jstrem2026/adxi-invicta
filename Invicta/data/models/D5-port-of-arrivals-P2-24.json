@@ -1,0 +1,694 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-port-of-arrivals-P2-24",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  2010.0,
+  8.0
+ ],
+ "grid_m": 10,
+ "source": "Designed bay by bay for this building from its bays and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Airlock floor",
+   "z_m": 0.0,
+   "height_m": 4.0,
+   "status": "canon"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Airlock F41",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0
+    ],
+    [
+     10.0,
+     8.0
+    ]
+   ],
+   "about": "A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Arrivals hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door.",
+   "status": "canon"
+  },
+  {
+   "id": "E002",
+   "type": "fixture",
+   "name": "Outer door (hull)",
+   "level": "L1",
+   "outline_m": [
+    [
+     3.0,
+     0.2
+    ],
+    [
+     7.0,
+     0.2
+    ],
+    [
+     7.0,
+     0.8
+    ],
+    [
+     3.0,
+     0.8
+    ]
+   ],
+   "about": "The airlock's outer door in the hull, 6 × 7 ft (1.83 × 2.13 m), the standard double door. It opens only when the chamber is empty of air.",
+   "parent": "E001",
+   "status": "canon"
+  },
+  {
+   "id": "E003",
+   "type": "fixture",
+   "name": "Inner door",
+   "level": "L1",
+   "outline_m": [
+    [
+     3.0,
+     7.2
+    ],
+    [
+     7.0,
+     7.2
+    ],
+    [
+     7.0,
+     7.8
+    ],
+    [
+     3.0,
+     7.8
+    ]
+   ],
+   "about": "The inner door back into the ship, 6 × 7 ft (1.83 × 2.13 m). It stays locked while the outer door is open.",
+   "parent": "E001",
+   "status": "canon"
+  },
+  {
+   "id": "E004",
+   "type": "fixture",
+   "name": "Suit lockers and bench",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.4,
+     2.0
+    ],
+    [
+     1.8,
+     2.0
+    ],
+    [
+     1.8,
+     6.0
+    ],
+    [
+     0.4,
+     6.0
+    ]
+   ],
+   "about": "Lockers holding spare suits, helmets and tethers, and a bench where crews check each other's seals.",
+   "parent": "E001",
+   "status": "canon"
+  },
+  {
+   "id": "E005",
+   "type": "fixture",
+   "name": "Pressure control panel",
+   "level": "L1",
+   "outline_m": [
+    [
+     8.2,
+     3.2
+    ],
+    [
+     9.6,
+     3.2
+    ],
+    [
+     9.6,
+     4.8
+    ],
+    [
+     8.2,
+     4.8
+    ]
+   ],
+   "about": "Pumps the air out and back in, shows the pressure on both sides and calls Port Security Command.",
+   "parent": "E001",
+   "status": "canon"
+  },
+  {
+   "id": "E006",
+   "type": "room",
+   "name": "Airlock F42",
+   "level": "L1",
+   "outline_m": [
+    [
+     361.0,
+     8.0
+    ],
+    [
+     361.0,
+     0.0
+    ],
+    [
+     371.0,
+     0.0
+    ],
+    [
+     371.0,
+     8.0
+    ]
+   ],
+   "about": "A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Arrivals hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door.",
+   "status": "canon"
+  },
+  {
+   "id": "E007",
+   "type": "fixture",
+   "name": "Outer door (hull)",
+   "level": "L1",
+   "outline_m": [
+    [
+     364.0,
+     0.2
+    ],
+    [
+     368.0,
+     0.2
+    ],
+    [
+     368.0,
+     0.8
+    ],
+    [
+     364.0,
+     0.8
+    ]
+   ],
+   "about": "The airlock's outer door in the hull, 6 × 7 ft (1.83 × 2.13 m), the standard double door. It opens only when the chamber is empty of air.",
+   "parent": "E006",
+   "status": "canon"
+  },
+  {
+   "id": "E008",
+   "type": "fixture",
+   "name": "Inner door",
+   "level": "L1",
+   "outline_m": [
+    [
+     364.0,
+     7.2
+    ],
+    [
+     368.0,
+     7.2
+    ],
+    [
+     368.0,
+     7.8
+    ],
+    [
+     364.0,
+     7.8
+    ]
+   ],
+   "about": "The inner door back into the ship, 6 × 7 ft (1.83 × 2.13 m). It stays locked while the outer door is open.",
+   "parent": "E006",
+   "status": "canon"
+  },
+  {
+   "id": "E009",
+   "type": "fixture",
+   "name": "Suit lockers and bench",
+   "level": "L1",
+   "outline_m": [
+    [
+     361.4,
+     2.0
+    ],
+    [
+     362.8,
+     2.0
+    ],
+    [
+     362.8,
+     6.0
+    ],
+    [
+     361.4,
+     6.0
+    ]
+   ],
+   "about": "Lockers holding spare suits, helmets and tethers, and a bench where crews check each other's seals.",
+   "parent": "E006",
+   "status": "canon"
+  },
+  {
+   "id": "E010",
+   "type": "fixture",
+   "name": "Pressure control panel",
+   "level": "L1",
+   "outline_m": [
+    [
+     369.2,
+     3.2
+    ],
+    [
+     370.6,
+     3.2
+    ],
+    [
+     370.6,
+     4.8
+    ],
+    [
+     369.2,
+     4.8
+    ]
+   ],
+   "about": "Pumps the air out and back in, shows the pressure on both sides and calls Port Security Command.",
+   "parent": "E006",
+   "status": "canon"
+  },
+  {
+   "id": "E011",
+   "type": "room",
+   "name": "Airlock F43",
+   "level": "L1",
+   "outline_m": [
+    [
+     1059.0,
+     8.0
+    ],
+    [
+     1059.0,
+     0.0
+    ],
+    [
+     1069.0,
+     0.0
+    ],
+    [
+     1069.0,
+     8.0
+    ]
+   ],
+   "about": "A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Arrivals hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door.",
+   "status": "canon"
+  },
+  {
+   "id": "E012",
+   "type": "fixture",
+   "name": "Outer door (hull)",
+   "level": "L1",
+   "outline_m": [
+    [
+     1062.0,
+     0.2
+    ],
+    [
+     1066.0,
+     0.2
+    ],
+    [
+     1066.0,
+     0.8
+    ],
+    [
+     1062.0,
+     0.8
+    ]
+   ],
+   "about": "The airlock's outer door in the hull, 6 × 7 ft (1.83 × 2.13 m), the standard double door. It opens only when the chamber is empty of air.",
+   "parent": "E011",
+   "status": "canon"
+  },
+  {
+   "id": "E013",
+   "type": "fixture",
+   "name": "Inner door",
+   "level": "L1",
+   "outline_m": [
+    [
+     1062.0,
+     7.2
+    ],
+    [
+     1066.0,
+     7.2
+    ],
+    [
+     1066.0,
+     7.8
+    ],
+    [
+     1062.0,
+     7.8
+    ]
+   ],
+   "about": "The inner door back into the ship, 6 × 7 ft (1.83 × 2.13 m). It stays locked while the outer door is open.",
+   "parent": "E011",
+   "status": "canon"
+  },
+  {
+   "id": "E014",
+   "type": "fixture",
+   "name": "Suit lockers and bench",
+   "level": "L1",
+   "outline_m": [
+    [
+     1059.4,
+     2.0
+    ],
+    [
+     1060.8,
+     2.0
+    ],
+    [
+     1060.8,
+     6.0
+    ],
+    [
+     1059.4,
+     6.0
+    ]
+   ],
+   "about": "Lockers holding spare suits, helmets and tethers, and a bench where crews check each other's seals.",
+   "parent": "E011",
+   "status": "canon"
+  },
+  {
+   "id": "E015",
+   "type": "fixture",
+   "name": "Pressure control panel",
+   "level": "L1",
+   "outline_m": [
+    [
+     1067.2,
+     3.2
+    ],
+    [
+     1068.6,
+     3.2
+    ],
+    [
+     1068.6,
+     4.8
+    ],
+    [
+     1067.2,
+     4.8
+    ]
+   ],
+   "about": "Pumps the air out and back in, shows the pressure on both sides and calls Port Security Command.",
+   "parent": "E011",
+   "status": "canon"
+  },
+  {
+   "id": "E016",
+   "type": "room",
+   "name": "Airlock F44",
+   "level": "L1",
+   "outline_m": [
+    [
+     1500.0,
+     8.0
+    ],
+    [
+     1500.0,
+     0.0
+    ],
+    [
+     1510.0,
+     0.0
+    ],
+    [
+     1510.0,
+     8.0
+    ]
+   ],
+   "about": "A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Arrivals hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door.",
+   "status": "canon"
+  },
+  {
+   "id": "E017",
+   "type": "fixture",
+   "name": "Outer door (hull)",
+   "level": "L1",
+   "outline_m": [
+    [
+     1503.0,
+     0.2
+    ],
+    [
+     1507.0,
+     0.2
+    ],
+    [
+     1507.0,
+     0.8
+    ],
+    [
+     1503.0,
+     0.8
+    ]
+   ],
+   "about": "The airlock's outer door in the hull, 6 × 7 ft (1.83 × 2.13 m), the standard double door. It opens only when the chamber is empty of air.",
+   "parent": "E016",
+   "status": "canon"
+  },
+  {
+   "id": "E018",
+   "type": "fixture",
+   "name": "Inner door",
+   "level": "L1",
+   "outline_m": [
+    [
+     1503.0,
+     7.2
+    ],
+    [
+     1507.0,
+     7.2
+    ],
+    [
+     1507.0,
+     7.8
+    ],
+    [
+     1503.0,
+     7.8
+    ]
+   ],
+   "about": "The inner door back into the ship, 6 × 7 ft (1.83 × 2.13 m). It stays locked while the outer door is open.",
+   "parent": "E016",
+   "status": "canon"
+  },
+  {
+   "id": "E019",
+   "type": "fixture",
+   "name": "Suit lockers and bench",
+   "level": "L1",
+   "outline_m": [
+    [
+     1500.4,
+     2.0
+    ],
+    [
+     1501.8,
+     2.0
+    ],
+    [
+     1501.8,
+     6.0
+    ],
+    [
+     1500.4,
+     6.0
+    ]
+   ],
+   "about": "Lockers holding spare suits, helmets and tethers, and a bench where crews check each other's seals.",
+   "parent": "E016",
+   "status": "canon"
+  },
+  {
+   "id": "E020",
+   "type": "fixture",
+   "name": "Pressure control panel",
+   "level": "L1",
+   "outline_m": [
+    [
+     1508.2,
+     3.2
+    ],
+    [
+     1509.6,
+     3.2
+    ],
+    [
+     1509.6,
+     4.8
+    ],
+    [
+     1508.2,
+     4.8
+    ]
+   ],
+   "about": "Pumps the air out and back in, shows the pressure on both sides and calls Port Security Command.",
+   "parent": "E016",
+   "status": "canon"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Airlock F45",
+   "level": "L1",
+   "outline_m": [
+    [
+     2000.0,
+     8.0
+    ],
+    [
+     2000.0,
+     0.0
+    ],
+    [
+     2010.0,
+     0.0
+    ],
+    [
+     2010.0,
+     8.0
+    ]
+   ],
+   "about": "A 33 × 26 ft (10 × 8 m) airlock chamber in the hull at the Arrivals hull front, with a door at each end. Crews, inspectors and suited workers step outside or come back in here without opening a ship-sized door.",
+   "status": "canon"
+  },
+  {
+   "id": "E022",
+   "type": "fixture",
+   "name": "Outer door (hull)",
+   "level": "L1",
+   "outline_m": [
+    [
+     2003.0,
+     0.2
+    ],
+    [
+     2007.0,
+     0.2
+    ],
+    [
+     2007.0,
+     0.8
+    ],
+    [
+     2003.0,
+     0.8
+    ]
+   ],
+   "about": "The airlock's outer door in the hull, 6 × 7 ft (1.83 × 2.13 m), the standard double door. It opens only when the chamber is empty of air.",
+   "parent": "E021",
+   "status": "canon"
+  },
+  {
+   "id": "E023",
+   "type": "fixture",
+   "name": "Inner door",
+   "level": "L1",
+   "outline_m": [
+    [
+     2003.0,
+     7.2
+    ],
+    [
+     2007.0,
+     7.2
+    ],
+    [
+     2007.0,
+     7.8
+    ],
+    [
+     2003.0,
+     7.8
+    ]
+   ],
+   "about": "The inner door back into the ship, 6 × 7 ft (1.83 × 2.13 m). It stays locked while the outer door is open.",
+   "parent": "E021",
+   "status": "canon"
+  },
+  {
+   "id": "E024",
+   "type": "fixture",
+   "name": "Suit lockers and bench",
+   "level": "L1",
+   "outline_m": [
+    [
+     2000.4,
+     2.0
+    ],
+    [
+     2001.8,
+     2.0
+    ],
+    [
+     2001.8,
+     6.0
+    ],
+    [
+     2000.4,
+     6.0
+    ]
+   ],
+   "about": "Lockers holding spare suits, helmets and tethers, and a bench where crews check each other's seals.",
+   "parent": "E021",
+   "status": "canon"
+  },
+  {
+   "id": "E025",
+   "type": "fixture",
+   "name": "Pressure control panel",
+   "level": "L1",
+   "outline_m": [
+    [
+     2008.2,
+     3.2
+    ],
+    [
+     2009.6,
+     3.2
+    ],
+    [
+     2009.6,
+     4.8
+    ],
+    [
+     2008.2,
+     4.8
+    ]
+   ],
+   "about": "Pumps the air out and back in, shows the pressure on both sides and calls Port Security Command.",
+   "parent": "E021",
+   "status": "canon"
+  }
+ ],
+ "updated": "2026-11-28"
+}

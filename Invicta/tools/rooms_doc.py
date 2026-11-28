@@ -133,7 +133,10 @@ def write(file):
            "This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program "
            "(`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the "
            "same name on a floor are counted together; floors that are exactly alike are shown once. "
-           "Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.", ""]
+           "Room plans are %s. Sizes are US first, metric in brackets." % (
+               "**canon** (approved by Jordan)" if all(b.get("design_status") == "canon" for p in data["precincts"] for b in p["buildings"]
+                                                       if os.path.isfile(os.path.join(DATA, "models", "%s-%s.json" % (did, b["id"]))))
+               else "**proposed** unless a building says otherwise"), ""]
     n_b = n_r = 0
     for p in data["precincts"]:
         sec = []

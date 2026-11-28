@@ -1,0 +1,211 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-port-of-arrivals-P1-13",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  120.0,
+  80.0
+ ],
+ "grid_m": 10,
+ "source": "Designed bay by bay for this building from its bays and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Berth floor",
+   "z_m": 0.0,
+   "height_m": 4.0,
+   "status": "canon"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Bow Guard Berth",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     90.0,
+     0.0
+    ],
+    [
+     90.0,
+     80.0
+    ],
+    [
+     0.0,
+     80.0
+    ]
+   ],
+   "about": "A secure open berth at the bow end of the port for the port guard's patrol cutters, military transports and official arrivals, with mooring arms and shore connections.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E002",
+   "type": "fixture",
+   "name": "Mooring arms",
+   "level": "L1",
+   "outline_m": [
+    [
+     1.8,
+     12.0
+    ],
+    [
+     7.2,
+     12.0
+    ],
+    [
+     7.2,
+     68.0
+    ],
+    [
+     1.8,
+     68.0
+    ]
+   ],
+   "about": "Arms that grip the ship's hull and hold it steady at the berth.",
+   "parent": "E001",
+   "status": "canon"
+  },
+  {
+   "id": "E003",
+   "type": "fixture",
+   "name": "Mooring arms (far side)",
+   "level": "L1",
+   "outline_m": [
+    [
+     82.8,
+     12.0
+    ],
+    [
+     88.2,
+     12.0
+    ],
+    [
+     88.2,
+     68.0
+    ],
+    [
+     82.8,
+     68.0
+    ]
+   ],
+   "about": "Arms on the other side of the ship.",
+   "parent": "E001",
+   "status": "canon"
+  },
+  {
+   "id": "E004",
+   "type": "fixture",
+   "name": "Shore connection post",
+   "level": "L1",
+   "outline_m": [
+    [
+     36.0,
+     70.4
+    ],
+    [
+     54.0,
+     70.4
+    ],
+    [
+     54.0,
+     78.4
+    ],
+    [
+     36.0,
+     78.4
+    ]
+   ],
+   "about": "Where shore power, water, air and data plug into the ship.",
+   "parent": "E001",
+   "status": "canon"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Guard apron",
+   "level": "L1",
+   "outline_m": [
+    [
+     90.0,
+     0.0
+    ],
+    [
+     120.0,
+     0.0
+    ],
+    [
+     120.0,
+     80.0
+    ],
+    [
+     90.0,
+     80.0
+    ]
+   ],
+   "about": "A fenced apron behind the berth where arrivals are met by the guard and cleared on the spot.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E006",
+   "type": "room",
+   "name": "Berth guard booth",
+   "level": "L1",
+   "outline_m": [
+    [
+     90.9,
+     34.7
+    ],
+    [
+     90.9,
+     26.7
+    ],
+    [
+     100.3,
+     26.7
+    ],
+    [
+     100.3,
+     34.7
+    ]
+   ],
+   "about": "Guards check papers and passengers of every ship at the berth and call Port Security Command.",
+   "status": "canon"
+  },
+  {
+   "id": "E007",
+   "type": "room",
+   "name": "Search room",
+   "level": "L1",
+   "outline_m": [
+    [
+     100.3,
+     34.7
+    ],
+    [
+     100.3,
+     26.7
+    ],
+    [
+     104.9,
+     26.7
+    ],
+    [
+     104.9,
+     34.7
+    ]
+   ],
+   "about": "A private room where the guard searches people or bags taken off a ship.",
+   "status": "canon"
+  }
+ ],
+ "updated": "2026-11-28"
+}

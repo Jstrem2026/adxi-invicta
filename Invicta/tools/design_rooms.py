@@ -46,7 +46,7 @@ sys.path.insert(0, os.path.join(APP, "tools"))
 import plan_geometry as G  # noqa: E402
 sys.path.insert(0, APP)
 from atlaslib import plan_repair  # noqa: E402
-TODAY = "2026-11-27"
+TODAY = "2026-11-28"
 SOURCE_TAG = "tools/design_rooms.py"
 FT = 3.28084
 
@@ -179,9 +179,35 @@ def lot_geometry(b):
     return Lx, Wy, rings, holes
 
 
+def bay_rings(b):
+    """Each bay of a row (airlocks, berths, aprons) as its own ring, in the lot frame, with its name."""
+    r = b["rect_km"]
+    names = b.get("bay_names") or []
+    out = []
+    for i, q in enumerate(b["bays_km"]):
+        x0, x1, y0, y1 = [(q[0] - r[0]) * 1000, (q[1] - r[0]) * 1000, (q[2] - r[2]) * 1000, (q[3] - r[2]) * 1000]
+        out.append((names[i] if i < len(names) else "Bay %d" % (i + 1), [(x0, y0), (x1, y0), (x1, y1), (x0, y1)]))
+    return out
+
+
+def with_bay(v, bay):
+    """The program with "{bay}" in its names and sentences replaced by one bay's name (per_bay programs)."""
+    if isinstance(v, str):
+        return v.replace("{bay}", bay)
+    if isinstance(v, dict):
+        return {k: with_bay(x, bay) for k, x in v.items()}
+    if isinstance(v, (list, tuple)):
+        return type(v)(with_bay(x, bay) for x in v)
+    return v
+
+
 def design(b, uid, prog, rng):
     """Returns (fields, model)."""
     Lx, Wy, rings, holes = lot_geometry(b)
+    if prog.get("per_bay") and b.get("bays_km"):
+        # Jordan, 28 Nov 2026 (complete the Port of Arrivals): a row of separate bays (airlocks, berths, aprons) is laid
+        # out bay by bay, each in its own footprint, never in the gaps between them (other buildings' ground)
+        return design_bays(b, uid, prog, rng, Lx, Wy)
     plan = Plan(uid, (Lx, Wy))
     levels = expand_floors(prog["floors"], rng)
     ctx = {"name": b["name"], "rng": rng, "b": b, "foot": plan_repair.building_frame_shape(b)}
@@ -214,6 +240,34 @@ def design(b, uid, prog, rng):
     plan_repair.repair(model, b)
     plan.els = model["elements"]
     fields = text_fields(b, prog, levels, plan, rng, stats, top)
+    return fields, model
+
+
+def design_bays(b, uid, prog, rng, Lx, Wy):
+    plan = Plan(uid, (Lx, Wy))
+    levels = expand_floors(prog["floors"], rng)
+    ctx = {"name": b["name"], "rng": rng, "b": b, "foot": plan_repair.building_frame_shape(b)}
+    area = 0.0
+    for bay, ring in bay_rings(b):
+        pb = with_bay(prog, bay)
+        ring = G.ccw(ring)
+        area += abs(G.area(ring))
+        if pb.get("mode") in ("yard", "park"):
+            layout_open(plan, ring, pb, levels, rng, ctx)
+        else:
+            layout_hall(plan, ring, pb, levels, rng, ctx)
+    top = max(l[2] + l[3] for l in levels) + (prog.get("height_extra") or 0.0)
+    model = {"schema": "invicta-atlas/model@1", "building_uid": uid, "units": "m",
+             "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+             "footprint_m": [r1(Lx), r1(Wy)], "grid_m": 10,
+             "source": "Designed bay by bay for this building from its bays and its program in tools/room_programs, "
+                       "laid out with %s, %s." % (SOURCE_TAG, TODAY),
+             "levels": [{"id": l[0], "name": "Level %s · %s" % (l[0][1:], l[1]), "z_m": l[2], "height_m": l[3], "status": "proposed"}
+                        for l in levels],
+             "elements": plan.els, "updated": TODAY}
+    plan_repair.repair(model, b)
+    plan.els = model["elements"]
+    fields = text_fields(b, prog, levels, plan, rng, {"area": area}, top)
     return fields, model
 
 
@@ -572,6 +626,8 @@ def layout_open(plan, P, prog, levels, rng, ctx):
     if prog.get("split") == "across":   # side by side along the short axis (berths, lanes)
         lx, ly = G.long_axis(P)
         ax = (ly, lx)
+    elif prog.get("split") == "y":      # strips one behind the other from the lot's y = 0 side (the hull) inland
+        ax = (0.0, 1.0)
     pieces = G.split_by_shares(P, [z[1] for z in zones], axis=ax)
     for z, poly in zip(zones, pieces):
         name, share, about = z[0], z[1], z[2]
@@ -620,6 +676,15 @@ def level_ranges(ids):
     return "%s–%s" % (ids[0], ids[-1])
 
 
+def sentence_list(names):
+    """"A, b, c" for a sentence: each name lower-cased as an ordinary word, but codes and numbers keep their case
+    (Airlock F41, Gate G1, Level B1)."""
+    def word(w):
+        return w if any(ch.isdigit() for ch in w) or (len(w) > 1 and w[1:].isupper()) else w.lower()
+    t = ", ".join(" ".join(word(w) for w in n.split(" ")) for n in names)
+    return t[:1].upper() + t[1:]
+
+
 def interior_text(plan, levels, prog):
     by_lv = {}
     for e in plan.els:
@@ -643,7 +708,7 @@ def interior_text(plan, levels, prog):
         nm = [n for n in nm if n != cor]
         shown = nm[:9]
         more = len(nm) - len(shown)
-        parts.append("%s (%s): %s%s." % (lab, tag, ", ".join(shown).lower().capitalize() if shown else "",
+        parts.append("%s (%s): %s%s." % (lab, tag, sentence_list(shown) if shown else "",
                                        " and %d more rooms" % more if more > 0 else ""))
     return " ".join(parts)
 
@@ -755,8 +820,15 @@ def main():
                 continue
             rng = random.Random(seed_for(uid))
             fields, model = design(b, uid, prog, rng)
+            if b.get("design_status") == "canon":
+                # a canon design that is redone stays canon (Jordan approves the program, not each run)
+                fields["design_status"] = "canon"
+                for x in model["levels"] + model["elements"]:
+                    if x.get("status") == "proposed":
+                        x["status"] = "canon"
+                model["source"] = model["source"].replace("All proposed.", "Canon.")
             for k, v in fields.items():
-                if k in KEEP_TEXT and b.get(k) and b.get("design_status") == "proposed":
+                if k in KEEP_TEXT and b.get(k) and b.get("design_status") in ("proposed", "canon"):
                     continue   # a redo keeps the building's description; only the numbers and room lists follow the plan
                 if v is not None:
                     b[k] = v

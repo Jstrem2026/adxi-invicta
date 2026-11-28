@@ -93,6 +93,10 @@ to keep in sync and no build step.
   `proposed` (additive only, backups in `backups/`). Then run `tools/purposes.py`, `tools/doc_codes.py` and the scan.
   The Port of Arrivals program: hull doors for military, commercial and community traffic, crew airlocks per pressure zone,
   fire, police, medical and border clearance within reach of every hull door, one command room for every hull door.
+- Furniture (Jordan, 28 Nov 2026: "Furnish the rooms with any three.js abilities"): never write furniture into a plan file. It is
+  worked out from the rooms by `atlaslib/furnish.py` from the rules in `data/furniture.json` (pieces, groups, and which rooms get
+  what) and drawn by `web/furnish3d.js` with instancing; solid in Walk mode. To add a district, add it to `districts` there;
+  to change what a room gets, change the rules.
 - Label everything. Anything without its own name gets a generic one: Street A, Warehouse 3,
   Berth 2. Real names always win.
 - Keep game data separate from website data.
