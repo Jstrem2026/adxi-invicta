@@ -2,7 +2,7 @@
 
 Deck 5 · Port of Arrivals. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**139 buildings, 12,112 rooms.**
+**140 buildings, 12,193 rooms.**
 
 This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
@@ -2119,7 +2119,7 @@ Floor at 23 ft (7 m) above the deck; 20 ft (6 m) floor to floor.
 
 ## P7 · Station
 
-Keelway Port station (F46), interchange, deck-transfer lifts
+Keelway Port station (F46), interchange, deck teleport hall
 
 ### P7-01 · Porters' Hall
 
@@ -2367,6 +2367,67 @@ Floor at 43 ft (13 m) above the deck; 13 ft (4 m) floor to floor.
 |---|---|---|---|
 | Transit offices | 1 | 51,670 sq ft (4,800 m²) | Offices for station staff. |
 | Meeting rooms | 4 | 15,070 sq ft (1,400 m²) each | Rooms for meetings with staff, ship operators and visitors. |
+
+### P7-06 · Deck Teleport Hall
+
+**What it is for:** Teleport pads that take people from the Port of Arrivals straight to every other deck of the ship, and bring people from those decks here. Travellers come in from the Keelway Port Station and the Interchange Hall, go to the pad room for their deck and step onto a pad. People only; cargo uses the Cargo Teleport Hall.
+
+59 ft (18 m) tall, 2 above deck, 6,303,700 sq ft (585,640 m²) of rooms. Room plan canon.
+
+**Look:** A long, tall hall in gunmetal panels with a band of pale blue light round its top, glowing round pads in each pad room, and a glazed gallery over the concourse. Port of Arrivals style: graphite and gunmetal metal cladding, white exterior light lines.
+
+#### Level 1 · Pad floor
+
+Floor at deck level; 39 ft (12 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Teleport pads to Deck 1 (Solenne) | 1 | 811,800 sq ft (75,420 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 2 (Halcyon) | 1 | 811,800 sq ft (75,420 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 3 (Meridian) | 1 | 811,800 sq ft (75,420 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 4 (Bastion) | 1 | 812,500 sq ft (75,480 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 6 (Machina) | 1 | 811,800 sq ft (75,420 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 7 (Claustra) | 1 | 811,800 sq ft (75,420 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 8 (Ferrum) | 1 | 811,800 sq ft (75,420 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Departures concourse | 1 | 6,230 sq ft (579 m²) | Travellers from the Keelway Port Station and the Interchange Hall walk in, check the boards and go to the pad room for their deck. |
+| Arrivals concourse | 1 | 12,490 sq ft (1,160 m²) | People arriving from the other decks walk out from the pad rooms to the station, pods and taxis. |
+| Departure boards hall | 1 | 6,470 sq ft (601 m²) | Boards showing every pad room, the deck it goes to, and when its pads are next clear. |
+| Travel desk | 1 | 2,150 sq ft (200 m²) | Staff help travellers find the right pad room and book help for anyone who needs it. |
+| Pad safety check | 1 | 3,840 sq ft (357 m²) | Walk-through scanners and staff make sure nothing dangerous goes onto a pad. |
+| Assisted travel room | 1 | 1,610 sq ft (150 m²) | Help for travellers with a wheelchair, a guide or small children before they use a pad. |
+| Waiting lounge | 1 | 8,620 sq ft (801 m²) | Seats for people waiting for a friend arriving from another deck. |
+| Security desk | 1 | 1,290 sq ft (120 m²) | Guards watch the cameras and the doors from here. |
+| First-aid room | 1 | 960 sq ft (89 m²) | A couch, first-aid kit and defibrillator for anyone taken ill. |
+| Toilets | 2 | 1,280 sq ft (119 m²) each | Public toilets, with an accessible toilet and baby-changing room. |
+| Locker room | 1 | 1,290 sq ft (120 m²) | Lockers and changing benches for staff arriving for their shift. |
+| Cleaners' room | 1 | 1,270 sq ft (118 m²) | Cleaning machines, supplies and a sink for the building's cleaning crew. |
+| Kiosk | 4 | 1,830 sq ft (170 m²) each | Coffee, water and snacks for travellers. |
+| Concourse seating | 21 | 12,100 sq ft (1,124 m²) each | Seats along the concourse where travellers wait for their pad room to be called. |
+
+#### Level 2 · Gallery floor
+
+Floor at 39 ft (12 m) above the deck; 20 ft (6 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Teleport pads to Deck 1 (Solenne) | 1 | 811,800 sq ft (75,420 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 2 (Halcyon) | 1 | 811,800 sq ft (75,420 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 3 (Meridian) | 1 | 811,800 sq ft (75,420 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 4 (Bastion) | 1 | 812,500 sq ft (75,480 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 6 (Machina) | 1 | 811,800 sq ft (75,420 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 7 (Claustra) | 1 | 811,800 sq ft (75,420 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 8 (Ferrum) | 1 | 811,800 sq ft (75,420 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport control room | 1 | 6,230 sq ft (579 m²) | Operators line up each send and receive with the other decks and stop a pad if anything is wrong. |
+| Pad power room | 1 | 6,470 sq ft (601 m²) | The converters that feed each pad its burst of power. |
+| Engineers' workshop | 1 | 2,690 sq ft (250 m²) | Engineers test and repair the pads and their power. |
+| Hall management office | 1 | 3,330 sq ft (309 m²) | The managers who run the Deck Teleport Hall day to day. |
+| Viewing gallery | 1 | 4,300 sq ft (400 m²) | A gallery where visitors watch the pad rooms below. |
+| Tea point | 1 | 1,290 sq ft (120 m²) | A small kitchen with a sink, fridge and drinks machine for staff on this floor. |
+| Staff toilets and showers | 1 | 1,290 sq ft (120 m²) | Toilets, showers and changing space for the staff. |
+| Plant room | 1 | 1,290 sq ft (120 m²) | Air handling units, pumps and electrical boards that keep this floor running. |
+| Comms room | 1 | 1,270 sq ft (118 m²) | Network switches and the building's data and radio links. |
+| Staff office | 4 | 1,400 sq ft (130 m²) each | Desks for the hall's operators, guides and engineers. |
+| Pad operators' office | 23 | 12,020 sq ft (1,117 m²) each | Open offices for the operators and planners who run each pad room's sends and arrivals. |
 
 ### P7-07 · Station Pod Depot
 

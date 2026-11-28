@@ -165,7 +165,7 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 
 ![P7 Station](art/blueprints/precincts/p7-station.png)
 
-14,764 × 5,741 ft (4.5 × 1.75 km). The interchange. Keelway Port station (canon stop at F46) with its platforms, Keelway Square where the boulevard ends, pods and taxis. Deck-transfer lifts approved as canon by Jordan.
+14,764 × 5,741 ft (4.5 × 1.75 km). The interchange. Keelway Port station (canon stop at F46) with its platforms, Keelway Square where the boulevard ends, pods and taxis. Deck-transfer lifts approved as canon by Jordan; made into the Deck Teleport Hall, teleport pads to the other decks (Jordan, 28 Nov 2026).
 
 | Item | Size | Notes | Code |
 |---|---|---|---|
@@ -174,7 +174,7 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 | Interchange Hall | 2,756 × 2,100 ft (840 × 640 m) | pods · taxis · ground transport | D5F3P7B4A1 |
 | Station Clinic | 1,312 × 2,100 ft (400 × 640 m) |  | D5F3P7B6A1 |
 | Station Offices | 1,280 × 2,100 ft (390 × 640 m) | transit control | D5F3P7B6A2 |
-| Deck-Transfer Lifts | 2,887 × 2,100 ft (880 × 640 m) | lifts to the other decks | D5F3P7B7A1 |
+| Deck Teleport Hall | 2,887 × 2,100 ft (880 × 640 m) | teleport pads to the other decks (Jordan, 28 Nov 2026: was Deck-Transfer Lifts; an exception to deck-to-deck travel only in the Spine Atrium, errata D13) | D5F3P7B7A1 |
 | Station Pod Depot | 1,312 × 2,100 ft (400 × 640 m) |  | D5F3P7B8A1 |
 | Pod & Taxi Rank | 2,953 × 2,526 ft (900 × 770 m) |  | D5F3P7B2A1 |
 | Station Utility Plant | 1,115 × 1,411 ft (340 × 430 m) | substation · air | D5F3P7B3A1 |
@@ -200,6 +200,7 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 **Completed 28 Nov 2026 (Jordan: "complete every inch of Port of Arrivals", canon):**
 
 - **Pod & Taxi Rank** (D5F3P7B2A1): 16 ft (5 m) tall, 1 (covered pickup island) and open queue lanes. Steel canopy over the pickup island; queue lanes in the deck with charging points. Rank (L1): Pod queue lanes, pickup island, taxi queue lanes, rank dispatcher's booth, drivers' rest room, exit lanes. Capacity: About 1,930 travellers waiting at once.
+- **Deck Teleport Hall** (D5F3P7B7A1), was the Deck-Transfer Lifts (Jordan, 28 Nov 2026: "Make them into Teleportation pads to other decks"; an exception to deck-to-deck travel only in the Spine Atrium, errata D13): 59 ft (18 m) tall, 2 above deck. Steel portal hall with a long-span roof over the pad rooms; reinforced pad bases; concrete concourse and gallery wing. Pad floor (L1): seven pad rooms, Teleport pads to Deck 1 (Solenne), Deck 2 (Halcyon), Deck 3 (Meridian), Deck 4 (Bastion), Deck 6 (Machina), Deck 7 (Claustra) and Deck 8 (Ferrum), each about 413 × 1,969 ft (126 × 600 m); departures and arrivals concourses, departure boards hall, travel desk, pad safety check, waiting lounge. Gallery floor (L2): teleport control room, pad power room, engineers' workshop, hall management, viewing gallery. People only; cargo uses the Cargo Teleport Hall. Pads per room: a placeholder (TUNE). Capacity: About 29,280 travellers at a time at its busiest.
 - **Station Walk** (D5F3P7B5A2): 20 ft (6 m) tall, 1 (covered walkway, 20 ft (6 m) clear). Steel portal frames with a glazed roof. Walk (L1): Station walk walkway. Capacity: About 4,800 people walking at once.
 
 <!-- designs P7 end -->
@@ -502,7 +503,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P7-03 Interchange Hall**: The hall where travellers change from the Keelway to pods, taxis and other ground transport across the port.
 - **P7-04 Station Clinic**: A clinic at the station for travellers and commuters who are taken ill or hurt on their journey.
 - **P7-05 Station Offices**: The station's offices and transit control room, which run the Keelway Port station, its platforms and lifts.
-- **P7-06 Deck-Transfer Lifts**: Large lifts that carry people and goods between Deck 5 and the other decks of the ship.
+- **P7-06 Deck Teleport Hall**: Teleport pads that take people from the Port of Arrivals straight to every other deck of the ship, and bring people from those decks here. Travellers come in from the Keelway Port Station and the Interchange Hall, go to the pad room for their deck and step onto a pad. People only; cargo uses the Cargo Teleport Hall.
 - **P7-07 Station Pod Depot**: The depot where the station's ground pods are parked, charged and sent out to waiting travellers.
 - **P7-08 Pod & Taxi Rank**: The rank where pods and taxis queue to pick up travellers leaving the station.
 - **P7-09 Station Utility Plant**: The station's utility plant, supplying power, fresh air and cooling to the platforms and halls.
