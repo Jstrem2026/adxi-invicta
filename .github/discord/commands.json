@@ -46,5 +46,19 @@
         "max_length": 500
       }
     ]
+  },
+  {
+    "name": "merge",
+    "description": "Merge a pull request into the site (Jordan and Kylee only). Leave the number out to list them.",
+    "type": 1,
+    "options": [
+      {
+        "type": 4,
+        "name": "pr",
+        "description": "Pull request number, e.g. 91",
+        "required": false,
+        "min_value": 1
+      }
+    ]
   }
 ]

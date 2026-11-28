@@ -6,6 +6,7 @@
 //   naming them         "Mira, ...", "..., Avalon?", @Avalon, or a reply to one of them: they answer (needs the
 //                       always-on gateway in discord-gateway/, which passes messages here signed with the bot token)
 //   /submit file note   puts the file in Invicta/inbox/ on a new branch and opens a pull request for Jordan
+//   /merge pr           Jordan or Kylee merges a pull request once its checks pass, after a Merge button
 //   "Mira, add this"    the same for pasted text (after "add this", a long paste's message.txt, the message replied
 //                       to, or the person's message just before), filed under the forum, post and any map code
 // Answers come from the repo files and the scan (read only). Nothing here changes ship data directly.
@@ -35,7 +36,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   }
   const i = JSON.parse(body);
   if (i.type === 1) return json({ type: 1 });  // Discord checking the address
-  if (i.type !== 2) return json({ type: 4, data: msg("I don't know that one.") });
+  if (i.type !== 2 && i.type !== 3) return json({ type: 4, data: msg("I don't know that one.") });
 
   // Only the team's own server. Anyone else who adds the bot gets nothing (and costs nothing).
   if (!env.DISCORD_GUILD_ID || i.guild_id !== String(env.DISCORD_GUILD_ID)) {
@@ -52,6 +53,15 @@ export async function onRequestPost({ request, env, waitUntil }) {
   });
 
   const fail = (e) => reply(`Sorry, that didn't work: ${e.message}`);
+  // /merge and its Merge / Cancel buttons (only Jordan and Kylee; see /merge below).
+  if (i.type === 3) {
+    waitUntil(mergeButton(env, i, user).catch((e) => editOriginal(i, { content: `Sorry, that didn't work: ${e.message}`, components: [] })));
+    return json({ type: 6 });  // keep the message; it is updated when GitHub answers
+  }
+  if (i.data.name === "merge") {
+    waitUntil(mergeAsk(env, i, user, opts.pr).catch((e) => editOriginal(i, { content: `Sorry, that didn't work: ${e.message}`, components: [] })));
+    return json({ type: 5, data: { flags: 64 } });  // only the person who asked sees it
+  }
   if (i.data.name === "submit") {
     waitUntil(submit(env, i.data.resolved?.attachments?.[opts.file], String(opts.note || ""), who).then(reply, fail));
   } else if (i.data.name === "ask" || i.data.name === "sentinel") {
@@ -369,6 +379,97 @@ async function messageText(x) {
   return String(x.content || "");
 }
 
+// ---------- /merge ----------
+
+// Jordan (28 Nov 2026): merge pull requests from Discord, for him and Kylee only. Who may merge: the server's owner
+// (Jordan), anyone given the server role "Can merge" (for Kylee), and any Discord user IDs in DISCORD_MERGERS
+// (wrangler.toml; IDs aren't secret). A pull request is
+// merged only when it is open, has no conflicts, and every check on its latest commit has passed (the scan
+// included), and only after the person presses Merge on a summary that only they can see. GitHub access is the
+// site's GITHUB_TOKEN secret; nobody types a token anywhere.
+let ownerId = null;
+async function mayMerge(env, user, member) {
+  const allowed = String(env.DISCORD_MERGERS || "").split(/[\s,]+/).filter(Boolean);
+  if (allowed.includes(String(user.id))) return true;
+  if (!env.DISCORD_BOT_TOKEN) return false;
+  if (!ownerId) ownerId = (await discord(env, "GET", `guilds/${env.DISCORD_GUILD_ID}`)).owner_id;
+  if (String(user.id) === String(ownerId)) return true;
+  const mine = (member && member.roles) || [];
+  if (!mine.length) return false;
+  const roles = await discord(env, "GET", `guilds/${env.DISCORD_GUILD_ID}/roles`);  // looked up each time: a role can be taken away
+  return roles.some((r) => /^can merge$/i.test(String(r.name).trim()) && mine.includes(r.id));
+}
+
+function editOriginal(i, body) {
+  return fetch(`https://discord.com/api/v10/webhooks/${i.application_id}/${i.token}/messages/@original`, {
+    method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ allowed_mentions: { parse: [] }, ...body }),
+  });
+}
+
+// Everything that must be true before a merge. Returns { ok, pr, lines, problems }.
+async function mergeReadiness(gh, n) {
+  const pr = await gh.get(`pulls/${n}`);
+  let tries = 0;
+  while (pr.mergeable === null && tries++ < 3) {  // GitHub works this out in the background
+    await new Promise((r) => setTimeout(r, 1500));
+    Object.assign(pr, await gh.get(`pulls/${n}`));
+  }
+  const runs = (await gh.get(`commits/${pr.head.sha}/check-runs?per_page=100`)).check_runs || [];
+  const status = await gh.get(`commits/${pr.head.sha}/status`);
+  const problems = [];
+  if (pr.state !== "open") problems.push(pr.merged ? "It is already merged." : "It is closed.");
+  if (pr.base.ref !== "main") problems.push(`It goes into ${pr.base.ref}, not main.`);
+  if (pr.draft) problems.push("It is still a draft.");
+  if (pr.mergeable === false) problems.push("It has conflicts with main. Ask Claude to fix them.");
+  if (pr.mergeable === null) problems.push("GitHub is still checking it for conflicts. Try again in a minute.");
+  const pending = runs.filter((r) => r.status !== "completed").map((r) => r.name);
+  const failed = runs.filter((r) => r.status === "completed" && !["success", "neutral", "skipped"].includes(r.conclusion)).map((r) => r.name);
+  if (pending.length) problems.push(`Checks still running: ${pending.join(", ")}.`);
+  if (failed.length) problems.push(`Checks failed: ${failed.join(", ")}.`);
+  if (status.state === "failure" || status.state === "error") problems.push("A status check failed.");
+  if (!runs.some((r) => /scan/i.test(r.name) && r.conclusion === "success")) problems.push("The scan hasn't passed on its latest commit yet.");
+  const lines = [
+    `**#${pr.number} ${pr.title}**`,
+    `By ${pr.user?.login || "?"} · ${pr.commits} commit${pr.commits === 1 ? "" : "s"} · ${pr.changed_files} file${pr.changed_files === 1 ? "" : "s"} changed (+${pr.additions} −${pr.deletions})`,
+    String(pr.body || "").replace(/\r/g, "").split("\n\n")[0].slice(0, 600),
+    `Checks: ${runs.length ? `${runs.length - pending.length - failed.length} of ${runs.length} passed` : "none yet"}. <${pr.html_url}>`,
+  ].filter(Boolean);
+  return { ok: !problems.length, pr, lines, problems };
+}
+
+async function mergeAsk(env, i, user, n) {
+  if (!(await mayMerge(env, user, i.member))) return editOriginal(i, { content: "Only Jordan and Kylee can merge." });
+  const gh = github(env);
+  if (!n) {  // no number: list what is waiting
+    const open = await gh.get("pulls?state=open&base=main&per_page=15");
+    return editOriginal(i, { content: open.length ? `Waiting to merge:\n${open.map((p) => `• **#${p.number}** ${p.title}`).join("\n")}\n\nUse \`/merge pr:<number>\` to merge one.` : "Nothing is waiting to merge." });
+  }
+  const r = await mergeReadiness(gh, n);
+  if (!r.ok) return editOriginal(i, { content: `${r.lines.join("\n")}\n\n**Can't merge yet:**\n${r.problems.map((x) => `• ${x}`).join("\n")}` });
+  return editOriginal(i, {
+    content: `${r.lines.join("\n")}\n\nAll checks passed. Merge it into main? The site republishes in about 6 minutes.`,
+    components: [{ type: 1, components: [
+      { type: 2, style: 3, label: `Merge #${n}`, custom_id: `merge:${n}:${r.pr.head.sha}` },
+      { type: 2, style: 2, label: "Cancel", custom_id: `merge-cancel:${n}` },
+    ] }],
+  });
+}
+
+async function mergeButton(env, i, user) {
+  const id = String(i.data?.custom_id || "");
+  if (id.startsWith("merge-cancel:")) return editOriginal(i, { content: "Cancelled. Nothing was merged.", components: [] });
+  const m = /^merge:(\d+):([0-9a-f]{40})$/.exec(id);
+  if (!m) return editOriginal(i, { content: "I don't know that button.", components: [] });
+  if (!(await mayMerge(env, user, i.member))) return editOriginal(i, { content: "Only Jordan and Kylee can merge.", components: [] });
+  const gh = github(env);
+  const r = await mergeReadiness(gh, m[1]);  // check again: something may have changed since the summary
+  if (r.pr.head.sha !== m[2]) return editOriginal(i, { content: `#${m[1]} changed since you looked. Run \`/merge pr:${m[1]}\` again to see the new version.`, components: [] });
+  if (!r.ok) return editOriginal(i, { content: `**Can't merge #${m[1]}:**\n${r.problems.map((x) => `• ${x}`).join("\n")}`, components: [] });
+  const who = String(i.member?.nick || user.global_name || user.username || "someone").replace(/[\u0000-\u001f@]/g, "").slice(0, 40);
+  await gh.put(`pulls/${m[1]}/merge`, { sha: m[2], merge_method: "merge", commit_title: `Merge pull request #${m[1]} (${who}, from Discord)` });
+  return editOriginal(i, { content: `✅ Merged **#${m[1]} ${r.pr.title}** into main. The site republishes in about 6 minutes, and #updates will say when it's live.`, components: [] });
+}
+
 // ---------- /submit ----------
 
 async function submit(env, file, note, who) {
@@ -523,6 +624,7 @@ function github(env) {
   return {
     get: (p) => call("GET", p),
     post: (p, b) => call("POST", p, b),
+    put: (p, b) => call("PUT", p, b),
     raw: async (path) => {
       const r = await fetch(base + `contents/${encodePath(path)}?ref=main`, { headers: { ...headers, Accept: "application/vnd.github.raw+json" }, signal: AbortSignal.timeout(15_000) });
       if (r.status === 404) throw new Error("not found in the repo.");
