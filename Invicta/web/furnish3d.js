@@ -43,6 +43,7 @@
     const out = {};
     for (const [k, v] of Object.entries(cat.materials || {})) {
       const mat = new THREE.MeshStandardMaterial({ color: new THREE.Color(v.color), roughness: v.rough == null ? 0.8 : v.rough, metalness: v.metal || 0 });
+      mat.name = k;   // web/look3d.js picks this material's surface (timber, fabric, wear) by its name
       if (v.glow) { mat.emissive = new THREE.Color(v.glow); mat.emissiveIntensity = 0.6; }
       out[k] = mat;
     }

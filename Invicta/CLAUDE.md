@@ -88,6 +88,8 @@ to keep in sync and no build step.
 - 3D look (Jordan, 28 Nov 2026): how the 3D view is drawn (textures, light, shadows, haze, glow) lives in `web/look3d.js`, with a
   "Look" picker: Realistic (laptops), Balanced (phones and tablets start here), Simple (the old flat look). Textures are drawn in
   code, so no image files or licences. It never changes shapes or Walk mode; finishes still come only from the "look" text.
+  Trim (baseboards, recessed ceiling lights, steel stair-tread plates, a framed glass lift enclosure) is drawn there too, as
+  decoration only: it is not design data and Walk mode never bumps into it.
 - City planner (Jordan, 28 Nov 2026: every deck is a working city built around its purpose): a district's program is in
   `data/city_programs.json`; `python tools/city_planner.py <deck-district> --apply` checks it and adds what is missing as
   `proposed` (additive only, backups in `backups/`). Then run `tools/purposes.py`, `tools/doc_codes.py` and the scan.
