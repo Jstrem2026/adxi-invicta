@@ -831,7 +831,7 @@ function deckView(n) {
     .filter(r => k[r]).map(r => `<div>${esc(r === "Governor" ? "City assistant" : r)}</div><div>${usText(k[r])}</div>`).join("");
   const dl = d.districts.map(x => `<li onclick="go('#/district/${x.id}')"><span><b>${esc(x.name)}</b> ${x.is_plaza ? '<span class="small muted">plaza</span>' : ""}<br><span class="small muted">${esc(x.what)}</span></span><span class="small" style="text-align:right">${area(x.revB ? x.revB.area_km2 : x.area_km2)}<br>${badge(x.design_status)}</span></li>`).join("");
   const stopsT = (d.keelway || []).map(s => `<div>${esc(s.stop)}</div><div>${esc(s.frame)} · ${esc(s.address)} · ${usText(s.from_bow)} from deck bow</div>`).join("");
-  const panel = `<div class="emblem-head">${emblem(d, 84)}<h1>${esc(d.title || ("Deck " + n))}</h1></div><div class="small muted">${esc(d.role)} · landmark: ${esc(d.landmark)}</div>
+  const panel = `<div class="emblem-head">${emblem(d, 84)}<h1>${esc(d.title || ("Deck " + n))}</h1></div><div class="small muted">${esc(d.role)} · landmark: ${esc(d.landmark)}</div>${codeLine(deckCode(d), "deck")}
     <p class="small">${esc(d.summary || "")}</p>
     <div class="small">${fileLink(d.paths.sheet, `Sheet S${n}`)} ${d.has_sheet_pdf ? "· " + fileLink(d.paths.sheet_pdf, "PDF") : ""} ${d.has_render ? "· " + fileLink(d.paths.render, "render") : ""} · outline: ${fileLink(d.outline_source, d.outline_source.endsWith("_revB.csv") ? "Rev B" : "canon")}</div>
     <h3>Key data</h3><div class="kv">${keyRows}<div>Net floor (outline)</div><div>${area(d.net_area_calc)}</div></div>
@@ -912,7 +912,7 @@ function districtView(id) {
   } else {
     body += `<div class="note" style="margin-top:10px">Not designed yet. Canon gives this district's area, role, centre and workforce (above) and its shape on Sheet S${d.n}. It has no precincts, blocks or buildings yet. The app will show them once a precinct plan exists in <code>Invicta/data</code>.</div>`;
   }
-  const panel = `<h1>${esc(x.name)}</h1><div class="small muted">Deck ${d.n} · ${esc(d.name)} · ${fileLink(d.paths.sheet, "Sheet S" + d.n)}</div>${body}${issueBlock(id, "Issues in this district")}`;
+  const panel = `<h1>${esc(x.name)}</h1><div class="small muted">Deck ${d.n} · ${esc(d.name)} · ${fileLink(d.paths.sheet, "Sheet S" + d.n)}</div>${codeLine(districtCode(x), "deck · district")}${body}${issueBlock(id, "Issues in this district")}`;
   return layout([["Invicta", "#/ship"], deckCrumb(d), [x.name, ""]], mapShell(g, vb, "", ps ? catLegend() : "", ps ? "Click a precinct" : ""), panel);
 }
 function circlePts(c) { const out = []; for (let i = 0; i < 48; i++) { const a = i / 48 * 2 * Math.PI; out.push([c[0] + c[2] * Math.cos(a), c[1] + c[2] * Math.sin(a)]); } return out; }
@@ -990,7 +990,7 @@ function precinctView(uid) {
   const used = (p.blocks || []).filter(k => k.contents.length).length;
   const panel = `<h1>${p.id} · ${esc(p.name)}</h1><div class="small muted">${esc(x.name)} · Deck ${d.n} ${esc(d.name)} · ${badge(p.status)}</div>
     <p class="small">${esc(p.intro || p.role)}</p>
-    <div class="kv"><div>Frames</div><div>${esc(p.frames)}</div><div>Lanes</div><div>${esc(p.lanes)}${p.lanes_note ? ` <span class="small muted">(${esc(p.lanes_note)})</span>` : ""}</div>
+    <div class="kv">${codeRow(precinctCode(p), "deck · district · precinct")}<div>Frames</div><div>${esc(p.frames)}</div><div>Lanes</div><div>${esc(p.lanes)}${p.lanes_note ? ` <span class="small muted">(${esc(p.lanes_note)})</span>` : ""}</div>
     <div>Area (stated)</div><div>${area(p.area_km2_stated)}</div><div>Area (measured)</div><div>${area(p.area_calc)} <span class="small muted">clipped to the Rev B deck outline</span></div>
     <div>Size</div><div>${len((b[1] - b[0]) * 1000)} × ${len((b[3] - b[2]) * 1000)}</div>
     <div>Blocks</div><div>${(p.blocks || []).length} (${used} with something in them)</div>
@@ -1024,7 +1024,7 @@ function blockView(puid, bid) {
   }).join("");
   const streets = (p.streets || []).filter(s => (s.blocks || []).includes(bid)).map(s => esc(s.name)).join(", ");
   const panel = `<h1>${esc(blk.name)} <span class="muted small">${esc(blk.id)}</span></h1><div class="small muted">${p.id} ${esc(p.name)} · ${esc(x.name)} · Deck ${d.n}</div>
-    <div class="kv" style="margin-top:8px"><div>Size</div><div>${dims((c[1] - c[0]) * 1000, (c[3] - c[2]) * 1000)}</div>
+    <div class="kv" style="margin-top:8px">${codeRow(blockCode(p, blk), "deck · district · precinct · block")}<div>Size</div><div>${dims((c[1] - c[0]) * 1000, (c[3] - c[2]) * 1000)}</div>
     <div>Frames</div><div>F${blk.frame} to F${blk.frame_end} (${nd(c[0], 2)} to ${nd(c[1], 2)} km from the prow)</div>
     <div>Lanes</div><div>${blk.lane === blk.lane_end ? blk.lane : blk.lane + " to " + blk.lane_end} (${nd(c[2], 2)} to ${nd(c[3], 2)} km ${c[3] <= 0 ? "to port" : c[2] >= 0 ? "to starboard" : "across the centreline"})</div>
     <div>Usable area</div><div>${area(blk.area_km2)}</div>
@@ -1098,17 +1098,32 @@ function streetView(puid, i) {
 // e.g. D5F1P1B1A1L2R1. District = its place in the deck's canon list; precinct = its P number; block = its Block
 // number; building = its place in the block; level = L1, L2 … above deck and LB1, LB2 … below deck (left out for
 // single-level buildings); room = its place on that level of the building's plan.
-function designation(b, levelTag, room) {
-  const p = IX.precincts[b.precinct_uid], d = IX.decks[p.deck];
-  const f = (d.districts || []).findIndex(x => x.id === p.district_id) + 1;
-  const bid = (b.blocks || [])[0], blk = (p.blocks || []).find(q => q.id === bid);
+function deckCode(d) { return `D${d.n}`; }
+function districtCode(x) {
+  const d = IX.decks[x.deck];
+  const f = (d.districts || []).findIndex(q => q.id === x.id) + 1;
+  return `D${d.n}F${f || "?"}`;
+}
+function precinctCode(p) { return districtCode(IX.districts[p.district_id]) + `P${String(p.id).replace(/^P/, "")}`; }
+function blockCode(p, blk) {
   const bn = blk ? (/(\d+)/.exec(blk.name || "") || [])[1] : null;
+  return precinctCode(p) + (bn ? `B${bn}` : "");
+}
+function designation(b, levelTag, room) {
+  const p = IX.precincts[b.precinct_uid];
+  const bid = (b.blocks || [])[0], blk = (p.blocks || []).find(q => q.id === bid);
   const an = bid ? blockNo(p, bid, b) : null;
-  let out = `D${p.deck}F${f || "?"}P${String(p.id).replace(/^P/, "")}` + (bn ? `B${bn}` : "") + (an && an !== "—" ? `A${an}` : "");
+  let out = (blk ? blockCode(p, blk) : precinctCode(p)) + (an && an !== "—" ? `A${an}` : "");
   if (levelTag) out += levelTag;
   if (room != null) out += `R${room}`;
   return out;
 }
+// The map code line (Jordan, 28 Nov 2026: "like an address all the way down to the room", with a copy button).
+function codeRow(code, parts, label) {
+  return `<div>${esc(label || "Map code")}</div><div class="kvv"><span><b class="mapcode">${esc(code)}</b> <span class="small muted">(${esc(parts)})</span></span><button class="cp" title="Copy the map code" data-copy="${esc(code)}" onclick="copyFrom(this)">⧉</button></div>`;
+}
+function codeLine(code, parts) { return `<div class="kv mapcode-kv">${codeRow(code, parts)}</div>`; }
+window.codeRow = codeRow;
 window.designation = designation;
 // Address = the street-bounded block plus the building's number in it; grid position = frame and lane at its centre.
 function blockNo(p, bid, b) {
@@ -1171,7 +1186,7 @@ function buildingView(uid) {
     <div class="purpose"><b>Purpose</b> ${b.purpose ? esc(b.purpose) : `<span class="muted">${ND}</span>`}</div>
     ${looksLike(uid, b)}
     <div class="kv">
-      <div>Designation</div><div><b>${esc(designation(b))}</b> <span class="small muted">(deck · district · precinct · block · building)</span></div>
+      ${codeRow(designation(b), "deck · district · precinct · block · building")}<div class="mc-floor" style="display:contents"></div>
       <div>Address</div><div>${firstBlock ? `${esc(firstBlock)}, building ${blockNo(p, firstBlock, b)}` : esc(b.address || "—")}</div>
       <div>Grid position</div><div>${b.address ? `${esc(gridPos(b.address))} <span class="small muted">(frame line and lane at the centre)</span>` : ND}</div>
       <div>Footprint</div><div>${sz ? dims(sz[0], sz[1]) : r ? dims(w, h) : ND}${b.bay_count ? ` <span class="small muted">each, × ${b.bay_count}</span>` : ""}</div>

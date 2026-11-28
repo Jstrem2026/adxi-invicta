@@ -210,6 +210,12 @@
     setTimeout(() => window.dispatchEvent(new Event("adxi:selection")), 0);  // tell the chat what is selected
     window.adxiRoom = null;
     document.querySelectorAll(".room-card").forEach((x) => x.remove());
+    // Floor map code under the building's own map code (Jordan, 28 Nov 2026: an address all the way down to the room).
+    const fl = document.querySelector(".mc-floor"), b0 = typeof IX !== "undefined" && IX.buildings && IX.buildings[uid];
+    if (fl && b0 && window.designation && window.codeRow) {
+      const lv0 = model.levels.find((l) => l.id === level) || {}, tag0 = levelTag(model, level);
+      fl.innerHTML = tag0 ? window.codeRow(window.designation(b0, tag0), `${lv0.name || level}`, "Floor code") : "";
+    }
     const cr0 = document.querySelector(".crumbs");
     if (cr0) { cr0.querySelectorAll(".crumb-extra").forEach((x) => x.remove()); }
     if (!room) return;
@@ -234,7 +240,7 @@
     }
     const panel = document.querySelector(".panel");
     if (panel) {
-      panel.insertAdjacentHTML("afterbegin", `<div class="room-card"><div class="small muted">Room · ${esc(lv.name || "")}</div><h2>${esc(room.name || room.id)}</h2><div class="small" style="margin:-4px 0 8px"><b>${esc(desig)}</b></div>
+      panel.insertAdjacentHTML("afterbegin", `<div class="room-card"><div class="small muted">Room · ${esc(lv.name || "")}</div><h2>${esc(room.name || room.id)}</h2><div class="small" style="margin:-4px 0 8px">Map code <b class="mapcode">${esc(desig)}</b> <button class="cp" title="Copy the map code" data-copy="${esc(desig)}" onclick="copyFrom(this)">⧉</button></div>
         ${room.about ? `<div class="room-about"><b>What it does</b> ${esc(room.about)}</div>` : ""}
         <div class="kv"><div>Size</div><div>${both(w)} × ${both(h)}</div><div>Floor area</div><div>${sqft(a)}</div>
         <div>Ceiling height</div><div>${lv.height_m ? both(lv.height_m) : "not designed yet"}</div><div>Status</div><div>${esc(room.status || "proposed")}</div>
