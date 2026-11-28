@@ -165,19 +165,19 @@ Jordan asked (27 Nov 2026) for every Deck 5 district to get its precincts. Each 
 
 | # | Precinct | Frames | Lanes | Area | What is there |
 |---|---|---|---|---|---|
-| P1 | Port Approach | F55–F59 | A–F | 1.81 sq mi (4.68 km²) | Approach control and sensors for the port docks and the Hall of Arrivals |
-| P2 | Briefing Halls | F55–F59 | G–L | 1.60 sq mi (4.14 km²) | Main briefing hall, flight plans, space weather, investigations |
-| P3 | Beacon | F55–F59 | L–N | 0.90 sq mi (2.32 km²) | The Beacon tower (canon), master traffic control room, Keelway |
-| P4 | Dispatch | F55–F59 | O–S | 1.60 sq mi (4.14 km²) | Dispatch centre, schedules, analysts, controller training |
-| P5 | Starboard Approach | F55–F59 | T–Y | 1.81 sq mi (4.68 km²) | Approach control for the Cruiser Gates, rescue coordination, evacuation craft |
+| P1 | Port Approach | F55–F58.6 | A–F | 1.81 sq mi (4.68 km²) | Approach control and sensors for the port docks and the Hall of Arrivals |
+| P2 | Briefing Halls | F55–F58.6 | G–L | 1.60 sq mi (4.14 km²) | Main briefing hall, flight plans, space weather, investigations |
+| P3 | Beacon | F55–F58.6 | L–N | 0.90 sq mi (2.32 km²) | The Beacon tower (canon), master traffic control room, Keelway |
+| P4 | Dispatch | F55–F58.6 | O–S | 1.60 sq mi (4.14 km²) | Dispatch centre, schedules, analysts, controller training |
+| P5 | Starboard Approach | F55–F58.6 | T–Y | 1.81 sq mi (4.68 km²) | Approach control for the Cruiser Gates, rescue coordination, evacuation craft |
 
 **Pilots' Quarter** (6 precincts, 202 items, 17.36 sq mi (44.97 km²)). Details: `Pilots_Quarter_Precincts.md`.
 
 | # | Precinct | Frames | Lanes | Area | What is there |
 |---|---|---|---|---|---|
-| P1 | Flight School | F59–F63 | A–H | 3.17 sq mi (8.22 km²) | Flight school, training hangar, trainee halls |
-| P2 | Simulator Halls | F59–F63 | S–Y | 3.17 sq mi (8.22 km²) | Flight and bridge simulators, zero-g tank, centrifuge, public flight arcade |
-| P3 | Pilots' Commons | F59–F63 | I–Q | 3.86 sq mi (9.99 km²) | Town centre: town hall, schools, hospital, market, park, museum |
+| P1 | Flight School | F58.6–F63 | A–H | 3.17 sq mi (8.22 km²) | Flight school, training hangar, trainee halls |
+| P2 | Simulator Halls | F58.6–F63 | S–Y | 3.17 sq mi (8.22 km²) | Flight and bridge simulators, zero-g tank, centrifuge, public flight arcade |
+| P3 | Pilots' Commons | F58.6–F63 | I–Q | 3.86 sq mi (9.99 km²) | Town centre: town hall, schools, hospital, market, park, museum |
 | P4 | Port Homes | F63–F67 | A–L | 3.02 sq mi (7.83 km²) | Homes: family apartments, towers, terraces, courtyard homes |
 | P5 | Quarter Station | F63–F67 | L–N | 1.11 sq mi (2.88 km²) | Pilots' Quarter Keelway station (F65), deck lifts, Keelway depot |
 | P6 | Starboard Homes | F63–F67 | N–Y | 3.02 sq mi (7.83 km²) | Homes: garden apartments, lofts, towers, family courts |
@@ -186,11 +186,11 @@ Jordan asked (27 Nov 2026) for every Deck 5 district to get its precincts. Each 
 
 | # | Precinct | Frames | Lanes | Area | What is there |
 |---|---|---|---|---|---|
-| P1 | Governor's Quarter | F48–F52 | I–M | 0.77 sq mi (2.00 km²) | Governor's Hall (canon), City Council, Deck Chief, records |
-| P2 | Station Quarter | F48–F52 | M–Q | 0.77 sq mi (2.00 km²) | Atrium Central station (canon), interchange, transit crews |
-| P3 | Guild Quarter | F52–F56 | I–M | 0.77 sq mi (2.00 km²) | The pilots' guild (canon), licensing, guild archive |
-| P4 | Rim Gardens | F52–F56 | M–Q | 0.77 sq mi (2.00 km²) | Gardens and overlook on the rim of the Spine Atrium, cafés |
+| P1 | Governor's Quarter | F48.4–F52 | I–M | 0.77 sq mi (2.00 km²) | Governor's Hall (canon), City Council, Deck Chief, records |
+| P2 | Station Quarter | F48.4–F52 | M–Q | 0.77 sq mi (2.00 km²) | Atrium Central station (canon), interchange, transit crews |
+| P3 | Guild Quarter | F52–F55.6 | I–M | 0.77 sq mi (2.00 km²) | The pilots' guild (canon), licensing, guild archive |
+| P4 | Rim Gardens | F52–F55.6 | M–Q | 0.77 sq mi (2.00 km²) | Gardens and overlook on the rim of the Spine Atrium, cafés |
 
-Notes: the Strike Hangars precincts measure 42.23 sq mi (109.37 km²) on the Rev B outline against errata C2's 109.1 km²; Flight Control's and the Pilots' Quarter's shared edge (29.28 km) and the Atrium Plaza circle fall between frames; the Spine Atrium shaft (0.78 sq mi, 2.01 km²) is an opening and in no precinct. All four are logged as known in the app's rules (`Invicta/data/rules.json`).
+Notes: the Strike Hangars precincts measure 42.23 sq mi (109.37 km²) on the Rev B outline against errata C2's 109.1 km²; Flight Control's and the Pilots' Quarter's shared edge (29.28 km) and the Atrium Plaza circle fall between frames, so those precincts' frame ranges give the drawn edge to a tenth of a frame (F48.4, F55.6, F58.6; 28 Nov 2026); the Spine Atrium shaft (0.78 sq mi, 2.01 km²) is an opening and in no precinct. All four are logged as known in the app's rules (`Invicta/data/rules.json`).
 
 Building shapes and map colours (Jordan, 27 Nov 2026): Deck 5 buildings follow their blocks, with curved edges along the Spine Atrium, the Atrium Plaza rim and the hull, and courtyards, L and U shapes, curved fronts and rounded corners where they fit. Port of Arrivals buildings that have a building plan show that plan's outline. Every building is coloured by use on the map and in 3D: roads and transit dark grey, the Keelway light blue, police and security blue, fire and emergency red, medical white with a red edge, homes warm tan, shops and food orange, offices and government purple, industry, hangars and docks steel grey, utilities and services yellow, parks and plazas green, schools and training teal.

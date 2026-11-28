@@ -12,16 +12,18 @@ Building shapes (Jordan, 27 Nov 2026): buildings follow their blocks. Each block
 
 | # | Precinct | Frames | Lanes | Size | Area | What is there |
 |---|---|---|---|---|---|---|
-| P1 | Flight School | F59–F63 | A–H | 7,283 × 12,543 ft (2.22 × 3.82 km) | 3.17 sq mi (8.22 km²) | Flight school, training hangar, trainee halls |
-| P2 | Simulator Halls | F59–F63 | S–Y | 7,283 × 12,543 ft (2.22 × 3.82 km) | 3.17 sq mi (8.22 km²) | Flight and bridge simulators, zero-g tank, centrifuge, public flight arcade |
-| P3 | Pilots' Commons | F59–F63 | I–Q | 7,283 × 14,764 ft (2.22 × 4.50 km) | 3.86 sq mi (9.99 km²) | Town centre: town hall, schools, hospital, market, park, museum |
+| P1 | Flight School | F58.6–F63 | A–H | 7,283 × 12,543 ft (2.22 × 3.82 km) | 3.17 sq mi (8.22 km²) | Flight school, training hangar, trainee halls |
+| P2 | Simulator Halls | F58.6–F63 | S–Y | 7,283 × 12,543 ft (2.22 × 3.82 km) | 3.17 sq mi (8.22 km²) | Flight and bridge simulators, zero-g tank, centrifuge, public flight arcade |
+| P3 | Pilots' Commons | F58.6–F63 | I–Q | 7,283 × 14,764 ft (2.22 × 4.50 km) | 3.86 sq mi (9.99 km²) | Town centre: town hall, schools, hospital, market, park, museum |
 | P4 | Port Homes | F63–F67 | A–L | 6,296 × 16,097 ft (1.92 × 4.91 km) | 3.02 sq mi (7.83 km²) | Homes: family apartments, towers, terraces, courtyard homes |
 | P5 | Quarter Station | F63–F67 | L–N | 6,296 × 4,921 ft (1.92 × 1.50 km) | 1.11 sq mi (2.88 km²) | Pilots' Quarter Keelway station (F65), deck lifts, Keelway depot |
 | P6 | Starboard Homes | F63–F67 | N–Y | 6,296 × 16,097 ft (1.92 × 4.91 km) | 3.02 sq mi (7.83 km²) | Homes: garden apartments, lofts, towers, family courts |
 
 Total 17.37 sq mi (44.98 km²).
 
-## P1 · Flight School — F59 to F63, lanes A–H
+Frame ranges (28 Nov 2026): the Quarter's bow edge on Sheet S5 (canon) is 18.19 mi (29.28 km) from the prow, between F58 and F59, so the bow precincts run F58.6 to F63. The edge itself is unchanged.
+
+## P1 · Flight School — F58.6 to F63, lanes A–H
 
 7,283 × 12,543 ft (2.22 × 3.82 km), 3.17 sq mi (8.22 km²). Aerion's flight school: classrooms, training craft and the trainees' halls. Status: canon.
 
@@ -66,7 +68,7 @@ Streets: School Road, 98 ft (30 m); F61 Street, 98 ft (30 m).
 | Training Field 9 | 1,444 × 974 ft (440 × 297 m) | **Canon** · outdoor drill and sports field · shape: rounded corners | D5F6P1B17A3 |
 | Cadet House 10 | 1,444 × 1,152 ft (440 × 351 m) | **Canon** · boarding house for cadets · shape: courtyard | D5F6P1B18A2 |
 
-## P2 · Simulator Halls — F59 to F63, lanes S–Y
+## P2 · Simulator Halls — F58.6 to F63, lanes S–Y
 
 7,283 × 12,543 ft (2.22 × 3.82 km), 3.17 sq mi (8.22 km²). Simulators for every pilot and crew aboard, and a public arcade where anyone can fly. Status: canon.
 
@@ -110,7 +112,7 @@ Streets: Simulator Road, 98 ft (30 m); F61 Street, 98 ft (30 m).
 | Simulator Annex 11 | 1,444 × 906 ft (440 × 276 m) | **Canon** · more simulator bays · shape: courtyard | D5F6P2B16A2 |
 | Lawn 11 | 1,444 × 1,070 ft (440 × 326 m) | **Canon** · lawn between the halls · shape: rounded corners | D5F6P2B17A3 |
 
-## P3 · Pilots' Commons — F59 to F63, lanes I–Q
+## P3 · Pilots' Commons — F58.6 to F63, lanes I–Q
 
 7,283 × 14,764 ft (2.22 × 4.50 km), 3.86 sq mi (9.99 km²). The town centre of the Quarter and the deck's family services: schools, the deck hospital, the market and the main park. Status: canon.
 

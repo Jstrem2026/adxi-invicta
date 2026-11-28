@@ -544,8 +544,15 @@ def lanes_for(y0, y1):
     return a, b
 
 
+def frame_label(x):
+    # A whole frame when the edge is within 0.2 km of a frame line; otherwise the drawn edge to a tenth
+    # of a frame (Jordan, 28 Nov 2026: "Fix the frame ranges"), e.g. F48.4 for the Atrium Plaza rim.
+    f = x / 0.5
+    return "F%d" % round(f) if abs(x - round(f) * 0.5) <= 0.2 else "F%.1f" % f
+
+
 def frames_for(x0, x1):
-    return int(round(x0 / 0.5)), int(round(x1 / 0.5))
+    return frame_label(x0), frame_label(x1)
 
 
 # ================================================================================== DISTRICTS
@@ -1276,7 +1283,7 @@ def build(D):
         bx = G.bbox(shape)
         f0, f1 = frames_for(bx[0], bx[1])
         L, W = bx[1] - bx[0], bx[3] - bx[2]
-        p = {"id": P["id"], "name": P["name"], "frames": "F%d–F%d" % (f0, f1), "lanes": P["lanes"],
+        p = {"id": P["id"], "name": P["name"], "frames": "%s–%s" % (f0, f1), "lanes": P["lanes"],
              "bounds_km": [round(v, 4) for v in (P.get("bounds") or bx)],
              "polygon_km": [[round(a, 4), round(b, 4)] for a, b in (P.get("poly") or G.rect_poly(P["bounds"]))],
              "status": "canon" if ok else "proposed", "area_km2_stated": round(area, 2), "role": P["role"],
