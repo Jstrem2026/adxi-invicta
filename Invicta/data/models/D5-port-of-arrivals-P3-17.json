@@ -1,0 +1,155 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-port-of-arrivals-P3-17",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  600.0,
+  150.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. Canon (Jordan, 28 Nov 2026).",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Lock floor",
+   "z_m": 0.0,
+   "height_m": 40.0,
+   "status": "canon"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Yard lock 1",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     71.1
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     600.0,
+     0.0
+    ],
+    [
+     600.0,
+     71.1
+    ]
+   ],
+   "about": "A sealed lock where a ship waits while the air is matched before it moves between the berths and the repair yards.",
+   "status": "canon"
+  },
+  {
+   "id": "E002",
+   "type": "zone",
+   "name": "Lock control strip",
+   "level": "L1",
+   "outline_m": [
+    [
+     600.0,
+     71.1
+    ],
+    [
+     600.0,
+     78.9
+    ],
+    [
+     0.0,
+     78.9
+    ],
+    [
+     0.0,
+     71.1
+    ]
+   ],
+   "about": "A strip between the two locks, with the lock control room.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E003",
+   "type": "room",
+   "name": "Lock control room",
+   "level": "L1",
+   "outline_m": [
+    [
+     374.5,
+     77.1
+    ],
+    [
+     374.5,
+     71.1
+    ],
+    [
+     382.5,
+     71.1
+    ],
+    [
+     382.5,
+     77.1
+    ]
+   ],
+   "about": "Lock keepers open and close the gates and pump the locks from here.",
+   "status": "canon"
+  },
+  {
+   "id": "E004",
+   "type": "room",
+   "name": "Lock keepers' rest room",
+   "level": "L1",
+   "outline_m": [
+    [
+     382.5,
+     77.1
+    ],
+    [
+     382.5,
+     71.1
+    ],
+    [
+     386.5,
+     71.1
+    ],
+    [
+     386.5,
+     77.1
+    ]
+   ],
+   "about": "Lock keepers rest here between ships.",
+   "status": "canon"
+  },
+  {
+   "id": "E005",
+   "type": "room",
+   "name": "Yard lock 2",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     78.9
+    ],
+    [
+     600.0,
+     78.9
+    ],
+    [
+     600.0,
+     150.0
+    ],
+    [
+     0.0,
+     150.0
+    ]
+   ],
+   "about": "A second lock, so one ship can go in while another comes out.",
+   "status": "canon"
+  }
+ ],
+ "updated": "2026-11-28"
+}

@@ -538,9 +538,31 @@
       "note": "one pad in the middle of each pad room"
     },
     {
-      "match": "airlock|lock gate|lock chamber|^gate g\\d|^depot bay|^bay [ab]\\d|hangar bay|berth|slip|drill tower|shaft and lift|lift landing|^lift|lift hall|vehicle lift|tunnel|landing$|bunker tank|^ductwork|gallery$|walkway|corridor|concourse|^street|street$|arcade|platform|atrium|lobby|channel|belts|reclaim|apron|corvette bay|frigate dock|launch bay|drone hangar|tug and tow|charging bay|aerial ladder|gantry crane|service road|automated gates|stairs and loaders|gate lines|link from|freight lift|entrance|viewing deck|map wall|exhibition|cooling tower|^bay [a-z] ?\\d|masking bay|through-line|roof deck|courtyard garden|clean room",
+      "match": "station hall|pod platform|pickup island",
+      "fill": [
+        {
+          "type": "grid",
+          "group": "waiting",
+          "spacing": [
+            8.8,
+            8.4
+          ],
+          "clear": 3.0,
+          "max": 200
+        }
+      ],
+      "note": "stations and stops: rows of seats to wait on, with wide aisles (28 Nov 2026)"
+    },
+    {
+      "match": "airlock|lock gate|lock chamber|^gate g\\d|^depot bay|^bay [ab]\\d|hangar bay|berth|slip|drill tower|shaft and lift|lift landing|^lift|lift hall|vehicle lift|tunnel|landing$|bunker tank|^ductwork|gallery$|walkway|corridor|concourse|^street|street$|arcade|platform|atrium|lobby|channel|belts|reclaim|apron|corvette bay|frigate dock|launch bay|drone hangar|tug and tow|charging bay|aerial ladder|gantry crane|service road|automated gates|stairs and loaders|gate lines|link from|freight lift|entrance|viewing deck|map wall|exhibition|cooling tower|^bay [a-z] ?\\d|masking bay|through-line|roof deck|courtyard garden|clean room|lanes?\\b|stands$|^yard lock|strip$",
       "fill": [],
       "note": "open floors, halls and spaces for craft, vehicles or people moving through: left clear"
+    },
+    {
+      "match": "lanes?\\b|stands$|strip$",
+      "outdoor": true,
+      "fill": [],
+      "note": "outdoor lanes, service stands and strips that vehicles and craft move along: left clear (28 Nov 2026)"
     },
     {
       "match": "appliance|tender|rescue unit|hazmat unit|command car|crash",
@@ -1148,7 +1170,7 @@
       ]
     },
     {
-      "match": "lounge|waiting|rest area|common room|break|staff room|crew rest|ready room|family|social|visitor|greeters|meeting point|hall|drivers'|guides'|porters'|guard room|welfare|recreation|club|sitting|gaming|spa\\b|shelter|instructors'|seating|play area",
+      "match": "lounge|waiting|rest area|common room|break|staff room|crew rest|ready room|family|social|visitor|greeters|meeting point|hall|drivers'|guides'|porters'|guard room|welfare|recreation|club|sitting|gaming|spa\\b|shelter|instructors'|seating|play area|rest room",
       "fill": [
         {
           "type": "grid",

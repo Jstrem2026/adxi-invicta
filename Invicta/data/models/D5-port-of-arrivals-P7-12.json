@@ -1,0 +1,104 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-port-of-arrivals-P7-12",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  400.0,
+  60.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. Canon.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Walk",
+   "z_m": 0.0,
+   "height_m": 6.0,
+   "status": "canon"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Station Walk walkway",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     60.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     400.0,
+     0.0
+    ],
+    [
+     400.0,
+     60.0
+    ]
+   ],
+   "about": "The covered walkway between the Keelway Port Station and the port's terminals and concourse.",
+   "status": "canon"
+  },
+  {
+   "id": "E002",
+   "type": "fixture",
+   "name": "Moving walkway (to the station)",
+   "level": "L1",
+   "outline_m": [
+    [
+     8.0,
+     12.0
+    ],
+    [
+     392.0,
+     12.0
+    ],
+    [
+     392.0,
+     22.8
+    ],
+    [
+     8.0,
+     22.8
+    ]
+   ],
+   "about": "A moving walkway toward the Keelway Port Station.",
+   "parent": "E001",
+   "status": "canon"
+  },
+  {
+   "id": "E003",
+   "type": "fixture",
+   "name": "Moving walkway (to the terminals)",
+   "level": "L1",
+   "outline_m": [
+    [
+     8.0,
+     37.2
+    ],
+    [
+     392.0,
+     37.2
+    ],
+    [
+     392.0,
+     48.0
+    ],
+    [
+     8.0,
+     48.0
+    ]
+   ],
+   "about": "A moving walkway toward the terminals and concourse.",
+   "parent": "E001",
+   "status": "canon"
+  }
+ ],
+ "updated": "2026-11-28"
+}

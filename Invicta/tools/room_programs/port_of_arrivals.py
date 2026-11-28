@@ -594,3 +594,162 @@ PROGRAMS += [
     (r"^Stern Docks First Aid Post$", first_aid_post("the Stern Docks")),
     (r"^Cargo Teleport Hall$", CARGO_TELEPORT_HALL),
 ]
+
+
+# ================================================================== the port's transit structures (Jordan, 28 Nov 2026)
+# Jordan, walking the Arrivals precinct: "what is this thing I'm walking through?" The covered walkways, stops, ranks,
+# locks and yards were still flat footprints. Each gets its floor and zones here, from its own purpose; no new
+# buildings. Roads and streets stay paving (drawn as streets in 3D, not as buildings).
+
+def _covered(name, about, fixtures=()):
+    return (name, 1, about, [], list(fixtures), {"covered": True})
+
+
+GATE_CONCOURSE = {
+    "mode": "yard", "floors": [("Concourse", 6.0, 1)], "height_extra": 0.0,
+    "zones": [_covered("Gate Concourse walkway",
+                       "The covered walkway behind all sixteen gates: passengers walk from their shuttle to the Hall of "
+                       "Arrivals, and staff move between gates without crossing the aprons.",
+                       [("Moving walkway (to the Hall)", "A moving walkway carrying arriving passengers toward the Hall of Arrivals.", (0.02, 0.2, 0.96, 0.15)),
+                        ("Moving walkway (to the gates)", "A moving walkway carrying staff and departing passengers back along the gates.", (0.02, 0.65, 0.96, 0.15))])],
+    "floors_text": "1 (covered walkway, 20 ft (6 m) clear)",
+    "structure": "Steel portal frames on the deck with a glazed roof; open to each gate along its hull side.",
+    "look": "A long, light covered walkway with a glazed roof on slim steel frames, two moving walkways down its length and "
+            "white light lines along the edges. " + PORT_STYLE,
+    "entrances": "From every shuttle gate along one side; into the Hall of Arrivals at its end; staff doors to the apron yards.",
+    "capacity": "About {people} people walking at once.",
+    "services": "Moving walkways, gate information boards, lighting and air.",
+    "m2_per_person": 5,
+}
+
+APRON_YARDS = {
+    "mode": "yard", "split": "y", "floors": [("Apron", 4.0, 1)], "height_extra": 0.0,
+    "zones": [("Gate service stands", 3, "The stands behind each gate where ground crews meet a docked shuttle: baggage off "
+                                         "and on, fuel, water, power and cleaning.", [],
+               [("Ground power and water points", "Power, water and air hook-ups for the shuttles at each gate.", (0.02, 0.1, 0.96, 0.08))]),
+              ("Baggage cart lanes", 2, "Lanes where baggage tugs pull carts between the gates and the Baggage Hall.",
+               [{"size": (14, 8), "rooms": [("Ground crew shelter", 2, "Ground crews wait here between shuttles, out of the way."),
+                                            ("Apron supervisor's booth", 1, "The apron supervisor sends crews and tugs to each gate.")]}]),
+              ("Fuel and service truck lanes", 2, "Lanes for fuel trucks, catering vans and cleaning carts, kept apart from baggage.")],
+    "floors_text": "Open apron (no roof); one crew shelter",
+    "structure": "Heavy-duty deck paving with fuel, power and water lines in covered trenches.",
+    "look": "Grey working aprons with yellow lane lines and stand markings, floodlit, with a small lit crew shelter.",
+    "entrances": "From Gate Road; staff doors to the Gate Concourse; no public way in.",
+    "capacity": "Ground crews for all sixteen gates at once.",
+    "services": "Ground power, water, air and fuel at every stand; floodlights.",
+    "m2_per_person": 2000,
+}
+
+POD_STOP = {
+    "mode": "yard", "split": "across", "floors": [("Stop", 5.0, 1)], "height_extra": 0.0,
+    "zones": [("Pod lane", 2, "The lane where pods pull in, stop at the platform and pull away."),
+              _covered("Pod platform", "A covered platform with seats and arrival boards, where people from the hotels and "
+                                       "shops wait for and board pods.",
+                       [("Arrival boards", "Boards showing the next pods and where each one goes.", (0.05, 0.45, 0.9, 0.08))]),
+              ("Pod lane", 2, "The lane where pods pull in, stop at the platform and pull away.")],
+    "floors_text": "1 (covered platform) and open pod lanes",
+    "structure": "Steel canopy on slim columns over the platform; pod lanes in the deck.",
+    "look": "A long glass-roofed platform between two pod lanes, with blue edge lights and arrival boards. " + PORT_STYLE,
+    "entrances": "From the street on both long sides; the platform is open along its length.",
+    "capacity": "About {people} people waiting at once.",
+    "services": "Pod charging points, arrival boards, lighting.",
+    "m2_per_person": 5,
+}
+
+POD_TAXI_RANK = {
+    "mode": "yard", "split": "across", "floors": [("Rank", 5.0, 1)], "height_extra": 0.0,
+    "zones": [("Pod queue lanes", 3, "Lanes where empty pods queue in line, moving up as each one fills."),
+              _covered("Pickup island", "A covered island where travellers leaving the station line up and get into the "
+                                        "next pod or taxi.",
+                       [("Queue rails", "Rails that keep the line of travellers in order.", (0.05, 0.3, 0.9, 0.1))]),
+              ("Taxi queue lanes", 3, "Lanes where taxis queue in line for the pickup island.",
+               [{"size": (12, 8), "rooms": [("Rank dispatcher's booth", 2, "The dispatcher keeps the lines moving and helps travellers with bags."),
+                                            ("Drivers' rest room", 1, "Taxi drivers rest here between fares.")]}]),
+              ("Exit lanes", 2, "Lanes that carry full pods and taxis out of the rank to the street.")],
+    "floors_text": "1 (covered pickup island) and open queue lanes",
+    "structure": "Steel canopy over the pickup island; queue lanes in the deck with charging points.",
+    "look": "Wide rows of queue lanes with lane lights leading to a long glass-roofed pickup island. " + PORT_STYLE,
+    "entrances": "From the Keelway Port Station; pods and taxis in and out from the street.",
+    "capacity": "About {people} travellers waiting at once.",
+    "services": "Pod and taxi charging, dispatch screens, lighting.",
+    "m2_per_person": 40,
+}
+
+STATION_WALK = {
+    "mode": "yard", "floors": [("Walk", 6.0, 1)], "height_extra": 0.0,
+    "zones": [_covered("Station Walk walkway", "The covered walkway between the Keelway Port Station and the port's terminals "
+                                               "and concourse.",
+                       [("Moving walkway (to the station)", "A moving walkway toward the Keelway Port Station.", (0.02, 0.2, 0.96, 0.18)),
+                        ("Moving walkway (to the terminals)", "A moving walkway toward the terminals and concourse.", (0.02, 0.62, 0.96, 0.18))])],
+    "floors_text": "1 (covered walkway, 20 ft (6 m) clear)",
+    "structure": "Steel portal frames with a glazed roof.",
+    "look": "A glazed covered walkway with two moving walkways and white light lines. " + PORT_STYLE,
+    "entrances": "From the Keelway Port Station at one end; the terminals and concourse at the other.",
+    "capacity": "About {people} people walking at once.",
+    "services": "Moving walkways, lighting and air.",
+    "m2_per_person": 5,
+}
+
+CROSS_LINE_STOP = {
+    "mode": "yard", "split": "y", "floors": [("Station", 10.0, 1)], "height_extra": 0.0,
+    "zones": [_covered("Cross-line platforms", "The covered platforms where the cross-line to Flight Control stops to pick up "
+                                               "and drop off passengers.",
+                       [("Cross-line tracks", "The tracks of the line across the deck to Flight Control.", (0.02, 0.4, 0.96, 0.2))]),
+              _covered("Station hall", "The station's hall: tickets, departure boards and seats while people wait for the next train.",
+                       [("Departure boards", "Boards showing the next trains to Flight Control and back.", (0.1, 0.1, 0.8, 0.06))]),
+              ("Station forecourt", 1, "Open ground in front of the station where people walk in from the stern docks.",
+               [{"size": (20, 10), "rooms": [("Ticket and information office", 2, "Staff sell tickets and help passengers find their way."),
+                                             ("Station staff room", 1, "The station's staff take their breaks here.")]}])],
+    "floors_text": "1 (station hall and platforms, 33 ft (10 m) clear) and an open forecourt",
+    "structure": "Steel-framed station shed over the platforms and hall.",
+    "look": "A gunmetal station shed with a long glazed roof over the platforms and a lit name band over the forecourt. " + PORT_STYLE,
+    "entrances": "From the forecourt on the stern docks side; trains along the platforms.",
+    "capacity": "About {people} passengers at once.",
+    "services": "Departure boards, ticket machines, lighting and air.",
+    "m2_per_person": 15,
+}
+
+YARD_LOCKS = {
+    "mode": "yard", "split": "across", "floors": [("Lock floor", 40.0, 1)], "height_extra": 0.0,
+    "zones": [_covered("Yard lock 1", "A sealed lock where a ship waits while the air is matched before it moves between the "
+                                      "berths and the repair yards."),
+              ("Lock control strip", 1, "A strip between the two locks, with the lock control room.",
+               [{"size": (20, 10), "rooms": [("Lock control room", 2, "Lock keepers open and close the gates and pump the locks from here."),
+                                             ("Lock keepers' rest room", 1, "Lock keepers rest here between ships.")]}]),
+              _covered("Yard lock 2", "A second lock, so one ship can go in while another comes out.")],
+    "floors_text": "1 (two lock chambers, 131 ft (40 m) clear)",
+    "structure": "Void-ore lock chambers with pressure gates at each end.",
+    "look": "Two gunmetal lock boxes with yellow-and-black striped gates and red and green lights. " + PORT_STYLE,
+    "entrances": "Ship gates at each end of each lock; crew door to the lock control room.",
+    "capacity": "Two ships at a time.",
+    "services": "Air pumps, pressure sensors and gate controls watched by Port Security Command.",
+    "m2_per_person": 4000,
+}
+YARD_LOCKS["zones"][0] = YARD_LOCKS["zones"][0][:1] + (9,) + YARD_LOCKS["zones"][0][2:]
+YARD_LOCKS["zones"][2] = YARD_LOCKS["zones"][2][:1] + (9,) + YARD_LOCKS["zones"][2][2:]
+
+YARD_TAXIWAY = {
+    "mode": "yard", "split": "across", "floors": [("Taxiway", 4.0, 1)], "height_extra": 0.0,
+    "zones": [("Taxi lane (to the yards)", 9, "The lane ships taxi along from the berths to the repair yards."),
+              ("Centre strip", 2, "A marked strip between the two lanes, with lights and marshal posts.", [],
+               [("Taxiway lights and marshal posts", "Guide lights and posts where marshals wave ships along.", (0.2, 0.02, 0.6, 0.96))]),
+              ("Taxi lane (to the berths)", 9, "The lane ships taxi along from the repair yards back to the berths.")],
+    "floors_text": "Open taxiway (no roof)",
+    "structure": "Reinforced deck rated for ships under tow.",
+    "look": "A wide floodlit taxiway with yellow centre lines and blue edge lights.",
+    "entrances": "From the berths at one end; the repair yards at the other; through the Yard Locks.",
+    "capacity": "Two ships moving at once, one each way.",
+    "services": "Guide lights, marshal posts, tow points.",
+    "m2_per_person": 4000,
+}
+
+PROGRAMS += [
+    (r"^Gate Concourse$", GATE_CONCOURSE),
+    (r"^Apron yards$", APRON_YARDS),
+    (r"^Pod Stop$", POD_STOP),
+    (r"^Pod & Taxi Rank$", POD_TAXI_RANK),
+    (r"^Station Walk$", STATION_WALK),
+    (r"^Cross-Line Stop$", CROSS_LINE_STOP),
+    (r"^Yard Locks$", YARD_LOCKS),
+    (r"^Yard Taxiway$", YARD_TAXIWAY),
+]

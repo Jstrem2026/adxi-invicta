@@ -72,7 +72,9 @@ RISER_MAX, TREAD, FLIGHT_W, LANDING = _S["riser_max_m"], _S["tread_m"], _S["flig
 FLIGHT_W_MIN = _S["flight_width_min_m"]
 FLIGHT_RISE_MAX = _S["flight_rise_max_m"]  # 12 ft: the most a flight may climb between landings
 MIN_FLIGHT_RISERS = 3
-LIFT = 2.6
+_LF = STANDARDS["building"]["lifts"]
+LIFT = _LF["shaft_m"]
+LIFT_DOOR_W, LIFT_DOOR_H = _LF["door_width_m"], _LF["door_height_m"]
 OUTSIDE_DOORS_MAX = 400  # a row of hangar bays can need one each
 MAX_TURNS = 40  # half-turns a stair may make within one floor (a stair tower in a tall hall makes many)
 SLAB_T = 0.30
@@ -637,6 +639,62 @@ def build(m):
                     best = c0
             if best is not None:
                 d["line_m"] = [_pt(a + uu * best), _pt(a + uu * (best + width))]
+
+        # Stair guards and supports (Jordan, 28 Nov 2026: "fucked up stairs. fix them"). Which sides of each stair are
+        # open to the core floor (not against a core wall); guard lines people can't walk through, per floor; and,
+        # for a lift, which side its doors open onto (the side facing the core floor).
+        cpoly = polys[e["id"]].buffer(-0.05)
+        my_stairs = [st for st in out if st["type"] == "stair" and st.get("core") == e["id"]]
+        starts = {st["level"] for st in my_stairs}
+        for st in my_stairs:
+            q = np.asarray(st["outline_m"], dtype=float)
+            du, dv = q[1] - q[0], q[3] - q[0]
+            lu, lv_ = float(np.hypot(*du)), float(np.hypot(*dv))
+            uu_, vv_ = du / (lu or 1), dv / (lv_ or 1)
+
+            def P_(s_, t_, q=q, uu_=uu_, vv_=vv_):
+                return q[0] + uu_ * s_ + vv_ * t_
+
+            def opens(s_, t_):
+                return bool(cpoly.contains(Point(*P_(s_, t_))))
+            st["open_side"] = opens(lu / 2, lv_ + 0.4)       # the return flight's outer side
+            st["open_end"] = opens(lu + 0.4, lv_ / 2)        # beyond the half landing
+            st["open_start"] = opens(-0.4, lv_ / 2)          # beyond the landings at the foot and the top
+            land = st["landing_m"]
+            g = [(st["level"], (land, lv_ / 2), (lu - land, lv_ / 2))]          # the well between the flights
+            if st["open_side"]:
+                g.append((st["level"], (land, lv_), (lu, lv_)))
+            if st["open_end"]:
+                g.append((st["level"], (lu, 0.0), (lu, lv_)))
+            if st["to_level"] not in starts:                                     # the top floor: round the stairwell
+                g.append((st["to_level"], (land, 0.0), (land, lv_ / 2)))
+                g.append((st["to_level"], (land, lv_ / 2), (lu, lv_ / 2)))
+                if st["open_side"]:
+                    g.append((st["to_level"], (land, lv_), (lu, lv_)))
+                if st["open_end"]:
+                    g.append((st["to_level"], (lu, 0.0), (lu, lv_)))
+            st["guards"] = [{"level": L, "line_m": [_pt(P_(*a_)), _pt(P_(*b_))]} for L, a_, b_ in g]
+        for lf in [x for x in out if x["type"] == "lift" and x.get("core") == e["id"]]:
+            q = [np.asarray(v, dtype=float) for v in lf["outline_m"]]
+            best = None
+            for i in range(4):
+                a_, b_ = q[i], q[(i + 1) % 4]
+                m_ = (a_ + b_) / 2
+                ctr = sum(q) / 4
+                nrm = m_ - ctr
+                nrm = nrm / (np.hypot(*nrm) or 1)
+                probe = Point(*(m_ + nrm * 1.2))
+                clear = cpoly.contains(probe) and not any(sp.buffer(0.2).contains(probe) for sp in stair_polys)
+                score = (clear, float(cpoly.boundary.distance(probe)))
+                if best is None or score > best[0]:
+                    best = (score, a_, b_)
+            _, a_, b_ = best
+            L_ = float(np.hypot(*(b_ - a_)))
+            w_ = min(LIFT_DOOR_W, L_ - 0.4)
+            u_ = (b_ - a_) / L_
+            c0 = (L_ - w_) / 2
+            lf["door_m"] = [_pt(a_ + u_ * c0), _pt(a_ + u_ * (c0 + w_))]
+            lf["door_height_m"] = LIFT_DOOR_H
 
     # ---- floor slabs
     for L in order:
