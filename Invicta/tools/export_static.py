@@ -143,6 +143,37 @@ def deck_brief(data):
     return "\n".join(out) + "\n"
 
 
+def progress_brief(data, planned):
+    """The second half of api/decks.md: for each district with precinct plans, its precincts, buildings by
+    status, room plans, and every open scan item, including accepted ones with Jordan's note on what is left."""
+    out = ["\n# What is designed and what is left (scan of the design data, published with the site)"]
+    for lv in (data.get("progress") or {}).get("levels", []):
+        out.append("- %s: %s%s (%s). %s" % (lv["level"], lv["have"], " of %s" % lv["of"] if lv.get("of") else "", lv["state"], lv.get("note", "")))
+    by_entity = {}
+    for i in data.get("issues", []):
+        by_entity.setdefault(str(i.get("entity") or ""), []).append(i)
+    for did, ps in sorted(data["model"]["precinct_sets"].items()):
+        out.append("\n## %s (Deck %s), %s" % (ps.get("district"), ps.get("deck"), ps.get("status", "")))
+        for i in by_entity.get(did, []):
+            out.append("- Open (%s): %s. %s%s" % (i["severity"], i["title"], i.get("detail", ""),
+                                                 (" Note: " + i["known"]) if i.get("known") else ""))
+        for pr in ps.get("precincts", []):
+            bs = pr.get("buildings", [])
+            st = {}
+            for b in bs:
+                st[b.get("status", "?")] = st.get(b.get("status", "?"), 0) + 1
+            rooms = sum(1 for b in bs if b.get("uid") in planned)
+            out.append("- %s %s: %d buildings (%s), %d with room plans." % (
+                pr.get("id"), pr.get("name"), len(bs), ", ".join("%d %s" % (n, k) for k, n in sorted(st.items())) or "none", rooms))
+            waiting = [b.get("name", b.get("id")) for b in bs if b.get("status") in ("proposed", "assumption")]
+            if waiting:
+                out.append("  - Not yet approved by Jordan (proposed): %s." % ", ".join(waiting))
+            for i in by_entity.get(pr.get("uid"), []):
+                out.append("  - Open (%s): %s. %s%s" % (i["severity"], i["title"], i.get("detail", ""),
+                                                      (" Note: " + i["known"]) if i.get("known") else ""))
+    return "\n".join(out) + "\n"
+
+
 def main():
     ap = argparse.ArgumentParser(description="Export the static web copy")
     ap.add_argument("--out", default=os.path.join(APP, "site"))
@@ -207,6 +238,7 @@ def main():
         f.write(report_md(data))
     with open(os.path.join(out, "api", "decks.md"), "w", encoding="utf-8") as f:
         f.write(deck_brief(data))
+        f.write(progress_brief(data, set((data.get("model_index") or {}).keys())))
 
     shutil.copytree(WEB, os.path.join(out, "static"))
     with open(os.path.join(WEB, "index.html"), encoding="utf-8") as f:
