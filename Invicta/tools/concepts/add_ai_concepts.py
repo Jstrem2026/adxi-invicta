@@ -3,7 +3,7 @@
     python tools/concepts/add_ai_concepts.py MANIFEST.json
 
 MANIFEST is a list of {"n": image number, "name": design name, "codes": "PA P1-02, SH P3-04", "src": path to PNG/JPG,
-"prompt": the prompt used}. Each image is shrunk to 1280 x 720 WebP (quality 72, about 60-100 KB) and written to
+"prompt": the prompt used}. Each image is shrunk to 1280 x 720 WebP (800 x 450 for smaller screen grabs; quality 72, about 40-160 KB) and written to
 Invicta/data/concepts/D5/<n>-<slug>.webp. Every building the image covers gets an entry in data/concepts.json
 (keyed by building uid, so the site, the map codes and the Discord assistants all find it). Re-running replaces
 an image's own entries and never touches concept art added by people.
@@ -58,10 +58,11 @@ def main():
         name = "%03d-%s.webp" % (it["n"], slug(it["name"]))
         rel = "Invicta/data/concepts/D5/" + name
         im = Image.open(it["src"]).convert("RGB")
-        k = max(1280 / im.width, 720 / im.height)  # cover 1280 x 720, crop the overflow evenly
+        W, H = (1280, 720) if im.width >= 1280 else (800, 450)  # never upscale small screen grabs
+        k = max(W / im.width, H / im.height)  # cover W x H, crop the overflow evenly
         im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
-        l, t = (im.width - 1280) // 2, (im.height - 720) // 2
-        im.crop((l, t, l + 1280, t + 720)).save(os.path.join(out_dir, name), "WEBP", quality=72, method=6)
+        l, t = (im.width - W) // 2, (im.height - H) // 2
+        im.crop((l, t, l + W, t + H)).save(os.path.join(out_dir, name), "WEBP", quality=72, method=6)
         for uid in uids(it["codes"]):
             if uid not in have:
                 missing += 1
