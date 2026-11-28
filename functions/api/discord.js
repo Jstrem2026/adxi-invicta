@@ -407,7 +407,10 @@ async function deckOf(env, channel) {
 // Character pictures: Invicta/web/npc/<name>.png, listed in avatars.json (add one with
 // Invicta/tools/add_character_art.py). Shown beside the character's messages.
 const AVATAR_BASE = "https://invicta.arcanedrift.net/static/npc/";
-const avatarOf = (speaker) => (AVATARS.includes(speaker.name.toLowerCase()) ? `${AVATAR_BASE}${speaker.name.toLowerCase()}.png` : undefined);
+// ?v= makes Discord fetch a fresh copy: it keeps what it got the first time (before 28 Nov the address
+// returned the site page, not the picture). Raise it when a picture is replaced (add_character_art.py prints a reminder).
+const AVATAR_VERSION = 2;
+const avatarOf = (speaker) => (AVATARS.includes(speaker.name.toLowerCase()) ? `${AVATAR_BASE}${speaker.name.toLowerCase()}.png?v=${AVATAR_VERSION}` : undefined);
 
 // Posts as the speaker through the "Invicta Voices" webhook of the channel (or of the forum, for a post in it).
 const hooks = new Map();

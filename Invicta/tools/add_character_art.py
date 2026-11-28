@@ -58,6 +58,7 @@ def main(argv):
         json.dump(sorted(names), f, indent=2)
         f.write("\n")
     print(f"Added {name}: art in {ART[0]}/{slug}/, Discord picture Invicta/web/npc/{slug}.png")
+    print("If this replaces a picture, raise AVATAR_VERSION in functions/api/discord.js so Discord shows the new one.")
 
 
 if __name__ == "__main__":
