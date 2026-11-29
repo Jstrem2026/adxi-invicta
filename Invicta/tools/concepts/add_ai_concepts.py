@@ -2,7 +2,7 @@
 
     python tools/concepts/add_ai_concepts.py MANIFEST.json
 
-MANIFEST is a list of {"n": image number, "name": design name, "codes": "PA P1-02, SH P3-04", "src": path to PNG/JPG,
+MANIFEST is a list of {"n": image number, "name": design name, "codes": "PA P1-02, SH P3-04", "src": path to PNG/JPG, "by": who made it (optional),
 "prompt": the prompt used}. Each image is shrunk to 1280 x 720 WebP (800 x 450 for smaller screen grabs; quality 72, about 40-160 KB) and written to
 Invicta/data/concepts/D5/<n>-<slug>.webp. Every building the image covers gets an entry in data/concepts.json
 (keyed by building uid, so the site, the map codes and the Discord assistants all find it). Re-running replaces
@@ -69,7 +69,7 @@ def main():
                 print("  not on the map (skipped):", uid)
                 continue
             lst = [c for c in blds.get(uid, []) if c.get("file") != rel]
-            lst.insert(0, {"file": rel, "title": "%s concept" % it["name"], "by": BY, "added": it.get("added", ""),
+            lst.insert(0, {"file": rel, "title": "%s concept" % it["name"], "by": it.get("by", BY), "added": it.get("added", ""),
                            "status": "concept", "image_no": it["n"], "ai": True})
             blds[uid] = lst
             added += 1
