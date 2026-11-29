@@ -179,7 +179,7 @@ Jordan asked (27 Nov 2026) for every Deck 5 district to get its precincts. Each 
 | P2 | Simulator Halls | F58.6–F63 | S–Y | 3.17 sq mi (8.22 km²) | Flight and bridge simulators, zero-g tank, centrifuge, public flight arcade |
 | P3 | Pilots' Commons | F58.6–F63 | I–Q | 3.86 sq mi (9.99 km²) | Town centre: town hall, schools, hospital, market, park, museum |
 | P4 | Port Homes | F63–F67 | A–L | 3.02 sq mi (7.83 km²) | Homes: family apartments, towers, terraces, courtyard homes |
-| P5 | Quarter Station | F63–F67 | L–N | 1.11 sq mi (2.88 km²) | Pilots' Quarter Keelway station (F65), deck lifts, Keelway depot |
+| P5 | Quarter Station | F63–F67 | L–N | 1.11 sq mi (2.88 km²) | Pilots' Quarter Keelway station (F65), deck teleport hall, Keelway depot |
 | P6 | Starboard Homes | F63–F67 | N–Y | 3.02 sq mi (7.83 km²) | Homes: garden apartments, lofts, towers, family courts |
 
 **Atrium Plaza** (4 precincts, 35 items, 3.09 sq mi (8.00 km²)). Details: `Atrium_Plaza_Precincts.md`.

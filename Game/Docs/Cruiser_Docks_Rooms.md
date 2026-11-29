@@ -2,7 +2,7 @@
 
 Deck 5 · Cruiser Docks. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**179 buildings, 56,840 rooms.**
+**179 buildings, 56,850 rooms.**
 
 This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
 
@@ -924,7 +924,7 @@ Floor at 59 ft (18 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 80 ft (24.5 m) tall, 2 above deck, 3,114,200 sq ft (289,320 m²) of rooms. Room plan proposed.
 
-**Look:** A grey parts depot with heavy roller doors facing the freight lift.
+**Look:** A grey parts depot with heavy roller doors facing the freight teleport hall.
 
 #### Level 1 · Hall floor
 
@@ -946,7 +946,7 @@ Floor at deck level; 66 ft (20 m) floor to floor.
 | Parts bay 12 | 1 | 207,100 sq ft (19,240 m²) | A bay of racks or cradles for one kind of part: pumps, plates, cables or engine pieces. |
 | Parts bay 13 | 1 | 207,000 sq ft (19,230 m²) | A bay of racks or cradles for one kind of part: pumps, plates, cables or engine pieces. |
 | Parts bay 14 | 1 | 207,200 sq ft (19,250 m²) | A bay of racks or cradles for one kind of part: pumps, plates, cables or engine pieces. |
-| Freight lift landing | 1 | 3,570 sq ft (332 m²) | Parts arrive from Deck 8 on the Freight Lift to Ferrum. |
+| Teleport cargo landing | 1 | 3,570 sq ft (332 m²) | Parts arrive from Deck 8 through the Freight Teleport Hall to Ferrum. |
 | Receiving and checking | 1 | 3,240 sq ft (301 m²) | Each part is checked against the order and its test papers. |
 | Heavy parts cradle area | 1 | 3,910 sq ft (363 m²) | Cradles for the biggest parts, moved by overhead crane. |
 | Parts office | 1 | 1,080 sq ft (100 m²) | Tracks every part and which cruiser it is for. |
@@ -978,41 +978,57 @@ Floor at 66 ft (20 m) above the deck; 15 ft (4.5 m) floor to floor.
 | Tea point | 1 | 420 sq ft (39 m²) | A small kitchen with a sink, fridge and drinks machine for staff on this floor. |
 | Records room | 60 | 1,760 sq ft (164 m²) each | Part test papers and histories. |
 
-### P2-05 · Freight Lift to Ferrum
+### P2-05 · Freight Teleport Hall to Ferrum
 
-**What it is for:** Heavy-goods lifts carrying parts and stores between the Cruiser Docks and Ferrum on Deck 8.
+**What it is for:** Large cargo-only teleport pads that send cruiser parts, engines and stores straight between the Cruiser Docks and Ferrum on Deck 8. No people travel by them.
 
-59 ft (18 m) tall, 2 above deck, 880,700 sq ft (81,820 m²) of rooms. Room plan proposed.
+62 ft (19 m) tall, 2 above deck, 898,400 sq ft (83,460 m²) of rooms. Room plan proposed.
 
 **Look:** A tall concrete hall with a row of big lift doors, each with a lit car number above it.
 
-#### Level 1 · Lift hall
+#### Level 1 · Pad floor
 
-Floor at deck level; 39 ft (12 m) floor to floor.
-
-| Room | How many | Floor area | What it does |
-|---|---|---|---|
-| Lift car bay 1 | 1 | 99,460 sq ft (9,240 m²) | The doors of one lift car and its loading space. |
-| Lift car bay 2 | 1 | 99,460 sq ft (9,240 m²) | The doors of one lift car and its loading space. |
-| Lift car bay 3 | 1 | 99,460 sq ft (9,240 m²) | The doors of one lift car and its loading space. |
-| Lift car bay 4 | 1 | 99,460 sq ft (9,240 m²) | The doors of one lift car and its loading space. |
-| Lift car bay 5 | 1 | 99,460 sq ft (9,240 m²) | The doors of one lift car and its loading space. |
-| Lift car bay 6 | 1 | 99,460 sq ft (9,240 m²) | The doors of one lift car and its loading space. |
-| Lift car bay 7 | 1 | 99,460 sq ft (9,240 m²) | The doors of one lift car and its loading space. |
-| Lift car bay 8 | 1 | 99,460 sq ft (9,240 m²) | The doors of one lift car and its loading space. |
-| Lift control room | 1 | 650 sq ft (60 m²) | Operators send the lifts and watch every car on screens. |
-| Locker room | 1 | 970 sq ft (90 m²) | Lockers and changing benches for staff arriving for their shift. |
-| Staff toilets and showers | 1 | 1,050 sq ft (98 m²) | Toilets, showers and changing space for the staff. |
-| Holding area | 15 | 2,660 sq ft (247 m²) each | Space for loads or passengers waiting for the next car. |
-
-#### Level 2 · Machine floor
-
-Floor at 39 ft (12 m) above the deck; 20 ft (6 m) floor to floor.
+Floor at deck level; 46 ft (14 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Lift machinery | 1 | 2,670 sq ft (248 m²) | The motors, brakes and controls that drive the lifts. |
-| Machine gallery | 22 | 1,810 sq ft (168 m²) each | Walkways around the machinery. |
+| Large cargo teleport pad 1 | 1 | 94,180 sq ft (8,750 m²) | One large cargo teleport pad, ringed by a safety rail, big enough for a cruiser engine on its cradle. Sends cargo to Deck 8 and receives cargo from it. |
+| Large cargo teleport pad 2 | 1 | 94,180 sq ft (8,750 m²) | One large cargo teleport pad, ringed by a safety rail, big enough for a cruiser engine on its cradle. Sends cargo to Deck 8 and receives cargo from it. |
+| Large cargo teleport pad 3 | 1 | 94,180 sq ft (8,750 m²) | One large cargo teleport pad, ringed by a safety rail, big enough for a cruiser engine on its cradle. Sends cargo to Deck 8 and receives cargo from it. |
+| Large cargo teleport pad 4 | 1 | 94,180 sq ft (8,750 m²) | One large cargo teleport pad, ringed by a safety rail, big enough for a cruiser engine on its cradle. Sends cargo to Deck 8 and receives cargo from it. |
+| Large cargo teleport pad 5 | 1 | 94,180 sq ft (8,750 m²) | One large cargo teleport pad, ringed by a safety rail, big enough for a cruiser engine on its cradle. Sends cargo to Deck 8 and receives cargo from it. |
+| Large cargo teleport pad 6 | 1 | 94,180 sq ft (8,750 m²) | One large cargo teleport pad, ringed by a safety rail, big enough for a cruiser engine on its cradle. Sends cargo to Deck 8 and receives cargo from it. |
+| Large cargo teleport pad 7 | 1 | 94,180 sq ft (8,750 m²) | One large cargo teleport pad, ringed by a safety rail, big enough for a cruiser engine on its cradle. Sends cargo to Deck 8 and receives cargo from it. |
+| Large cargo teleport pad 8 | 1 | 94,180 sq ft (8,750 m²) | One large cargo teleport pad, ringed by a safety rail, big enough for a cruiser engine on its cradle. Sends cargo to Deck 8 and receives cargo from it. |
+| Load reception dock | 1 | 4,070 sq ft (378 m²) | Tugs and heavy trucks from the repair yards and the parts depot drop their loads here. |
+| Load scanners | 1 | 2,690 sq ft (250 m²) | Scanners look inside every load, so nothing living and nothing forbidden goes on a pad. |
+| Load staging | 1 | 6,440 sq ft (598 m²) | Loads wait in numbered lanes for their turn on a pad. |
+| Received cargo hall | 1 | 8,620 sq ft (801 m²) | Parts arriving from Ferrum are checked and handed to the parts depot here. |
+| Locker room | 1 | 490 sq ft (46 m²) | Lockers and changing benches for staff arriving for their shift. |
+| Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
+| Store | 26 | 1,900 sq ft (177 m²) each | Spare straps, cradles and pad parts. |
+
+#### Level 2 · Control gallery
+
+Floor at 46 ft (14 m) above the deck; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Large cargo teleport pad 1 | 1 | 94,180 sq ft (8,750 m²) | One large cargo teleport pad, ringed by a safety rail, big enough for a cruiser engine on its cradle. Sends cargo to Deck 8 and receives cargo from it. |
+| Large cargo teleport pad 2 | 1 | 94,180 sq ft (8,750 m²) | One large cargo teleport pad, ringed by a safety rail, big enough for a cruiser engine on its cradle. Sends cargo to Deck 8 and receives cargo from it. |
+| Large cargo teleport pad 3 | 1 | 94,180 sq ft (8,750 m²) | One large cargo teleport pad, ringed by a safety rail, big enough for a cruiser engine on its cradle. Sends cargo to Deck 8 and receives cargo from it. |
+| Large cargo teleport pad 4 | 1 | 94,180 sq ft (8,750 m²) | One large cargo teleport pad, ringed by a safety rail, big enough for a cruiser engine on its cradle. Sends cargo to Deck 8 and receives cargo from it. |
+| Large cargo teleport pad 5 | 1 | 94,180 sq ft (8,750 m²) | One large cargo teleport pad, ringed by a safety rail, big enough for a cruiser engine on its cradle. Sends cargo to Deck 8 and receives cargo from it. |
+| Large cargo teleport pad 6 | 1 | 94,180 sq ft (8,750 m²) | One large cargo teleport pad, ringed by a safety rail, big enough for a cruiser engine on its cradle. Sends cargo to Deck 8 and receives cargo from it. |
+| Large cargo teleport pad 7 | 1 | 94,180 sq ft (8,750 m²) | One large cargo teleport pad, ringed by a safety rail, big enough for a cruiser engine on its cradle. Sends cargo to Deck 8 and receives cargo from it. |
+| Large cargo teleport pad 8 | 1 | 94,180 sq ft (8,750 m²) | One large cargo teleport pad, ringed by a safety rail, big enough for a cruiser engine on its cradle. Sends cargo to Deck 8 and receives cargo from it. |
+| Teleport control room | 1 | 4,560 sq ft (424 m²) | Operators line up each send and receive with Deck 8 and stop a pad if anything is wrong. |
+| Pad power room | 1 | 4,320 sq ft (401 m²) | The converters that feed each large pad its burst of power. |
+| Ferrum dispatch office | 1 | 680 sq ft (63 m²) | Planners book sends and receives with the Ferrum foundries. |
+| Engineers' workshop | 1 | 1,610 sq ft (150 m²) | Engineers test and repair the pads and their power. |
+| Tea point | 1 | 680 sq ft (63 m²) | A small kitchen with a sink, fridge and drinks machine for staff on this floor. |
+| Staff toilets and showers | 1 | 1,830 sq ft (170 m²) | Toilets, showers and changing space for the staff. |
+| Offices | 13 | 4,520 sq ft (420 m²) each | Offices for the people who work in the building. |
 
 ### P2-06 · Stores Control
 
@@ -4696,8 +4712,12 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 | Laundry | 1 | 2,170 sq ft (201 m²) | Washes crews' kit and the lodge's linen. |
 | Luggage store | 1 | 1,620 sq ft (150 m²) | Sea bags left while crews are out. |
 | Toilets | 1 | 650 sq ft (61 m²) | Public toilets, with an accessible toilet and baby-changing room. |
-| Lounge | 212 | 3,810 sq ft (354 m²) each | Sofas and screens. |
+| Lounge | 208 | 3,750 sq ft (349 m²) each | Sofas and screens. |
 | Bag store | 213 | 2,020 sq ft (188 m²) each | Lockers for kit. |
+| Fire post appliance bay | 1 | 6,660 sq ft (619 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
+| Café | 1 | 6,650 sq ft (618 m²) | A neighbourhood café and meeting place, open early to late. |
+| Police post | 1 | 6,660 sq ft (618 m²) | A police post with a front desk, an interview room and a duty office. |
+| Pod stop | 1 | 6,650 sq ft (617 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
 
 #### Level 2 to Level 6 · Bedroom floor (5 identical floors)
 
@@ -5849,10 +5869,12 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 | Tattoo studio | 1 | 530 sq ft (49 m²) | Crews' tattoos. |
 | Bookmaker | 1 | 650 sq ft (60 m²) | Bets on deck sports. |
 | Pawn shop | 1 | 650 sq ft (60 m²) | Buys and sells. |
-| Shop | 21 | 2,040 sq ft (190 m²) each | A small shop. |
+| Shop | 20 | 2,020 sq ft (188 m²) each | A small shop. |
 | Takeaway | 21 | 2,130 sq ft (198 m²) each | A small shop. |
 | Bakery | 20 | 2,080 sq ft (194 m²) each | A small shop. |
-| Repair shop | 20 | 2,080 sq ft (194 m²) each | A small shop. |
+| Repair shop | 19 | 2,070 sq ft (193 m²) each | A small shop. |
+| Pod stop | 1 | 2,270 sq ft (211 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
+| Neighbourhood school classrooms | 1 | 2,370 sq ft (220 m²) | Nursery and primary classrooms for the children who live nearby. |
 | Light court (open air) | 1 | 586,900 sq ft (54,520 m²) | An open court in the middle of the block that brings light and air to the inner rooms. |
 
 #### Level 2 · Upper floor
@@ -5908,10 +5930,15 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 | Bar | 1 | 1,610 sq ft (150 m²) | A dockside bar. |
 | Pharmacy | 1 | 860 sq ft (80 m²) | Medicines. |
 | Café | 1 | 1,290 sq ft (120 m²) | Coffee and food. |
-| Shop | 20 | 2,160 sq ft (201 m²) each | A small shop. |
+| Shop | 18 | 2,110 sq ft (196 m²) each | A small shop. |
 | Takeaway | 19 | 2,110 sq ft (196 m²) each | A small shop. |
 | Bakery | 19 | 2,130 sq ft (198 m²) each | A small shop. |
-| Repair shop | 19 | 2,150 sq ft (199 m²) each | A small shop. |
+| Neighbourhood school classrooms | 1 | 2,270 sq ft (211 m²) | Nursery and primary classrooms for the children who live nearby. |
+| Repair shop | 16 | 2,090 sq ft (194 m²) each | A small shop. |
+| Police post | 1 | 2,270 sq ft (211 m²) | A police post with a front desk, an interview room and a duty office. |
+| Family clinic | 1 | 2,760 sq ft (256 m²) | A family doctor's clinic with consulting rooms for the homes around it. |
+| Civic desk | 1 | 2,270 sq ft (211 m²) | The city's civic desk: permits, housing and orientation for new residents. |
+| Fire post appliance bay | 1 | 2,950 sq ft (274 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
 | Light court (open air) | 1 | 540,400 sq ft (50,210 m²) | An open court in the middle of the block that brings light and air to the inner rooms. |
 
 #### Level 2 · Upper floor
@@ -6199,10 +6226,11 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 | Pawn shop | 1 | 640 sq ft (60 m²) | Buys and sells. |
 | Café | 1 | 1,290 sq ft (120 m²) | Coffee and food. |
 | Bar | 1 | 1,620 sq ft (150 m²) | A dockside bar. |
-| Shop | 53 | 2,110 sq ft (196 m²) each | A small shop. |
+| Shop | 52 | 2,100 sq ft (195 m²) each | A small shop. |
 | Takeaway | 53 | 2,080 sq ft (193 m²) each | A small shop. |
 | Bakery | 53 | 2,090 sq ft (194 m²) each | A small shop. |
 | Repair shop | 52 | 2,080 sq ft (194 m²) each | A small shop. |
+| Pod stop | 1 | 2,850 sq ft (265 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
 | Light court (open air) | 1 | 4,226,800 sq ft (392,680 m²) | An open court in the middle of the block that brings light and air to the inner rooms. |
 
 #### Level 2 · Upper floor

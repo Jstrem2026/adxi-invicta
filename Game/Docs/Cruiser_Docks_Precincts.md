@@ -73,7 +73,7 @@ Streets: Stores Road, 98 ft (30 m); F36 Street, 98 ft (30 m).
 | Cruiser Fuel Farm | 1,706 × 1,886 ft (520 × 575 m) | **Canon** · fuel for the cruisers, piped to the berths | D5F4P2B3A1 |
 | Fleet Stores Warehouse | 1,394 × 2,543 ft (425 × 775 m) | **Canon** · food, water and supplies for cruiser crews | D5F4P2B6A1 |
 | Repair Parts Depot | 1,706 × 1,965 ft (520 × 599 m) | **Canon** · parts made on Ferrum (Deck 8) | D5F4P2B4A1 |
-| Freight Lift to Ferrum | 919 × 919 ft (280 × 280 m) | **Canon** · heavy-goods lifts down to Deck 8 (assumption) | D5F4P2B7A1 |
+| Freight Teleport Hall to Ferrum | 919 × 919 ft (280 × 280 m) | **Canon** · large cargo teleport pads straight to Deck 8 (Jordan, 29 Nov 2026, errata D14; was the Freight Lift to Ferrum) | D5F4P2B7A1 |
 | Stores Control | 1,394 × 315 ft (425 × 96 m) | **Canon** · stock and loading plans | D5F4P2B9A1 |
 | Loaders' Hall | 1,394 × 551 ft (425 × 168 m) | **Canon** · loaders' lockers and canteen · shape: curved front | D5F4P2B10A1 |
 | Stores Fire Station | 807 × 545 ft (246 × 166 m) | **Canon** · fire crews | D5F4P2B12A1 |
@@ -304,7 +304,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P2-02 Cruiser Fuel Farm**: The fuel farm for the cruisers, piping fuel to the berths.
 - **P2-03 Fleet Stores Warehouse**: The warehouse for food, water and supplies for cruiser crews.
 - **P2-04 Repair Parts Depot**: The depot for cruiser repair parts made in the Ferrum foundries on Deck 8.
-- **P2-05 Freight Lift to Ferrum**: Heavy-goods lifts carrying parts and stores between the Cruiser Docks and Ferrum on Deck 8.
+- **P2-05 Freight Teleport Hall to Ferrum**: Large cargo-only teleport pads that send cruiser parts, engines and stores straight between the Cruiser Docks and Ferrum on Deck 8. No people travel by them.
 - **P2-06 Stores Control**: The office that keeps track of stock and plans how each cruiser is loaded.
 - **P2-07 Loaders' Hall**: The loaders' hall, with lockers and a canteen.
 - **P2-08 Stores Fire Station**: The fire station for the fleet stores.

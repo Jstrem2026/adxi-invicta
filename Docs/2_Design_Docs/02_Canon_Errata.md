@@ -21,6 +21,7 @@ Legend: ✅ decided by Jordan · ⏳ proposed, awaiting answer
 | 27 Nov 2026 | A1, A3, A4, A6, B2–B5, B7–B9, C3–C7, D1–D4, D6–D8, D11, E1–E3, F3–F8 | **All remaining proposed errata approved as written.** |
 | 28 Nov 2026 | D12 | **No stairs between decks.** People, vehicles and ships move deck to deck only through the Spine Atrium at the centre of every deck, by teleporter or fast elevator. |
 | 28 Nov 2026 | D13 | **Two exceptions to D12.** Cargo-only teleport pads (no people) go from the Port of Arrivals' Cargo Teleport Hall on Deck 5 straight to Deck 8. The Port of Arrivals' Deck-Transfer Lifts become the **Deck Teleport Hall**: teleport pads for people from Deck 5 to every other deck ("Make them into Teleportation pads to other decks"). |
+| 29 Nov 2026 | D14 | **Two more exceptions to D12 on Deck 5.** The Cruiser Docks' Freight Lift to Ferrum becomes the **Freight Teleport Hall to Ferrum**: large cargo teleport pads straight to Deck 8 ("Use large teleportation pads to get to deck 8"). The Pilots' Quarter's Quarter Deck Lifts become the **Quarter Deck Teleport Hall**: teleport pads for people to every other deck. |
 | 28 Nov 2026 | C10 | **Cut the decks back** to fit the concept hull (Jordan's six-view sheet); change nothing else. Add a **Bridge Level** (like Deck 1 but smaller) on top of Deck 1 for the bridge, where the front windows are. |
 | 28 Nov 2026 | C9 | **The concept hull, deck outlines and districts are canon.** |
 | 28 Nov 2026 | C11 | **The Bridge cannot separate.** It is part of the ship. |
@@ -88,6 +89,7 @@ Legend: ✅ decided by Jordan · ⏳ proposed, awaiting answer
 | D11 | Pod stops | One per 500 × 500 m block pair | ✅ |
 | D12 | Moving between decks | **No stairs between decks** (at 1,444 ft (440 m) or more per deck they would be far too big). Every deck has its Atrium Plaza with the Spine Atrium at its centre; the Spine Atrium is where people, vehicles and ships move deck to deck, by **teleporter** or **fast elevator** (the 24 Lift Rings and larger lifts). Stairs exist only inside buildings, within one deck. Sizes and number of the teleporters and ship and vehicle lifts are not designed yet. Adds teleporters to the Bible's Spine Atrium section. | ✅ |
 | D13 | Exceptions to D12 | Jordan, 28 Nov 2026. (1) **Cargo Teleport Hall** (Deck 5, Port of Arrivals P4-17): cargo-only teleport pads straight to Deck 8, never people. (2) **Deck Teleport Hall** (Deck 5, Port of Arrivals P7-06, was the Deck-Transfer Lifts): teleport pads for people to every other deck, one pad room per deck. Everything else between decks still goes through the Spine Atrium. | ✅ |
+| D14 | More exceptions to D12 | Jordan, 29 Nov 2026. (1) **Freight Teleport Hall to Ferrum** (Deck 5, Cruiser Docks P2-05, was the Freight Lift to Ferrum): large cargo-only teleport pads straight to Deck 8, never people. (2) **Quarter Deck Teleport Hall** (Deck 5, Pilots' Quarter P5-03, was the Quarter Deck Lifts): teleport pads for people to every other deck, one pad room per deck, like the Deck Teleport Hall. Footprints and map codes kept. | ✅ |
 
 ## 5. Lore
 

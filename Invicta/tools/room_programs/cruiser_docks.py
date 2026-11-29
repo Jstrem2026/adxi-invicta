@@ -241,15 +241,15 @@ STORES_WAREHOUSE = shed(
      "A long warehouse with blue loading doors and a lit 'Fleet Stores' sign."], h=18.0)
 
 REPAIR_PARTS = shed(
-    "Parts store", "Racks and cradles of repair parts for the cruisers, made in the Ferrum foundries on Deck 8 and sent up by freight lift.",
+    "Parts store", "Racks and cradles of repair parts for the cruisers, made in the Ferrum foundries on Deck 8 and sent up by the freight teleport pads.",
     "Parts bay", "A bay of racks or cradles for one kind of part: pumps, plates, cables or engine pieces.", 40,
-    [R("Freight lift landing", 300, "Parts arrive from Deck 8 on the Freight Lift to Ferrum."),
+    [R("Teleport cargo landing", 300, "Parts arrive from Deck 8 through the Freight Teleport Hall to Ferrum."),
      R("Receiving and checking", 300, "Each part is checked against the order and its test papers."),
      R("Heavy parts cradle area", 400, "Cradles for the biggest parts, moved by overhead crane."),
      R("Parts office", 100, "Tracks every part and which cruiser it is for."), LOCKERS, WC_STAFF, F("Small parts cage", 80, "Locked cages of small, costly parts.")],
     [R("Ferrum liaison office", 60, "Orders parts from the Deck 8 foundries."), KITCHENETTE, F("Records room", 50, "Part test papers and histories.")],
     ["A tall steel depot with overhead crane rails visible through clerestory windows.",
-     "A grey parts depot with heavy roller doors facing the freight lift."], h=20.0)
+     "A grey parts depot with heavy roller doors facing the freight teleport hall."], h=20.0)
 
 STORES_CONTROL = offices(
     [R("Stock control room", 200, "A wall of screens showing every item in the Fleet Stores."), RECEPTION, WC,
@@ -970,3 +970,39 @@ for _p, _i, _rows in _MORE:
 # Shared programs for what the Deck 5 systems build adds (28 Nov 2026); this district's own programs win.
 from .systems import SYSTEMS_PROGRAMS  # noqa: E402
 PROGRAMS = list(PROGRAMS) + SYSTEMS_PROGRAMS
+
+
+# Jordan, 29 Nov 2026 (errata D14): "Use large teleportation pads to get to deck 8." The Freight Lift to Ferrum became
+# large cargo teleport pads straight to Deck 8, like the Port of Arrivals' Cargo Teleport Hall (errata D13).
+FERRUM_TELEPORT_HALL = {
+    "mode": "hall",
+    "floors": [("Pad floor", 14.0, 1), ("Control gallery", 5.0, 1)],
+    "support": 30,
+    "halls": [{"name": "Large teleport pad hall", "span": "all",
+               "about": "The hall of large cargo teleport pads. Cruiser parts, engines and stores are set on a pad and sent straight down "
+                        "to Ferrum on Deck 8; new parts come back up the same way. Cargo only: no person stands on a pad when it is live.",
+               "bays": {"name": "Large cargo teleport pad", "count": 8,
+                        "about": "One large cargo teleport pad, ringed by a safety rail, big enough for a cruiser engine on its cradle. "
+                                 "Sends cargo to Deck 8 and receives cargo from it."}}],
+    "rooms": [
+        [R("Load reception dock", 800, "Tugs and heavy trucks from the repair yards and the parts depot drop their loads here."),
+         R("Load scanners", 250, "Scanners look inside every load, so nothing living and nothing forbidden goes on a pad."),
+         R("Load staging", 1000, "Loads wait in numbered lanes for their turn on a pad."),
+         R("Received cargo hall", 800, "Parts arriving from Ferrum are checked and handed to the parts depot here."),
+         LOCKERS, WC_STAFF, F("Store", 60, "Spare straps, cradles and pad parts.")],
+        [R("Teleport control room", 250, "Operators line up each send and receive with Deck 8 and stop a pad if anything is wrong."),
+         R("Pad power room", 400, "The converters that feed each large pad its burst of power."),
+         R("Ferrum dispatch office", 60, "Planners book sends and receives with the Ferrum foundries."),
+         R("Engineers' workshop", 150, "Engineers test and repair the pads and their power."),
+         KITCHENETTE, WC_STAFF],
+    ],
+    "structure": "Steel portal hall with a long-span roof over the pads; heavy reinforced pad bases; concrete control wing.",
+    "look": "A tall windowless hall in gunmetal panels with a band of pale blue light round its top, eight large round pads glowing "
+            "faintly inside, and a glazed control gallery overlooking them.",
+    "entrances": "Wide heavy-vehicle doors to the load reception dock and the received cargo hall; a staff door to the control wing.",
+    "capacity": "Eight large cargo teleport pads; {people} staff over three shifts.",
+    "services": "Cargo-only teleport pads to Deck 8 (Ferrum); load scanners; pad power converters.",
+    "m2_per_person": 150,
+}
+
+PROGRAMS = [(r"^Freight Teleport Hall to Ferrum$", FERRUM_TELEPORT_HALL)] + list(PROGRAMS)

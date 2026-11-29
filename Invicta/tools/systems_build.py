@@ -336,10 +336,137 @@ def hubs(B):
                 print("  no land for a %s near %s" % (kind, h["name"]))
 
 
+# ------------------------------------------------------------------ ground-floor services
+
+# Jordan, 29 Nov 2026 ("1 yes"): where no land is free, daily needs go into the ground floors of existing buildings.
+GF_SERVICES = {
+    # need: (room name, about, smallest room in m2)
+    "fire": ("Fire post appliance bay", "A fire post on the street front: one rescue appliance, its crew room and kit store.", 110),
+    "clinic": ("Family clinic", "A family doctor's clinic with consulting rooms for the homes around it.", 80),
+    "school": ("Neighbourhood school classrooms", "Nursery and primary classrooms for the children who live nearby.", 120),
+    "police": ("Police post", "A police post with a front desk, an interview room and a duty office.", 40),
+    "food": ("Corner grocer", "A grocer and deli for everyday food shopping.", 40),
+    "first_aid": ("Pharmacy and first aid", "A pharmacy with a first-aid room, open all day.", 35),
+    "cafe": ("Café", "A neighbourhood café and meeting place, open early to late.", 35),
+    "civic": ("Civic desk", "The city's civic desk: permits, housing and orientation for new residents.", 30),
+    "transit": ("Pod stop", "A covered kerbside pod stop with a waiting room, on the city's transit pod network.", 25),
+}
+GF_ORDER = ["fire", "clinic", "school", "police", "food", "first_aid", "cafe", "civic", "transit"]
+GF_SPARE = re.compile(r"^(one-bedroom flat|two-bedroom flat|three-bedroom flat|studio flat|flat\b|bunk rooms?\b|bedroom\b|quarter\b|"
+                      r"crew suite|loft\b|terraced house|row house|garden court home|family home|courtyard home)", re.I)
+GF_TAG = "ground-floor services (systems build, 29 Nov 2026)"
+# spare shared rooms (one of many study rooms or quiet lounges, a plain shop unit) are used before homes
+GF_SHARED = re.compile(r"^(shop|study room|quiet lounge|lounge|common room|toy shop|optician|hairdresser|repair shop)(\s+\d+)?$", re.I)
+
+
+def _ground_rooms(model):
+    out = []
+    for e in model.get("elements", []):
+        lv = e.get("levels")
+        on_l1 = e.get("level") == "L1" or (isinstance(lv, list) and lv == ["L1"])
+        nm = e.get("name", "")
+        if e.get("type") == "room" and on_l1 and e.get("outline_m") and (GF_SPARE.match(nm) or GF_SHARED.match(nm)):
+            try:
+                a = abs(Polygon(e["outline_m"]).area)
+            except (ValueError, TypeError):
+                continue
+            out.append((a, e))
+    return sorted(out, key=lambda t: (not GF_SHARED.match(t[1].get("name", "")), -t[0]))
+
+
+def groundfloor(B, rounds=4):
+    """Put the daily needs a home is missing into ground-floor rooms: in the home itself, or the nearest home
+    building within 820 ft (250 m) that has spare ground-floor flats. Repeats until no home gains."""
+    models = {}   # uid -> [path, raw, data, changed needs]
+    S = SY.spec()["walk"]
+    B.D.load_rooms()
+    SY.beds(B.D)
+    for rnd in range(rounds):
+        W = SY.walk(B.D)
+        fails = [h for h in W["homes"] if set(h["missing"]) & set(GF_SERVICES)]
+        print("Round %d: %d home buildings miss a need (%d pass)." % (rnd + 1, len(fails), W["checks"]["homes_ok"]))
+        if not fails:
+            break
+        hosts = []   # (shape, needs) changed this round
+        gained = 0
+        for h in sorted(fails, key=lambda h: -h["residents"]):
+            x = B.D.by_uid[h["uid"]]
+            want = [k for k in GF_ORDER if k in h["missing"]]
+            # a host changed this round close by will likely cover it; check again next round
+            want = [k for k in want if not any(k in nd and x["shape"].distance(sh) <= (0.2 if k in S["near_needs"] else 0.45)
+                                               for sh, nd in hosts)]
+            if not want:
+                continue
+            cands = sorted([y for y in B.D.buildings if y.get("residents", 0) > 0 and y["shape"].distance(x["shape"]) <= 0.25],
+                           key=lambda y: (y["uid"] != x["uid"], y["shape"].distance(x["shape"])))
+            for y in cands:
+                if not want:
+                    break
+                path = os.path.join(APP, "data", "models", y["uid"] + ".json")
+                if not os.path.isfile(path):
+                    continue
+                if y["uid"] not in models:
+                    raw = open(path, encoding="utf-8").read()
+                    models[y["uid"]] = [path, raw, json.loads(raw), []]
+                m = models[y["uid"]]
+                free = _ground_rooms(m[2])
+                done = []
+                for k in want:
+                    name, about, need_a = GF_SERVICES[k]
+                    pick = next(((a, e) for a, e in free if a >= need_a), None)
+                    if not pick:
+                        continue
+                    free.remove(pick)
+                    e = pick[1]
+                    e["name"], e["about"], e["was"] = name, about, e.get("name")
+                    e["planner"] = GF_TAG
+                    done.append(k)
+                if done:
+                    m[3] += done
+                    want = [k for k in want if k not in done]
+                    hosts.append((y["shape"], set(done)))
+                    y["rooms"] = SY.rooms_from_model(m[2])
+                    gained += 1
+        print("  %d buildings took new ground-floor services." % gained)
+        if not gained:
+            break
+    if B.dry:
+        for uid, m in models.items():
+            print("  would change %s: %s" % (uid, ", ".join(m[3])))
+        return
+    stamp = datetime.datetime.now().strftime("%Y-%m-%d-%H%M")
+    bk = os.path.join(APP, "backups")
+    os.makedirs(bk, exist_ok=True)
+    changed = {}
+    for uid, (path, raw, data, needs) in models.items():
+        if not needs:
+            continue
+        shutil.copy2(path, os.path.join(bk, "%s-before-ground-floor-%s.json" % (uid, stamp)))
+        data["updated"] = datetime.date.today().isoformat()
+        open(path, "w", encoding="utf-8", newline="\n").write(dump_like(raw, data))
+        changed[uid] = needs
+    # the building's interior summary and notes say what its ground floor now holds
+    for slug, f in B.files.items():
+        hit = False
+        for p in f["data"]["precincts"]:
+            for b in p["buildings"]:
+                uid = "D%d-%s-%s" % (B.n, slug, b["id"])
+                if uid in changed:
+                    # every service this step has ever put in the building, from its plan
+                    names = sorted({e["name"] for e in models[uid][2]["elements"] if e.get("planner") == GF_TAG})
+                    note = " Ground floor also holds (systems build, 29 Nov 2026, proposed): %s." % ", ".join(names)
+                    b["interior"] = re.sub(r" Ground floor also holds \(systems build[^)]*\): [^.]*\.", "", b.get("interior", "")) + note
+                    hit = True
+        if hit:
+            shutil.copy2(f["path"], os.path.join(bk, "D%d-%s-before-ground-floor-%s.json" % (B.n, slug, stamp)))
+            open(f["path"], "w", encoding="utf-8", newline="\n").write(dump_like(f["raw"], f["data"]))
+    print("Changed the ground floors of %d buildings (backups in backups/)." % len(changed))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("deck", type=int)
-    ap.add_argument("step", choices=["homes", "shafts", "power", "hubs"])
+    ap.add_argument("step", choices=["homes", "shafts", "power", "hubs", "groundfloor"])
     ap.add_argument("--dry", action="store_true")
     a = ap.parse_args()
     try:
@@ -347,7 +474,7 @@ def main():
     except AttributeError:
         pass
     B = Build(a.deck, a.dry)
-    {"homes": homes, "shafts": shafts, "power": power, "hubs": hubs}[a.step](B)
+    {"homes": homes, "shafts": shafts, "power": power, "hubs": hubs, "groundfloor": groundfloor}[a.step](B)
     n = B.save()
     print("%d new buildings%s." % (n if not a.dry else sum(len(f["added"]) for f in B.files.values()), " (dry run)" if a.dry else ""))
 

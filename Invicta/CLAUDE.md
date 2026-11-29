@@ -85,7 +85,8 @@ to keep in sync and no build step.
 - No stairs between decks (Jordan, 28 Nov 2026, canon): decks are joined only by fast elevators and teleport pads, in
   the Spine Atrium at the centre of every deck. Stairs are only inside buildings. One exception (Jordan, 28 Nov 2026): cargo-only teleport
   pads (no people) from the Port of Arrivals' Cargo Teleport Hall on Deck 5 straight to Deck 8. Second exception (Jordan, 28 Nov 2026): the
-  Port of Arrivals' Deck Teleport Hall (P7-06, was the Deck-Transfer Lifts), teleport pads for people to every other deck. Both are errata D13.
+  Port of Arrivals' Deck Teleport Hall (P7-06, was the Deck-Transfer Lifts), teleport pads for people to every other deck. Both are errata D13. Two more (Jordan, 29 Nov 2026, errata D14): the Cruiser Docks' Freight Teleport Hall to Ferrum (P2-05, large cargo-only pads
+  to Deck 8) and the Pilots' Quarter's Quarter Deck Teleport Hall (P5-03, pads for people to every other deck).
 - 3D look (Jordan, 28 Nov 2026): how the 3D view is drawn (textures, light, shadows, haze, glow) lives in `web/look3d.js`, with a
   "Look" picker: Realistic (laptops), Balanced (phones and tablets start here), Simple (the old flat look). Textures are drawn in
   code, so no image files or licences. It never changes shapes or Walk mode; finishes still come only from the "look" text.
@@ -116,6 +117,9 @@ to keep in sync and no build step.
   (`systems`). `python tools/systems_layers.py 5 --write` builds the capacity, structure, utilities and walk layers into
   `data/systems/D5.json` and the audit `Game/Docs/Aerion_Systems_Audit.md`; the map's Systems button draws them. Re-run it after
   any Deck 5 change (the scan warns when the layers are stale). `tools/systems_build.py` fills gaps as `proposed` (backups in `backups/`).
+  Where no land is free, `systems_build.py 5 groundfloor` puts missing daily needs (grocer, café, pharmacy, pod stop, clinic, civic
+  desk, fire and police posts, classrooms) into spare ground-floor rooms (Jordan, 29 Nov 2026), tagged `planner` in the plan. A
+  `design_rooms.py --redo` of those buildings wipes them: run the groundfloor step again afterwards.
 - Label everything. Anything without its own name gets a generic one: Street A, Warehouse 3,
   Berth 2. Real names always win.
 - Keep game data separate from website data.

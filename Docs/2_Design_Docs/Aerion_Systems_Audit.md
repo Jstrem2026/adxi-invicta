@@ -1,6 +1,6 @@
 # Deck 5 Aerion: systems audit
 
-Made by `Invicta/tools/systems_layers.py` on 2026-11-28 from the deck's design data and the thresholds in `Invicta/data/standards.json` (`systems`). The four layers are in `Invicta/data/systems/D5.json` and show on the map with the **Systems** button. Everything the layers place (sky columns, joints, substation reach, bridges) is **proposed**: an engineering layer for Jordan to check, not canon. Hull, deck outline, districts and the Spine Atrium are untouched.
+Made by `Invicta/tools/systems_layers.py` on 2026-11-29 from the deck's design data and the thresholds in `Invicta/data/standards.json` (`systems`). The four layers are in `Invicta/data/systems/D5.json` and show on the map with the **Systems** button. Everything the layers place (sky columns, joints, substation reach, bridges) is **proposed**: an engineering layer for Jordan to check, not canon. Hull, deck outline, districts and the Spine Atrium are untouched.
 
 **Target (Jordan, 28 Nov 2026):** 180,000 residents plus about 25,000 daily transients, 205,000 at peak. Sheet S5 lists a design population of 200,000; both stay on record.
 
@@ -8,8 +8,8 @@ Made by `Invicta/tools/systems_layers.py` on 2026-11-28 from the deck's design d
 
 | Check | Target | Now | |
 |---|---|---|---|
-| Beds for residents | 180,000 | 292,446 | ✅ |
-| Home floor area | 67,812,640 sq ft (6,300,000 m²) (35 m² each) | 183,442,039 sq ft (17,042,322 m²) (58.3 m² each) | ✅ |
+| Beds for residents | 180,000 | 292,115 | ✅ |
+| Home floor area | 67,812,640 sq ft (6,300,000 m²) (35 m² each) | 183,137,334 sq ft (17,014,014 m²) (58.2 m² each) | ✅ |
 | Arrivals floor area | 3,229,173 sq ft (300,000 m²) to 4,036,467 sq ft (375,000 m²) | 74,290,189 sq ft (6,901,784 m²) | ✅ |
 | Arrivals cleared per hour | 2,500 to 3,200 | 287,520 (4,792 booths and lanes) | ✅ |
 | Buildings with a height | all | 0 missing (11 roads stay at deck level) | ✅ |
@@ -21,15 +21,15 @@ Made by `Invicta/tools/systems_layers.py` on 2026-11-28 from the deck's design d
 | A second substation within 1.24 mi (2 km) (N+1) | all | nothing on one feed | ✅ |
 | Service shaft (water, waste risers) in every precinct | all | 0 missing | ✅ |
 | Street mains clear of berths and launch aprons | all | all clear | ✅ |
-| Homes with every need in a 5 and 10 minute walk | all | 18 of 97 buildings (26,359 of 292,446 residents) | ⚠️ |
+| Homes with every need in a 5 and 10 minute walk | all | 97 of 97 buildings (292,115 of 292,115 residents) | ✅ |
 
 ## 1. Capacity
 
 Beds are counted room by room from the plans with the occupancy rules in `standards.json` (`capacity.occupancy`): 1.5 people in a one-bedroom flat, 2.5 in two bedrooms, 3.5 in three, 4 to 5 in a house; a bunk room holds the bunks its description names, otherwise one per 91 sq ft (8.5 m²). Rooms repeated on several floors are counted on every floor. Hotel and hostel rooms are visitor beds. Bunks in fire stations, police posts, clinics, offices, hangars and plants are on-duty beds for crews on shift, not homes (4,116 of them).
 
-- Residents' beds: **292,446** of 180,000.
+- Residents' beds: **292,115** of 180,000.
 - Visitor beds (hotels, hostels, crew cabins): 37,358.
-- Home floor area: 183,442,039 sq ft (17,042,322 m²), 58.3 m² (628 sq ft) per resident against 35 m² (377 sq ft).
+- Home floor area: 183,137,334 sq ft (17,014,014 m²), 58.2 m² (626 sq ft) per resident against 35 m² (377 sq ft).
 - Arrivals: 38,683,107 sq ft (3,593,778 m²) of processing halls plus 35,607,083 sq ft (3,308,006 m²) of visitor rooms. Health screening and border control have room for about 4,792 booths, desks and lanes (one per 323 sq ft, 30 m², of screening and passport floor); at one person a minute each that is about 287,520 an hour, far over the 3,200 needed, so arrivals are not the limit.
 
 | Precinct | District | Residents | Visitor beds | Floor area |
@@ -39,7 +39,7 @@ Beds are counted room by room from the plans with the occupancy rules in `standa
 | P3 Guild Quarter | Atrium Plaza | 0 | 1,408 | 8,749,542 sq ft (812,859 m²) |
 | P4 Rim Gardens | Atrium Plaza | 0 | 0 | 2,215,966 sq ft (205,870 m²) |
 | P1 Cruiser Gates | Cruiser Docks | 0 | 0 | 6,290,440 sq ft (584,401 m²) |
-| P2 Fleet Stores | Cruiser Docks | 0 | 0 | 31,575,826 sq ft (2,933,490 m²) |
+| P2 Fleet Stores | Cruiser Docks | 0 | 0 | 31,593,478 sq ft (2,935,130 m²) |
 | P3 Cruiser Repair Yards | Cruiser Docks | 0 | 0 | 50,121,915 sq ft (4,656,478 m²) |
 | P4 Dock Freight | Cruiser Docks | 0 | 0 | 65,486,204 sq ft (6,083,867 m²) |
 | P5 Fleet Quarter | Cruiser Docks | 23,700 | 8 | 46,726,117 sq ft (4,340,998 m²) |
@@ -49,12 +49,12 @@ Beds are counted room by room from the plans with the occupancy rules in `standa
 | P3 Beacon | Flight Control | 0 | 0 | 7,332,172 sq ft (681,181 m²) |
 | P4 Dispatch | Flight Control | 0 | 0 | 26,952,920 sq ft (2,504,008 m²) |
 | P5 Starboard Approach | Flight Control | 0 | 0 | 9,441,403 sq ft (877,135 m²) |
-| P1 Flight School | Pilots' Quarter | 98,068 | 0 | 91,305,683 sq ft (8,482,575 m²) |
+| P1 Flight School | Pilots' Quarter | 98,047 | 0 | 91,305,683 sq ft (8,482,575 m²) |
 | P2 Simulator Halls | Pilots' Quarter | 0 | 0 | 64,748,413 sq ft (6,015,324 m²) |
 | P3 Pilots' Commons | Pilots' Quarter | 21,091 | 6,648 | 54,757,824 sq ft (5,087,168 m²) |
-| P4 Port Homes | Pilots' Quarter | 63,364 | 0 | 62,797,217 sq ft (5,834,052 m²) |
-| P5 Quarter Station | Pilots' Quarter | 0 | 1,916 | 5,646,102 sq ft (524,540 m²) |
-| P6 Starboard Homes | Pilots' Quarter | 58,495 | 0 | 61,837,862 sq ft (5,744,925 m²) |
+| P4 Port Homes | Pilots' Quarter | 63,181 | 0 | 62,797,217 sq ft (5,834,052 m²) |
+| P5 Quarter Station | Pilots' Quarter | 0 | 1,916 | 5,688,458 sq ft (528,475 m²) |
+| P6 Starboard Homes | Pilots' Quarter | 58,368 | 0 | 61,837,862 sq ft (5,744,925 m²) |
 | P2 Arrivals | Port of Arrivals | 160 | 756 | 19,277,239 sq ft (1,790,914 m²) |
 | P5 Terminals | Port of Arrivals | 0 | 0 | 60,329,677 sq ft (5,604,810 m²) |
 | P6 Concourse | Port of Arrivals | 0 | 18,581 | 52,425,489 sq ft (4,870,487 m²) |
@@ -152,7 +152,7 @@ Buildings with their own movement joint (where a sector joint runs through them)
 |---|---|---|
 | Air | 4,612 m³/s (4,100 to 5,125; 42 to 53 cfm a person) plus hangar exhaust | Hangars and port yards at negative pressure, homes and civic blocks at positive; 69 street crossings get air curtains |
 | Water | 30,750 m³ a day (40 US gal a person) plus 15,000 m³ washdown | Potable and recycled greywater loops; blackwater down the service shafts to Deck 6 Machina Waterworks and Deck 8 treatment, down the service shafts |
-| Power | 450 to 600 MW for people and hangars | Ring bus, N+1 substations every 0.9 to 1.2 mi (1.5 to 2 km); 113 critical buildings on two feeds |
+| Power | 450 to 600 MW for people and hangars | Ring bus, N+1 substations every 0.9 to 1.2 mi (1.5 to 2 km); 115 critical buildings on two feeds |
 | Data | civic fibre in every street main, mesh per sector | Flight and military net air-gapped in its own duct bank (117 buildings) |
 
 Jordan's spec sizes distribution for people and hangars at 450-600 MW. Canon Sheet S5 puts the whole deck's peacetime draw at 22.64 GW (gravity plates 6.26 GW, sky ceilings 5.30 GW, hangar operations 7.00 GW, homes and services 1.98 GW). The canon figures stand; the spec is the floor for the district substations.
@@ -167,59 +167,16 @@ Walks are measured on a 82 ft (25 m) grid along streets, plazas and parks and ro
 
 | Need | Home buildings missing it | Residents |
 |---|---|---|
-| food hall or grocer | 36 | 74,650 |
-| café or third place | 56 | 209,629 |
-| first aid or pharmacy | 57 | 180,579 |
-| transit stop or lift | 75 | 258,274 |
-| medical clinic | 39 | 127,399 |
-| school or training hall | 13 | 39,229 |
+| food hall or grocer | 0 | 0 |
+| café or third place | 0 | 0 |
+| first aid or pharmacy | 0 | 0 |
+| transit stop or lift | 0 | 0 |
+| medical clinic | 0 | 0 |
+| school or training hall | 0 | 0 |
 | park or greenway | 0 | 0 |
-| civic or orientation office | 65 | 201,354 |
-| fire station or post | 71 | 242,404 |
-| police post | 71 | 258,375 |
+| civic or orientation office | 0 | 0 |
+| fire station or post | 0 | 0 |
+| police post | 0 | 0 |
 
-1 home buildings would pass if a hazard could be crossed: they need a pedestrian bridge.
-
-Home buildings missing the most:
-
-- Armorers' Lodge (`D5-strike-hangars-P2-17`, 11,004 residents): café or third place, first aid or pharmacy, transit stop or lift, medical clinic, school or training hall, civic or orientation office, fire station or post, police post.
-- Duty Crew Lodge 2 (`D5-strike-hangars-P8-10`, 6,304 residents): café or third place, first aid or pharmacy, transit stop or lift, medical clinic, school or training hall, civic or orientation office, fire station or post, police post.
-- Duty Crew Lodge 1 (`D5-strike-hangars-P8-09`, 5,244 residents): café or third place, first aid or pharmacy, transit stop or lift, medical clinic, school or training hall, civic or orientation office, fire station or post, police post.
-- Apartment Block 2 (`D5-pilots-quarter-P4-22`, 4,554 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Garden Court 4 (`D5-pilots-quarter-P6-31`, 3,848 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Apartment Block 6 (`D5-pilots-quarter-P4-38`, 3,510 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, school or training hall, civic or orientation office, fire station or post, police post.
-- Garden Court 6 (`D5-pilots-quarter-P4-39`, 3,216 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Pilots' Towers 1 (`D5-pilots-quarter-P4-01`, 2,972 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Pilots' Towers 2 (`D5-pilots-quarter-P4-02`, 2,848 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Garden Court 2 (`D5-pilots-quarter-P4-23`, 2,628 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Trainee Flats (`D5-pilots-quarter-P6-09`, 1,668 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Terrace Row 5 (`D5-pilots-quarter-P6-37`, 1,368 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, school or training hall, civic or orientation office, fire station or post, police post.
-- Apartment Block 3 (`D5-pilots-quarter-P4-26`, 1,305 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Garden Court 5 (`D5-pilots-quarter-P4-35`, 908 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, school or training hall, civic or orientation office, fire station or post, police post.
-- Garden Apartments 3 (`D5-pilots-quarter-P6-08`, 860 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Crew Terraces 2 (`D5-pilots-quarter-P4-12`, 620 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, school or training hall, civic or orientation office, fire station or post, police post.
-- Terrace Row 4 (`D5-pilots-quarter-P6-33`, 412 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Family Courts 1 (`D5-pilots-quarter-P6-10`, 305 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Terrace Row 2 (`D5-pilots-quarter-P4-25`, 256 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Courtyard Homes 2 (`D5-pilots-quarter-P4-09`, 230 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Crew Terraces 3 (`D5-pilots-quarter-P4-13`, 184 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Terrace Row 1 (`D5-pilots-quarter-P6-21`, 184 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Crew Terraces 1 (`D5-pilots-quarter-P4-11`, 148 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Row Houses 1 (`D5-pilots-quarter-P6-13`, 148 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Row Houses 2 (`D5-pilots-quarter-P6-14`, 148 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Apartment Block 4 (`D5-pilots-quarter-P6-30`, 10,938 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, civic or orientation office, fire station or post, police post.
-- Apartment Block 5 (`D5-pilots-quarter-P6-34`, 9,642 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, civic or orientation office, fire station or post, police post.
-- Cadet House 9 (`D5-pilots-quarter-P1-34`, 9,163 residents): café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Terrace Row 5 (`D5-pilots-quarter-P4-37`, 4,304 residents): food hall or grocer, café or third place, transit stop or lift, school or training hall, civic or orientation office, fire station or post, police post.
-- Garden Court 5 (`D5-pilots-quarter-P6-35`, 4,264 residents): food hall or grocer, café or third place, transit stop or lift, school or training hall, civic or orientation office, fire station or post, police post.
-- Apartment Block 5 (`D5-pilots-quarter-P4-34`, 4,080 residents): food hall or grocer, café or third place, first aid or pharmacy, medical clinic, civic or orientation office, fire station or post, police post.
-- Cadet House 1 (`D5-pilots-quarter-P1-18`, 3,016 residents): café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Family Apartments 3 (`D5-pilots-quarter-P4-07`, 2,744 residents): café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Trainee Halls 2 (`D5-pilots-quarter-P1-09`, 2,565 residents): café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Trainee Halls 1 (`D5-pilots-quarter-P1-08`, 1,512 residents): café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Instructors' Apartments (`D5-pilots-quarter-P1-11`, 1,305 residents): café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Senior Pilots' Villas (`D5-pilots-quarter-P4-14`, 1,275 residents): food hall or grocer, café or third place, transit stop or lift, school or training hall, civic or orientation office, fire station or post, police post.
-- Garden Court 4 (`D5-pilots-quarter-P4-31`, 292 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, civic or orientation office, fire station or post, police post.
-- Courtyard Homes 1 (`D5-pilots-quarter-P4-08`, 275 residents): café or third place, first aid or pharmacy, transit stop or lift, medical clinic, civic or orientation office, fire station or post, police post.
-- Garden Court 2 (`D5-pilots-quarter-P6-23`, 256 residents): food hall or grocer, café or third place, first aid or pharmacy, transit stop or lift, civic or orientation office, fire station or post, police post.
+0 home buildings would pass if a hazard could be crossed: they need a pedestrian bridge.
 
