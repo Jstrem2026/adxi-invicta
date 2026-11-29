@@ -156,7 +156,7 @@ async function load() {
   route();
 }
 function index() {
-  IX = { decks: {}, districts: {}, psets: {}, precincts: {}, buildings: {} };
+  IX = { decks: {}, districts: {}, psets: {}, precincts: {}, buildings: {}, shared: {} };
   CAT = Object.fromEntries((D.model.categories || []).map(c => [c.key, c]));
   for (const d of D.model.decks) {
     IX.decks[d.n] = d;
@@ -166,7 +166,10 @@ function index() {
     IX.psets[did] = ps;
     for (const p of ps.precincts) {
       p.district_id = did; IX.precincts[p.uid] = p;
-      for (const b of p.buildings) { b.precinct_uid = p.uid; IX.buildings[b.uid] = b; }
+      for (const b of p.buildings) {
+        b.precinct_uid = p.uid; IX.buildings[b.uid] = b;
+        if (b.shared_design) (IX.shared[p.deck + ":" + b.shared_design] = IX.shared[p.deck + ":" + b.shared_design] || []).push(b.uid);
+      }
     }
   }
 }
@@ -1054,8 +1057,21 @@ function blockView(puid, bid) {
 function fileSrc(rel) {
   return window.ADXI_STATIC ? "file/" + rel.split("/").map(encodeURIComponent).join("/") : "/file?path=" + encodeURIComponent(rel);
 }
+// Shared designs (Jordan, 29 Nov 2026: "More buildings should share the same design"): buildings with the same
+// shared_design (data/shared_designs.json, tools/shared_designs.py) share one look and one concept image.
+function sharedName(id) { return id.split("-").map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(" "); }
+function sharedOf(uid, b) {
+  const p = IX.precincts[b.precinct_uid];
+  return b.shared_design && p ? (IX.shared[p.deck + ":" + b.shared_design] || []) : [];
+}
 function conceptBlock(uid, b) {
-  const list = (((D.concepts || {}).buildings || {})[uid] || []).slice();
+  const all = (D.concepts || {}).buildings || {};
+  let list = (all[uid] || []).slice(), from = null;
+  if (!list.length) {
+    // no art of its own: show the art of another building with the same shared design
+    const m = sharedOf(uid, b).find(u => u !== uid && (all[u] || []).length);
+    if (m) { list = all[m].slice(0, 1); from = IX.buildings[m]; }
+  }
   // Concept art first (people's uploads and the AI concept images, Jordan 28 Nov 2026), then the
   // The near-black render made from the 3D plan (b.concept_render) is no longer shown: Jordan, 29 Nov 2026,
   // "This doesn't make any sense". The render files and the field stay in the data.
@@ -1063,7 +1079,8 @@ function conceptBlock(uid, b) {
   if (!list.length && !add) return "";
   return `<h3>Concept art</h3>
     ${list.map(c => `<figure class="concept"><a href="${fileSrc(c.file)}" target="_blank" rel="noopener"><img src="${fileSrc(c.file)}" alt="${esc(c.title || "Concept art")}" loading="lazy"></a>
-      <figcaption><span class="concept-tag">CONCEPT · not canon</span> ${esc(c.title || "")} <span class="small muted">by ${esc(c.by || "a helper")}${c.added ? ", " + esc(c.added) : ""}</span>${window.adxiDeleteConcept && !c.render ? ` <button class="concept-del" onclick="adxiDeleteConcept('${uid}', '${esc(c.file)}', '${esc(b.id)} ${esc(b.name).replace(/'/g, "")}')">Delete</button>` : ""}</figcaption></figure>`).join("")}
+      <figcaption><span class="concept-tag">CONCEPT · not canon</span> ${esc(c.title || "")} <span class="small muted">by ${esc(c.by || "a helper")}${c.added ? ", " + esc(c.added) : ""}</span>${window.adxiDeleteConcept && !c.render && !from ? ` <button class="concept-del" onclick="adxiDeleteConcept('${uid}', '${esc(c.file)}', '${esc(b.id)} ${esc(b.name).replace(/'/g, "")}')">Delete</button>` : ""}</figcaption></figure>`).join("")}
+    ${from ? `<div class="small muted">Shared design: this is the ${esc(sharedName(b.shared_design))} image, from <a href="#/building/${from.uid}">${esc(from.name)}</a>. Every building with this design shares it.</div>` : ""}
     ${list.length ? "" : `<div class="small muted">No concept art yet.</div>`}${add}`;
 }
 // Copy helpers for the building panel.
@@ -1208,6 +1225,7 @@ function buildingView(uid) {
       <div>Footprint</div><div>${sz ? dims(sz[0], sz[1]) : r ? dims(w, h) : ND}${b.bay_count ? ` <span class="small muted">each, × ${b.bay_count}</span>` : ""}</div>
       ${r && sz && !b.bays_km && (Math.abs(w - sz[0]) > 15 && Math.abs(w - sz[1]) > 15) ? `<div>Drawn</div><div class="sev-warning">${dims(w, h)}</div>` : ""}
       <div>Used for</div><div><i class="swatch" style="background:${catOf(b).fill};border-color:${catOf(b).edge}"></i> ${esc(catOf(b).label)}${b.category_auto ? ` <span class="small muted">(from its name)</span>` : ""}</div>
+      ${b.shared_design ? `<div>Shared design</div><div>${esc(sharedName(b.shared_design))} <span class="small muted">(used by ${sharedOf(uid, b).length} buildings on this deck; same look and concept image, own footprint and rooms)</span></div>` : ""}
       <div>Shape</div><div>${b.shape ? esc(b.shape) : b.bays_km ? "a row of bays" : "rectangle"}</div>
       <div>Ground area</div><div>${b.footprint_km2 != null ? area(b.footprint_km2) : ND}${b.holes_km ? ` <span class="small muted">(courtyard not counted)</span>` : ""}</div>
       <div>Listed as</div><div>${esc(b.size_text || "")}</div>

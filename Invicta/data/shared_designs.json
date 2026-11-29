@@ -1,0 +1,468 @@
+{
+ "schema": "invicta-atlas/shared-designs@1",
+ "about": "Shared designs (Jordan, 29 Nov 2026: \"More buildings should share the same design\"). One standard design (look, structure, one concept image) used by many buildings; each keeps its own footprint, storeys and room plan. First design whose 'match' regex finds the building name wins; 'one_off' rules keep landmarks as their own design. Used by tools/shared_designs.py.",
+ "decks": {
+  "5": {
+   "city": "Aerion",
+   "designs": [
+    {
+     "id": "one-off",
+     "name": "One-off landmark",
+     "about": "Landmarks keep their own design.",
+     "match": [
+      "^Governor's (Hall|Garden)$",
+      "^Wing Memorial Garden$",
+      "^Hall of Arrivals$",
+      "^The Beacon$",
+      "^Aerion Flight Museum$",
+      "^Grand Port Hotel$",
+      "Teleport Hall",
+      "^Rescue Coordination Centre$",
+      "^Quarter Hospital$",
+      "^Aerion Drone Depot$"
+     ],
+     "one_off": true
+    },
+    {
+     "id": "pod-stop",
+     "name": "Pod Stop",
+     "about": "A covered pod platform with a drone-stocked food kiosk and a first-aid point.",
+     "match": [
+      "Pod Stop( (\\d+|[A-Z]))?$",
+      "Pod (&|and) Taxi Rank$"
+     ]
+    },
+    {
+     "id": "street",
+     "name": "Street",
+     "about": "A paved street, road or walk at deck level.",
+     "match": [
+      "(Boulevard|Road|Walk|Streets|lanes|Taxiway)( (\\d+|[A-Z]))?$"
+     ],
+     "kinds": [
+      "transport"
+     ]
+    },
+    {
+     "id": "keelway-station",
+     "name": "Keelway Station",
+     "about": "A Keelway or Cross-line stop with platforms, a concourse and turnstiles.",
+     "match": [
+      "Station$",
+      "Station Entrance$",
+      "Cross-Line Stop$"
+     ],
+     "kinds": [
+      "transport"
+     ]
+    },
+    {
+     "id": "service-shaft",
+     "name": "Service Shaft",
+     "about": "A service shaft with water risers, power and data running down to the service layer.",
+     "match": [
+      "Service Shaft( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "utility-plant",
+     "name": "Utility Plant",
+     "about": "A neighbourhood plant for power, cooling and water, with its substation.",
+     "match": [
+      "Utility Plant( (\\d+|[A-Z]))?$",
+      "^Service Plant$"
+     ]
+    },
+    {
+     "id": "emergency-post",
+     "name": "Emergency Post",
+     "about": "A small post with a fire appliance, paramedics and responder drones.",
+     "match": [
+      "Emergency Post( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "fire-station",
+     "name": "Fire Station",
+     "about": "A fire and rescue station with engine bays, crew quarters and a drill yard.",
+     "match": [
+      "Fire Station( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "police-post",
+     "name": "Police Post",
+     "about": "A police or guard post with a front desk, offices and holding rooms.",
+     "match": [
+      "(Police Post|Guard Post|Police Station|Guard Station|Border Post)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "clinic",
+     "name": "Clinic",
+     "about": "A clinic or first-aid post with a waiting room and treatment rooms.",
+     "match": [
+      "(Clinic|First Aid Post|Health Centre|Medical Centre|Port Health)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "rack-hall",
+     "name": "Rack Hall",
+     "about": "A tall hangar where strike craft stand in racks, served by lifts to the launch shafts.",
+     "match": [
+      "Rack Hall( (\\d+|[A-Z]))?$",
+      "Drone Racks$"
+     ]
+    },
+    {
+     "id": "launch-shafts",
+     "name": "Launch Shaft Group",
+     "about": "A group of four launch shafts with their doors and catapults.",
+     "match": [
+      "^Launch Shafts "
+     ]
+    },
+    {
+     "id": "munitions",
+     "name": "Munitions Store",
+     "about": "A hardened, bermed store for munitions, with blast doors.",
+     "match": [
+      "(Munitions Bunker|Magazine|Bomb Store|Cannon Round Store|Countermeasure Store)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "workshop",
+     "name": "Workshop Hall",
+     "about": "A workshop hall with benches, test rigs and an overhead crane.",
+     "match": [
+      "(Engine|Airframe|Turret|Canopy and Seat|Engine Module|Weapons Fit|Weapons Assembly|Fuel Cell|Shaft Door|Shaft Maintenance|Vehicle|Maintenance) (Shop|Shops|Workshop)$",
+      "(Lab|Workshops)$"
+     ]
+    },
+    {
+     "id": "repair-hall",
+     "name": "Repair Hall",
+     "about": "A high repair or treatment hall for craft, with cradles and gantries.",
+     "match": [
+      "(Paint & Refit|Craft Paint Hall|Craft Wash Hall|Coatings Hall|Module Repair Hall|Engine Test Hall|Shield Calibration Hall|Damage Triage Bay|Drone Repair Bay)$"
+     ]
+    },
+    {
+     "id": "hangar",
+     "name": "Hangar",
+     "about": "A large craft hangar with full-width doors and a service apron.",
+     "match": [
+      "(Repair Hangar|Rebuild Hangar|Owner Hangars|Evacuation Craft Hangar|Training Hangar|Arrival hangar)( (\\d+|[A-Z]))?$",
+      "^(Corvette Service|Frigate Service Yard|Repair Yard)$"
+     ]
+    },
+    {
+     "id": "works-shed",
+     "name": "Works Shed",
+     "about": "A plain steel shed with roller doors for small jobs, parts and stores.",
+     "match": [
+      "(Shed)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "warehouse",
+     "name": "Warehouse",
+     "about": "A warehouse with racking, loading docks and a small office.",
+     "match": [
+      "(Warehouse|Cold Store|Parts Store|Plate Store|Gauge Store|Kit Store|Repair Parts Depot|Yard Stores|Cargo Sorting Hub|Container Yard)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "tank-farm",
+     "name": "Tank Farm",
+     "about": "Bunded storage tanks for fuel, propellant, water or air, with a pump house.",
+     "match": [
+      "(Fuel Farm|Tank Farm|Fuel Depot|Fuel Cell Farm|Water and Air Tanks)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "vehicle-depot",
+     "name": "Vehicle Depot",
+     "about": "A depot with parking bays and a workshop for ground vehicles, drones or pods.",
+     "match": [
+      "Depot( (\\d+|[A-Z]))?$",
+      "^(Truck|Tug) Park$"
+     ]
+    },
+    {
+     "id": "sensor-hall",
+     "name": "Sensor Hall",
+     "about": "A hall of radar, antenna and radio equipment.",
+     "match": [
+      "(Sensor Hall|Antenna Plant|Radio Hub|Communications Centre)$"
+     ]
+    },
+    {
+     "id": "catapult-plant",
+     "name": "Catapult Plant",
+     "about": "The power plant for a wing's launch catapults.",
+     "match": [
+      "Catapult Plant$"
+     ]
+    },
+    {
+     "id": "crew-lockers",
+     "name": "Crew Lockers",
+     "about": "Changing rooms and lockers for a wing's deck crews.",
+     "match": [
+      "Crew Lockers$"
+     ]
+    },
+    {
+     "id": "control-room",
+     "name": "Control Building",
+     "about": "A control building with a control room, screens and offices.",
+     "match": [
+      "(Control|Control Centre|Control Room|Operations Centre|Operations|Ops|Traffic Desk)$"
+     ]
+    },
+    {
+     "id": "ready-hall",
+     "name": "Crew Hall",
+     "about": "A crew hall with ready rooms, briefing rooms, lockers and a canteen.",
+     "match": [
+      "Ready Hall$",
+      "Ready Rooms$",
+      "'( Rest)? Hall$",
+      "^(Debrief Hall|Wing Command|Staff Centre|Centre)$",
+      "^Dispatch Centre$"
+     ]
+    },
+    {
+     "id": "training-annex",
+     "name": "Training Annex",
+     "about": "A small teaching building with briefing and simulator rooms.",
+     "match": [
+      "(Briefing Annex|Simulator Annex|Briefing Rooms|Planning Rooms)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "office-block",
+     "name": "Office Block",
+     "about": "An office block with open offices, meeting rooms and a lobby.",
+     "match": [
+      "(Offices|Office|Annex|Admin|Forwarders|Liaison Office|Board)( (\\d+|[A-Z]))?$",
+      "^Licensing (Hall|& Permits)$"
+     ]
+    },
+    {
+     "id": "cadet-house",
+     "name": "Cadet House",
+     "about": "A residential hall for trainees, with bunk rooms, study rooms and a common room.",
+     "match": [
+      "(Cadet House|Trainee Halls)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "apartment-block",
+     "name": "Apartment Block",
+     "about": "A block of flats round a courtyard garden.",
+     "match": [
+      "(Apartment Block|Apartments|Trainee Flats|Hangar Lofts)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "apartment-tower",
+     "name": "Apartment Tower",
+     "about": "A slim apartment tower with lit balconies.",
+     "match": [
+      "Towers( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "courtyard-homes",
+     "name": "Courtyard Homes",
+     "about": "Two-storey homes round a shared garden court.",
+     "match": [
+      "(Garden Court|Family Courts|Courtyard Homes)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "terraced-houses",
+     "name": "Terraced Houses",
+     "about": "A row of two-storey houses with small gardens.",
+     "match": [
+      "(Terrace Row|Terraces|Row Houses)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "crew-lodge",
+     "name": "Crew Lodge",
+     "about": "A lodge of bunk rooms for crews between shifts, with a canteen.",
+     "match": [
+      "(Lodge|Hostel|Inn|Crew Rest)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "hotel",
+     "name": "Hotel",
+     "about": "A hotel with a lobby, restaurant and guest rooms.",
+     "match": [
+      "Hotel( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "neighbourhood-school",
+     "name": "Neighbourhood School",
+     "about": "A school with classrooms round a playground.",
+     "match": [
+      "(Neighbourhood School|Primary School|^School)( (\\d+|[A-Z]))?$",
+      "Homes School$"
+     ]
+    },
+    {
+     "id": "library",
+     "name": "Library",
+     "about": "A small library with a reading room and stacks.",
+     "match": [
+      "Library$"
+     ]
+    },
+    {
+     "id": "simulator-hall",
+     "name": "Simulator Hall",
+     "about": "A hall of flight or bridge simulators.",
+     "match": [
+      "Simulator( Hall)?$"
+     ]
+    },
+    {
+     "id": "corner-shops",
+     "name": "Corner Shops",
+     "about": "A row of small shops and cafés over a lit arcade.",
+     "match": [
+      "(Shops|Neighbourhood Hub|Shop Arcade|Market|Market Hall|Chandlery)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "canteen",
+     "name": "Canteen",
+     "about": "A canteen or mess hall with a servery and long tables.",
+     "match": [
+      "(Canteen|Mess Hall|Commissary|Rim Cafés|Restaurants? Row)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "lounge",
+     "name": "Lounge",
+     "about": "A lounge or club with seating, a bar and screens.",
+     "match": [
+      "(Lounge|Lounges|Club|Arcade|Theatre)$"
+     ]
+    },
+    {
+     "id": "pavilion",
+     "name": "Pavilion",
+     "about": "A light pavilion with kiosks, seating and a help desk.",
+     "match": [
+      "Pavilion( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "garden",
+     "name": "Garden",
+     "about": "A planted garden with paths, lawns, benches and lamp posts.",
+     "match": [
+      "(Pocket Park|Garden|Gardens|Lawn|Green)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "park",
+     "name": "Park",
+     "about": "A neighbourhood park with lawns, trees, a playground and paths.",
+     "match": [
+      "Park( (\\d+|[A-Z]))?$"
+     ],
+     "kinds": [
+      "park"
+     ]
+    },
+    {
+     "id": "sports-field",
+     "name": "Sports Field",
+     "about": "An open field for sport, drill and training.",
+     "match": [
+      "(Training Field|Sports Field|Parade Ground)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "square",
+     "name": "Square",
+     "about": "A paved public square with trees, benches and lamp posts.",
+     "match": [
+      "(Plaza|Square|Court|Forecourt|Overlook)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "apron",
+     "name": "Apron",
+     "about": "An open paved apron for craft to taxi, park, arm or queue.",
+     "match": [
+      "(Apron|Open Bay|Flight Line)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "work-yard",
+     "name": "Work Yard",
+     "about": "An open work yard with tie-downs, floodlights and a small control hut.",
+     "match": [
+      "(Work Yard|Module Yard|Stores Yard|Gate Yard|Salvage Yard|Container Stacks)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "quay",
+     "name": "Quay",
+     "about": "An open quay with crane rails for loading stores into ships.",
+     "match": [
+      "(Quay Yard|Supply Quay)( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "antenna-field",
+     "name": "Antenna Field",
+     "about": "A field of antenna masts and dishes.",
+     "match": [
+      "Antenna Field( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "blast-berm",
+     "name": "Blast Berm",
+     "about": "An earth and void-ore berm that shields neighbours from a blast.",
+     "match": [
+      "Blast Berm( (\\d+|[A-Z]))?$"
+     ]
+    },
+    {
+     "id": "crew-airlocks",
+     "name": "Crew Airlocks",
+     "about": "A row of crew airlocks through the hull.",
+     "match": [
+      "Crew Airlocks$"
+     ]
+    },
+    {
+     "id": "guard-berth",
+     "name": "Guard Berth",
+     "about": "A berth for guard craft at a hull door.",
+     "match": [
+      "Guard Berth$"
+     ]
+    },
+    {
+     "id": "cruiser-gate",
+     "name": "Cruiser Gate",
+     "about": "A gate in the hull for escort cruisers.",
+     "match": [
+      "^Cruiser Gate( (\\d+|[A-Z]))?$"
+     ]
+    }
+   ]
+  }
+ }
+}
