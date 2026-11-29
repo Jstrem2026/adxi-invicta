@@ -60,14 +60,14 @@ Streets: Quay Road, 131 ft (40 m); F41 Street, 98 ft (30 m); F45 Street, 98 ft (
 | Quay Yard 13 | 1,394 × 1,640 ft (425 × 500 m) | **Canon** · open quay with cranes and stacked stores | D5F4P1B10A2 |
 | Quay Yard 14 | 823 × 492 ft (251 × 150 m) | **Canon** · open quay with cranes and stacked stores | D5F4P1B11A3 |
 | Quay Yard 15 | 2,444 × 2,034 ft (745 × 620 m) | **Canon** · open quay with cranes and stacked stores | D5F4P1B14A3 |
-| Cruiser Gates Emergency Post 1 | 131 × 210 ft (40 × 64 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
-| Cruiser Gates Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Cruiser Gates Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Cruiser Gates Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Cruiser Gates Pod Stop 4 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Cruiser Gates Pod Stop 5 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Cruiser Gates Pod Stop 6 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Cruiser Gates Pod Stop 7 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Gates Emergency Post 1 | 131 × 210 ft (40 × 64 m) | **Canon** · city review (Jordan, 29 Nov 2026) · emergency post (city review: every building within reach of fire and medical response) |  |
+| Cruiser Gates Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Gates Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Gates Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Gates Pod Stop 4 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Gates Pod Stop 5 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Gates Pod Stop 6 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Gates Pod Stop 7 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P2 · Fleet Stores — F34 to F38, lanes T–Y
 
@@ -100,10 +100,10 @@ Streets: Stores Road, 98 ft (30 m); F36 Street, 98 ft (30 m).
 | Stores Shed 6 | 1,394 × 1,276 ft (425 × 389 m) | **Canon** · covered store for fleet supplies | D5F4P2B12A3 |
 | Stores Yard 6 | 1,444 × 804 ft (440 × 245 m) | **Canon** · open stacking yard | D5F4P2B13A2 |
 | Stores Shed 7 | 1,444 × 1,404 ft (440 × 428 m) | **Canon** · covered store for fleet supplies | D5F4P2B15A3 |
-| Fleet Stores Emergency Post 1 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
-| Fleet Stores Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Fleet Stores Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Fleet Stores Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Fleet Stores Emergency Post 1 | 210 × 131 ft (64 × 40 m) | **Canon** · city review (Jordan, 29 Nov 2026) · emergency post (city review: every building within reach of fire and medical response) |  |
+| Fleet Stores Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Fleet Stores Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Fleet Stores Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P3 · Cruiser Repair Yards — F48 to F55, lanes T–Y
 
@@ -145,13 +145,13 @@ Streets: Yard Road, 131 ft (40 m); F50 Street, 98 ft (30 m); Cross-line, 164 ft 
 | Module Yard 9 | 1,394 × 912 ft (425 × 278 m) | **Canon** · open yard for modules waiting for repair | D5F4P3B16A2 |
 | Repair Shed 9 | 1,798 × 1,929 ft (548 × 588 m) | **Canon** · covered workshop | D5F4P3B18A2 |
 | Module Yard 10 | 1,798 × 1,841 ft (548 × 561 m) | **Canon** · open yard for modules waiting for repair | D5F4P3B20A3 |
-| Cruiser Repair Yards Emergency Post 1 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
-| Cruiser Repair Yards Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Cruiser Repair Yards Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Cruiser Repair Yards Pod Stop 3 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Cruiser Repair Yards Pod Stop 4 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Cruiser Repair Yards Pod Stop 5 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Cruiser Repair Yards Pod Stop 6 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Repair Yards Emergency Post 1 | 210 × 131 ft (64 × 40 m) | **Canon** · city review (Jordan, 29 Nov 2026) · emergency post (city review: every building within reach of fire and medical response) |  |
+| Cruiser Repair Yards Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Repair Yards Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Repair Yards Pod Stop 3 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Repair Yards Pod Stop 4 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Repair Yards Pod Stop 5 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Repair Yards Pod Stop 6 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P4 · Dock Freight — F34 to F42, lanes M–S
 
@@ -195,14 +195,14 @@ Streets: Keelway, 328 ft (100 m); Freight Road, 131 ft (40 m); F36 Street, 98 ft
 | Container Stacks 10 | 1,444 × 1,175 ft (440 × 358 m) | **Canon** · stacked containers in transit | D5F4P4B17A3 |
 | Freight Shed 10 | 2,126 × 1,936 ft (648 × 590 m) | **Canon** · covered freight store | D5F4P4B19A3 |
 | Container Stacks 11 | 2,083 × 1,870 ft (635 × 570 m) | **Canon** · stacked containers in transit | D5F4P4B21A3 |
-| Dock Freight Emergency Post 1 | 131 × 210 ft (40 × 64 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
-| Dock Freight Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Dock Freight Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Dock Freight Pod Stop 3 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Dock Freight Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Dock Freight Pod Stop 5 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Dock Freight Pod Stop 6 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Dock Freight Emergency Post 2 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
+| Dock Freight Emergency Post 1 | 131 × 210 ft (40 × 64 m) | **Canon** · city review (Jordan, 29 Nov 2026) · emergency post (city review: every building within reach of fire and medical response) |  |
+| Dock Freight Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Dock Freight Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Dock Freight Pod Stop 3 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Dock Freight Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Dock Freight Pod Stop 5 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Dock Freight Pod Stop 6 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Dock Freight Emergency Post 2 | 210 × 131 ft (64 × 40 m) | **Canon** · city review (Jordan, 29 Nov 2026) · emergency post (city review: every building within reach of fire and medical response) |  |
 
 ## P5 · Fleet Quarter — F42 to F48, lanes M–S
 
@@ -244,9 +244,9 @@ Streets: Keelway, 328 ft (100 m); Fleet Road, 131 ft (40 m); F45 Street, 98 ft (
 | Crew Garden 9 | 2,178 × 1,870 ft (664 × 570 m) | **Canon** · garden for crews ashore · shape: rounded corners | D5F4P5B13A3 |
 | Fleet Offices 10 | 3,084 × 2,444 ft (940 × 745 m) | **Canon** · offices for the fleet's shore staff · shape: courtyard | D5F4P5B14A3 |
 | Crew Garden 10 | 1,444 × 1,381 ft (440 × 421 m) | **Canon** · garden for crews ashore · shape: rounded corners | D5F4P5B15A3 |
-| Fleet Quarter Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Fleet Quarter Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Fleet Quarter Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Fleet Quarter Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Fleet Quarter Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Fleet Quarter Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P6 · Dockside — F48 to F55, lanes M–S
 

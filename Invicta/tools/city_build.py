@@ -7,6 +7,8 @@ functions like a realistic city with the addition of science fiction technology"
                                              drones, paramedics) until every building is within reach of both
     python tools/city_build.py 5 nurseries   day nursery rooms in spare ground-floor flats of the biggest home buildings,
                                              until there are places for the target share of under-fives
+    python tools/city_build.py 5 fixups      the last workplaces: a staff room gains a first-aid point or canteen counter,
+                                             a spare duplicate room becomes a pod stop
     python tools/city_build.py 5 drones      the canon deck drone depot beside the Atrium Plaza (Sheet S5), if missing
     add --dry to see what it would add.
 
@@ -19,6 +21,7 @@ and the scan.
 import argparse
 import json
 import os
+import re
 import sys
 
 from shapely.geometry import Point
@@ -346,16 +349,87 @@ def nurseries(B):
             open(f["path"], "w", encoding="utf-8", newline="\n").write(SB.dump_like(f["raw"], f["data"]))
 
 
+ADD_FIRST_AID = (" and first-aid point", " It also holds a first-aid cabinet, a defibrillator and an emergency call point that "
+                 "sends the nearest medical responder drone.")
+ADD_FOOD = (" and canteen", " A drone-stocked canteen counter here sells hot meals and drinks round the clock.")
+HOST_ROOM = re.compile(r"crew|staff|rest|break|lounge|front desk|reception|office|control room|waiting|mess|keepers|ready", re.I)
+KEEP_ROOM = re.compile(r"toilet|corridor|stair|lift|core|plant|shaft|lobby|entrance|cell|holding|airlock", re.I)
+
+
+def fixups(B):
+    """The last few workplaces with no room for a stop beside them: a staff room gains a first-aid point or a canteen
+    counter (its own use stays), and a spare duplicate room becomes a pod stop at the kerb."""
+    import datetime
+    import shutil
+    rows, _ = C.workplaces(B.D, bridges())
+    fails = [r for r in rows if r["missing"] and not r["inside_hazard"]]
+    print("%d workplaces still miss a need." % len(fails))
+    changed = {}
+    for r in fails:
+        path = os.path.join(APP, "data", "models", r["uid"] + ".json")
+        if not os.path.isfile(path):
+            continue
+        raw = open(path, encoding="utf-8").read()
+        m = json.loads(raw)
+        l1 = [e for e in m["elements"] if e.get("type") == "room" and e.get("outline_m")
+              and (e.get("level") == "L1" or (isinstance(e.get("levels"), list) and "L1" in e["levels"]))]
+        done = []
+        for need in r["missing"]:
+            if need in ("first_aid", "food"):
+                add = ADD_FIRST_AID if need == "first_aid" else ADD_FOOD
+                host = next((e for e in l1 if HOST_ROOM.search(e["name"]) and not KEEP_ROOM.search(e["name"])), None) \
+                    or next((e for e in l1 if not KEEP_ROOM.search(e["name"])), None)
+                if host:
+                    host.setdefault("was", host["name"])
+                    host["name"] += add[0]
+                    host["about"] = host.get("about", "") + add[1]
+                    host["planner"], host["status"] = TAG, "canon"
+                    done.append(need)
+            elif need == "transit":
+                names = [e["name"] for e in l1]
+                dup = next((e for e in l1 if names.count(e["name"]) >= 2 and not KEEP_ROOM.search(e["name"])), None)
+                if dup:
+                    dup["was"], dup["name"], dup["planner"], dup["status"] = dup["name"], STOP_ROOMS[0][0], TAG, "canon"
+                    dup["about"] = STOP_ROOMS[0][1].replace("hall's", "building's")
+                    done.append(need)
+        if done:
+            changed[r["uid"]] = (path, raw, m, done)
+            print("  %s (%s): %s" % (r["name"], r["uid"], ", ".join(done)))
+        else:
+            print("  nothing to convert in %s (%s)" % (r["name"], r["uid"]))
+    if B.dry or not changed:
+        return
+    stamp = datetime.datetime.now().strftime("%Y-%m-%d-%H%M")
+    bk = os.path.join(APP, "backups")
+    for uid, (path, raw, m, done) in changed.items():
+        shutil.copy2(path, os.path.join(bk, "%s-before-city-review-%s.json" % (uid, stamp)))
+        m["updated"] = datetime.date.today().isoformat()
+        open(path, "w", encoding="utf-8", newline="\n").write(SB.dump_like(raw, m))
+    words = {"first_aid": "a first-aid point", "food": "a canteen counter", "transit": "a pod stop at its kerb"}
+    for slug, f in B.files.items():
+        hit = False
+        for p in f["data"]["precincts"]:
+            for b in p["buildings"]:
+                uid = "D%d-%s-%s" % (B.n, slug, b["id"])
+                if uid in changed:
+                    what = " and ".join(words[k] for k in changed[uid][3])
+                    b["interior"] = b.get("interior", "") + " Ground floor also holds (city review, 29 Nov 2026, canon): %s." % what
+                    hit = True
+        if hit:
+            shutil.copy2(f["path"], os.path.join(bk, "D%d-%s-before-city-review-%s.json" % (B.n, slug, stamp)))
+            open(f["path"], "w", encoding="utf-8", newline="\n").write(SB.dump_like(f["raw"], f["data"]))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("deck", type=int)
-    ap.add_argument("step", choices=["stops", "emergency", "drones", "nurseries"])
+    ap.add_argument("step", choices=["stops", "emergency", "drones", "nurseries", "fixups"])
     ap.add_argument("--dry", action="store_true")
     a = ap.parse_args()
     B = SB.Build(a.deck, a.dry)
     B.D.load_rooms()
     SY.beds(B.D)
-    {"stops": stops, "emergency": emergency, "drones": drones, "nurseries": nurseries}[a.step](B)
+    {"stops": stops, "emergency": emergency, "drones": drones, "nurseries": nurseries, "fixups": fixups}[a.step](B)
     n = B.save()
     print("Added %d buildings." % (n or 0))
 

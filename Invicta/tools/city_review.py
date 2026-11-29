@@ -66,6 +66,7 @@ def review(n):
         "nursery": {"rooms": nurse, "places": nurse * S["children_per_nursery_room"],
                     "children": round(T["residents"] * S["under_five_share"] * S["childcare_take_up"])},
         "hospital": {"beds": beds, "need": round(T["peak_occupants"] * S["hospital_beds_per_1000"] / 1000)},
+        "open_yards": sum(1 for x in D.buildings if C.is_open_yard(x) and x.get("rooms")),
         "drone_depot": any(x["name"] == "Aerion Drone Depot" for x in D.buildings),
         "residents_beds": residents,
         "buildings": len(D.buildings),
@@ -148,7 +149,12 @@ def report(R, D):
     a("- **The deck drone depot.** Sheet S5 puts a drone depot with a repair bay beside the Atrium Plaza; it had not been placed. It "
       "now stands in the Rim Gardens: Aerion Drone Depot, run by Vector.")
     a("")
-    a("Everything added is marked `proposed` and tagged `city review, 29 Nov 2026`; nothing existing was moved, and no map code changed.")
+    a("- **The last few.** Where a hand-designed building had no land beside it (the terminals, the Stern Docks, the service shafts), a "
+      "staff room gained a first-aid point or a canteen counter and kept its own use; the Forwarders gave two conference rooms to an "
+      "emergency post for the far end of the Freight precinct.")
+    a("")
+    a("Everything added is **canon** (Jordan, 29 Nov 2026: \"yes. make them canon\") and tagged `city review, 29 Nov 2026`; nothing "
+      "existing was moved, and no map code changed.")
     a("")
     a("## 3. What a city needs, and where %s gets it" % city)
     a("")
@@ -197,6 +203,10 @@ def report(R, D):
     if rp["fire"] or rp["medical"]:
         names = ", ".join(sorted({r["name"] for r in rp["fails"]})[:12])
         left.append("Buildings still out of fire or medical reach: %d (%s)." % (len(rp["fails"]), names))
+    if R["open_yards"]:
+        left.append("%d open yards (blast berms, open bays, taxi aprons, the disposal pit) have under 2,153 sq ft (200 m²) of rooms; "
+                    "their crews use the stops, canteens and first aid of the buildings round them, so they are not checked as "
+                    "workplaces on their own." % R["open_yards"])
     if w["inside_hazard"]:
         left.append("%d workplaces stand inside hangar floors and aprons with no street door; their crews use the hangar's own crew gates "
                 "and the stop and canteen at the hangar's kerb. When the hangars' crew gates are designed, check the walk from each gate." % w["inside_hazard"])
