@@ -267,7 +267,7 @@ function dashboard() {
       <td class="small">${esc(l.note)}</td></tr>`;
   }).join("");
   const decks = P.decks.map(d => {
-    const pct = d.net_area ? 100 * d.planned_area / d.net_area : 0;
+    const pct = d.district_area ? 100 * d.planned_area_all / d.district_area : (d.net_area ? 100 * d.planned_area / d.net_area : 0);
     return `<tr class="click" onclick="location.hash='#/deck/${d.n}'"><td><b>${d.n} ${esc(d.name)}</b><div class="small muted">${esc(d.role)}</div></td>
       <td>${area(d.net_area)}</td><td>${d.districts_planned} of ${d.districts}</td><td>${d.precincts || "—"}</td><td>${d.buildings || "—"}</td>
       <td style="width:18%"><div class="bar"><span style="width:${pct.toFixed(1)}%"></span></div><span class="small muted">${pct.toFixed(1)}% planned</span></td>
