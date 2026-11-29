@@ -3409,10 +3409,10 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 420 sq ft (39 m²) | Rubbish and recycling. |
 | Night canteen | 1 | 1,290 sq ft (120 m²) | A canteen open through the night for crews coming off shift. |
-| Two-bedroom flat | 27 | 2,740 sq ft (255 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Two-bedroom flat | 26 | 2,740 sq ft (255 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | Three-bedroom flat | 29 | 2,740 sq ft (255 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 29 | 1,560 sq ft (145 m²) each | A flat for a couple or one person. |
-| Nursery room | 2 | 3,020 sq ft (280 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
+| Nursery room | 3 | 2,930 sq ft (272 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
 | Residents' courtyard (open air) | 1 | 508,200 sq ft (47,220 m²) | A shared courtyard garden for the shift crews. |
 
 #### Level 2 to Level 4 · Flat floor (3 identical floors)
@@ -3589,13 +3589,13 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 420 sq ft (39 m²) | Rubbish and recycling. |
 | Two-bedroom flat | 22 | 2,650 sq ft (246 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 23 | 2,730 sq ft (253 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 22 | 2,730 sq ft (253 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 25 | 1,690 sq ft (157 m²) each | A flat for a couple or one person. |
 | Corner grocer | 1 | 2,750 sq ft (255 m²) | A grocer and deli for everyday food shopping. |
 | Pharmacy and first aid | 1 | 2,750 sq ft (255 m²) | A pharmacy with a first-aid room, open all day. |
 | Café | 1 | 2,750 sq ft (255 m²) | A neighbourhood café and meeting place, open early to late. |
 | Pod stop | 1 | 2,750 sq ft (255 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
-| Nursery room | 1 | 2,750 sq ft (255 m²) | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
+| Nursery room | 2 | 2,750 sq ft (255 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
 | Neighbourhood school classrooms | 1 | 3,350 sq ft (312 m²) | Nursery and primary classrooms for the children who live nearby. |
 | Residents' courtyard (open air) | 1 | 177,800 sq ft (16,510 m²) | A shared courtyard garden for the crews and their families. |
 
@@ -3723,10 +3723,10 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 880 sq ft (81 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 420 sq ft (39 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 32 | 2,770 sq ft (258 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Two-bedroom flat | 30 | 2,770 sq ft (257 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | Three-bedroom flat | 34 | 2,700 sq ft (251 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 34 | 1,580 sq ft (147 m²) each | A flat for a couple or one person. |
-| Nursery room | 2 | 2,890 sq ft (269 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
+| Nursery room | 4 | 2,890 sq ft (269 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
 | Residents' courtyard (open air) | 1 | 249,800 sq ft (23,200 m²) | A shared courtyard garden for the crews and their families. |
 
 #### Level 2 to Level 4 · Flat floor (3 identical floors)
@@ -3852,10 +3852,10 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 860 sq ft (80 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 420 sq ft (39 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 18 | 2,700 sq ft (251 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Two-bedroom flat | 17 | 2,700 sq ft (251 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | Three-bedroom flat | 18 | 2,740 sq ft (255 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 18 | 1,540 sq ft (143 m²) each | A flat for a couple or one person. |
-| Nursery room | 1 | 3,260 sq ft (303 m²) | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
+| Nursery room | 2 | 3,010 sq ft (279 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
 | Residents' courtyard (open air) | 1 | 123,300 sq ft (11,460 m²) | A shared courtyard garden for the crews and their families. |
 
 #### Level 2 to Level 4 · Flat floor (3 identical floors)
@@ -3980,10 +3980,10 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 870 sq ft (81 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 680 sq ft (63 m²) | Bikes and prams. |
 | Bin store | 1 | 680 sq ft (63 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 86 | 2,470 sq ft (229 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 87 | 2,420 sq ft (225 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Two-bedroom flat | 84 | 2,430 sq ft (226 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 86 | 2,400 sq ft (223 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 88 | 1,780 sq ft (166 m²) each | A flat for a couple or one person. |
-| Nursery room | 3 | 3,980 sq ft (369 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
+| Nursery room | 6 | 3,970 sq ft (369 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
 | Pharmacy and first aid | 1 | 3,990 sq ft (370 m²) | A pharmacy with a first-aid room, open all day. |
 | Pod stop | 1 | 3,980 sq ft (370 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
 | Café | 1 | 3,980 sq ft (370 m²) | A neighbourhood café and meeting place, open early to late. |
@@ -4111,11 +4111,11 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 880 sq ft (81 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 420 sq ft (39 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 85 | 2,690 sq ft (250 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 87 | 2,740 sq ft (254 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Two-bedroom flat | 83 | 2,690 sq ft (250 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 84 | 2,740 sq ft (254 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 90 | 1,620 sq ft (151 m²) each | A flat for a couple or one person. |
+| Nursery room | 10 | 2,750 sq ft (255 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
 | Pod stop | 1 | 2,750 sq ft (255 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
-| Nursery room | 5 | 2,750 sq ft (255 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
 | Café | 1 | 2,750 sq ft (255 m²) | A neighbourhood café and meeting place, open early to late. |
 | Corner grocer | 1 | 3,200 sq ft (297 m²) | A grocer and deli for everyday food shopping. |
 | Residents' courtyard (open air) | 1 | 2,245,300 sq ft (208,590 m²) | A shared courtyard garden for the crews and their families. |
@@ -4241,10 +4241,10 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 860 sq ft (80 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 650 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 370 sq ft (35 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 177 | 2,560 sq ft (238 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 169 | 2,450 sq ft (228 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| One-bedroom flat | 176 | 1,830 sq ft (170 m²) each | A flat for a couple or one person. |
-| Nursery room | 9 | 3,810 sq ft (354 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
+| Two-bedroom flat | 174 | 2,550 sq ft (237 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 166 | 2,440 sq ft (227 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| One-bedroom flat | 173 | 1,810 sq ft (168 m²) each | A flat for a couple or one person. |
+| Nursery room | 18 | 3,430 sq ft (319 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
 
 #### Level 2 to Level 4 · Flat floor (3 identical floors)
 
@@ -4369,9 +4369,9 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 390 sq ft (36 m²) | Rubbish and recycling. |
 | Two-bedroom flat | 49 | 2,580 sq ft (240 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 60 | 2,490 sq ft (231 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 57 | 2,420 sq ft (225 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 59 | 2,020 sq ft (188 m²) each | A flat for a couple or one person. |
-| Nursery room | 3 | 4,220 sq ft (392 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
+| Nursery room | 6 | 4,000 sq ft (371 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
 
 #### Level 2 to Level 4 · Flat floor (3 identical floors)
 

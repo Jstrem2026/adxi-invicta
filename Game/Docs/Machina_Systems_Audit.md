@@ -8,8 +8,8 @@ Made by `Invicta/tools/systems_layers.py` on 2026-11-29 from the deck's design d
 
 | Check | Target | Now | |
 |---|---|---|---|
-| Beds for residents | 160,000 | 315,963 | ✅ |
-| Home floor area | 60,277,902 sq ft (5,600,000 m²) (35 m² each) | 266,012,733 sq ft (24,713,390 m²) (78.2 m² each) | ✅ |
+| Beds for residents | 155,200 to 160,000 (canon full capacity) | 157,017 | ✅ |
+| Home floor area | 60,277,902 sq ft (5,600,000 m²) (35 m² each) | 201,676,148 sq ft (18,736,326 m²) (119.3 m² each) | ✅ |
 | Arrivals | none on this deck | no arrivals hall (checks do not apply) | ✅ |
 | Buildings with a height | all | 0 missing (0 roads stay at deck level) | ✅ |
 | Nothing in a berth or within 197 ft (60 m) of the ceiling | none | 0 in berths, 0 too high | ✅ |
@@ -18,15 +18,15 @@ Made by `Invicta/tools/systems_layers.py` on 2026-11-29 from the deck's design d
 | A second substation within 1.24 mi (2 km) (N+1) | all | nothing on one feed | ✅ |
 | Service shaft (water, waste risers) in every precinct | all | 0 missing | ✅ |
 | Street mains clear of berths and launch aprons | all | all clear | ✅ |
-| Homes with every need in a 5 and 10 minute walk | all | 100 of 100 buildings (315,963 of 315,963 residents) | ✅ |
+| Homes with every need in a 5 and 10 minute walk | all | 100 of 100 buildings (157,017 of 157,017 residents) | ✅ |
 
 ## 1. Capacity
 
 Beds are counted room by room from the plans with the occupancy rules in `standards.json` (`capacity.occupancy`): 1.5 people in a one-bedroom flat, 2.5 in two bedrooms, 3.5 in three, 4 to 5 in a house; a bunk room holds the bunks its description names, otherwise one per 91 sq ft (8.5 m²). Rooms repeated on several floors are counted on every floor. Hotel and hostel rooms are visitor beds. Bunks in fire stations, police posts, clinics, offices, hangars and plants are on-duty beds for crews on shift, not homes (440 of them).
 
-- Residents' beds: **315,963** of 160,000.
+- Residents' beds: **157,017** of 160,000.
 - Visitor beds (hotels, hostels, crew cabins): 0.
-- Home floor area: 266,012,733 sq ft (24,713,390 m²), 78.2 m² (842 sq ft) per resident against 35 m² (377 sq ft).
+- Home floor area: 201,676,148 sq ft (18,736,326 m²), 119.3 m² (1,284 sq ft) per resident against 35 m² (377 sq ft).
 - Arrivals: 0 sq ft (0.0 m²) of processing halls plus 0 sq ft (0.0 m²) of visitor rooms. Health screening and border control have room for about 0 booths, desks and lanes (one per 323 sq ft, 30 m², of screening and passport floor); at one person a minute each that is about 0 an hour, far over the 3,200 needed, so arrivals are not the limit.
 
 | Precinct | District | Residents | Visitor beds | Floor area |
@@ -35,30 +35,30 @@ Beds are counted room by room from the plans with the occupancy rules in `standa
 | P2 Oxygen Works | Air Plant | 0 | 0 | 68,624,110 sq ft (6,375,388 m²) |
 | P3 Air Intake Halls | Air Plant | 0 | 0 | 51,456,812 sq ft (4,780,494 m²) |
 | P4 Climate Control | Air Plant | 0 | 0 | 45,230,902 sq ft (4,202,088 m²) |
-| P5 Air Plant Centre | Air Plant | 9,649 | 0 | 19,740,206 sq ft (1,833,925 m²) |
+| P5 Air Plant Centre | Air Plant | 9,603 | 0 | 19,740,206 sq ft (1,833,925 m²) |
 | P1 Governor's Quarter | Core Plaza | 0 | 0 | 6,056,681 sq ft (562,684 m²) |
 | P2 Station Quarter | Core Plaza | 0 | 0 | 1,625,684 sq ft (151,031 m²) |
 | P3 Guild Quarter | Core Plaza | 0 | 0 | 5,242,294 sq ft (487,025 m²) |
 | P4 Spine Bus Quarter | Core Plaza | 0 | 0 | 3,613,574 sq ft (335,712 m²) |
-| P1 South Lock | Drift Root | 21,480 | 0 | 58,919,507 sq ft (5,473,801 m²) |
+| P1 South Lock | Drift Root | 4,672 | 0 | 50,469,374 sq ft (4,688,758 m²) |
 | P2 Drift Navigation | Drift Root | 0 | 0 | 42,198,439 sq ft (3,920,363 m²) |
 | P3 Drift Engine Root | Drift Root | 0 | 0 | 64,511,661 sq ft (5,993,329 m²) |
-| P1 Quarter Commons | Engineers' Quarter | 28,320 | 0 | 49,402,068 sq ft (4,589,602 m²) |
-| P2 Station Homes | Engineers' Quarter | 32,272 | 0 | 32,755,873 sq ft (3,043,120 m²) |
-| P3 Gallery Homes | Engineers' Quarter | 53,934 | 0 | 53,942,662 sq ft (5,011,437 m²) |
-| P4 Hullside Homes | Engineers' Quarter | 55,243 | 0 | 57,407,716 sq ft (5,333,351 m²) |
+| P1 Quarter Commons | Engineers' Quarter | 10,162 | 0 | 38,840,604 sq ft (3,608,410 m²) |
+| P2 Station Homes | Engineers' Quarter | 15,453 | 0 | 27,910,434 sq ft (2,592,964 m²) |
+| P3 Gallery Homes | Engineers' Quarter | 24,426 | 0 | 43,592,957 sq ft (4,049,918 m²) |
+| P4 Hullside Homes | Engineers' Quarter | 23,704 | 0 | 46,302,277 sq ft (4,301,622 m²) |
 | P1 Aegis Generator Halls | Grid Control | 0 | 0 | 29,047,846 sq ft (2,698,633 m²) |
 | P2 Lattice Works | Grid Control | 0 | 0 | 43,990,759 sq ft (4,086,875 m²) |
 | P3 Ring Main Switchyards | Grid Control | 0 | 0 | 63,203,361 sq ft (5,871,784 m²) |
-| P4 Grid Control Centre | Grid Control | 14,634 | 0 | 45,712,824 sq ft (4,246,860 m²) |
+| P4 Grid Control Centre | Grid Control | 14,566 | 0 | 45,712,824 sq ft (4,246,860 m²) |
 | P1 North Lock | Reactor Halls | 0 | 0 | 54,899,854 sq ft (5,100,363 m²) |
 | P2 The Hex | Reactor Halls | 0 | 0 | 36,891,443 sq ft (3,427,327 m²) |
 | P3 Void Reactor | Reactor Halls | 0 | 0 | 54,635,815 sq ft (5,075,833 m²) |
 | P4 Drive Halls | Reactor Halls | 0 | 0 | 69,660,029 sq ft (6,471,628 m²) |
 | P5 Reactor Station | Reactor Halls | 0 | 0 | 48,978,368 sq ft (4,550,239 m²) |
-| P6 Reactor Services | Reactor Halls | 10,692 | 0 | 31,470,102 sq ft (2,923,668 m²) |
-| P7 Operators' Row | Reactor Halls | 44,694 | 0 | 52,121,032 sq ft (4,842,202 m²) |
-| P1 Yards Gate | Systems Yards | 25,224 | 0 | 47,830,268 sq ft (4,443,577 m²) |
+| P6 Reactor Services | Reactor Halls | 2,918 | 0 | 28,003,413 sq ft (2,601,602 m²) |
+| P7 Operators' Row | Reactor Halls | 11,821 | 0 | 33,421,191 sq ft (3,104,930 m²) |
+| P1 Yards Gate | Systems Yards | 19,974 | 0 | 47,816,684 sq ft (4,442,315 m²) |
 | P2 Gravity Plate Works | Systems Yards | 0 | 0 | 68,644,001 sq ft (6,377,236 m²) |
 | P3 Maintenance Depots | Systems Yards | 0 | 0 | 45,037,862 sq ft (4,184,154 m²) |
 | P4 Spare Systems Stores | Systems Yards | 0 | 0 | 66,737,142 sq ft (6,200,083 m²) |
@@ -66,7 +66,7 @@ Beds are counted room by room from the plans with the occupancy rules in `standa
 | P2 Reclamation Halls | Waterworks | 0 | 0 | 71,626,154 sq ft (6,654,287 m²) |
 | P3 Purification Halls | Waterworks | 0 | 0 | 73,968,596 sq ft (6,871,907 m²) |
 | P4 Reservoir Halls | Waterworks | 0 | 0 | 60,026,102 sq ft (5,576,607 m²) |
-| P5 Waterworks Centre | Waterworks | 19,821 | 0 | 37,986,876 sq ft (3,529,096 m²) |
+| P5 Waterworks Centre | Waterworks | 19,718 | 0 | 37,986,876 sq ft (3,529,096 m²) |
 
 **Heights.** The other AI's "81 buildings missing heights" is the Deck 3 Canal Gardens (Kylee's district: 74 in Grand Canal, 7 in Garden Squares). On Deck 6, 0 stations, stops and depots have no height yet; 0 roads stay at deck level and need none.
 

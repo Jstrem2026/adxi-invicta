@@ -125,7 +125,7 @@ def calcs():
                             ("Zone substation", "%.0f MW, %s A at 10 kV" % (d6_gw * 1e3 / zones, fmt(i_zone))),
                             ("Deck 6 batteries for 24 hours", "%.0f GWh" % (store_wh / 1e9))],
                 "finding": ("\"One ring main per city\" at 100 kV cannot be a single cable: Deck 6 alone needs about %s A, so the ring main is a "
-                            "bundle of at least %d parallel circuits (or a superconducting bus). In battle the Spine Bus carries about %s A a line, "
+                            "bundle of at least %d parallel circuits (canon: Jordan approved the bundle on 29 Nov 2026, errata D16). In battle the Spine Bus carries about %s A a line, "
                             "which copper can do at 1%% loss with %.0f sq in (%.2f m²) of conductor a line; it does not need superconductors."
                             % (fmt(i_ring), math.ceil(i_ring / cable_a), fmt(i_battle), area_cu(battle, i_battle) * 1550, area_cu(battle, i_battle))),
                 "data": {"bus_a_peace": round(i_peace), "bus_a_battle": round(i_battle), "ring_a_d6": round(i_ring),

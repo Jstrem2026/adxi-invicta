@@ -76,7 +76,8 @@ def report(L, city):
     # ---- summary
     walk_ok = W and W["checks"]["ok"]
     o += ["## Summary", "", "| Check | Target | Now | |", "|---|---|---|---|",
-          "| Beds for residents | %s | %s | %s |" % (n0(cc["residents"]["want"]), n0(cc["residents"]["have"]), ok(cc["residents"]["ok"])),
+          "| Beds for residents | %s | %s | %s |" % ("%s to %s (canon full capacity)" % (n0(cc["residents"]["max"] * 0.97), n0(cc["residents"]["max"])) if cc["residents"].get("max") else n0(cc["residents"]["want"]),
+                                                     n0(cc["residents"]["have"]), ok(cc["residents"]["ok"])),
           "| Home floor area | %s (35 m² each) | %s (%s m² each) | %s |" % (sqft(cc["res_gfa"]["want_m2"]), sqft(cc["res_gfa"]["have_m2"]),
                                                                        cc["res_gfa"]["m2_per_resident"], ok(cc["res_gfa"]["ok"]))]
     if cc["arrivals_gfa"].get("na"):

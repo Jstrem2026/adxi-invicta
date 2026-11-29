@@ -9,8 +9,8 @@ Made by `Invicta/tools/city_review.py` on 2026-11-29 from the deck's design data
 | Check | Target | Now | |
 |---|---|---|---|
 | Homes with every daily need in a 5 and 10 minute walk | all | 100 of 100 | ✅ |
-| Workplaces with a pod stop or station within 1,312 ft (400 m) | all 695 with a street door | 1 missing | ⚠️ |
-| Workplaces with food (canteen, kiosk, market) within 1,312 ft (400 m) | all 695 with a street door | 1 missing | ⚠️ |
+| Workplaces with a pod stop or station within 1,312 ft (400 m) | all 695 with a street door | 5 missing | ⚠️ |
+| Workplaces with food (canteen, kiosk, market) within 1,312 ft (400 m) | all 695 with a street door | 5 missing | ⚠️ |
 | Workplaces with a first aid point within 1,312 ft (400 m) | all 695 with a street door | 1 missing | ⚠️ |
 | Every building within 1 mi (1.6 km) of a fire appliance | all 974 | 0 out of reach | ✅ |
 | Every building within 1.55 mi (2.5 km) of a medical responder | all 974 | 0 out of reach | ✅ |
@@ -18,13 +18,13 @@ Made by `Invicta/tools/city_review.py` on 2026-11-29 from the deck's design data
 | School places (16% aged 5 to 17, 28 a class) | 25,600 | 26,236 in 937 classrooms | ✅ |
 | Day nursery places (half of the 6% under five) | 4,800 | 4,800 in 400 rooms | ✅ |
 | Deck drone depot with repair bay beside the Core Plaza (canon Sheet S6) | 1 | 1 | ✅ |
-| Pod stops: 1 per 500 × 500 m block pair (canon errata D11) | 553 built cells | 499 have a stop in or within 820 ft (250 m) | ⚠️ |
+| Pod stops: 1 per 500 × 500 m block pair (canon errata D11) | 553 built cells | 497 have a stop in or within 820 ft (250 m) | ⚠️ |
 
 The pod-stop line is reported, not forced: errata D11 was written before the deck was laid out, and most cells without a stop are inside the plant halls, works yards and stores, where crews ride the hall's own carriers and walk to the stop at its door. The working test is the one above it: every workplace door has a pod stop within a 5-minute walk.
 
 ## 1. A day in Machina
 
-- **Residents (160,000 target, beds for 315,963).** Engineers' Quarter 54%; Reactor Halls 18%; Systems Yards 8%; Drift Root 7%; Waterworks 6%; Grid Control 5%; Air Plant 3% of the beds. Every home building has a grocer, café, pharmacy, pod stop, clinic, school, park, civic desk, fire post and police post within a 5 or 10 minute walk (systems audit section 4).
+- **Residents (160,000 target, beds for 157,017).** Engineers' Quarter 47%; Systems Yards 13%; Waterworks 13%; Reactor Halls 9%; Grid Control 9%; Air Plant 6%; Drift Root 3% of the beds. Every home building has a grocer, café, pharmacy, pod stop, clinic, school, park, civic desk, fire post and police post within a 5 or 10 minute walk (systems audit section 4).
 - **Daily visitors (10,000).** Engineers and fitters from other decks, by the Keelway and the Spine Atrium.
 - **What Machina does for the whole ship.**
   - Systems Yards: builds, tests and rebuilds the gravity plates for every deck, sends maintenance crews and drones ship-wide, and keeps the strategic spares (canon Q128).
@@ -57,7 +57,7 @@ Everything added is tagged `city review, 29 Nov 2026` and is **canon** (Jordan, 
 
 ## 4. Still open
 
-- Workplaces still missing a need within 1,312 ft (400 m): 1 (Duct House 6).
+- Workplaces still missing a need within 1,312 ft (400 m): 5 (Channel Survey Office, Drift Plotting Hall, Duct House 6, Engineers' Offices 1, Training Annex 1).
 - The reach distances (fire 1 mi (1.6 km), medical 1.55 mi (2.5 km)) are the city planner's assumptions; they are not canon.
 - Pod stop density (errata D11) is reported above; whether every 500 × 500 m block pair inside the plant halls needs its own stop is Jordan's call.
 

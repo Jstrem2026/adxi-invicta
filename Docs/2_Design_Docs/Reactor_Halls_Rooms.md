@@ -2,7 +2,7 @@
 
 Deck 6 · Reactor Halls. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**185 buildings, 55,914 rooms.**
+**185 buildings, 37,910 rooms.**
 
 This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
@@ -4996,7 +4996,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Apartment flats for operators who work the long shifts.
 
-36 ft (10.9 m) tall, 3 above deck, 1,121,100 sq ft (104,150 m²) of rooms. Room plan canon.
+25 ft (7.7 m) tall, 2 above deck, 743,200 sq ft (69,050 m²) of rooms. Room plan canon.
 
 **Look:** A crew lodge in steel grey with a lit canteen on the ground floor.
 
@@ -5010,21 +5010,21 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Bike and pram store | 1 | 650 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 470 sq ft (43 m²) | Rubbish and recycling. |
 | Night canteen | 1 | 1,290 sq ft (120 m²) | A canteen open through the night for crews coming off shift. |
-| Two-bedroom flat | 46 | 2,700 sq ft (251 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 56 | 2,500 sq ft (232 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| One-bedroom flat | 55 | 1,740 sq ft (162 m²) each | A flat for a couple or one person. |
-| Nursery room | 2 | 5,100 sq ft (474 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
+| Two-bedroom flat | 24 | 5,390 sq ft (501 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 22 | 5,600 sq ft (521 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| One-bedroom flat | 28 | 3,660 sq ft (340 m²) each | A flat for a couple or one person. |
+| Nursery room | 1 | 11,590 sq ft (1,077 m²) | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
 
-#### Level 2 to Level 3 · Flat floor (2 identical floors)
+#### Level 2 · Flat floor
 
 Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
 | Cleaners' room | 1 | 470 sq ft (44 m²) | Cleaning machines, supplies and a sink for the building's cleaning crew. |
-| Two-bedroom flat | 50 | 2,740 sq ft (255 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 49 | 2,490 sq ft (232 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| One-bedroom flat | 55 | 2,070 sq ft (192 m²) each | A flat for a couple or one person. |
+| Two-bedroom flat | 25 | 5,340 sq ft (496 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 23 | 5,960 sq ft (554 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| One-bedroom flat | 29 | 3,520 sq ft (327 m²) each | A flat for a couple or one person. |
 
 ### P6-05 · Reactor Canteen
 
@@ -5169,7 +5169,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Apartment flats in the Reactor Services for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 1,008,400 sq ft (93,680 m²) of rooms. Room plan canon.
+25 ft (7.7 m) tall, 2 above deck, 497,700 sq ft (46,240 m²) of rooms. Room plan canon.
 
 **Look:** A long block of crew flats over a lit arcade, the pipes of the nearest plant running past at roof level.
 
@@ -5182,21 +5182,21 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 870 sq ft (81 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 330 sq ft (30 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 38 | 2,190 sq ft (203 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 39 | 2,290 sq ft (213 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| One-bedroom flat | 39 | 1,800 sq ft (167 m²) each | A flat for a couple or one person. |
-| Nursery room | 2 | 3,660 sq ft (340 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
+| Two-bedroom flat | 15 | 6,010 sq ft (558 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 15 | 6,200 sq ft (576 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| One-bedroom flat | 15 | 3,680 sq ft (342 m²) each | A flat for a couple or one person. |
+| Nursery room | 1 | 9,270 sq ft (862 m²) | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
 
-#### Level 2 to Level 4 · Flat floor (3 identical floors)
+#### Level 2 · Flat floor
 
 Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
 | Cleaners' room | 1 | 330 sq ft (31 m²) | Cleaning machines, supplies and a sink for the building's cleaning crew. |
-| Two-bedroom flat | 40 | 2,380 sq ft (221 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 40 | 2,170 sq ft (201 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| One-bedroom flat | 40 | 1,750 sq ft (162 m²) each | A flat for a couple or one person. |
+| Two-bedroom flat | 16 | 6,210 sq ft (577 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 15 | 6,210 sq ft (577 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| One-bedroom flat | 15 | 3,680 sq ft (342 m²) each | A flat for a couple or one person. |
 
 ### P6-09 · Works Shed 1
 
@@ -5401,7 +5401,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Apartment flats in the Reactor Services for plant crews and their families, so night-shift workers live a short walk from their work.
 
-36 ft (10.9 m) tall, 3 above deck, 6,973,800 sq ft (647,890 m²) of rooms. Room plan canon.
+25 ft (7.7 m) tall, 2 above deck, 4,639,200 sq ft (431,000 m²) of rooms. Room plan canon.
 
 **Look:** Flats in steel-grey and white with a blue light strip along each balcony.
 
@@ -5414,21 +5414,21 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 860 sq ft (80 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (59 m²) | Bikes and prams. |
 | Bin store | 1 | 370 sq ft (35 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 340 | 2,610 sq ft (242 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 327 | 2,420 sq ft (225 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| One-bedroom flat | 338 | 1,760 sq ft (164 m²) each | A flat for a couple or one person. |
-| Nursery room | 12 | 3,930 sq ft (365 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
+| Two-bedroom flat | 139 | 6,200 sq ft (576 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 139 | 6,090 sq ft (566 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| One-bedroom flat | 138 | 4,120 sq ft (382 m²) each | A flat for a couple or one person. |
+| Nursery room | 4 | 10,310 sq ft (958 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
 
-#### Level 2 to Level 3 · Flat floor (2 identical floors)
+#### Level 2 · Flat floor
 
 Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
 | Cleaners' room | 1 | 360 sq ft (34 m²) | Cleaning machines, supplies and a sink for the building's cleaning crew. |
-| Two-bedroom flat | 340 | 2,610 sq ft (242 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 339 | 2,480 sq ft (231 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| One-bedroom flat | 338 | 1,760 sq ft (164 m²) each | A flat for a couple or one person. |
+| Two-bedroom flat | 140 | 6,240 sq ft (579 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 141 | 6,160 sq ft (572 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| One-bedroom flat | 139 | 4,160 sq ft (386 m²) each | A flat for a couple or one person. |
 
 ### P6-15 · Works Shed 2
 
@@ -5638,7 +5638,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Apartment flats in the Reactor Services for plant crews and their families, so night-shift workers live a short walk from their work.
 
-36 ft (10.9 m) tall, 3 above deck, 730,800 sq ft (67,900 m²) of rooms. Room plan canon.
+25 ft (7.7 m) tall, 2 above deck, 487,200 sq ft (45,270 m²) of rooms. Room plan canon.
 
 **Look:** Flats in steel-grey and white with a blue light strip along each balcony.
 
@@ -5651,27 +5651,27 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 880 sq ft (81 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 420 sq ft (39 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 31 | 2,560 sq ft (238 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 32 | 2,740 sq ft (255 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| One-bedroom flat | 34 | 1,620 sq ft (150 m²) each | A flat for a couple or one person. |
-| Pod stop | 1 | 2,750 sq ft (255 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
-| Corner grocer | 1 | 2,750 sq ft (255 m²) | A grocer and deli for everyday food shopping. |
-| Nursery room | 2 | 2,750 sq ft (255 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
-| Café | 1 | 2,750 sq ft (255 m²) | A neighbourhood café and meeting place, open early to late. |
-| Pharmacy and first aid | 1 | 2,750 sq ft (255 m²) | A pharmacy with a first-aid room, open all day. |
-| Neighbourhood school classrooms | 1 | 3,090 sq ft (287 m²) | Nursery and primary classrooms for the children who live nearby. |
+| Two-bedroom flat | 17 | 4,580 sq ft (425 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 11 | 5,790 sq ft (538 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| One-bedroom flat | 16 | 3,720 sq ft (345 m²) each | A flat for a couple or one person. |
+| Pharmacy and first aid | 1 | 6,790 sq ft (631 m²) | A pharmacy with a first-aid room, open all day. |
+| Café | 1 | 6,790 sq ft (631 m²) | A neighbourhood café and meeting place, open early to late. |
+| Pod stop | 1 | 6,790 sq ft (631 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
+| Nursery room | 1 | 6,790 sq ft (631 m²) | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
+| Neighbourhood school classrooms | 1 | 6,790 sq ft (631 m²) | Nursery and primary classrooms for the children who live nearby. |
+| Corner grocer | 1 | 6,790 sq ft (631 m²) | A grocer and deli for everyday food shopping. |
 | Residents' courtyard (open air) | 1 | 344,400 sq ft (32,000 m²) | A shared courtyard garden for the crews and their families. |
 
-#### Level 2 to Level 3 · Flat floor (2 identical floors)
+#### Level 2 · Flat floor
 
 Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
 | Cleaners' room | 1 | 420 sq ft (39 m²) | Cleaning machines, supplies and a sink for the building's cleaning crew. |
-| Two-bedroom flat | 35 | 2,630 sq ft (244 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 35 | 2,760 sq ft (256 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| One-bedroom flat | 34 | 1,610 sq ft (150 m²) each | A flat for a couple or one person. |
+| Two-bedroom flat | 17 | 4,670 sq ft (434 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 17 | 6,140 sq ft (571 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| One-bedroom flat | 16 | 3,720 sq ft (345 m²) each | A flat for a couple or one person. |
 
 ### P6-21 · Works Shed 3
 
@@ -6013,7 +6013,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An apartment block in the Operators' Row with one- to three-bedroom flats for engineers, plant operators and their families.
 
-46 ft (14.1 m) tall, 4 above deck, 5,892,900 sq ft (547,470 m²) of rooms. Room plan canon.
+25 ft (7.7 m) tall, 2 above deck, 2,939,400 sq ft (273,080 m²) of rooms. Room plan canon.
 
 **Look:** A tall block of family flats with teal balconies and a lit lobby.
 
@@ -6026,22 +6026,22 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 860 sq ft (80 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 650 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 370 sq ft (35 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 210 | 2,580 sq ft (239 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 208 | 2,450 sq ft (228 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| One-bedroom flat | 211 | 1,790 sq ft (166 m²) each | A flat for a couple or one person. |
-| Nursery room | 11 | 3,450 sq ft (320 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
-| Neighbourhood school classrooms | 1 | 4,410 sq ft (409 m²) | Nursery and primary classrooms for the children who live nearby. |
+| Two-bedroom flat | 97 | 5,670 sq ft (526 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 95 | 5,620 sq ft (522 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| One-bedroom flat | 96 | 3,730 sq ft (347 m²) each | A flat for a couple or one person. |
+| Nursery room | 2 | 8,340 sq ft (775 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
+| Neighbourhood school classrooms | 1 | 9,700 sq ft (901 m²) | Nursery and primary classrooms for the children who live nearby. |
 
-#### Level 2 to Level 4 · Flat floor (3 identical floors)
+#### Level 2 · Flat floor
 
 Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
 | Cleaners' room | 1 | 370 sq ft (35 m²) | Cleaning machines, supplies and a sink for the building's cleaning crew. |
-| Two-bedroom flat | 214 | 2,600 sq ft (241 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 214 | 2,490 sq ft (231 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| One-bedroom flat | 213 | 1,800 sq ft (167 m²) each | A flat for a couple or one person. |
+| Two-bedroom flat | 97 | 5,660 sq ft (525 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 98 | 5,730 sq ft (533 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| One-bedroom flat | 96 | 3,740 sq ft (347 m²) each | A flat for a couple or one person. |
 
 ### P7-05 · Engineers' Offices 1
 
@@ -6078,7 +6078,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Family homes round a shared inner garden in the Operators' Row, quieter homes away from the plant halls.
 
-31 ft (9.4 m) tall, 3 above deck, 4,861,700 sq ft (451,670 m²) of rooms. Room plan canon.
+21 ft (6.4 m) tall, 2 above deck, 3,234,200 sq ft (300,470 m²) of rooms. Room plan canon.
 
 **Look:** Homes round a shared garden court lit by grow-lamps.
 
@@ -6088,16 +6088,16 @@ Floor at deck level; 11 ft (3.4 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Garden court home, ground floor | 939 | 1,710 sq ft (159 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
-| Nursery room | 6 | 2,950 sq ft (274 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
+| Garden court home, ground floor | 425 | 3,760 sq ft (349 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Nursery room | 3 | 6,260 sq ft (582 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
 
-#### Level 2 to Level 3 · Upper floor (2 identical floors)
+#### Level 2 · Upper floor
 
 Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Garden court home, upper floor | 945 | 1,710 sq ft (159 m²) each | The upper floor of one home: bedrooms and a bathroom. |
+| Garden court home, upper floor | 428 | 3,780 sq ft (351 m²) each | The upper floor of one home: bedrooms and a bathroom. |
 
 ### P7-07 · Works Shed 1
 
@@ -6223,7 +6223,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** An apartment block in the Operators' Row with one- to three-bedroom flats for engineers, plant operators and their families.
 
-57 ft (17.3 m) tall, 5 above deck, 12,100,300 sq ft (1,124,160 m²) of rooms. Room plan canon.
+25 ft (7.7 m) tall, 2 above deck, 4,833,400 sq ft (449,040 m²) of rooms. Room plan canon.
 
 **Look:** A tall block of family flats with teal balconies and a lit lobby.
 
@@ -6236,21 +6236,21 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 860 sq ft (80 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 370 sq ft (34 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 346 | 2,540 sq ft (236 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 340 | 2,420 sq ft (225 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| One-bedroom flat | 351 | 1,830 sq ft (170 m²) each | A flat for a couple or one person. |
-| Nursery room | 22 | 3,260 sq ft (303 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
+| Two-bedroom flat | 159 | 5,580 sq ft (518 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 155 | 5,760 sq ft (535 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| One-bedroom flat | 159 | 3,750 sq ft (349 m²) each | A flat for a couple or one person. |
+| Nursery room | 4 | 9,410 sq ft (874 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
 
-#### Level 2 to Level 5 · Flat floor (4 identical floors)
+#### Level 2 · Flat floor
 
 Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
 | Cleaners' room | 1 | 370 sq ft (35 m²) | Cleaning machines, supplies and a sink for the building's cleaning crew. |
-| Two-bedroom flat | 354 | 2,550 sq ft (237 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 353 | 2,460 sq ft (228 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| One-bedroom flat | 352 | 1,840 sq ft (171 m²) each | A flat for a couple or one person. |
+| Two-bedroom flat | 159 | 5,570 sq ft (518 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 159 | 5,870 sq ft (545 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| One-bedroom flat | 159 | 3,760 sq ft (349 m²) each | A flat for a couple or one person. |
 
 ### P7-11 · Engineers' Offices 2
 
@@ -6287,7 +6287,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Family homes round a shared inner garden in the Operators' Row, quieter homes away from the plant halls.
 
-21 ft (6.4 m) tall, 2 above deck, 2,955,600 sq ft (274,580 m²) of rooms. Room plan canon.
+21 ft (6.4 m) tall, 2 above deck, 2,949,700 sq ft (274,040 m²) of rooms. Room plan canon.
 
 **Look:** Homes round a shared garden court lit by grow-lamps.
 
@@ -6297,8 +6297,8 @@ Floor at deck level; 11 ft (3.4 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Garden court home, ground floor | 850 | 1,720 sq ft (160 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
-| Nursery room | 6 | 2,870 sq ft (267 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
+| Garden court home, ground floor | 383 | 3,800 sq ft (353 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Nursery room | 3 | 6,270 sq ft (583 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
 
 #### Level 2 · Upper floor
 
@@ -6306,7 +6306,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Garden court home, upper floor | 856 | 1,730 sq ft (160 m²) each | The upper floor of one home: bedrooms and a bathroom. |
+| Garden court home, upper floor | 386 | 3,820 sq ft (355 m²) each | The upper floor of one home: bedrooms and a bathroom. |
 
 ### P7-13 · Works Shed 2
 
@@ -6432,7 +6432,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** An apartment block in the Operators' Row with one- to three-bedroom flats for engineers, plant operators and their families.
 
-57 ft (17.3 m) tall, 5 above deck, 11,399,000 sq ft (1,059,010 m²) of rooms. Room plan canon.
+25 ft (7.7 m) tall, 2 above deck, 4,555,400 sq ft (423,210 m²) of rooms. Room plan canon.
 
 **Look:** A tall block of family flats with teal balconies and a lit lobby.
 
@@ -6445,22 +6445,22 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 860 sq ft (80 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 370 sq ft (34 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 331 | 2,670 sq ft (248 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 311 | 2,460 sq ft (229 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| One-bedroom flat | 331 | 1,640 sq ft (152 m²) each | A flat for a couple or one person. |
-| Neighbourhood school classrooms | 1 | 4,430 sq ft (412 m²) | Nursery and primary classrooms for the children who live nearby. |
-| Nursery room | 21 | 3,780 sq ft (351 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
+| Two-bedroom flat | 149 | 5,690 sq ft (529 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 146 | 5,660 sq ft (525 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| One-bedroom flat | 149 | 3,720 sq ft (346 m²) each | A flat for a couple or one person. |
+| Neighbourhood school classrooms | 1 | 10,410 sq ft (967 m²) | Nursery and primary classrooms for the children who live nearby. |
+| Nursery room | 4 | 9,390 sq ft (872 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
 
-#### Level 2 to Level 5 · Flat floor (4 identical floors)
+#### Level 2 · Flat floor
 
 Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
 | Cleaners' room | 1 | 370 sq ft (35 m²) | Cleaning machines, supplies and a sink for the building's cleaning crew. |
-| Two-bedroom flat | 332 | 2,670 sq ft (248 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 332 | 2,550 sq ft (237 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| One-bedroom flat | 331 | 1,650 sq ft (153 m²) each | A flat for a couple or one person. |
+| Two-bedroom flat | 150 | 5,730 sq ft (532 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 150 | 5,750 sq ft (535 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| One-bedroom flat | 149 | 3,720 sq ft (346 m²) each | A flat for a couple or one person. |
 
 ### P7-17 · Engineers' Offices 3
 
@@ -6497,7 +6497,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Family homes round a shared inner garden in the Operators' Row, quieter homes away from the plant halls.
 
-21 ft (6.4 m) tall, 2 above deck, 4,859,900 sq ft (451,500 m²) of rooms. Room plan canon.
+21 ft (6.4 m) tall, 2 above deck, 4,857,500 sq ft (451,280 m²) of rooms. Room plan canon.
 
 **Look:** Homes round a shared garden court lit by grow-lamps.
 
@@ -6507,8 +6507,8 @@ Floor at deck level; 11 ft (3.4 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Garden court home, ground floor | 1404 | 1,710 sq ft (159 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
-| Nursery room | 9 | 2,940 sq ft (273 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
+| Garden court home, ground floor | 635 | 3,790 sq ft (352 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Nursery room | 4 | 5,960 sq ft (554 m²) each | A day nursery room for about 12 babies and toddlers of the families in this building and the streets around, with cots, a play corner and a door to the garden; open round the clock for parents on shift. |
 
 #### Level 2 · Upper floor
 
@@ -6516,7 +6516,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Garden court home, upper floor | 1413 | 1,720 sq ft (160 m²) each | The upper floor of one home: bedrooms and a bathroom. |
+| Garden court home, upper floor | 639 | 3,800 sq ft (353 m²) each | The upper floor of one home: bedrooms and a bathroom. |
 
 ### P7-19 · Works Shed 3
 
