@@ -4,7 +4,7 @@ Deck 5 · Port of Arrivals. Every building in the district, floor by floor, with
 
 **141 buildings, 12,222 rooms.**
 
-This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
+This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
 ## P2 · Arrivals
 
@@ -853,7 +853,7 @@ Floor at 36 ft (11 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A neighbourhood hub for the homes of Arrivals: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
 
-30 ft (9.2 m) tall, 2 above deck, 54,450 sq ft (5,059 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 54,450 sq ft (5,059 m²) of rooms. Room plan canon.
 
 **Look:** A warm two-storey hub in tan stone and glass, its café spilling into a planted courtyard, with a blue police lamp and a red fire bay door at one corner.
 

@@ -254,10 +254,10 @@ Streets: Dockside Road, 131 ft (40 m); Cross-line, 164 ft (50 m).
 | Pocket Park 8 | 197 × 886 ft (60 × 270 m) | **Canon** · small park · shape: rounded corners | D5F4P6B13A3 |
 | Dockside Shops 9 | 1,444 × 1,335 ft (440 × 407 m) | **Canon** · shops and cafés | D5F4P6B14A3 |
 | Pocket Park 9 | 1,847 × 1,775 ft (563 × 541 m) | **Canon** · small park · shape: rounded corners | D5F4P6B17A3 |
-| Dockside Neighbourhood Hub 1 | 210 × 157 ft (64 × 48 m) | **Proposed** by the systems build · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
-| Dockside Neighbourhood Hub 2 | 157 × 210 ft (48 × 64 m) | **Proposed** by the systems build · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
-| Dockside Neighbourhood Hub 3 | 210 × 157 ft (64 × 48 m) | **Proposed** by the systems build · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
-| Dockside Neighbourhood School 1 | 315 × 236 ft (96 × 72 m) | **Proposed** by the systems build · neighbourhood school (systems build: a school within a 10-minute walk) |  |
+| Dockside Neighbourhood Hub 1 | 210 × 157 ft (64 × 48 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
+| Dockside Neighbourhood Hub 2 | 157 × 210 ft (48 × 64 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
+| Dockside Neighbourhood Hub 3 | 210 × 157 ft (64 × 48 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
+| Dockside Neighbourhood School 1 | 315 × 236 ft (96 × 72 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood school (systems build: a school within a 10-minute walk) |  |
 
 <!-- purposes:start -->
 ## What each building is for
