@@ -1,0 +1,209 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-cruiser-docks-P1-33",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  48.0,
+  24.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Stop",
+   "z_m": 0.0,
+   "height_m": 5.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Pod lane",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     48.0,
+     0.0
+    ],
+    [
+     48.0,
+     9.6
+    ],
+    [
+     0.0,
+     9.6
+    ]
+   ],
+   "about": "The lane where pods pull in, stop at the platform and pull away.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Pod platform",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     9.6
+    ],
+    [
+     48.0,
+     9.6
+    ],
+    [
+     48.0,
+     14.4
+    ],
+    [
+     0.0,
+     14.4
+    ]
+   ],
+   "about": "A covered platform with seats and arrival boards, where workers wait for and board pods to the Keelway and their homes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "fixture",
+   "name": "Arrival boards",
+   "level": "L1",
+   "outline_m": [
+    [
+     2.4,
+     11.8
+    ],
+    [
+     45.6,
+     11.8
+    ],
+    [
+     45.6,
+     12.1
+    ],
+    [
+     2.4,
+     12.1
+    ]
+   ],
+   "about": "Boards showing the next pods and where each one goes.",
+   "parent": "E002",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Stop forecourt",
+   "level": "L1",
+   "outline_m": [
+    [
+     48.0,
+     14.4
+    ],
+    [
+     48.0,
+     24.0
+    ],
+    [
+     0.0,
+     24.0
+    ],
+    [
+     0.0,
+     14.4
+    ]
+   ],
+   "about": "Paved ground where workers walk in from the streets and building doors around.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "room",
+   "name": "Automated food kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     20.8,
+     23.0
+    ],
+    [
+     20.8,
+     15.0
+    ],
+    [
+     27.8,
+     15.0
+    ],
+    [
+     27.8,
+     23.0
+    ]
+   ],
+   "about": "A drone-stocked kiosk selling hot meals, snacks and drinks round the clock, restocked from the deck's food stores (food is grown on Deck 3 Verdance and in the Deck 8 Culture Vats).",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "room",
+   "name": "First aid point",
+   "level": "L1",
+   "outline_m": [
+    [
+     27.8,
+     23.0
+    ],
+    [
+     27.8,
+     15.0
+    ],
+    [
+     31.3,
+     15.0
+    ],
+    [
+     31.3,
+     23.0
+    ]
+   ],
+   "about": "A first-aid cabinet, defibrillator and emergency call point; pressing it sends the nearest medical responder drone.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "room",
+   "name": "Parcel lockers",
+   "level": "L1",
+   "outline_m": [
+    [
+     31.3,
+     23.0
+    ],
+    [
+     31.3,
+     15.0
+    ],
+    [
+     34.8,
+     15.0
+    ],
+    [
+     34.8,
+     23.0
+    ]
+   ],
+   "about": "Lockers where workers collect parcels the hauler drones drop off.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

@@ -1,0 +1,1377 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-strike-hangars-P3-27",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  64.0,
+  40.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Appliance floor",
+   "z_m": 0.0,
+   "height_m": 7.0,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Crew floor",
+   "z_m": 7.0,
+   "height_m": 4.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Appliance bay 1",
+   "level": "L1",
+   "outline_m": [
+    [
+     16.0,
+     14.0
+    ],
+    [
+     16.0,
+     40.0
+    ],
+    [
+     0.0,
+     40.0
+    ],
+    [
+     0.0,
+     14.0
+    ]
+   ],
+   "about": "One bay for a fire appliance or rescue carrier, with its charger, hose reels and kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Appliance bay 2",
+   "level": "L1",
+   "outline_m": [
+    [
+     32.0,
+     14.0
+    ],
+    [
+     32.0,
+     40.0
+    ],
+    [
+     16.0,
+     40.0
+    ],
+    [
+     16.0,
+     14.0
+    ]
+   ],
+   "about": "One bay for a fire appliance or rescue carrier, with its charger, hose reels and kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "room",
+   "name": "Appliance bay 3",
+   "level": "L1",
+   "outline_m": [
+    [
+     48.0,
+     14.0
+    ],
+    [
+     48.0,
+     40.0
+    ],
+    [
+     32.0,
+     40.0
+    ],
+    [
+     32.0,
+     14.0
+    ]
+   ],
+   "about": "One bay for a fire appliance or rescue carrier, with its charger, hose reels and kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "room",
+   "name": "Appliance bay 4",
+   "level": "L1",
+   "outline_m": [
+    [
+     48.0,
+     14.0
+    ],
+    [
+     64.0,
+     14.0
+    ],
+    [
+     64.0,
+     40.0
+    ],
+    [
+     48.0,
+     40.0
+    ]
+   ],
+   "about": "One bay for a fire appliance or rescue carrier, with its charger, hose reels and kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     31.5,
+     0.0
+    ],
+    [
+     39.5,
+     0.0
+    ],
+    [
+     39.5,
+     7.0
+    ],
+    [
+     31.5,
+     7.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     32.5,
+     14.0
+    ],
+    [
+     24.5,
+     14.0
+    ],
+    [
+     24.5,
+     7.0
+    ],
+    [
+     32.5,
+     7.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "room",
+   "name": "Drone launch bay",
+   "level": "L1",
+   "outline_m": [
+    [
+     3.5,
+     0.0
+    ],
+    [
+     20.7,
+     0.0
+    ],
+    [
+     20.7,
+     7.0
+    ],
+    [
+     7.0,
+     7.0
+    ],
+    [
+     7.0,
+     3.5
+    ],
+    [
+     3.5,
+     3.5
+    ]
+   ],
+   "about": "Racks of fire-and-rescue and medical responder drones on chargers, under roof hatches that open in two seconds.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "room",
+   "name": "Watch room",
+   "level": "L1",
+   "outline_m": [
+    [
+     20.7,
+     0.0
+    ],
+    [
+     24.9,
+     0.0
+    ],
+    [
+     24.9,
+     7.0
+    ],
+    [
+     20.7,
+     7.0
+    ]
+   ],
+   "about": "The duty officer takes calls from the deck's emergency centre and sends crews and drones.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.9,
+     0.0
+    ],
+    [
+     31.5,
+     0.0
+    ],
+    [
+     31.5,
+     7.0
+    ],
+    [
+     24.9,
+     7.0
+    ]
+   ],
+   "about": "Paramedics stabilise a casualty here before a teleport or carrier run to a hospital.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "room",
+   "name": "Decontamination room",
+   "level": "L1",
+   "outline_m": [
+    [
+     39.5,
+     0.0
+    ],
+    [
+     43.8,
+     0.0
+    ],
+    [
+     43.8,
+     7.0
+    ],
+    [
+     39.5,
+     7.0
+    ]
+   ],
+   "about": "Showers to clean fuel, coolant and chemicals off crews and casualties.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "room",
+   "name": "Locker room",
+   "level": "L1",
+   "outline_m": [
+    [
+     43.8,
+     0.0
+    ],
+    [
+     56.7,
+     0.0
+    ],
+    [
+     56.7,
+     7.0
+    ],
+    [
+     43.8,
+     7.0
+    ]
+   ],
+   "about": "Lockers and changing benches for staff arriving for their shift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "level": "L1",
+   "outline_m": [
+    [
+     64.0,
+     0.0
+    ],
+    [
+     64.0,
+     9.7
+    ],
+    [
+     59.6,
+     9.7
+    ],
+    [
+     60.5,
+     8.7
+    ],
+    [
+     60.5,
+     7.0
+    ],
+    [
+     57.1,
+     7.0
+    ],
+    [
+     57.0,
+     7.0
+    ],
+    [
+     56.7,
+     7.0
+    ],
+    [
+     56.7,
+     0.0
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "room",
+   "name": "Kit store",
+   "level": "L1",
+   "outline_m": [
+    [
+     57.1,
+     10.5
+    ],
+    [
+     57.1,
+     9.7
+    ],
+    [
+     57.1,
+     7.0
+    ],
+    [
+     60.5,
+     7.0
+    ],
+    [
+     60.5,
+     8.7
+    ],
+    [
+     59.6,
+     9.7
+    ],
+    [
+     64.0,
+     9.7
+    ],
+    [
+     64.0,
+     14.0
+    ],
+    [
+     57.1,
+     14.0
+    ]
+   ],
+   "about": "Breathing sets, foam, cutting gear, stretchers and spare drone batteries.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "room",
+   "name": "Kit store",
+   "level": "L1",
+   "outline_m": [
+    [
+     52.8,
+     14.0
+    ],
+    [
+     52.8,
+     7.0
+    ],
+    [
+     57.0,
+     7.0
+    ],
+    [
+     57.1,
+     7.0
+    ],
+    [
+     57.1,
+     14.0
+    ]
+   ],
+   "about": "Breathing sets, foam, cutting gear, stretchers and spare drone batteries.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "room",
+   "name": "Kit store",
+   "level": "L1",
+   "outline_m": [
+    [
+     52.8,
+     14.0
+    ],
+    [
+     48.5,
+     14.0
+    ],
+    [
+     48.5,
+     7.0
+    ],
+    [
+     52.8,
+     7.0
+    ]
+   ],
+   "about": "Breathing sets, foam, cutting gear, stretchers and spare drone batteries.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "room",
+   "name": "Kit store",
+   "level": "L1",
+   "outline_m": [
+    [
+     48.5,
+     14.0
+    ],
+    [
+     44.2,
+     14.0
+    ],
+    [
+     44.2,
+     7.0
+    ],
+    [
+     48.5,
+     7.0
+    ]
+   ],
+   "about": "Breathing sets, foam, cutting gear, stretchers and spare drone batteries.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Kit store",
+   "level": "L1",
+   "outline_m": [
+    [
+     44.2,
+     14.0
+    ],
+    [
+     39.9,
+     14.0
+    ],
+    [
+     39.9,
+     7.0
+    ],
+    [
+     44.2,
+     7.0
+    ]
+   ],
+   "about": "Breathing sets, foam, cutting gear, stretchers and spare drone batteries.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Kit store",
+   "level": "L1",
+   "outline_m": [
+    [
+     39.9,
+     14.0
+    ],
+    [
+     35.6,
+     14.0
+    ],
+    [
+     35.6,
+     7.0
+    ],
+    [
+     39.9,
+     7.0
+    ]
+   ],
+   "about": "Breathing sets, foam, cutting gear, stretchers and spare drone batteries.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Kit store",
+   "level": "L1",
+   "outline_m": [
+    [
+     35.6,
+     14.0
+    ],
+    [
+     32.5,
+     14.0
+    ],
+    [
+     32.5,
+     7.0
+    ],
+    [
+     35.6,
+     7.0
+    ]
+   ],
+   "about": "Breathing sets, foam, cutting gear, stretchers and spare drone batteries.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Kit store",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.5,
+     14.0
+    ],
+    [
+     20.2,
+     14.0
+    ],
+    [
+     20.2,
+     7.0
+    ],
+    [
+     24.5,
+     7.0
+    ]
+   ],
+   "about": "Breathing sets, foam, cutting gear, stretchers and spare drone batteries.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Kit store",
+   "level": "L1",
+   "outline_m": [
+    [
+     20.2,
+     14.0
+    ],
+    [
+     15.9,
+     14.0
+    ],
+    [
+     15.9,
+     7.0
+    ],
+    [
+     20.2,
+     7.0
+    ]
+   ],
+   "about": "Breathing sets, foam, cutting gear, stretchers and spare drone batteries.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Kit store",
+   "level": "L1",
+   "outline_m": [
+    [
+     15.9,
+     14.0
+    ],
+    [
+     11.6,
+     14.0
+    ],
+    [
+     11.6,
+     7.0
+    ],
+    [
+     15.9,
+     7.0
+    ]
+   ],
+   "about": "Breathing sets, foam, cutting gear, stretchers and spare drone batteries.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Kit store",
+   "level": "L1",
+   "outline_m": [
+    [
+     11.6,
+     14.0
+    ],
+    [
+     7.3,
+     14.0
+    ],
+    [
+     7.3,
+     7.0
+    ],
+    [
+     11.6,
+     7.0
+    ]
+   ],
+   "about": "Breathing sets, foam, cutting gear, stretchers and spare drone batteries.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Kit store",
+   "level": "L1",
+   "outline_m": [
+    [
+     3.5,
+     8.7
+    ],
+    [
+     3.5,
+     7.0
+    ],
+    [
+     7.0,
+     7.0
+    ],
+    [
+     7.3,
+     7.0
+    ],
+    [
+     7.3,
+     14.0
+    ],
+    [
+     0.0,
+     14.0
+    ],
+    [
+     0.0,
+     10.1
+    ],
+    [
+     4.8,
+     10.1
+    ]
+   ],
+   "about": "Breathing sets, foam, cutting gear, stretchers and spare drone batteries.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Kit store",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     3.5
+    ],
+    [
+     7.0,
+     3.5
+    ],
+    [
+     7.0,
+     7.0
+    ],
+    [
+     3.5,
+     7.0
+    ],
+    [
+     3.5,
+     8.7
+    ],
+    [
+     4.8,
+     10.1
+    ],
+    [
+     0.0,
+     10.1
+    ]
+   ],
+   "about": "Breathing sets, foam, cutting gear, stretchers and spare drone batteries.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     3.5,
+     0.0
+    ],
+    [
+     13.5,
+     0.0
+    ],
+    [
+     13.5,
+     7.0
+    ],
+    [
+     7.0,
+     7.0
+    ],
+    [
+     7.0,
+     3.5
+    ],
+    [
+     3.5,
+     3.5
+    ]
+   ],
+   "about": "The crew eat, rest and train here between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     0.0
+    ],
+    [
+     16.5,
+     0.0
+    ],
+    [
+     16.5,
+     7.0
+    ],
+    [
+     13.5,
+     7.0
+    ]
+   ],
+   "about": "Bunks for the crew on night shift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     16.5,
+     0.0
+    ],
+    [
+     19.5,
+     0.0
+    ],
+    [
+     19.5,
+     7.0
+    ],
+    [
+     16.5,
+     7.0
+    ]
+   ],
+   "about": "Bunks for the crew on night shift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     19.5,
+     0.0
+    ],
+    [
+     22.5,
+     0.0
+    ],
+    [
+     22.5,
+     7.0
+    ],
+    [
+     19.5,
+     7.0
+    ]
+   ],
+   "about": "Bunks for the crew on night shift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Tea point",
+   "level": "L2",
+   "outline_m": [
+    [
+     22.5,
+     0.0
+    ],
+    [
+     25.5,
+     0.0
+    ],
+    [
+     25.5,
+     7.0
+    ],
+    [
+     22.5,
+     7.0
+    ]
+   ],
+   "about": "A small kitchen with a sink, fridge and drinks machine for staff on this floor.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Fitness room",
+   "level": "L2",
+   "outline_m": [
+    [
+     25.5,
+     0.0
+    ],
+    [
+     31.2,
+     0.0
+    ],
+    [
+     31.2,
+     7.0
+    ],
+    [
+     25.5,
+     7.0
+    ]
+   ],
+   "about": "Crews keep fit between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     39.5,
+     0.0
+    ],
+    [
+     44.8,
+     0.0
+    ],
+    [
+     44.8,
+     7.0
+    ],
+    [
+     39.5,
+     7.0
+    ]
+   ],
+   "about": "Rotas, reports and inspections.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     44.8,
+     0.0
+    ],
+    [
+     50.1,
+     0.0
+    ],
+    [
+     50.1,
+     7.0
+    ],
+    [
+     44.8,
+     7.0
+    ]
+   ],
+   "about": "Rotas, reports and inspections.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     50.1,
+     0.0
+    ],
+    [
+     55.4,
+     0.0
+    ],
+    [
+     55.4,
+     7.0
+    ],
+    [
+     50.1,
+     7.0
+    ]
+   ],
+   "about": "Rotas, reports and inspections.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     64.0,
+     0.0
+    ],
+    [
+     64.0,
+     3.7
+    ],
+    [
+     58.9,
+     3.7
+    ],
+    [
+     57.0,
+     3.7
+    ],
+    [
+     57.0,
+     7.0
+    ],
+    [
+     55.4,
+     7.0
+    ],
+    [
+     55.4,
+     0.0
+    ]
+   ],
+   "about": "Rotas, reports and inspections.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     64.0,
+     3.7
+    ],
+    [
+     64.0,
+     9.0
+    ],
+    [
+     57.0,
+     9.0
+    ],
+    [
+     57.0,
+     7.0
+    ],
+    [
+     57.0,
+     3.7
+    ]
+   ],
+   "about": "Rotas, reports and inspections.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     64.0,
+     9.0
+    ],
+    [
+     64.0,
+     14.0
+    ],
+    [
+     56.7,
+     14.0
+    ],
+    [
+     56.7,
+     7.0
+    ],
+    [
+     57.0,
+     7.0
+    ],
+    [
+     57.0,
+     9.0
+    ],
+    [
+     60.2,
+     9.0
+    ]
+   ],
+   "about": "Rotas, reports and inspections.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     56.7,
+     14.0
+    ],
+    [
+     51.4,
+     14.0
+    ],
+    [
+     51.4,
+     7.0
+    ],
+    [
+     56.7,
+     7.0
+    ]
+   ],
+   "about": "Rotas, reports and inspections.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     51.4,
+     14.0
+    ],
+    [
+     46.1,
+     14.0
+    ],
+    [
+     46.1,
+     7.0
+    ],
+    [
+     51.4,
+     7.0
+    ]
+   ],
+   "about": "Rotas, reports and inspections.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     46.1,
+     14.0
+    ],
+    [
+     40.8,
+     14.0
+    ],
+    [
+     40.8,
+     7.0
+    ],
+    [
+     46.1,
+     7.0
+    ]
+   ],
+   "about": "Rotas, reports and inspections.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     40.8,
+     14.0
+    ],
+    [
+     32.5,
+     14.0
+    ],
+    [
+     32.5,
+     7.0
+    ],
+    [
+     40.8,
+     7.0
+    ]
+   ],
+   "about": "Rotas, reports and inspections.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.5,
+     14.0
+    ],
+    [
+     19.2,
+     14.0
+    ],
+    [
+     19.2,
+     7.0
+    ],
+    [
+     24.5,
+     7.0
+    ]
+   ],
+   "about": "Rotas, reports and inspections.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     19.2,
+     14.0
+    ],
+    [
+     13.9,
+     14.0
+    ],
+    [
+     13.9,
+     7.0
+    ],
+    [
+     19.2,
+     7.0
+    ]
+   ],
+   "about": "Rotas, reports and inspections.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.9,
+     14.0
+    ],
+    [
+     8.6,
+     14.0
+    ],
+    [
+     8.6,
+     7.0
+    ],
+    [
+     13.9,
+     7.0
+    ]
+   ],
+   "about": "Rotas, reports and inspections.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     3.5,
+     8.7
+    ],
+    [
+     3.5,
+     7.0
+    ],
+    [
+     7.0,
+     7.0
+    ],
+    [
+     8.6,
+     7.0
+    ],
+    [
+     8.6,
+     14.0
+    ],
+    [
+     0.0,
+     14.0
+    ],
+    [
+     0.0,
+     10.3
+    ],
+    [
+     5.1,
+     10.3
+    ]
+   ],
+   "about": "Rotas, reports and inspections.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     3.5
+    ],
+    [
+     7.0,
+     3.5
+    ],
+    [
+     7.0,
+     7.0
+    ],
+    [
+     3.5,
+     7.0
+    ],
+    [
+     3.5,
+     8.7
+    ],
+    [
+     5.1,
+     10.3
+    ],
+    [
+     0.0,
+     10.3
+    ]
+   ],
+   "about": "Rotas, reports and inspections.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

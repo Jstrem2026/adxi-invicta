@@ -120,6 +120,13 @@ to keep in sync and no build step.
   Where no land is free, `systems_build.py 5 groundfloor` puts missing daily needs (grocer, café, pharmacy, pod stop, clinic, civic
   desk, fire and police posts, classrooms) into spare ground-floor rooms (Jordan, 29 Nov 2026), tagged `planner` in the plan. A
   `design_rooms.py --redo` of those buildings wipes them: run the groundfloor step again afterwards.
+- City review (Jordan, 29 Nov 2026: "Analyze everything on Deck 5 to insure it works and functions like a realistic city with the
+  addition of science fiction technology"): `python tools/city_review.py 5 --write` checks what the systems audit does not
+  (workplaces with a pod stop, food and first aid within 400 m; every building within 1.6 km of fire and 2.5 km of medical response;
+  hospital beds, school and nursery places; canon D11 pod stops; the canon drone depot) and writes `Game/Docs/Aerion_City_Review.md`.
+  Thresholds in `data/standards.json` (`systems` > `city`), checks in `atlaslib/city.py`. `tools/city_build.py 5 stops|emergency|drones|nurseries`
+  fills gaps (tag `city review, 29 Nov 2026`; packed rack halls get rooms converted in their ground floors instead). Re-run the review
+  after systems_layers.
 - No support beams (Jordan, 29 Nov 2026, errata C12): void ore is indestructible, so there are no keel girders, sky columns or
   load checks; ring frames are only the walls between the sealable zones.
 - Label everything. Anything without its own name gets a generic one: Street A, Warehouse 3,

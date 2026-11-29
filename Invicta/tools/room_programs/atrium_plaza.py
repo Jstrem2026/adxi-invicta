@@ -569,4 +569,5 @@ PROGRAMS = [
 
 # Shared programs for what the Deck 5 systems build adds (28 Nov 2026); this district's own programs win.
 from .systems import SYSTEMS_PROGRAMS  # noqa: E402
-PROGRAMS = list(PROGRAMS) + SYSTEMS_PROGRAMS
+# the city review's pod stops come first: "Rim Gardens Pod Stop 1" would otherwise match "^Rim Garden"
+PROGRAMS = SYSTEMS_PROGRAMS[:3] + list(PROGRAMS) + SYSTEMS_PROGRAMS

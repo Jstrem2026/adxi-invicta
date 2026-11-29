@@ -42,6 +42,7 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 | Arrivals Crew Airlocks | 5 airlocks, each 33 × 26 ft (10 × 8 m) | **Canon** (Jordan, 28 Nov 2026) · added by the city planner · Planner, 28 Nov 2026: one per pressure zone; outer door 6 x 7 ft (1.83 x 2.13 m), the standard double door | D5F3P2B1A6 |
 | Port Security Command | 820 × 656 ft (250 × 200 m) | **Canon** (Jordan, 28 Nov 2026) · added by the city planner · Planner, 28 Nov 2026: one command room for every hull door of the port | D5F3P2B5A4 |
 | Arrivals Neighbourhood Hub 1 | 157 × 210 ft (48 × 64 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
+| Arrivals Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 **Crew Lodge (P2-19) architecture, proposed 26 Nov 2026, canon 28 Nov 2026:** height 125 ft (38 m) at the tower tops and 79 ft (24 m) for the main block. Floors: Level −1 below deck, Levels 1–3 in the main block, Levels 4–5 in the towers. Capacity: 640 cabins (480 standard + 160 tower quarters), rated for 1,280 crew on rotating shifts. Entrances: Prow Entrance; Starboard Service Access; none on the stern side. Structure: steel frame on a 39 × 39 ft (12 × 12 m) grid, composite slabs, bearing on the deck plating. Main block (Levels 1–3) covers the full footprint at 26 ft (8 m) floor to floor. Four corner towers, each about 262 × 197 ft (80 × 60 m), add Levels 4–5 at 23 ft (7 m) to 125 ft (38 m). Stair and lift cores about every 328 ft (100 m), plus one core per tower from Level −1 to the roof. Level −1, the Crew Undercroft, is 20 ft (6 m) deep in the top of the 197 ft (60 m) service layer, clear of the gravity plates, with plant, laundry, stores and a crew-only tunnel door into the service-layer tunnels. Sits wholly within one pressure zone (F45–F46). Look, services and interior are not designed yet.
 
@@ -93,6 +94,14 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 | Terminals Utility Plant | 656 × 1,083 ft (200 × 330 m) | substation · air | D5F3P5B7A2 |
 | Terminals Service Shaft | 459 × 1,903 ft (140 × 580 m) |  | D5F3P5B7A3 |
 | Medical Centre | 1,312 × 1,575 ft (400 × 480 m) | first aid · clinic | D5F3P5B9A1 |
+| Terminals Emergency Post 1 | 131 × 210 ft (40 × 64 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
+| Terminals Emergency Post 2 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
+| Terminals Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Terminals Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Terminals Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Terminals Pod Stop 4 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Terminals Pod Stop 5 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Terminals Pod Stop 6 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 <!-- designs P5 start -->
 
@@ -183,6 +192,9 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 | Keelway Square | 1,969 × 2,723 ft (600 × 830 m) |  | D5F3P7B5A1 |
 | Station Walk | 1,312 × 197 ft (400 × 60 m) | covered moving walkway | D5F3P7B5A2 |
 | Keelway Port Station | 5,249 × 2,723 ft (1600 × 830 m) | platforms on the Keelway · centred on F46 | D5F3P7B5A3 |
+| Station Emergency Post 1 | 131 × 210 ft (40 × 64 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
+| Station Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Station Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 <!-- designs P7 start -->
 
@@ -235,6 +247,11 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 | Freight Apron | 3 aprons behind the cargo berths | **Canon** (Jordan, 28 Nov 2026) · where freight is unloaded and staged | D5F3P1B1A2 |
 | Freight Road | 131 ft (40 m) wide | **Canon** (Jordan, 28 Nov 2026) · trucks between the Freight Apron and the Freight precinct | D5F3P1B3A2 |
 | Skiff Lock | 131 ft (40 m) wide | **Canon** (Jordan, 28 Nov 2026) · one lock in the hull beside Medium Berth 1; skiffs taxi up its channel to the Skiff Marina basin | D5F3P1B4A7 |
+| Bow Docks Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Bow Docks Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Bow Docks Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Bow Docks Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Bow Docks Pod Stop 5 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 <!-- designs P1 start -->
 
@@ -291,6 +308,7 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 | Yard Taxiway | 853 × 3,675 ft (260 × 1120 m) |  | D5F3P3 |
 | Stern Guard Berth | 1 bay, 394 × 262 ft (120 × 80 m) | **Canon** (Jordan, 28 Nov 2026) · added by the city planner · Planner, 28 Nov 2026: military and government door at the stern end of the port's hull front | D5F3P3B14A2 |
 | Stern Docks Crew Airlocks | 10 airlocks, each 33 × 26 ft (10 × 8 m) | **Canon** (Jordan, 28 Nov 2026) · added by the city planner · Planner, 28 Nov 2026: one per pressure zone; outer door 6 x 7 ft (1.83 x 2.13 m), the standard double door | D5F3P3B1A3 |
+| Stern Docks Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 <!-- designs P3 start -->
 
@@ -344,6 +362,13 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 | Vehicle Workshop | 2,953 × 2,297 ft (900 × 700 m) | maintenance | D5F3P4B8A2 |
 | Container Yard | 2,953 × 2,559 ft (900 × 780 m) | on the Keelway siding | D5F3P4B8A3 |
 | Cargo Teleport Hall | 984 × 656 ft (300 × 200 m) | **Canon** (Jordan, 28 Nov 2026) · Jordan, 28 Nov 2026: cargo-only teleport pads straight to Deck 8 (an exception to deck-to-deck travel only in the Spine Atrium); no people | D5F3P4B6A4 |
+| Freight Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Freight Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Freight Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Freight Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Freight Pod Stop 5 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Freight Pod Stop 6 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Freight Emergency Post 1 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
 
 <!-- designs P4 start -->
 
@@ -401,6 +426,26 @@ Build order (walking order of a new arrival): P2 Arrivals › P5 Terminals › P
 | Engine Test Hall | 919 × 2,526 ft (280 × 770 m) | engine runs and test cells | D5F3P8B4A1 |
 | Yard Stores | 919 × 2,067 ft (280 × 630 m) | spares and consumables for the yards | D5F3P8B5A1 |
 | Stern Docks First Aid Post | 492 × 328 ft (150 × 100 m) | **Canon** (Jordan, 28 Nov 2026) · added by the city planner · Planner, 28 Nov 2026: 7 hull doors were more than 1.55 mi (2.50 km) from medical | D5F3P8B15A4 |
+| Shuttle Yards Emergency Post 1 | 131 × 210 ft (40 × 64 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
+| Shuttle Yards Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 5 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 6 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 7 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 8 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 9 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 10 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 11 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 12 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 13 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 14 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 15 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 16 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 17 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 18 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Shuttle Yards Pod Stop 19 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 <!-- designs P8 start -->
 
@@ -462,6 +507,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P2-24 Arrivals Crew Airlocks**: Small airlocks in the hull, one in each pressure zone, so crews, inspectors and suited workers can step outside or come in without opening a ship-sized door. Each is a chamber with a door at each end.
 - **P2-25 Port Security Command**: The one room that watches every hull door of the port. It sees every gate, berth, lock and airlock, can lock them all down at once, runs the port guard and works with Customs & Border Hq, the harbourmasters and Gate Operations.
 - **P2-26 Arrivals Neighbourhood Hub 1**: A neighbourhood hub for the homes of Arrivals: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
+- **P2-27 Arrivals Pod Stop 1**: A pod stop for the workplaces of Arrivals: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P5 Terminals
 
@@ -479,6 +525,14 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P5-12 Terminals Utility Plant**: The terminals' own utility plant, supplying power, fresh air, cooling and water to the passenger halls around it.
 - **P5-13 Terminals Service Shaft**: A service shaft from the terminals to the layer under the deck, with a lift for vehicles, one for goods and one dedicated to moving baggage.
 - **P5-14 Medical Centre**: The main medical centre for the terminals, with a clinic, beds and operating theatres for travellers and port staff who fall ill or are hurt.
+- **P5-15 Terminals Emergency Post 1**: An emergency post for Terminals: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
+- **P5-16 Terminals Emergency Post 2**: An emergency post for Terminals: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
+- **P5-17 Terminals Pod Stop 1**: A pod stop for the workplaces of Terminals: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P5-18 Terminals Pod Stop 2**: A pod stop for the workplaces of Terminals: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P5-19 Terminals Pod Stop 3**: A pod stop for the workplaces of Terminals: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P5-20 Terminals Pod Stop 4**: A pod stop for the workplaces of Terminals: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P5-21 Terminals Pod Stop 5**: A pod stop for the workplaces of Terminals: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P5-22 Terminals Pod Stop 6**: A pod stop for the workplaces of Terminals: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P6 Concourse
 
@@ -513,6 +567,9 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P7-11 Keelway Square**: The open square outside Keelway Port station where travellers gather, meet and set off into the port.
 - **P7-12 Station Walk**: A covered moving walkway linking the station to the port's terminals and concourse.
 - **P7-13 Keelway Port Station**: The Port of Arrivals stop on the Keelway, the ship's main rail line. Trains from every part of the deck stop at its platforms on F46.
+- **P7-14 Station Emergency Post 1**: An emergency post for Station: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
+- **P7-15 Station Pod Stop 1**: A pod stop for the workplaces of Station: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P7-16 Station Pod Stop 2**: A pod stop for the workplaces of Station: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P1 Bow Docks
 
@@ -537,6 +594,11 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P1-19 Skiff Lock**: The skiffs' own way in and out of the ship: a 131 ft (40 m) lock in the hull and a short channel up to the Skiff Marina basin, between the Freight Gate and the Medium Berths.
 - **P1-20 Bow Docks Border Post**: A border post beside the docks. Crews and passengers of ships berthed here show their passports, declare goods and are health-checked before they walk into the port, and departing crews are checked out here.
 - **P1-21 Bow Docks First Aid Post**: A first aid post close to the far berths, with paramedics, a treatment room and an ambulance bay, for injured crews and sick arrivals before they go on to a clinic.
+- **P1-22 Bow Docks Pod Stop 1**: A pod stop for the workplaces of Bow Docks: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-23 Bow Docks Pod Stop 2**: A pod stop for the workplaces of Bow Docks: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-24 Bow Docks Pod Stop 3**: A pod stop for the workplaces of Bow Docks: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-25 Bow Docks Pod Stop 4**: A pod stop for the workplaces of Bow Docks: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-26 Bow Docks Pod Stop 5**: A pod stop for the workplaces of Bow Docks: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P3 Stern Docks
 
@@ -560,6 +622,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P3-18 Yard Taxiway**: The taxiway that ships use to move between the berths and the yards.
 - **P3-19 Stern Guard Berth**: A secure berth in the hull for the port guard's patrol cutters, military transports and official arrivals. Ships here are met by the guard and cleared on the spot, away from the passenger gates.
 - **P3-20 Stern Docks Crew Airlocks**: Small airlocks in the hull, one in each pressure zone, so crews, inspectors and suited workers can step outside or come in without opening a ship-sized door. Each is a chamber with a door at each end.
+- **P3-21 Stern Docks Pod Stop 1**: A pod stop for the workplaces of Stern Docks: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P4 Freight
 
@@ -580,6 +643,13 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P4-15 Vehicle Workshop**: A workshop where the port's trucks, pods and service vehicles are maintained and repaired.
 - **P4-16 Container Yard**: A container yard beside the Keelway freight siding, where containers are stacked and loaded on and off trains.
 - **P4-17 Cargo Teleport Hall**: Cargo teleport pads that send freight straight down to Deck 8, landing near the Deep Holds, and bring ore, parts and stores back up. Cargo only, never people. Loads arrive from the Freight Gate, bonded warehouses and Cargo Customs.
+- **P4-18 Freight Pod Stop 1**: A pod stop for the workplaces of Freight: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P4-19 Freight Pod Stop 2**: A pod stop for the workplaces of Freight: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P4-20 Freight Pod Stop 3**: A pod stop for the workplaces of Freight: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P4-21 Freight Pod Stop 4**: A pod stop for the workplaces of Freight: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P4-22 Freight Pod Stop 5**: A pod stop for the workplaces of Freight: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P4-23 Freight Pod Stop 6**: A pod stop for the workplaces of Freight: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P4-24 Freight Emergency Post 1**: An emergency post for Freight: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
 ### P8 Shuttle Yards
 
@@ -604,5 +674,25 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P8-19 Engine Test Hall**: A hall with test cells where repaired engines are run and checked before going back into a craft.
 - **P8-20 Yard Stores**: The stores building that keeps the yards supplied with spares and consumables.
 - **P8-21 Stern Docks First Aid Post**: A first aid post close to the far berths, with paramedics, a treatment room and an ambulance bay, for injured crews and sick arrivals before they go on to a clinic.
+- **P8-22 Shuttle Yards Emergency Post 1**: An emergency post for Shuttle Yards: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
+- **P8-23 Shuttle Yards Pod Stop 1**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-24 Shuttle Yards Pod Stop 2**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-25 Shuttle Yards Pod Stop 3**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-26 Shuttle Yards Pod Stop 4**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-27 Shuttle Yards Pod Stop 5**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-28 Shuttle Yards Pod Stop 6**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-29 Shuttle Yards Pod Stop 7**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-30 Shuttle Yards Pod Stop 8**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-31 Shuttle Yards Pod Stop 9**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-32 Shuttle Yards Pod Stop 10**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-33 Shuttle Yards Pod Stop 11**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-34 Shuttle Yards Pod Stop 12**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-35 Shuttle Yards Pod Stop 13**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-36 Shuttle Yards Pod Stop 14**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-37 Shuttle Yards Pod Stop 15**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-38 Shuttle Yards Pod Stop 16**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-39 Shuttle Yards Pod Stop 17**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-40 Shuttle Yards Pod Stop 18**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P8-41 Shuttle Yards Pod Stop 19**: A pod stop for the workplaces of Shuttle Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 <!-- purposes:end -->

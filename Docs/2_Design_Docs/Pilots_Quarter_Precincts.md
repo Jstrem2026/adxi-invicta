@@ -240,6 +240,8 @@ Streets: Keelway, 328 ft (100 m); F64 Street, 98 ft (30 m).
 | Quarter Station Neighbourhood Hub 2 | 210 × 157 ft (64 × 48 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
 | Quarter Station Neighbourhood School 1 | 236 × 315 ft (72 × 96 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood school (systems build: a school within a 10-minute walk) |  |
 | Quarter Station Neighbourhood School 2 | 236 × 315 ft (72 × 96 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood school (systems build: a school within a 10-minute walk) |  |
+| Quarter Station Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Quarter Station Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P6 · Starboard Homes — F63 to F67, lanes N–Y
 
@@ -480,6 +482,8 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P5-16 Quarter Station Neighbourhood Hub 2**: A neighbourhood hub for the homes of Quarter Station: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
 - **P5-17 Quarter Station Neighbourhood School 1**: A neighbourhood school for the children of Quarter Station, from nursery to 16, round a sunny playground, within a 10-minute walk of every home near it.
 - **P5-18 Quarter Station Neighbourhood School 2**: A neighbourhood school for the children of Quarter Station, from nursery to 16, round a sunny playground, within a 10-minute walk of every home near it.
+- **P5-19 Quarter Station Pod Stop 1**: A pod stop for the workplaces of Quarter Station: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P5-20 Quarter Station Pod Stop 2**: A pod stop for the workplaces of Quarter Station: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P6 Starboard Homes
 
