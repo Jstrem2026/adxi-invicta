@@ -128,7 +128,7 @@ to keep in sync and no build step.
   fills gaps (tag `city review, 29 Nov 2026`; packed rack halls get rooms converted in their ground floors instead). Re-run the review
   after systems_layers.
 - Drones (Jordan, 29 Nov 2026): the fleet is in `data/drones.json` (16 canon types, errata D4 class totals, deck stations from the
-  sheets; type split, per-deck counts, sizes and base choices are assumptions). `atlaslib/drones.py` works out counts and Deck 5 home
+  sheets; type split, per-deck counts, sizes and base choices approved by Jordan, 29 Nov 2026). `atlaslib/drones.py` works out counts and Deck 5 home
   bases on every load by matching building names and categories, so new depots, posts and stations get drones automatically. The site's
   Drones tab and building pages show them. After changing drones.json or Deck 5 buildings, run `python tools/drones_doc.py`.
 - No support beams (Jordan, 29 Nov 2026, errata C12): void ore is indestructible, so there are no keel girders, sky columns or

@@ -1,6 +1,6 @@
 {
   "schema": "invicta-atlas/drones@1",
-  "note": "The Invicta's drone fleet (game data). Canon: the four kinds and the 16 types with their jobs and main cities (Design Bible, Drones), the class totals (errata D4), the drones stationed on each deck (deck data sheets S1-S8, section 7) and where they are kept (Design Bible: a Drone Depot beside every Atrium Plaza, charging alcoves in every district, Aerion keeps Strike and Intercept with the strike hangars). Everything marked 'assumption' was filled in to make the fleet countable and must be confirmed by Jordan. atlaslib/drones.py works out the per-deck counts and the Deck 5 home bases from this file every time the app loads.",
+  "note": "The Invicta's drone fleet (game data). Canon: the four kinds and the 16 types with their jobs and main cities (Design Bible, Drones), the class totals (errata D4), the drones stationed on each deck (deck data sheets S1-S8, section 7) and where they are kept (Design Bible: a Drone Depot beside every Atrium Plaza, charging alcoves in every district, Aerion keeps Strike and Intercept with the strike hangars). The split, counts, sizes and Deck 5 bases were filled in to make the fleet countable and approved by Jordan on 29 Nov 2026. atlaslib/drones.py works out the per-deck counts and the Deck 5 home bases from this file every time the app loads.",
   "updated": "2026-11-29",
   "sources": {
     "types": "Docs/1_Canon_Source/Invicta/docs/Luxuria Invicta — Design Bible.pdf",
@@ -19,8 +19,10 @@
     "_source": "Deck data sheets S1-S8 (design population). Deck 5 is counted at its peak target (180,000 residents + 25,000 daily transients, data/standards.json systems), so Deck 5 gets its fair share at peak and the ship totals still equal the canon complement.",
     "1": 200000, "2": 240000, "3": 520000, "4": 180000, "5": 205000, "6": 160000, "7": 40000, "8": 280000
   },
-  "split_rule": "Assumption (29 Nov 2026): each class's canon total is shared equally between its types; each type's total is shared between the decks it is stationed on by population. Intercept drones are all with Aerion's strike hangars until the hull batteries are designed.",
-  "size_rule": "Assumption: sizes are estimates read off the reference images (against the people, doors and crates in them). They are not designed; confirm or change them.",
+  "counts_status": "canon",
+  "approved": "Jordan, 29 Nov 2026 (\"those are good\"): the type split, counts per deck, sizes and Deck 5 home bases are approved.",
+  "split_rule": "Approved by Jordan (29 Nov 2026): each class's canon total is shared equally between its types; each type's total is shared between the decks it is stationed on by population. Intercept drones are all with Aerion's strike hangars until the hull batteries are designed.",
+  "size_rule": "Sizes were read off the reference images (against the people, doors and crates in them) and approved by Jordan on 29 Nov 2026.",
   "types": [
     {
       "key": "builder", "name": "Builder", "class": "worker", "status": "canon",
@@ -28,7 +30,7 @@
       "main_city": "All cities", "decks": [1, 2, 3, 4, 5, 6, 7, 8],
       "image_shows": "A yellow and white six-legged walker with a long crane arm and a welding arm, working on a tower under construction.",
       "moves": "Six legs",
-      "size_m": [6.0, 4.0, 5.5], "size_status": "assumption",
+      "size_m": [6.0, 4.0, 5.5], "size_status": "canon",
       "complement": 20000
     },
     {
@@ -37,7 +39,7 @@
       "main_city": "Aerion, Ferrum", "decks": [5, 8],
       "image_shows": "A long tracked truck with a low cab, carrying stacked cargo containers through a freight yard.",
       "moves": "Four track units",
-      "size_m": [14.0, 4.5, 5.0], "size_status": "assumption",
+      "size_m": [14.0, 4.5, 5.0], "size_status": "canon",
       "complement": 20000
     },
     {
@@ -46,7 +48,7 @@
       "main_city": "Meridian", "decks": [3],
       "image_shows": "A four-legged walker with nutrient tanks, a spray arm and a harvesting tray, working hydroponic beds under a glass dome.",
       "moves": "Four legs",
-      "size_m": [4.5, 3.0, 3.5], "size_status": "assumption",
+      "size_m": [4.5, 3.0, 3.5], "size_status": "canon",
       "complement": 20000
     },
     {
@@ -55,7 +57,7 @@
       "main_city": "Ferrum", "decks": [8],
       "image_shows": "A heavy four-legged walker with a cutting beam and claws, handling purple void ore crystals on a conveyor beside a foundry.",
       "moves": "Four legs",
-      "size_m": [5.0, 4.0, 4.5], "size_status": "assumption",
+      "size_m": [5.0, 4.0, 4.5], "size_status": "canon",
       "complement": 20000
     },
     {
@@ -64,7 +66,7 @@
       "main_city": "Halcyon", "decks": [2],
       "image_shows": "A white humanoid-style robot on four wheels with four arms, carrying sample trays and a vial in a clean lab.",
       "moves": "Four wheels",
-      "size_m": [1.2, 1.0, 1.8], "size_status": "assumption",
+      "size_m": [1.2, 1.0, 1.8], "size_status": "canon",
       "complement": 20000
     },
     {
@@ -73,7 +75,7 @@
       "main_city": "Residential districts", "decks": [1, 2, 3],
       "image_shows": "A small friendly tracked robot with a face screen and storage cubbies, carrying groceries, a duster and a vacuum in a home.",
       "moves": "Two tracks",
-      "size_m": [1.0, 0.8, 1.5], "size_status": "assumption",
+      "size_m": [1.0, 0.8, 1.5], "size_status": "canon",
       "complement": 20000
     },
     {
@@ -82,7 +84,7 @@
       "main_city": "Machina", "decks": [6],
       "image_shows": "A low six-legged walker with magnetic feet climbing the outer hull in space, scanning and welding a plate.",
       "moves": "Six magnetic legs",
-      "size_m": [5.0, 3.5, 2.0], "size_status": "assumption",
+      "size_m": [5.0, 3.5, 2.0], "size_status": "canon",
       "complement": 20000
     },
     {
@@ -91,7 +93,7 @@
       "main_city": "Machina", "decks": [6],
       "image_shows": "A four-legged walker with tool arms and a diagnostic screen, repairing glowing pipes and cables through an open floor hatch.",
       "moves": "Four legs",
-      "size_m": [3.5, 3.0, 3.0], "size_status": "assumption",
+      "size_m": [3.5, 3.0, 3.0], "size_status": "canon",
       "complement": 20000
     },
     {
@@ -100,7 +102,7 @@
       "main_city": "All cities", "decks": [1, 2, 3, 4, 5, 6, 7, 8],
       "image_shows": "A four-legged street sweeper with rotating brushes, a vacuum hose and tanks, washing the floor of a busy concourse.",
       "moves": "Four legs on brush pads",
-      "size_m": [3.5, 3.0, 2.8], "size_status": "assumption",
+      "size_m": [3.5, 3.0, 2.8], "size_status": "canon",
       "complement": 20000
     },
     {
@@ -109,7 +111,7 @@
       "main_city": "All cities", "decks": [1, 2, 3, 4, 5, 6, 7, 8],
       "image_shows": "A white four-legged walker with red crosses, supply cases and a stretcher arm, on a medical landing pad.",
       "moves": "Four legs",
-      "size_m": [3.5, 3.0, 3.0], "size_status": "assumption",
+      "size_m": [3.5, 3.0, 3.0], "size_status": "canon",
       "complement": 10000
     },
     {
@@ -118,7 +120,7 @@
       "main_city": "All cities", "decks": [1, 2, 3, 4, 5, 6, 7, 8],
       "image_shows": "A red and white four-legged walker with a water cannon, a searchlight, hose reels and a rescue claw carrying a stretcher.",
       "moves": "Four legs",
-      "size_m": [4.0, 3.0, 3.5], "size_status": "assumption",
+      "size_m": [4.0, 3.0, 3.5], "size_status": "canon",
       "complement": 10000
     },
     {
@@ -127,7 +129,7 @@
       "main_city": "Bastion", "decks": [4],
       "image_shows": "An armoured four-legged walker with a rotary cannon and a missile pod, standing guard in a fortress yard with troops behind.",
       "moves": "Four legs",
-      "size_m": [4.5, 3.5, 3.5], "size_status": "assumption",
+      "size_m": [4.5, 3.5, 3.5], "size_status": "canon",
       "complement": 13334
     },
     {
@@ -136,7 +138,7 @@
       "main_city": "Bastion", "decks": [4],
       "image_shows": "A four-legged walker with two large hexagonal emitter panels, throwing a blue hexagon-pattern force dome over a crowd.",
       "moves": "Four legs",
-      "size_m": [4.5, 5.0, 4.0], "size_status": "assumption",
+      "size_m": [4.5, 5.0, 4.0], "size_status": "canon",
       "complement": 13333
     },
     {
@@ -145,7 +147,7 @@
       "main_city": "Hull and Aerion", "decks": [5],
       "image_shows": "A fast swept-wing flying drone with nose guns, firing at enemy fighters high above a planet.",
       "moves": "Flies (engines)",
-      "size_m": [10.0, 9.0, 2.5], "size_status": "assumption",
+      "size_m": [10.0, 9.0, 2.5], "size_status": "canon",
       "complement": 13333
     },
     {
@@ -154,7 +156,7 @@
       "main_city": "Aerion", "decks": [5],
       "image_shows": "A heavier flying drone with a long cannon and twin missile pods, firing on enemy ships in battle above a planet.",
       "moves": "Flies (engines)",
-      "size_m": [14.0, 12.0, 3.5], "size_status": "assumption",
+      "size_m": [14.0, 12.0, 3.5], "size_status": "canon",
       "complement": 10000
     },
     {
@@ -163,31 +165,31 @@
       "main_city": "Bastion", "decks": [4],
       "image_shows": "An armoured tracked carrier with turrets and a rear ramp, breaking through a wall with armed figures coming down the ramp.",
       "moves": "Four track units",
-      "size_m": [11.0, 6.0, 5.5], "size_status": "assumption",
+      "size_m": [11.0, 6.0, 5.5], "size_status": "canon",
       "complement": 10000
     }
   ],
   "bases": {
-    "_about": "Where each type is kept on a deck, as groups of buildings with a share of that deck's count. A group is picked by building category and/or a name pattern (regular expression); counts are split evenly over the buildings found (largest remainder). A group that finds no building gives its share to the other groups and the scan lists it as not built yet. All base choices are 'assumption' except where the Design Bible names the place.",
+    "_about": "Where each type is kept on a deck, as groups of buildings with a share of that deck's count. A group is picked by building category and/or a name pattern (regular expression); counts are split evenly over the buildings found (largest remainder). A group that finds no building gives its share to the other groups and the scan lists it as not built yet. Base choices approved by Jordan, 29 Nov 2026; new groups start as 'assumption'.",
     "5": {
       "builder": [
         {"label": "Aerion Drone Depot (canon: beside the Atrium Plaza)", "name": "Drone Depot$", "district": "atrium-plaza", "share": 0.6, "status": "canon"},
-        {"label": "District charging alcoves (canon), kept at each utility plant until alcoves are designed", "category": ["utilities"], "name": "Utility Plant", "share": 0.4, "status": "assumption"}
+        {"label": "District charging alcoves (canon), kept at each utility plant until alcoves are designed", "category": ["utilities"], "name": "Utility Plant", "share": 0.4, "status": "canon"}
       ],
       "cleaner": [
         {"label": "Aerion Drone Depot (canon: beside the Atrium Plaza)", "name": "Drone Depot$", "district": "atrium-plaza", "share": 0.2, "status": "canon"},
-        {"label": "District charging alcoves (canon), kept at each utility plant until alcoves are designed", "category": ["utilities"], "name": "Utility Plant", "share": 0.8, "status": "assumption"}
+        {"label": "District charging alcoves (canon), kept at each utility plant until alcoves are designed", "category": ["utilities"], "name": "Utility Plant", "share": 0.8, "status": "canon"}
       ],
       "medical": [
-        {"label": "Clinics, hospitals and first aid posts", "category": ["medical"], "share": 0.5, "status": "assumption"},
-        {"label": "Emergency posts (fire and medical responder racks)", "name": "Emergency Post", "share": 0.5, "status": "assumption"}
+        {"label": "Clinics, hospitals and first aid posts", "category": ["medical"], "share": 0.5, "status": "canon"},
+        {"label": "Emergency posts (fire and medical responder racks)", "name": "Emergency Post", "share": 0.5, "status": "canon"}
       ],
       "fire": [
-        {"label": "Fire stations, rescue centre and emergency posts", "category": ["fire"], "share": 1.0, "status": "assumption"}
+        {"label": "Fire stations, rescue centre and emergency posts", "category": ["fire"], "share": 1.0, "status": "canon"}
       ],
       "hauler": [
-        {"label": "Freight sheds, warehouses, cargo halls and depots", "name": "Warehouse|Freight Shed|Stores Shed|Cargo Sorting|Bonded|Cold Store|Container Yard|Baggage Logistics|Ground Vehicle Depot|Heavy Transporter|Teleport Hall to Ferrum|Cargo Teleport|Hazardous Cargo|Yard Stores|Repair Parts Depot", "category": ["industry", "transit"], "share": 0.75, "status": "assumption"},
-        {"label": "Aerion Drone Depot: last-mile deliveries and pod stop kiosk restocking", "name": "Drone Depot$", "district": "atrium-plaza", "share": 0.15, "status": "assumption"},
+        {"label": "Freight sheds, warehouses, cargo halls and depots", "name": "Warehouse|Freight Shed|Stores Shed|Cargo Sorting|Bonded|Cold Store|Container Yard|Baggage Logistics|Ground Vehicle Depot|Heavy Transporter|Teleport Hall to Ferrum|Cargo Teleport|Hazardous Cargo|Yard Stores|Repair Parts Depot", "category": ["industry", "transit"], "share": 0.75, "status": "canon"},
+        {"label": "Aerion Drone Depot: last-mile deliveries and pod stop kiosk restocking", "name": "Drone Depot$", "district": "atrium-plaza", "share": 0.15, "status": "canon"},
         {"label": "Loader Drone Depot: rounds from the magazines to the racks (canon building)", "name": "^Loader Drone Depot$", "district": "strike-hangars", "share": 0.1, "status": "canon"}
       ],
       "intercept": [
