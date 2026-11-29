@@ -1,0 +1,158 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-strike-hangars-P1-29",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  480.0,
+  291.7
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. Canon (Jordan, 29 Nov 2026).",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground",
+   "z_m": 0.0,
+   "height_m": 4.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Pod parking",
+   "level": "L1",
+   "outline_m": [
+    [
+     299.8,
+     215.7
+    ],
+    [
+     0.0,
+     89.2
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     299.8,
+     0.0
+    ]
+   ],
+   "about": "Crew pods parked in rows.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Yard hut",
+   "level": "L1",
+   "outline_m": [
+    [
+     198.9,
+     11.7
+    ],
+    [
+     198.9,
+     3.7
+    ],
+    [
+     210.9,
+     3.7
+    ],
+    [
+     210.9,
+     11.7
+    ]
+   ],
+   "about": "The yard marshal's hut.",
+   "status": "canon"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Charging lanes",
+   "level": "L1",
+   "outline_m": [
+    [
+     366.2,
+     243.7
+    ],
+    [
+     299.8,
+     215.7
+    ],
+    [
+     299.8,
+     0.0
+    ],
+    [
+     366.2,
+     0.0
+    ]
+   ],
+   "about": "Charging points.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Wash bay",
+   "level": "L1",
+   "outline_m": [
+    [
+     425.6,
+     268.8
+    ],
+    [
+     366.2,
+     243.7
+    ],
+    [
+     366.2,
+     0.0
+    ],
+    [
+     425.6,
+     0.0
+    ]
+   ],
+   "about": "Pods and tugs are washed.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Access lane",
+   "level": "L1",
+   "outline_m": [
+    [
+     480.0,
+     0.0
+    ],
+    [
+     480.0,
+     291.7
+    ],
+    [
+     425.6,
+     268.8
+    ],
+    [
+     425.6,
+     0.0
+    ]
+   ],
+   "about": "Lane in and out.",
+   "outdoor": true,
+   "status": "canon"
+  }
+ ],
+ "updated": "2026-11-28"
+}

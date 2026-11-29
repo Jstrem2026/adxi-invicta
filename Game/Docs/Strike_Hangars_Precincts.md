@@ -48,6 +48,9 @@ Streets: Keelway, 197 ft (60 m); F6 Street, 98 ft (30 m).
 | Gate Yard 6 | 1,394 × 318 ft (425 × 97 m) | **Canon** · parking for crew pods and tugs | D5F2P1B4A7 |
 | Keelway Gate Neighbourhood Hub 1 | 157 × 210 ft (48 × 64 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
 | Keelway Gate Neighbourhood School 1 | 236 × 315 ft (72 × 96 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood school (systems build: a school within a 10-minute walk) |  |
+| Gate Yard 7 | 1,247 × 1,194 ft (380 × 364 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · parking for crew pods and tugs (fills empty D5-F5-O, Jordan, 29 Nov 2026) |  |
+| Gate Yard 8 | 630 × 266 ft (192 × 81 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · parking for crew pods and tugs (fills empty D5-F5-P, Jordan, 29 Nov 2026) |  |
+| Gate Yard 9 | 1,575 × 958 ft (480 × 292 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · parking for crew pods and tugs (fills empty D5-F7-P, Jordan, 29 Nov 2026) |  |
 
 ## P2 · Ordnance Yards — F8 to F16, lanes G–S
 
@@ -110,6 +113,11 @@ Streets: Keelway, 197 ft (60 m); Magazine Road, 131 ft (40 m); Armory Road, 131 
 | Munitions Bunker 14 | 2,448 × 2,165 ft (746 × 660 m) | **Canon** · spare magazine bunker inside a blast berm | D5F2P2B35A3 |
 | Blast Berm 15 | 2,087 × 1,378 ft (636 × 420 m) | **Canon** · earth and armour berm between the magazines | D5F2P2B37A2 |
 | Munitions Bunker 15 | 2,267 × 1,444 ft (691 × 440 m) | **Canon** · spare magazine bunker inside a blast berm | D5F2P2B39A3 |
+| Blast Berm 16 | 1,660 × 699 ft (506 × 213 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · earth and armour berm between the magazines (fills empty D5-F8-Q, Jordan, 29 Nov 2026) |  |
+| Blast Berm 17 | 1,001 × 423 ft (305 × 129 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · earth and armour berm between the magazines (fills empty D5-F10-H, Jordan, 29 Nov 2026) |  |
+| Blast Berm 18 | 1,001 × 423 ft (305 × 129 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · earth and armour berm between the magazines (fills empty D5-F10-R, Jordan, 29 Nov 2026) |  |
+| Blast Berm 19 | 541 × 226 ft (165 × 69 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · earth and armour berm between the magazines (fills empty D5-F13-F, Jordan, 29 Nov 2026) |  |
+| Blast Berm 20 | 541 × 226 ft (165 × 69 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · earth and armour berm between the magazines (fills empty D5-F13-S, Jordan, 29 Nov 2026) |  |
 
 ## P3 · Port Launch Wing — F16 to F28, lanes A–F
 
@@ -141,6 +149,8 @@ Streets: Port Launch Road, 131 ft (40 m); F20 Street, 98 ft (30 m); F24 Street, 
 | Launch Apron 8 | 1,394 × 249 ft (425 × 76 m) | **Canon** · open apron where craft line up for the shafts | D5F2P3B9A2 |
 | Launch Apron 9 | 1,444 × 1,450 ft (440 × 442 m) | **Canon** · open apron where craft line up for the shafts | D5F2P3B11A2 |
 | Launch Apron 10 | 2,041 × 2,759 ft (622 × 841 m) | **Canon** · open apron where craft line up for the shafts | D5F2P3B13A3 |
+| Crew Garden 11 | 354 × 148 ft (108 × 45 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · small park for crews between shifts (fills empty D5-F19-C, Jordan, 29 Nov 2026) |  |
+| Launch Apron 11 | 1,575 × 778 ft (480 × 237 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · open apron where craft line up for the shafts (fills empty D5-F21-C, Jordan, 29 Nov 2026) |  |
 
 ## P4 · Starboard Launch Wing — F16 to F28, lanes T–Y
 
@@ -171,6 +181,8 @@ Streets: Starboard Launch Road, 131 ft (40 m); F20 Street, 98 ft (30 m); F24 Str
 | Launch Apron 6 | 3,084 × 2,759 ft (940 × 841 m) | **Canon** · open apron where craft line up for the shafts | D5F2P4B14A1 |
 | Launch Apron 7 | 151 × 1,329 ft (46 × 405 m) | **Canon** · open apron where craft line up for the shafts | D5F2P4B8A3 |
 | Launch Apron 8 | 1,394 × 2,070 ft (425 × 631 m) | **Canon** · open apron where craft line up for the shafts | D5F2P4B10A2 |
+| Crew Garden 12 | 354 × 148 ft (108 × 45 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · small park for crews between shifts (fills empty D5-F19-V, Jordan, 29 Nov 2026) |  |
+| Launch Apron 12 | 1,575 × 778 ft (480 × 237 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · open apron where craft line up for the shafts (fills empty D5-F21-V, Jordan, 29 Nov 2026) |  |
 
 ## P5 · Port Rack Halls — F16 to F28, lanes G–M
 
@@ -324,6 +336,7 @@ Streets: Port Yard Road, 98 ft (30 m); F31 Street, 98 ft (30 m).
 | Parts Shed 3 | 2,293 × 1,444 ft (699 × 440 m) | **Canon** · covered parts store | D5F2P7B7A2 |
 | Work Yard 4 | 1,204 × 482 ft (367 × 147 m) | **Canon** · outdoor repair yard with mobile cranes | D5F2P7B12A3 |
 | Parts Shed 4 | 2,126 × 2,215 ft (648 × 675 m) | **Canon** · covered parts store | D5F2P7B14A3 |
+| Parts Shed 7 | 3,146 × 682 ft (959 × 208 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · covered parts store (fills empty D5-F29-A, Jordan, 29 Nov 2026) |  |
 
 ## P8 · Wing Command — F28 to F34, lanes G–S
 
@@ -417,6 +430,7 @@ Streets: Starboard Yard Road, 98 ft (30 m); F31 Street, 98 ft (30 m).
 | Parts Shed 5 | 1,946 × 1,444 ft (593 × 440 m) | **Canon** · covered parts store | D5F2P9B12A3 |
 | Work Yard 6 | 1,949 × 2,215 ft (594 × 675 m) | **Canon** · outdoor repair yard with mobile cranes | D5F2P9B13A3 |
 | Parts Shed 6 | 2,260 × 2,215 ft (689 × 675 m) | **Canon** · covered parts store | D5F2P9B14A3 |
+| Parts Shed 8 | 3,146 × 682 ft (959 × 208 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · covered parts store (fills empty D5-F29-X, Jordan, 29 Nov 2026) |  |
 
 <!-- purposes:start -->
 ## What each building is for
@@ -441,6 +455,9 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P1-24 Gate Yard 6**: A yard in the Keelway Gate where crew pods and tugs are parked between trips.
 - **P1-25 Keelway Gate Neighbourhood Hub 1**: A neighbourhood hub for the homes of Keelway Gate: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
 - **P1-26 Keelway Gate Neighbourhood School 1**: A neighbourhood school for the children of Keelway Gate, from nursery to 16, round a sunny playground, within a 10-minute walk of every home near it.
+- **P1-27 Gate Yard 7**: A yard in the Keelway Gate where crew pods and tugs are parked between trips.
+- **P1-28 Gate Yard 8**: A yard in the Keelway Gate where crew pods and tugs are parked between trips.
+- **P1-29 Gate Yard 9**: A yard in the Keelway Gate where crew pods and tugs are parked between trips.
 
 ### P2 Ordnance Yards
 
@@ -497,6 +514,11 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P2-51 Munitions Bunker 14**: A spare magazine bunker set inside a blast berm in the Ordnance Yards, holding extra munitions.
 - **P2-52 Blast Berm 15**: An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
 - **P2-53 Munitions Bunker 15**: A spare magazine bunker set inside a blast berm in the Ordnance Yards, holding extra munitions.
+- **P2-54 Blast Berm 16**: An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
+- **P2-55 Blast Berm 17**: An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
+- **P2-56 Blast Berm 18**: An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
+- **P2-57 Blast Berm 19**: An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
+- **P2-58 Blast Berm 20**: An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
 
 ### P3 Port Launch Wing
 
@@ -522,6 +544,8 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P3-20 Launch Apron 8**: An open apron in the Port Launch Wing where craft line up for the launch shafts.
 - **P3-21 Launch Apron 9**: An open apron in the Port Launch Wing where craft line up for the launch shafts.
 - **P3-22 Launch Apron 10**: An open apron in the Port Launch Wing where craft line up for the launch shafts.
+- **P3-23 Crew Garden 11**: A small garden in the Port Launch Wing where crews relax between shifts.
+- **P3-24 Launch Apron 11**: An open apron in the Port Launch Wing where craft line up for the launch shafts.
 
 ### P4 Starboard Launch Wing
 
@@ -546,6 +570,8 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P4-19 Launch Apron 6**: An open apron in the Starboard Launch Wing where craft line up for the launch shafts.
 - **P4-20 Launch Apron 7**: An open apron in the Starboard Launch Wing where craft line up for the launch shafts.
 - **P4-21 Launch Apron 8**: An open apron in the Starboard Launch Wing where craft line up for the launch shafts.
+- **P4-22 Crew Garden 12**: A small garden in the Starboard Launch Wing where crews relax between shifts.
+- **P4-23 Launch Apron 12**: An open apron in the Starboard Launch Wing where craft line up for the launch shafts.
 
 ### P5 Port Rack Halls
 
@@ -681,6 +707,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P7-18 Parts Shed 3**: A covered store in the Port Repair Yards for parts close to where the repairs happen.
 - **P7-19 Work Yard 4**: An outdoor repair yard in the Port Repair Yards with mobile cranes for work too big for the sheds.
 - **P7-20 Parts Shed 4**: A covered store in the Port Repair Yards for parts close to where the repairs happen.
+- **P7-21 Parts Shed 7**: A covered store in the Port Repair Yards for parts close to where the repairs happen.
 
 ### P8 Wing Command
 
@@ -762,5 +789,6 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P9-22 Parts Shed 5**: A covered store in the Starboard Repair Yards for parts close to where the repairs happen.
 - **P9-23 Work Yard 6**: An outdoor repair yard in the Starboard Repair Yards with mobile cranes for work too big for the sheds.
 - **P9-24 Parts Shed 6**: A covered store in the Starboard Repair Yards for parts close to where the repairs happen.
+- **P9-25 Parts Shed 8**: A covered store in the Starboard Repair Yards for parts close to where the repairs happen.
 
 <!-- purposes:end -->

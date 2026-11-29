@@ -39,6 +39,7 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Plaza Pavilion 1 | 974 × 531 ft (297 × 162 m) | **Canon** · kiosks and seating · shape: oval | D5F1P1B4A2 |
 | Rim Garden 2 | 778 × 1,148 ft (237 × 350 m) | **Canon** · garden on the plaza ring · shape: rounded corners | D5F1P1B5A2 |
 | Governor's Quarter Service Shaft | 164 × 197 ft (50 × 60 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · service shaft and water risers (systems build) |  |
+| Rim Garden 3 | 787 × 653 ft (240 × 199 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · garden on the plaza ring (fills empty D5-F48-I, Jordan, 29 Nov 2026) |  |
 
 ## P2 · Station Quarter — F48.4 to F52, lanes M–Q
 
@@ -58,6 +59,8 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Rim Garden 2 | 653 × 312 ft (199 × 95 m) | **Canon** · garden on the plaza ring · shape: rounded corners | D5F1P2B7A2 |
 | Plaza Pavilion 2 | 1,362 × 1,549 ft (415 × 472 m) | **Canon** · kiosks and seating · shape: rounded corners | D5F1P2B8A1 |
 | Station Quarter Service Shaft | 197 × 164 ft (60 × 50 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · service shaft and water risers (systems build) |  |
+| Plaza Pavilion 3 | 305 × 561 ft (93 × 171 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · kiosks and seating (fills empty D5-F48-O, Jordan, 29 Nov 2026) |  |
+| Plaza Pavilion 4 | 515 × 305 ft (157 × 93 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · kiosks and seating (fills empty D5-F51-M, Jordan, 29 Nov 2026) |  |
 
 ## P3 · Guild Quarter — F52 to F55.6, lanes I–M
 
@@ -75,6 +78,7 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Rim Garden 1 | 656 × 719 ft (200 × 219 m) | **Canon** · garden on the plaza ring · shape: rounded corners | D5F1P3B2A2 |
 | Plaza Pavilion 1 | 2,362 × 2,100 ft (720 × 640 m) | **Canon** · kiosks and seating · shape: rounded corners | D5F1P3B6A1 |
 | Guild Quarter Service Shaft | 197 × 164 ft (60 × 50 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · service shaft and water risers (systems build) |  |
+| Rim Garden 4 | 787 × 653 ft (240 × 199 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · garden on the plaza ring (fills empty D5-F54-I, Jordan, 29 Nov 2026) |  |
 
 ## P4 · Rim Gardens — F52 to F55.6, lanes M–Q
 
@@ -112,6 +116,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P1-08 Plaza Pavilion 1**: A light pavilion with kiosks and seating in the Governor's Quarter, where people buy a drink or snack and rest while crossing the plaza.
 - **P1-09 Rim Garden 2**: A garden on the ring around the Spine Atrium in the Governor's Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
 - **P1-10 Governor's Quarter Service Shaft**: The Governor's Quarter's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
+- **P1-11 Rim Garden 3**: A garden on the ring around the Spine Atrium in the Governor's Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
 
 ### P2 Station Quarter
 
@@ -125,6 +130,8 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P2-08 Rim Garden 2**: A garden on the ring around the Spine Atrium in the Station Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
 - **P2-09 Plaza Pavilion 2**: A light pavilion with kiosks and seating in the Station Quarter, where people buy a drink or snack and rest while crossing the plaza.
 - **P2-10 Station Quarter Service Shaft**: The Station Quarter's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
+- **P2-11 Plaza Pavilion 3**: A light pavilion with kiosks and seating in the Station Quarter, where people buy a drink or snack and rest while crossing the plaza.
+- **P2-12 Plaza Pavilion 4**: A light pavilion with kiosks and seating in the Station Quarter, where people buy a drink or snack and rest while crossing the plaza.
 
 ### P3 Guild Quarter
 
@@ -136,6 +143,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P3-06 Rim Garden 1**: A garden on the ring around the Spine Atrium in the Guild Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
 - **P3-07 Plaza Pavilion 1**: A light pavilion with kiosks and seating in the Guild Quarter, where people buy a drink or snack and rest while crossing the plaza.
 - **P3-08 Guild Quarter Service Shaft**: The Guild Quarter's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
+- **P3-09 Rim Garden 4**: A garden on the ring around the Spine Atrium in the Guild Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
 
 ### P4 Rim Gardens
 

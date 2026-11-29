@@ -258,6 +258,9 @@ Streets: Dockside Road, 131 ft (40 m); Cross-line, 164 ft (50 m).
 | Dockside Neighbourhood Hub 2 | 157 × 210 ft (48 × 64 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
 | Dockside Neighbourhood Hub 3 | 210 × 157 ft (64 × 48 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
 | Dockside Neighbourhood School 1 | 315 × 236 ft (96 × 72 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood school (systems build: a school within a 10-minute walk) |  |
+| Dockside Shops 10 | 1,155 × 2,395 ft (352 × 730 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · shops and cafés (fills empty D5-F48-M, Jordan, 29 Nov 2026) |  |
+| Pocket Park 12 | 259 × 79 ft (79 × 24 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · small park (fills empty D5-F51-P, Jordan, 29 Nov 2026) |  |
+| Dockside Shops 11 | 1,020 × 1,460 ft (311 × 445 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · shops and cafés (fills empty D5-F54-O, Jordan, 29 Nov 2026) |  |
 
 <!-- purposes:start -->
 ## What each building is for
@@ -465,5 +468,8 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P6-30 Dockside Neighbourhood Hub 2**: A neighbourhood hub for the homes of Dockside: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
 - **P6-31 Dockside Neighbourhood Hub 3**: A neighbourhood hub for the homes of Dockside: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
 - **P6-32 Dockside Neighbourhood School 1**: A neighbourhood school for the children of Dockside, from nursery to 16, round a sunny playground, within a 10-minute walk of every home near it.
+- **P6-33 Dockside Shops 10**: Shops and cafés in the Dockside for dock workers and visiting crews.
+- **P6-34 Pocket Park 12**: A small park in the Dockside.
+- **P6-35 Dockside Shops 11**: Shops and cafés in the Dockside for dock workers and visiting crews.
 
 <!-- purposes:end -->
