@@ -41,6 +41,7 @@ ALLOWED = (
     "Invicta/data/",
     "Game/Docs/02_Canon_Errata.md",
     "Game/Docs/Invicta_Ship_Reference.md",
+    "Game/Docs/Invicta_Drones.md",
     "Game/Docs/Port_of_Arrivals_Precincts.md",
     "Game/Docs/Canal_Gardens_Precincts.md",
     "Game/Docs/Strike_Hangars_Precincts.md",

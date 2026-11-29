@@ -237,3 +237,24 @@ img.hull-concept { display: block; width: 100%; height: auto; margin: 8px 0 4px;
 .sys-row span { display: block; margin-left: 22px; }
 .sys-kv > div:nth-child(odd) { white-space: nowrap; }
 .sev-ok { color: #5fd39a; }
+
+/* Drones page (29 Nov 2026) */
+.dr-classes { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 14px; }
+.dr-class { flex: 1 1 150px; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; }
+.dr-class span { font-size: 18px; font-weight: 700; }
+.dr-class small { color: var(--muted); font-size: 11px; line-height: 1.35; }
+.dr-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.dr-card { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; color: inherit; text-decoration: none; }
+.dr-card:hover { border-color: var(--err); }
+.dr-card img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+.dr-card b { font-size: 13px; padding: 6px 8px 0; }
+.dr-card span { font-size: 11px; color: var(--muted); padding: 0 8px 8px; }
+.dr-table { border-collapse: collapse; font-size: 12px; }
+.dr-table th, .dr-table td { padding: 4px 6px; border-bottom: 1px solid var(--line); text-align: left; }
+.dr-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.dr-detail { display: grid; grid-template-columns: minmax(0, 360px) 1fr; gap: 16px; align-items: start; }
+.dr-detail img { height: auto; }
+.dr-group { margin: 8px 0; }
+.dr-group ul { margin: 4px 0 0; padding-left: 18px; font-size: 13px; columns: 2 260px; }
+@media (max-width: 700px) { .dr-detail { grid-template-columns: 1fr; } }
+.tw { overflow-x: auto; max-width: 100%; }
