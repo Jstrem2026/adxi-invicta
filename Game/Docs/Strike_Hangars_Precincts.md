@@ -46,8 +46,8 @@ Streets: Keelway, 197 ft (60 m); F6 Street, 98 ft (30 m).
 | Gate Service Shaft | 659 × 505 ft (201 × 154 m) | **Canon** · access to the 60 m service layer | D5F2P1B5A3 |
 | Crew Garden 4 | 719 × 505 ft (219 × 154 m) | **Canon** · small park for crews between shifts · shape: rounded corners | D5F2P1B5A4 |
 | Gate Yard 6 | 1,394 × 318 ft (425 × 97 m) | **Canon** · parking for crew pods and tugs | D5F2P1B4A7 |
-| Keelway Gate Neighbourhood Hub 1 | 157 × 210 ft (48 × 64 m) | **Proposed** by the systems build · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
-| Keelway Gate Neighbourhood School 1 | 236 × 315 ft (72 × 96 m) | **Proposed** by the systems build · neighbourhood school (systems build: a school within a 10-minute walk) |  |
+| Keelway Gate Neighbourhood Hub 1 | 157 × 210 ft (48 × 64 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
+| Keelway Gate Neighbourhood School 1 | 236 × 315 ft (72 × 96 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood school (systems build: a school within a 10-minute walk) |  |
 
 ## P2 · Ordnance Yards — F8 to F16, lanes G–S
 

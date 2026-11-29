@@ -162,8 +162,8 @@ Streets: Keelway, 328 ft (100 m); Port Commons Road, 131 ft (40 m); Starboard Co
 | Commons Shops 11 | 1,132 × 883 ft (345 × 269 m) | **Canon** · shops with flats above · shape: L-shape | D5F6P3B18A3 |
 | Pocket Park 11 | 469 × 1,378 ft (143 × 420 m) | **Canon** · small park · shape: rounded corners | D5F6P3B19A2 |
 | Commons Shops 12 | 1,444 × 991 ft (440 × 302 m) | **Canon** · shops with flats above · shape: courtyard | D5F6P3B20A3 |
-| Pilots' Commons Neighbourhood Hub 1 | 210 × 157 ft (64 × 48 m) | **Proposed** by the systems build · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
-| Pilots' Commons Neighbourhood Hub 2 | 157 × 210 ft (48 × 64 m) | **Proposed** by the systems build · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
+| Pilots' Commons Neighbourhood Hub 1 | 210 × 157 ft (64 × 48 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
+| Pilots' Commons Neighbourhood Hub 2 | 157 × 210 ft (48 × 64 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
 
 ## P4 · Port Homes — F63 to F67, lanes A–L
 
@@ -234,11 +234,11 @@ Streets: Keelway, 328 ft (100 m); F64 Street, 98 ft (30 m).
 | Station Garden 3 | 1,394 × 292 ft (425 × 89 m) | **Canon** · garden by the station · shape: rounded corners | D5F6P5B1A2 |
 | Station Garden 4 | 2,090 × 2,100 ft (637 × 640 m) | **Canon** · garden by the station · shape: rounded corners | D5F6P5B5A3 |
 | Station Garden 5 | 1,178 × 1,499 ft (359 × 457 m) | **Canon** · garden by the station · shape: rounded corners | D5F6P5B6A3 |
-| Quarter Station Service Shaft | 197 × 164 ft (60 × 50 m) | **Proposed** by the systems build · service shaft and water risers (systems build) |  |
-| Quarter Station Neighbourhood Hub 1 | 210 × 157 ft (64 × 48 m) | **Proposed** by the systems build · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
-| Quarter Station Neighbourhood Hub 2 | 210 × 157 ft (64 × 48 m) | **Proposed** by the systems build · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
-| Quarter Station Neighbourhood School 1 | 236 × 315 ft (72 × 96 m) | **Proposed** by the systems build · neighbourhood school (systems build: a school within a 10-minute walk) |  |
-| Quarter Station Neighbourhood School 2 | 236 × 315 ft (72 × 96 m) | **Proposed** by the systems build · neighbourhood school (systems build: a school within a 10-minute walk) |  |
+| Quarter Station Service Shaft | 197 × 164 ft (60 × 50 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · service shaft and water risers (systems build) |  |
+| Quarter Station Neighbourhood Hub 1 | 210 × 157 ft (64 × 48 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
+| Quarter Station Neighbourhood Hub 2 | 210 × 157 ft (64 × 48 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
+| Quarter Station Neighbourhood School 1 | 236 × 315 ft (72 × 96 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood school (systems build: a school within a 10-minute walk) |  |
+| Quarter Station Neighbourhood School 2 | 236 × 315 ft (72 × 96 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood school (systems build: a school within a 10-minute walk) |  |
 
 ## P6 · Starboard Homes — F63 to F67, lanes N–Y
 

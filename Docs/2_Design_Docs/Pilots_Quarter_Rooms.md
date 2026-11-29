@@ -3817,7 +3817,7 @@ Floor at 16 ft (5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A neighbourhood hub for the homes of Pilots' Commons: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
 
-30 ft (9.2 m) tall, 2 above deck, 54,450 sq ft (5,059 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 54,450 sq ft (5,059 m²) of rooms. Room plan canon.
 
 **Look:** A low local centre with a long glazed shopfront, a timber canopy over the café terrace and the city's crest above the civic desk.
 
@@ -3859,7 +3859,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A neighbourhood hub for the homes of Pilots' Commons: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
 
-30 ft (9.2 m) tall, 2 above deck, 54,450 sq ft (5,059 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 54,450 sq ft (5,059 m²) of rooms. Room plan canon.
 
 **Look:** A friendly corner building in pale brick with green awnings, a red fire post door and a lit pharmacy cross.
 
@@ -5479,7 +5479,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The Quarter Station's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 69,750 sq ft (6,480 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 69,750 sq ft (6,480 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -5520,7 +5520,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A neighbourhood hub for the homes of Quarter Station: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
 
-30 ft (9.2 m) tall, 2 above deck, 54,450 sq ft (5,059 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 54,450 sq ft (5,059 m²) of rooms. Room plan canon.
 
 **Look:** A warm two-storey hub in tan stone and glass, its café spilling into a planted courtyard, with a blue police lamp and a red fire bay door at one corner.
 
@@ -5562,7 +5562,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A neighbourhood hub for the homes of Quarter Station: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
 
-30 ft (9.2 m) tall, 2 above deck, 54,450 sq ft (5,059 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 54,450 sq ft (5,059 m²) of rooms. Room plan canon.
 
 **Look:** A friendly corner building in pale brick with green awnings, a red fire post door and a lit pharmacy cross.
 
@@ -5604,7 +5604,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A neighbourhood school for the children of Quarter Station, from nursery to 16, round a sunny playground, within a 10-minute walk of every home near it.
 
-28 ft (8.5 m) tall, 2 above deck, 105,080 sq ft (9,762 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 105,080 sq ft (9,762 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey school in pale brick with a planted roof and a colourful entrance canopy.
 
@@ -5640,7 +5640,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A neighbourhood school for the children of Quarter Station, from nursery to 16, round a sunny playground, within a 10-minute walk of every home near it.
 
-28 ft (8.5 m) tall, 2 above deck, 105,060 sq ft (9,760 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 105,060 sq ft (9,760 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey school in pale brick with a planted roof and a colourful entrance canopy.
 

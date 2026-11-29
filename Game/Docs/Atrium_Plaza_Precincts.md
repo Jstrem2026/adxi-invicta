@@ -38,7 +38,7 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Rim Garden 1 | 545 × 1,050 ft (166 × 320 m) | **Canon** · garden on the plaza ring · shape: rounded corners | D5F1P1B3A2 |
 | Plaza Pavilion 1 | 974 × 531 ft (297 × 162 m) | **Canon** · kiosks and seating · shape: oval | D5F1P1B4A2 |
 | Rim Garden 2 | 778 × 1,148 ft (237 × 350 m) | **Canon** · garden on the plaza ring · shape: rounded corners | D5F1P1B5A2 |
-| Governor's Quarter Service Shaft | 164 × 197 ft (50 × 60 m) | **Proposed** by the systems build · service shaft and water risers (systems build) |  |
+| Governor's Quarter Service Shaft | 164 × 197 ft (50 × 60 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · service shaft and water risers (systems build) |  |
 
 ## P2 · Station Quarter — F48.4 to F52, lanes M–Q
 
@@ -57,7 +57,7 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Plaza Pavilion 1 | 892 × 1,237 ft (272 × 377 m) | **Canon** · kiosks and seating · shape: rounded corners | D5F1P2B5A2 |
 | Rim Garden 2 | 653 × 312 ft (199 × 95 m) | **Canon** · garden on the plaza ring · shape: rounded corners | D5F1P2B7A2 |
 | Plaza Pavilion 2 | 1,362 × 1,549 ft (415 × 472 m) | **Canon** · kiosks and seating · shape: rounded corners | D5F1P2B8A1 |
-| Station Quarter Service Shaft | 197 × 164 ft (60 × 50 m) | **Proposed** by the systems build · service shaft and water risers (systems build) |  |
+| Station Quarter Service Shaft | 197 × 164 ft (60 × 50 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · service shaft and water risers (systems build) |  |
 
 ## P3 · Guild Quarter — F52 to F55.6, lanes I–M
 
@@ -74,7 +74,7 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Guild Court | 341 × 1,444 ft (104 × 440 m) | **Canon** · the guild's courtyard · shape: rounded corners | D5F1P3B5A1 |
 | Rim Garden 1 | 656 × 719 ft (200 × 219 m) | **Canon** · garden on the plaza ring · shape: rounded corners | D5F1P3B2A2 |
 | Plaza Pavilion 1 | 2,362 × 2,100 ft (720 × 640 m) | **Canon** · kiosks and seating · shape: rounded corners | D5F1P3B6A1 |
-| Guild Quarter Service Shaft | 197 × 164 ft (60 × 50 m) | **Proposed** by the systems build · service shaft and water risers (systems build) |  |
+| Guild Quarter Service Shaft | 197 × 164 ft (60 × 50 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · service shaft and water risers (systems build) |  |
 
 ## P4 · Rim Gardens — F52 to F55.6, lanes M–Q
 

@@ -363,7 +363,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The Governor's Quarter's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 69,750 sq ft (6,480 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 69,750 sq ft (6,480 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -616,7 +616,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** The Station Quarter's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 69,750 sq ft (6,480 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 69,750 sq ft (6,480 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -899,7 +899,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** The Guild Quarter's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 69,750 sq ft (6,480 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 69,750 sq ft (6,480 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 

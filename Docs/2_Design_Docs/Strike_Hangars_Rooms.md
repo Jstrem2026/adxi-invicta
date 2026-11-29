@@ -512,7 +512,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A neighbourhood hub for the homes of Keelway Gate: a grocer and food hall, a café, a pharmacy with first aid, a pod stop, a police post, a fire post with a rescue appliance, a family clinic and the city's civic desk, all within a 5-minute walk of the homes around it.
 
-30 ft (9.2 m) tall, 2 above deck, 54,450 sq ft (5,059 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 54,450 sq ft (5,059 m²) of rooms. Room plan canon.
 
 **Look:** A friendly corner building in pale brick with green awnings, a red fire post door and a lit pharmacy cross.
 
@@ -554,7 +554,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A neighbourhood school for the children of Keelway Gate, from nursery to 16, round a sunny playground, within a 10-minute walk of every home near it.
 
-28 ft (8.5 m) tall, 2 above deck, 105,080 sq ft (9,762 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 105,080 sq ft (9,762 m²) of rooms. Room plan canon.
 
 **Look:** A low teal-trimmed school with big windows round a sunny playground.
 
