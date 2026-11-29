@@ -54,20 +54,25 @@ Streets: Lattice Road, 131 ft (40 m).
 | Item | Size | Notes | Code |
 |---|---|---|---|
 | Emitter Workshops | 2,264 × 971 ft (690 × 296 m) |  | D6F5P2B1A1 |
-| Lattice Test Hall | 1,444 × 971 ft (440 × 296 m) | · shape: L-shape | D6F5P2B4A1 |
-| Shield Technicians' School | 709 × 971 ft (216 × 296 m) | · shape: L-shape | D6F5P2B7A1 |
-| Lattice Stores | 1,473 × 971 ft (449 × 296 m) |  | D6F5P2B10A1 |
+| Lattice Test Hall | 2,264 × 581 ft (690 × 177 m) | · shape: U-shape | D6F5P2B3A1 |
+| Shield Technicians' School | 571 × 1,257 ft (174 × 383 m) | · shape: L-shape | D6F5P2B6A1 |
+| Lattice Stores | 741 × 1,093 ft (226 × 333 m) |  | D6F5P2B8A1 |
+| Lattice Works Service Shaft | 305 × 554 ft (93 × 169 m) | access to the 60 m service layer | D6F5P2B11A1 |
 | Works Shed 1 | 2,264 × 2,198 ft (690 × 670 m) | covered workshop | D6F5P2B2A1 |
-| Parts Store 1 | 2,264 × 3,018 ft (690 × 920 m) | covered store | D6F5P2B3A1 |
-| Engineers' Offices 1 | 1,444 × 2,198 ft (440 × 670 m) | offices for engineers and planners · shape: courtyard | D6F5P2B5A1 |
-| Works Shed 2 | 1,444 × 3,018 ft (440 × 920 m) | covered workshop | D6F5P2B6A1 |
-| Parts Store 2 | 344 × 971 ft (105 × 296 m) | covered store | D6F5P2B7A2 |
-| Engineers' Offices 2 | 3,084 × 2,198 ft (940 × 670 m) | offices for engineers and planners · shape: U-shape | D6F5P2B8A1 |
+| Parts Store 1 | 1,444 × 971 ft (440 × 296 m) | covered store | D6F5P2B4A1 |
+| Engineers' Offices 1 | 1,444 × 2,198 ft (440 × 670 m) | offices for engineers and planners · shape: U-shape | D6F5P2B5A1 |
+| Works Shed 2 | 804 × 1,257 ft (245 × 383 m) | covered workshop | D6F5P2B6A2 |
+| Parts Store 2 | 3,084 × 971 ft (940 × 296 m) | covered store | D6F5P2B7A1 |
+| Engineers' Offices 2 | 741 × 1,040 ft (226 × 317 m) | offices for engineers and planners · shape: L-shape | D6F5P2B8A2 |
 | Works Shed 3 | 3,084 × 3,018 ft (940 × 920 m) | covered workshop | D6F5P2B9A1 |
-| Parts Store 3 | 1,473 × 2,198 ft (449 × 670 m) | covered store | D6F5P2B11A1 |
-| Engineers' Offices 3 | 1,473 × 558 ft (449 × 170 m) | offices for engineers and planners · shape: curved front | D6F5P2B12A1 |
-| Works Shed 4 | 1,473 × 2,264 ft (449 × 690 m) | covered workshop | D6F5P2B13A1 |
-| Parts Store 4 | 1,900 × 971 ft (579 × 296 m) | covered store | D6F5P2B7A3 |
+| Parts Store 3 | 1,473 × 971 ft (449 × 296 m) | covered store | D6F5P2B10A1 |
+| Engineers' Offices 3 | 1,102 × 554 ft (336 × 169 m) | offices for engineers and planners · shape: L-shape | D6F5P2B11A2 |
+| Works Shed 4 | 1,473 × 558 ft (449 × 170 m) | covered workshop | D6F5P2B12A1 |
+| Parts Store 4 | 1,473 × 2,264 ft (449 × 690 m) | covered store | D6F5P2B13A1 |
+| Engineers' Offices 4 | 2,264 × 2,372 ft (690 × 723 m) | offices for engineers and planners · shape: L-shape | D6F5P2B3A2 |
+| Works Shed 5 | 1,444 × 1,696 ft (440 × 517 m) | covered workshop | D6F5P2B6A3 |
+| Parts Store 5 | 2,277 × 2,198 ft (694 × 670 m) | covered store | D6F5P2B8A3 |
+| Engineers' Offices 5 | 1,473 × 1,578 ft (449 × 481 m) | offices for engineers and planners · shape: U-shape | D6F5P2B11A3 |
 
 ## P3 · Ring Main Switchyards — F40 to F45.5, lanes G–M
 
@@ -89,26 +94,26 @@ Streets: Keelway, 164 ft (50 m); Switchyard Road, 131 ft (40 m).
 | Battery Hall 1 | 1,886 × 1,444 ft (575 × 440 m) | battery banks | D6F5P3B4A1 |
 | Works Shed 1 | 1,886 × 2,100 ft (575 × 640 m) | covered workshop | D6F5P3B5A1 |
 | Engineers' Offices 1 | 3,084 × 2,198 ft (940 × 670 m) | offices for engineers and planners · shape: U-shape | D6F5P3B7A1 |
-| Crew Flats 1 | 1,024 × 833 ft (312 × 254 m) | apartment flats for shift crews and their families · shape: L-shape | D6F5P3B8A2 |
-| Switch Yard 2 | 3,084 × 1,444 ft (940 × 440 m) | open yard of spare switchgear and cable drums | D6F5P3B9A1 |
-| Battery Hall 2 | 3,084 × 2,100 ft (940 × 640 m) | battery banks | D6F5P3B10A1 |
-| Works Shed 2 | 1,444 × 2,198 ft (440 × 670 m) | covered workshop | D6F5P3B12A1 |
-| Engineers' Offices 2 | 955 × 686 ft (291 × 209 m) | offices for engineers and planners · shape: L-shape | D6F5P3B13A2 |
-| Crew Flats 2 | 1,444 × 1,444 ft (440 × 440 m) | apartment flats for shift crews and their families · shape: U-shape | D6F5P3B14A1 |
-| Switch Yard 3 | 1,444 × 2,100 ft (440 × 640 m) | open yard of spare switchgear and cable drums | D6F5P3B15A1 |
-| Battery Hall 3 | 1,299 × 377 ft (396 × 115 m) | battery banks | D6F5P3B16A2 |
-| Works Shed 3 | 2,264 × 2,198 ft (690 × 670 m) | covered workshop | D6F5P3B17A1 |
-| Engineers' Offices 3 | 577 × 1,837 ft (176 × 560 m) | offices for engineers and planners · shape: L-shape | D6F5P3B18A2 |
-| Crew Flats 3 | 2,264 × 1,444 ft (690 × 440 m) | apartment flats for shift crews and their families · shape: courtyard | D6F5P3B19A1 |
-| Switch Yard 4 | 2,264 × 2,100 ft (690 × 640 m) | open yard of spare switchgear and cable drums | D6F5P3B20A1 |
-| Battery Hall 4 | 1,886 × 292 ft (575 × 89 m) | battery banks | D6F5P3B1A2 |
-| Works Shed 4 | 1,886 × 148 ft (575 × 45 m) | covered workshop | D6F5P3B3A2 |
-| Engineers' Offices 4 | 2,333 × 2,264 ft (711 × 690 m) | offices for engineers and planners · shape: courtyard | D6F5P3B6A2 |
-| Crew Flats 4 | 1,995 × 2,198 ft (608 × 670 m) | apartment flats for shift crews and their families · shape: courtyard | D6F5P3B8A3 |
-| Switch Yard 5 | 1,444 × 1,667 ft (440 × 508 m) | open yard of spare switchgear and cable drums | D6F5P3B11A2 |
-| Battery Hall 5 | 1,444 × 1,447 ft (440 × 441 m) | battery banks | D6F5P3B13A3 |
-| Works Shed 5 | 2,264 × 1,821 ft (690 × 555 m) | covered workshop | D6F5P3B16A3 |
-| Engineers' Offices 5 | 1,621 × 2,198 ft (494 × 670 m) | offices for engineers and planners · shape: U-shape | D6F5P3B18A3 |
+| Switch Yard 2 | 1,024 × 833 ft (312 × 254 m) | open yard of spare switchgear and cable drums | D6F5P3B8A2 |
+| Battery Hall 2 | 3,084 × 1,444 ft (940 × 440 m) | battery banks | D6F5P3B9A1 |
+| Works Shed 2 | 3,084 × 2,100 ft (940 × 640 m) | covered workshop | D6F5P3B10A1 |
+| Engineers' Offices 2 | 1,444 × 2,198 ft (440 × 670 m) | offices for engineers and planners · shape: U-shape | D6F5P3B12A1 |
+| Switch Yard 3 | 955 × 686 ft (291 × 209 m) | open yard of spare switchgear and cable drums | D6F5P3B13A2 |
+| Battery Hall 3 | 1,444 × 1,444 ft (440 × 440 m) | battery banks | D6F5P3B14A1 |
+| Works Shed 3 | 1,444 × 2,100 ft (440 × 640 m) | covered workshop | D6F5P3B15A1 |
+| Engineers' Offices 3 | 1,299 × 377 ft (396 × 115 m) | offices for engineers and planners · shape: rounded corners | D6F5P3B16A2 |
+| Switch Yard 4 | 2,264 × 2,198 ft (690 × 670 m) | open yard of spare switchgear and cable drums | D6F5P3B17A1 |
+| Battery Hall 4 | 577 × 1,837 ft (176 × 560 m) | battery banks | D6F5P3B18A2 |
+| Works Shed 4 | 2,264 × 1,444 ft (690 × 440 m) | covered workshop | D6F5P3B19A1 |
+| Engineers' Offices 4 | 2,264 × 2,100 ft (690 × 640 m) | offices for engineers and planners · shape: L-shape | D6F5P3B20A1 |
+| Switch Yard 5 | 1,886 × 292 ft (575 × 89 m) | open yard of spare switchgear and cable drums | D6F5P3B1A2 |
+| Battery Hall 5 | 1,886 × 148 ft (575 × 45 m) | battery banks | D6F5P3B3A2 |
+| Works Shed 5 | 2,333 × 2,264 ft (711 × 690 m) | covered workshop | D6F5P3B6A2 |
+| Engineers' Offices 5 | 1,995 × 2,198 ft (608 × 670 m) | offices for engineers and planners · shape: courtyard | D6F5P3B8A3 |
+| Switch Yard 6 | 1,444 × 1,667 ft (440 × 508 m) | open yard of spare switchgear and cable drums | D6F5P3B11A2 |
+| Battery Hall 6 | 1,444 × 1,447 ft (440 × 441 m) | battery banks | D6F5P3B13A3 |
+| Works Shed 6 | 2,264 × 1,821 ft (690 × 555 m) | covered workshop | D6F5P3B16A3 |
+| Engineers' Offices 6 | 1,621 × 2,198 ft (494 × 670 m) | offices for engineers and planners · shape: U-shape | D6F5P3B18A3 |
 
 ## P4 · Grid Control Centre — F45.5 to F51, lanes G–M
 
@@ -129,33 +134,33 @@ Streets: Keelway, 164 ft (50 m); Control Road, 131 ft (40 m).
 | Grid Control Centre Utility Plant | 984 × 466 ft (300 × 142 m) | substation · air · water | D6F5P4B15A1 |
 | Grid Control Centre Service Shaft | 305 × 554 ft (93 × 169 m) | access to the 60 m service layer | D6F5P4B17A1 |
 | Crew Flats 1 | 502 × 1,056 ft (153 × 322 m) | apartment flats for shift crews and their families · shape: L-shape | D6F5P4B2A2 |
-| Corner Shops 1 | 2,264 × 2,198 ft (690 × 670 m) | a grocer, café and everyday shops with flats above · shape: U-shape | D6F5P4B3A1 |
-| Crew Flats 2 | 768 × 502 ft (234 × 153 m) | apartment flats for shift crews and their families · shape: L-shape | D6F5P4B4A2 |
-| Pocket Park 1 | 2,264 × 2,100 ft (690 × 640 m) | small park · shape: rounded corners | D6F5P4B5A1 |
-| Crew Flats 3 | 968 × 702 ft (295 × 214 m) | apartment flats for shift crews and their families · shape: U-shape | D6F5P4B6A2 |
-| Corner Shops 2 | 1,444 × 2,198 ft (440 × 670 m) | a grocer, café and everyday shops with flats above · shape: U-shape | D6F5P4B7A1 |
-| Crew Flats 4 | 709 × 476 ft (216 × 145 m) | apartment flats for shift crews and their families · shape: U-shape | D6F5P4B8A2 |
-| Pocket Park 2 | 1,444 × 1,444 ft (440 × 440 m) | small park · shape: rounded corners | D6F5P4B9A1 |
-| Crew Flats 5 | 856 × 348 ft (261 × 106 m) | apartment flats for shift crews and their families · shape: curved front | D6F5P4B10A2 |
-| Corner Shops 3 | 712 × 1,070 ft (217 × 326 m) | a grocer, café and everyday shops with flats above · shape: U-shape | D6F5P4B11A2 |
-| Crew Flats 6 | 3,084 × 2,198 ft (940 × 670 m) | apartment flats for shift crews and their families · shape: courtyard | D6F5P4B12A1 |
-| Pocket Park 3 | 531 × 1,342 ft (162 × 409 m) | small park · shape: rounded corners | D6F5P4B13A2 |
-| Crew Flats 7 | 846 × 1,444 ft (258 × 440 m) | apartment flats for shift crews and their families · shape: courtyard | D6F5P4B14A1 |
-| Corner Shops 4 | 1,473 × 2,264 ft (449 × 690 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F5P4B16A1 |
-| Crew Flats 8 | 1,102 × 554 ft (336 × 169 m) | apartment flats for shift crews and their families · shape: U-shape | D6F5P4B17A2 |
-| Pocket Park 4 | 997 × 1,250 ft (304 × 381 m) | small park · shape: rounded corners | D6F5P4B18A1 |
-| Crew Flats 9 | 2,264 × 1,667 ft (690 × 508 m) | apartment flats for shift crews and their families · shape: U-shape | D6F5P4B1A2 |
-| Corner Shops 5 | 1,696 × 2,198 ft (517 × 670 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F5P4B2A3 |
-| Crew Flats 10 | 1,430 × 1,444 ft (436 × 440 m) | apartment flats for shift crews and their families · shape: courtyard | D6F5P4B4A3 |
-| Pocket Park 5 | 1,444 × 1,496 ft (440 × 456 m) | small park · shape: rounded corners | D6F5P4B6A3 |
-| Crew Flats 11 | 1,444 × 1,657 ft (440 × 505 m) | apartment flats for shift crews and their families · shape: courtyard | D6F5P4B8A3 |
-| Corner Shops 6 | 1,444 × 1,686 ft (440 × 514 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F5P4B10A3 |
-| Crew Flats 12 | 2,306 × 2,264 ft (703 × 690 m) | apartment flats for shift crews and their families · shape: L-shape | D6F5P4B11A3 |
-| Pocket Park 6 | 2,487 × 2,198 ft (758 × 670 m) | small park · shape: rounded corners | D6F5P4B13A3 |
-| Crew Flats 13 | 1,125 × 1,444 ft (343 × 440 m) | apartment flats for shift crews and their families · shape: courtyard | D6F5P4B14A2 |
-| Corner Shops 7 | 784 × 1,568 ft (239 × 478 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F5P4B15A2 |
-| Crew Flats 14 | 1,473 × 1,578 ft (449 × 481 m) | apartment flats for shift crews and their families · shape: L-shape | D6F5P4B17A3 |
-| Pocket Park 7 | 410 × 794 ft (125 × 242 m) | small park · shape: rounded corners | D6F5P4B18A2 |
+| Pocket Park 1 | 2,264 × 2,198 ft (690 × 670 m) | small park · shape: rounded corners | D6F5P4B3A1 |
+| Corner Shops 1 | 768 × 502 ft (234 × 153 m) | a grocer, café and everyday shops with flats above · shape: L-shape | D6F5P4B4A2 |
+| Engineers' Offices 1 | 2,264 × 2,100 ft (690 × 640 m) | offices for engineers and planners · shape: U-shape | D6F5P4B5A1 |
+| Crew Flats 2 | 968 × 702 ft (295 × 214 m) | apartment flats for shift crews and their families · shape: U-shape | D6F5P4B6A2 |
+| Pocket Park 2 | 1,444 × 2,198 ft (440 × 670 m) | small park · shape: rounded corners | D6F5P4B7A1 |
+| Corner Shops 2 | 709 × 476 ft (216 × 145 m) | a grocer, café and everyday shops with flats above · shape: U-shape | D6F5P4B8A2 |
+| Engineers' Offices 2 | 1,444 × 1,444 ft (440 × 440 m) | offices for engineers and planners · shape: U-shape | D6F5P4B9A1 |
+| Crew Flats 3 | 856 × 348 ft (261 × 106 m) | apartment flats for shift crews and their families · shape: curved front | D6F5P4B10A2 |
+| Pocket Park 3 | 712 × 1,070 ft (217 × 326 m) | small park · shape: rounded corners | D6F5P4B11A2 |
+| Corner Shops 3 | 3,084 × 2,198 ft (940 × 670 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F5P4B12A1 |
+| Engineers' Offices 3 | 531 × 1,342 ft (162 × 409 m) | offices for engineers and planners · shape: U-shape | D6F5P4B13A2 |
+| Crew Flats 4 | 846 × 1,444 ft (258 × 440 m) | apartment flats for shift crews and their families · shape: courtyard | D6F5P4B14A1 |
+| Pocket Park 4 | 1,473 × 2,264 ft (449 × 690 m) | small park · shape: rounded corners | D6F5P4B16A1 |
+| Corner Shops 4 | 1,102 × 554 ft (336 × 169 m) | a grocer, café and everyday shops with flats above · shape: U-shape | D6F5P4B17A2 |
+| Engineers' Offices 4 | 997 × 1,352 ft (304 × 412 m) | offices for engineers and planners · shape: courtyard | D6F5P4B18A1 |
+| Crew Flats 5 | 2,264 × 1,667 ft (690 × 508 m) | apartment flats for shift crews and their families · shape: U-shape | D6F5P4B1A2 |
+| Pocket Park 5 | 1,696 × 2,198 ft (517 × 670 m) | small park · shape: rounded corners | D6F5P4B2A3 |
+| Corner Shops 5 | 1,430 × 1,444 ft (436 × 440 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F5P4B4A3 |
+| Engineers' Offices 5 | 1,444 × 1,496 ft (440 × 456 m) | offices for engineers and planners · shape: courtyard | D6F5P4B6A3 |
+| Crew Flats 6 | 1,444 × 1,657 ft (440 × 505 m) | apartment flats for shift crews and their families · shape: courtyard | D6F5P4B8A3 |
+| Pocket Park 6 | 1,444 × 1,686 ft (440 × 514 m) | small park · shape: rounded corners | D6F5P4B10A3 |
+| Corner Shops 6 | 2,306 × 2,264 ft (703 × 690 m) | a grocer, café and everyday shops with flats above · shape: L-shape | D6F5P4B11A3 |
+| Engineers' Offices 6 | 2,487 × 2,198 ft (758 × 670 m) | offices for engineers and planners · shape: courtyard | D6F5P4B13A3 |
+| Crew Flats 7 | 1,125 × 1,444 ft (343 × 440 m) | apartment flats for shift crews and their families · shape: courtyard | D6F5P4B14A2 |
+| Pocket Park 7 | 741 × 1,568 ft (226 × 478 m) | small park · shape: rounded corners | D6F5P4B15A2 |
+| Corner Shops 7 | 1,473 × 1,578 ft (449 × 481 m) | a grocer, café and everyday shops with flats above · shape: L-shape | D6F5P4B17A3 |
+| Engineers' Offices 7 | 410 × 820 ft (125 × 250 m) | offices for engineers and planners | D6F5P4B18A2 |
 
 <!-- purposes:start -->
 ## What each building is for
@@ -190,17 +195,22 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P2-02 Lattice Test Hall**: A shielded hall where emitters are run at full power before they go back to the hull.
 - **P2-03 Shield Technicians' School**: Trains and certifies shield technicians.
 - **P2-04 Lattice Stores**: Spare emitters, capacitors and cable.
-- **P2-05 Works Shed 1**: A covered workshop in the Lattice Works for smaller jobs that don't need a full hall.
-- **P2-06 Parts Store 1**: A covered store in the Lattice Works for parts and tools in daily use.
-- **P2-07 Engineers' Offices 1**: Offices in the Lattice Works for the engineers and planners who design changes and keep the records for the plants around them.
-- **P2-08 Works Shed 2**: A covered workshop in the Lattice Works for smaller jobs that don't need a full hall.
-- **P2-09 Parts Store 2**: A covered store in the Lattice Works for parts and tools in daily use.
-- **P2-10 Engineers' Offices 2**: Offices in the Lattice Works for the engineers and planners who design changes and keep the records for the plants around them.
-- **P2-11 Works Shed 3**: A covered workshop in the Lattice Works for smaller jobs that don't need a full hall.
-- **P2-12 Parts Store 3**: A covered store in the Lattice Works for parts and tools in daily use.
-- **P2-13 Engineers' Offices 3**: Offices in the Lattice Works for the engineers and planners who design changes and keep the records for the plants around them.
-- **P2-14 Works Shed 4**: A covered workshop in the Lattice Works for smaller jobs that don't need a full hall.
-- **P2-15 Parts Store 4**: A covered store in the Lattice Works for parts and tools in daily use.
+- **P2-05 Lattice Works Service Shaft**: The way down to the 60 m service layer under the Lattice Works: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
+- **P2-06 Works Shed 1**: A covered workshop in the Lattice Works for smaller jobs that don't need a full hall.
+- **P2-07 Parts Store 1**: A covered store in the Lattice Works for parts and tools in daily use.
+- **P2-08 Engineers' Offices 1**: Offices in the Lattice Works for the engineers and planners who design changes and keep the records for the plants around them.
+- **P2-09 Works Shed 2**: A covered workshop in the Lattice Works for smaller jobs that don't need a full hall.
+- **P2-10 Parts Store 2**: A covered store in the Lattice Works for parts and tools in daily use.
+- **P2-11 Engineers' Offices 2**: Offices in the Lattice Works for the engineers and planners who design changes and keep the records for the plants around them.
+- **P2-12 Works Shed 3**: A covered workshop in the Lattice Works for smaller jobs that don't need a full hall.
+- **P2-13 Parts Store 3**: A covered store in the Lattice Works for parts and tools in daily use.
+- **P2-14 Engineers' Offices 3**: Offices in the Lattice Works for the engineers and planners who design changes and keep the records for the plants around them.
+- **P2-15 Works Shed 4**: A covered workshop in the Lattice Works for smaller jobs that don't need a full hall.
+- **P2-16 Parts Store 4**: A covered store in the Lattice Works for parts and tools in daily use.
+- **P2-17 Engineers' Offices 4**: Offices in the Lattice Works for the engineers and planners who design changes and keep the records for the plants around them.
+- **P2-18 Works Shed 5**: A covered workshop in the Lattice Works for smaller jobs that don't need a full hall.
+- **P2-19 Parts Store 5**: A covered store in the Lattice Works for parts and tools in daily use.
+- **P2-20 Engineers' Offices 5**: Offices in the Lattice Works for the engineers and planners who design changes and keep the records for the plants around them.
 
 ### P3 Ring Main Switchyards
 
@@ -216,26 +226,26 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P3-10 Battery Hall 1**: Battery banks in the Ring Main Switchyards that hold 24 hours of power for the zone substations (canon).
 - **P3-11 Works Shed 1**: A covered workshop in the Ring Main Switchyards for smaller jobs that don't need a full hall.
 - **P3-12 Engineers' Offices 1**: Offices in the Ring Main Switchyards for the engineers and planners who design changes and keep the records for the plants around them.
-- **P3-13 Crew Flats 1**: Apartment flats in the Ring Main Switchyards for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P3-14 Switch Yard 2**: A switch yard in the Ring Main Switchyards: open yard of spare switchgear and cable drums.
-- **P3-15 Battery Hall 2**: Battery banks in the Ring Main Switchyards that hold 24 hours of power for the zone substations (canon).
-- **P3-16 Works Shed 2**: A covered workshop in the Ring Main Switchyards for smaller jobs that don't need a full hall.
-- **P3-17 Engineers' Offices 2**: Offices in the Ring Main Switchyards for the engineers and planners who design changes and keep the records for the plants around them.
-- **P3-18 Crew Flats 2**: Apartment flats in the Ring Main Switchyards for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P3-19 Switch Yard 3**: A switch yard in the Ring Main Switchyards: open yard of spare switchgear and cable drums.
-- **P3-20 Battery Hall 3**: Battery banks in the Ring Main Switchyards that hold 24 hours of power for the zone substations (canon).
-- **P3-21 Works Shed 3**: A covered workshop in the Ring Main Switchyards for smaller jobs that don't need a full hall.
-- **P3-22 Engineers' Offices 3**: Offices in the Ring Main Switchyards for the engineers and planners who design changes and keep the records for the plants around them.
-- **P3-23 Crew Flats 3**: Apartment flats in the Ring Main Switchyards for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P3-24 Switch Yard 4**: A switch yard in the Ring Main Switchyards: open yard of spare switchgear and cable drums.
-- **P3-25 Battery Hall 4**: Battery banks in the Ring Main Switchyards that hold 24 hours of power for the zone substations (canon).
-- **P3-26 Works Shed 4**: A covered workshop in the Ring Main Switchyards for smaller jobs that don't need a full hall.
-- **P3-27 Engineers' Offices 4**: Offices in the Ring Main Switchyards for the engineers and planners who design changes and keep the records for the plants around them.
-- **P3-28 Crew Flats 4**: Apartment flats in the Ring Main Switchyards for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P3-29 Switch Yard 5**: A switch yard in the Ring Main Switchyards: open yard of spare switchgear and cable drums.
-- **P3-30 Battery Hall 5**: Battery banks in the Ring Main Switchyards that hold 24 hours of power for the zone substations (canon).
-- **P3-31 Works Shed 5**: A covered workshop in the Ring Main Switchyards for smaller jobs that don't need a full hall.
-- **P3-32 Engineers' Offices 5**: Offices in the Ring Main Switchyards for the engineers and planners who design changes and keep the records for the plants around them.
+- **P3-13 Switch Yard 2**: A switch yard in the Ring Main Switchyards: open yard of spare switchgear and cable drums.
+- **P3-14 Battery Hall 2**: Battery banks in the Ring Main Switchyards that hold 24 hours of power for the zone substations (canon).
+- **P3-15 Works Shed 2**: A covered workshop in the Ring Main Switchyards for smaller jobs that don't need a full hall.
+- **P3-16 Engineers' Offices 2**: Offices in the Ring Main Switchyards for the engineers and planners who design changes and keep the records for the plants around them.
+- **P3-17 Switch Yard 3**: A switch yard in the Ring Main Switchyards: open yard of spare switchgear and cable drums.
+- **P3-18 Battery Hall 3**: Battery banks in the Ring Main Switchyards that hold 24 hours of power for the zone substations (canon).
+- **P3-19 Works Shed 3**: A covered workshop in the Ring Main Switchyards for smaller jobs that don't need a full hall.
+- **P3-20 Engineers' Offices 3**: Offices in the Ring Main Switchyards for the engineers and planners who design changes and keep the records for the plants around them.
+- **P3-21 Switch Yard 4**: A switch yard in the Ring Main Switchyards: open yard of spare switchgear and cable drums.
+- **P3-22 Battery Hall 4**: Battery banks in the Ring Main Switchyards that hold 24 hours of power for the zone substations (canon).
+- **P3-23 Works Shed 4**: A covered workshop in the Ring Main Switchyards for smaller jobs that don't need a full hall.
+- **P3-24 Engineers' Offices 4**: Offices in the Ring Main Switchyards for the engineers and planners who design changes and keep the records for the plants around them.
+- **P3-25 Switch Yard 5**: A switch yard in the Ring Main Switchyards: open yard of spare switchgear and cable drums.
+- **P3-26 Battery Hall 5**: Battery banks in the Ring Main Switchyards that hold 24 hours of power for the zone substations (canon).
+- **P3-27 Works Shed 5**: A covered workshop in the Ring Main Switchyards for smaller jobs that don't need a full hall.
+- **P3-28 Engineers' Offices 5**: Offices in the Ring Main Switchyards for the engineers and planners who design changes and keep the records for the plants around them.
+- **P3-29 Switch Yard 6**: A switch yard in the Ring Main Switchyards: open yard of spare switchgear and cable drums.
+- **P3-30 Battery Hall 6**: Battery banks in the Ring Main Switchyards that hold 24 hours of power for the zone substations (canon).
+- **P3-31 Works Shed 6**: A covered workshop in the Ring Main Switchyards for smaller jobs that don't need a full hall.
+- **P3-32 Engineers' Offices 6**: Offices in the Ring Main Switchyards for the engineers and planners who design changes and keep the records for the plants around them.
 
 ### P4 Grid Control Centre
 
@@ -250,32 +260,32 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P4-09 Grid Control Centre Utility Plant**: The Grid Control Centre's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 - **P4-10 Grid Control Centre Service Shaft**: The way down to the 60 m service layer under the Grid Control Centre: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 - **P4-11 Crew Flats 1**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-12 Corner Shops 1**: A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
-- **P4-13 Crew Flats 2**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-14 Pocket Park 1**: A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
-- **P4-15 Crew Flats 3**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-16 Corner Shops 2**: A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
-- **P4-17 Crew Flats 4**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-18 Pocket Park 2**: A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
-- **P4-19 Crew Flats 5**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-20 Corner Shops 3**: A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
-- **P4-21 Crew Flats 6**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-22 Pocket Park 3**: A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
-- **P4-23 Crew Flats 7**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-24 Corner Shops 4**: A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
-- **P4-25 Crew Flats 8**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-26 Pocket Park 4**: A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
-- **P4-27 Crew Flats 9**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-28 Corner Shops 5**: A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
-- **P4-29 Crew Flats 10**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-30 Pocket Park 5**: A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
-- **P4-31 Crew Flats 11**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-32 Corner Shops 6**: A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
-- **P4-33 Crew Flats 12**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-34 Pocket Park 6**: A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
-- **P4-35 Crew Flats 13**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-36 Corner Shops 7**: A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
-- **P4-37 Crew Flats 14**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-38 Pocket Park 7**: A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
+- **P4-12 Pocket Park 1**: A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
+- **P4-13 Corner Shops 1**: A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
+- **P4-14 Engineers' Offices 1**: Offices in the Grid Control Centre for the engineers and planners who design changes and keep the records for the plants around them.
+- **P4-15 Crew Flats 2**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P4-16 Pocket Park 2**: A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
+- **P4-17 Corner Shops 2**: A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
+- **P4-18 Engineers' Offices 2**: Offices in the Grid Control Centre for the engineers and planners who design changes and keep the records for the plants around them.
+- **P4-19 Crew Flats 3**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P4-20 Pocket Park 3**: A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
+- **P4-21 Corner Shops 3**: A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
+- **P4-22 Engineers' Offices 3**: Offices in the Grid Control Centre for the engineers and planners who design changes and keep the records for the plants around them.
+- **P4-23 Crew Flats 4**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P4-24 Pocket Park 4**: A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
+- **P4-25 Corner Shops 4**: A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
+- **P4-26 Engineers' Offices 4**: Offices in the Grid Control Centre for the engineers and planners who design changes and keep the records for the plants around them.
+- **P4-27 Crew Flats 5**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P4-28 Pocket Park 5**: A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
+- **P4-29 Corner Shops 5**: A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
+- **P4-30 Engineers' Offices 5**: Offices in the Grid Control Centre for the engineers and planners who design changes and keep the records for the plants around them.
+- **P4-31 Crew Flats 6**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P4-32 Pocket Park 6**: A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
+- **P4-33 Corner Shops 6**: A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
+- **P4-34 Engineers' Offices 6**: Offices in the Grid Control Centre for the engineers and planners who design changes and keep the records for the plants around them.
+- **P4-35 Crew Flats 7**: Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P4-36 Pocket Park 7**: A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
+- **P4-37 Corner Shops 7**: A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
+- **P4-38 Engineers' Offices 7**: Offices in the Grid Control Centre for the engineers and planners who design changes and keep the records for the plants around them.
 
 <!-- purposes:end -->

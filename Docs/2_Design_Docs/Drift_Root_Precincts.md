@@ -34,35 +34,36 @@ Streets: Cross-line, 131 ft (40 m); Lock Road, 131 ft (40 m).
 | South Lock Utility Plant | 344 × 807 ft (105 × 246 m) | substation · air · water | D6F8P1B19A1 |
 | South Lock Service Shaft | 692 × 148 ft (211 × 45 m) | access to the 60 m service layer | D6F8P1B22A1 |
 | Crew Flats 1 | 453 × 702 ft (138 × 214 m) | apartment flats for shift crews and their families · shape: curved front | D6F8P1B1A2 |
-| Corner Shops 1 | 1,348 × 1,444 ft (411 × 440 m) | a grocer, café and everyday shops with flats above · shape: L-shape | D6F8P1B2A1 |
-| Apartment Block 1 | 1,348 × 1,542 ft (411 × 470 m) | apartment flats for engineers' families · shape: courtyard | D6F8P1B3A1 |
-| Crew Flats 2 | 948 × 912 ft (289 × 278 m) | apartment flats for shift crews and their families · shape: courtyard | D6F8P1B4A2 |
-| Pocket Park 1 | 1,348 × 2,612 ft (411 × 796 m) | small park · shape: rounded corners | D6F8P1B5A1 |
-| Crew Flats 3 | 1,378 × 2,060 ft (420 × 628 m) | apartment flats for shift crews and their families · shape: U-shape | D6F8P1B6A1 |
-| Corner Shops 2 | 1,014 × 823 ft (309 × 251 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F8P1B7A2 |
-| Apartment Block 2 | 1,378 × 1,444 ft (420 × 440 m) | apartment flats for engineers' families · shape: U-shape | D6F8P1B8A1 |
-| Crew Flats 4 | 1,378 × 1,542 ft (420 × 470 m) | apartment flats for shift crews and their families · shape: courtyard | D6F8P1B9A1 |
-| Pocket Park 2 | 1,444 × 2,060 ft (440 × 628 m) | small park · shape: rounded corners | D6F8P1B11A1 |
-| Crew Flats 5 | 1,444 × 1,444 ft (440 × 440 m) | apartment flats for shift crews and their families · shape: U-shape | D6F8P1B12A1 |
-| Corner Shops 3 | 1,444 × 2,854 ft (440 × 870 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F8P1B14A1 |
-| Apartment Block 3 | 1,444 × 2,612 ft (440 × 796 m) | apartment flats for engineers' families · shape: U-shape | D6F8P1B15A1 |
-| Crew Flats 6 | 748 × 387 ft (228 × 118 m) | apartment flats for shift crews and their families · shape: curved front | D6F8P1B16A2 |
-| Pocket Park 3 | 1,444 × 1,444 ft (440 × 440 m) | small park · shape: rounded corners | D6F8P1B17A1 |
-| Crew Flats 7 | 1,444 × 1,542 ft (440 × 470 m) | apartment flats for shift crews and their families · shape: courtyard | D6F8P1B18A1 |
-| Corner Shops 4 | 1,033 × 807 ft (315 × 246 m) | a grocer, café and everyday shops with flats above · shape: L-shape | D6F8P1B19A2 |
-| Apartment Block 4 | 1,444 × 2,612 ft (440 × 796 m) | apartment flats for engineers' families · shape: courtyard | D6F8P1B20A1 |
-| Crew Flats 8 | 3,084 × 2,060 ft (940 × 628 m) | apartment flats for shift crews and their families · shape: L-shape | D6F8P1B21A1 |
-| Pocket Park 4 | 692 × 1,230 ft (211 × 375 m) | small park · shape: rounded corners | D6F8P1B22A2 |
-| Crew Flats 9 | 3,084 × 1,542 ft (940 × 470 m) | apartment flats for shift crews and their families · shape: L-shape | D6F8P1B23A1 |
-| Corner Shops 5 | 3,084 × 2,854 ft (940 × 870 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F8P1B24A1 |
-| Apartment Block 5 | 3,084 × 2,612 ft (940 × 796 m) | apartment flats for engineers' families · shape: U-shape | D6F8P1B25A1 |
-| Crew Flats 10 | 1,348 × 1,293 ft (411 × 394 m) | apartment flats for shift crews and their families · shape: courtyard | D6F8P1B1A3 |
-| Pocket Park 5 | 1,348 × 1,877 ft (411 × 572 m) | small park · shape: rounded corners | D6F8P1B4A3 |
-| Crew Flats 11 | 1,378 × 1,722 ft (420 × 525 m) | apartment flats for shift crews and their families · shape: courtyard | D6F8P1B7A3 |
-| Apartment Block 6 | 1,444 × 1,112 ft (440 × 339 m) | apartment flats for engineers' families · shape: L-shape | D6F8P1B13A2 |
-| Crew Flats 12 | 1,444 × 1,608 ft (440 × 490 m) | apartment flats for shift crews and their families · shape: courtyard | D6F8P1B16A3 |
-| Pocket Park 6 | 1,444 × 1,982 ft (440 × 604 m) | small park · shape: rounded corners | D6F8P1B19A3 |
-| Crew Flats 13 | 2,326 × 1,444 ft (709 × 440 m) | apartment flats for shift crews and their families · shape: courtyard | D6F8P1B22A3 |
+| Pocket Park 1 | 1,348 × 1,444 ft (411 × 440 m) | small park · shape: rounded corners | D6F8P1B2A1 |
+| Corner Shops 1 | 1,348 × 1,542 ft (411 × 470 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F8P1B3A1 |
+| Engineers' Offices 1 | 948 × 912 ft (289 × 278 m) | offices for engineers and planners · shape: courtyard | D6F8P1B4A2 |
+| Works Shed 1 | 1,348 × 2,612 ft (411 × 796 m) | covered workshop | D6F8P1B5A1 |
+| Crew Flats 2 | 1,378 × 2,060 ft (420 × 628 m) | apartment flats for shift crews and their families · shape: U-shape | D6F8P1B6A1 |
+| Pocket Park 2 | 1,014 × 823 ft (309 × 251 m) | small park · shape: rounded corners | D6F8P1B7A2 |
+| Corner Shops 2 | 1,378 × 1,444 ft (420 × 440 m) | a grocer, café and everyday shops with flats above · shape: U-shape | D6F8P1B8A1 |
+| Engineers' Offices 2 | 1,378 × 1,542 ft (420 × 470 m) | offices for engineers and planners · shape: courtyard | D6F8P1B9A1 |
+| Works Shed 2 | 1,444 × 2,060 ft (440 × 628 m) | covered workshop | D6F8P1B11A1 |
+| Crew Flats 3 | 1,444 × 1,444 ft (440 × 440 m) | apartment flats for shift crews and their families · shape: U-shape | D6F8P1B12A1 |
+| Pocket Park 3 | 1,444 × 2,854 ft (440 × 870 m) | small park · shape: rounded corners | D6F8P1B14A1 |
+| Corner Shops 3 | 1,444 × 2,612 ft (440 × 796 m) | a grocer, café and everyday shops with flats above · shape: U-shape | D6F8P1B15A1 |
+| Engineers' Offices 3 | 748 × 387 ft (228 × 118 m) | offices for engineers and planners · shape: curved front | D6F8P1B16A2 |
+| Works Shed 3 | 1,444 × 1,444 ft (440 × 440 m) | covered workshop | D6F8P1B17A1 |
+| Crew Flats 4 | 1,444 × 1,542 ft (440 × 470 m) | apartment flats for shift crews and their families · shape: courtyard | D6F8P1B18A1 |
+| Pocket Park 4 | 1,033 × 807 ft (315 × 246 m) | small park · shape: rounded corners | D6F8P1B19A2 |
+| Corner Shops 4 | 1,444 × 2,612 ft (440 × 796 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F8P1B20A1 |
+| Engineers' Offices 4 | 3,084 × 2,060 ft (940 × 628 m) | offices for engineers and planners · shape: L-shape | D6F8P1B21A1 |
+| Works Shed 4 | 692 × 1,230 ft (211 × 375 m) | covered workshop | D6F8P1B22A2 |
+| Crew Flats 5 | 3,084 × 1,542 ft (940 × 470 m) | apartment flats for shift crews and their families · shape: L-shape | D6F8P1B23A1 |
+| Pocket Park 5 | 3,084 × 2,854 ft (940 × 870 m) | small park · shape: rounded corners | D6F8P1B24A1 |
+| Corner Shops 5 | 3,084 × 2,612 ft (940 × 796 m) | a grocer, café and everyday shops with flats above · shape: U-shape | D6F8P1B25A1 |
+| Engineers' Offices 5 | 1,348 × 1,293 ft (411 × 394 m) | offices for engineers and planners · shape: courtyard | D6F8P1B1A3 |
+| Works Shed 5 | 1,348 × 1,877 ft (411 × 572 m) | covered workshop | D6F8P1B4A3 |
+| Crew Flats 6 | 1,378 × 1,722 ft (420 × 525 m) | apartment flats for shift crews and their families · shape: courtyard | D6F8P1B7A3 |
+| Corner Shops 6 | 1,444 × 1,112 ft (440 × 339 m) | a grocer, café and everyday shops with flats above · shape: L-shape | D6F8P1B13A2 |
+| Engineers' Offices 6 | 1,444 × 1,608 ft (440 × 490 m) | offices for engineers and planners · shape: courtyard | D6F8P1B16A3 |
+| Works Shed 6 | 1,444 × 1,982 ft (440 × 604 m) | covered workshop | D6F8P1B19A3 |
+| Crew Flats 7 | 2,326 × 1,444 ft (709 × 440 m) | apartment flats for shift crews and their families · shape: courtyard | D6F8P1B22A3 |
+| South Lock Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F8P1B10A3 |
 
 ## P2 · Drift Navigation — F57 to F61, lanes Q–Y
 
@@ -79,21 +80,21 @@ Streets: Plotting Road, 131 ft (40 m).
 | Drift Navigation Utility Plant | 856 × 322 ft (261 × 98 m) | substation · air · water | D6F8P2B7A1 |
 | Drift Navigation Service Shaft | 692 × 148 ft (211 × 45 m) | access to the 60 m service layer | D6F8P2B9A1 |
 | Engineers' Offices 1 | 768 × 909 ft (234 × 277 m) | offices for engineers and planners · shape: U-shape | D6F8P2B1A2 |
-| Crew Flats 1 | 594 × 784 ft (181 × 239 m) | apartment flats for shift crews and their families · shape: L-shape | D6F8P2B2A2 |
-| Training Annex 1 | 3,084 × 1,542 ft (940 × 470 m) | classrooms and practice rigs · shape: courtyard | D6F8P2B3A1 |
-| Pocket Park 1 | 728 × 2,402 ft (222 × 732 m) | small park · shape: rounded corners | D6F8P2B4A2 |
+| Training Annex 1 | 594 × 784 ft (181 × 239 m) | classrooms and practice rigs · shape: L-shape | D6F8P2B2A2 |
+| Pocket Park 1 | 3,084 × 1,542 ft (940 × 470 m) | small park · shape: rounded corners | D6F8P2B3A1 |
+| Parts Store 1 | 728 × 2,402 ft (222 × 732 m) | covered store | D6F8P2B4A2 |
 | Engineers' Offices 2 | 3,084 × 2,612 ft (940 × 796 m) | offices for engineers and planners · shape: courtyard | D6F8P2B5A1 |
-| Crew Flats 2 | 479 × 1,293 ft (146 × 394 m) | apartment flats for shift crews and their families · shape: L-shape | D6F8P2B6A2 |
-| Training Annex 2 | 856 × 1,056 ft (261 × 322 m) | classrooms and practice rigs · shape: courtyard | D6F8P2B7A2 |
-| Pocket Park 2 | 3,084 × 1,542 ft (940 × 470 m) | small park · shape: rounded corners | D6F8P2B8A1 |
+| Training Annex 2 | 479 × 1,293 ft (146 × 394 m) | classrooms and practice rigs · shape: L-shape | D6F8P2B6A2 |
+| Pocket Park 2 | 856 × 1,056 ft (261 × 322 m) | small park · shape: rounded corners | D6F8P2B7A2 |
+| Parts Store 2 | 3,084 × 1,542 ft (940 × 470 m) | covered store | D6F8P2B8A1 |
 | Engineers' Offices 3 | 692 × 2,641 ft (211 × 805 m) | offices for engineers and planners · shape: L-shape | D6F8P2B9A2 |
-| Crew Flats 3 | 3,084 × 2,608 ft (940 × 795 m) | apartment flats for shift crews and their families · shape: courtyard | D6F8P2B10A1 |
-| Training Annex 3 | 2,251 × 2,060 ft (686 × 628 m) | classrooms and practice rigs · shape: courtyard | D6F8P2B1A3 |
-| Pocket Park 3 | 2,425 × 1,444 ft (739 × 440 m) | small park · shape: rounded corners | D6F8P2B2A3 |
+| Training Annex 3 | 3,084 × 2,608 ft (940 × 795 m) | classrooms and practice rigs · shape: courtyard | D6F8P2B10A1 |
+| Pocket Park 3 | 2,251 × 2,060 ft (686 × 628 m) | small park · shape: rounded corners | D6F8P2B1A3 |
+| Parts Store 3 | 2,425 × 1,444 ft (739 × 440 m) | covered store | D6F8P2B2A3 |
 | Engineers' Offices 4 | 2,290 × 2,854 ft (698 × 870 m) | offices for engineers and planners · shape: U-shape | D6F8P2B4A3 |
-| Crew Flats 4 | 2,539 × 2,060 ft (774 × 628 m) | apartment flats for shift crews and their families · shape: U-shape | D6F8P2B6A3 |
-| Training Annex 4 | 2,162 × 1,444 ft (659 × 440 m) | classrooms and practice rigs · shape: courtyard | D6F8P2B7A3 |
-| Pocket Park 4 | 2,326 × 2,854 ft (709 × 870 m) | small park · shape: rounded corners | D6F8P2B9A3 |
+| Training Annex 4 | 2,539 × 2,060 ft (774 × 628 m) | classrooms and practice rigs · shape: U-shape | D6F8P2B6A3 |
+| Pocket Park 4 | 2,162 × 1,444 ft (659 × 440 m) | small park · shape: rounded corners | D6F8P2B7A3 |
+| Parts Store 4 | 2,326 × 2,854 ft (709 × 870 m) | covered store | D6F8P2B9A3 |
 
 ## P3 · Drift Engine Root — F61 to F66, lanes Q–Y
 
@@ -147,35 +148,36 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P1-08 South Lock Utility Plant**: The South Lock's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 - **P1-09 South Lock Service Shaft**: The way down to the 60 m service layer under the South Lock: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 - **P1-10 Crew Flats 1**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-11 Corner Shops 1**: A row of everyday shops in the South Lock, a grocer, café and pharmacy counter, with flats above.
-- **P1-12 Apartment Block 1**: An apartment block in the South Lock with one- to three-bedroom flats for engineers, plant operators and their families.
-- **P1-13 Crew Flats 2**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-14 Pocket Park 1**: A small park in the South Lock: lawn, benches and a playground under the work lights.
-- **P1-15 Crew Flats 3**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-16 Corner Shops 2**: A row of everyday shops in the South Lock, a grocer, café and pharmacy counter, with flats above.
-- **P1-17 Apartment Block 2**: An apartment block in the South Lock with one- to three-bedroom flats for engineers, plant operators and their families.
-- **P1-18 Crew Flats 4**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-19 Pocket Park 2**: A small park in the South Lock: lawn, benches and a playground under the work lights.
-- **P1-20 Crew Flats 5**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-21 Corner Shops 3**: A row of everyday shops in the South Lock, a grocer, café and pharmacy counter, with flats above.
-- **P1-22 Apartment Block 3**: An apartment block in the South Lock with one- to three-bedroom flats for engineers, plant operators and their families.
-- **P1-23 Crew Flats 6**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-24 Pocket Park 3**: A small park in the South Lock: lawn, benches and a playground under the work lights.
-- **P1-25 Crew Flats 7**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-26 Corner Shops 4**: A row of everyday shops in the South Lock, a grocer, café and pharmacy counter, with flats above.
-- **P1-27 Apartment Block 4**: An apartment block in the South Lock with one- to three-bedroom flats for engineers, plant operators and their families.
-- **P1-28 Crew Flats 8**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-29 Pocket Park 4**: A small park in the South Lock: lawn, benches and a playground under the work lights.
-- **P1-30 Crew Flats 9**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-31 Corner Shops 5**: A row of everyday shops in the South Lock, a grocer, café and pharmacy counter, with flats above.
-- **P1-32 Apartment Block 5**: An apartment block in the South Lock with one- to three-bedroom flats for engineers, plant operators and their families.
-- **P1-33 Crew Flats 10**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-34 Pocket Park 5**: A small park in the South Lock: lawn, benches and a playground under the work lights.
-- **P1-35 Crew Flats 11**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-36 Apartment Block 6**: An apartment block in the South Lock with one- to three-bedroom flats for engineers, plant operators and their families.
-- **P1-37 Crew Flats 12**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-38 Pocket Park 6**: A small park in the South Lock: lawn, benches and a playground under the work lights.
-- **P1-39 Crew Flats 13**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P1-11 Pocket Park 1**: A small park in the South Lock: lawn, benches and a playground under the work lights.
+- **P1-12 Corner Shops 1**: A row of everyday shops in the South Lock, a grocer, café and pharmacy counter, with flats above.
+- **P1-13 Engineers' Offices 1**: Offices in the South Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-14 Works Shed 1**: A covered workshop in the South Lock for smaller jobs that don't need a full hall.
+- **P1-15 Crew Flats 2**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P1-16 Pocket Park 2**: A small park in the South Lock: lawn, benches and a playground under the work lights.
+- **P1-17 Corner Shops 2**: A row of everyday shops in the South Lock, a grocer, café and pharmacy counter, with flats above.
+- **P1-18 Engineers' Offices 2**: Offices in the South Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-19 Works Shed 2**: A covered workshop in the South Lock for smaller jobs that don't need a full hall.
+- **P1-20 Crew Flats 3**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P1-21 Pocket Park 3**: A small park in the South Lock: lawn, benches and a playground under the work lights.
+- **P1-22 Corner Shops 3**: A row of everyday shops in the South Lock, a grocer, café and pharmacy counter, with flats above.
+- **P1-23 Engineers' Offices 3**: Offices in the South Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-24 Works Shed 3**: A covered workshop in the South Lock for smaller jobs that don't need a full hall.
+- **P1-25 Crew Flats 4**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P1-26 Pocket Park 4**: A small park in the South Lock: lawn, benches and a playground under the work lights.
+- **P1-27 Corner Shops 4**: A row of everyday shops in the South Lock, a grocer, café and pharmacy counter, with flats above.
+- **P1-28 Engineers' Offices 4**: Offices in the South Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-29 Works Shed 4**: A covered workshop in the South Lock for smaller jobs that don't need a full hall.
+- **P1-30 Crew Flats 5**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P1-31 Pocket Park 5**: A small park in the South Lock: lawn, benches and a playground under the work lights.
+- **P1-32 Corner Shops 5**: A row of everyday shops in the South Lock, a grocer, café and pharmacy counter, with flats above.
+- **P1-33 Engineers' Offices 5**: Offices in the South Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-34 Works Shed 5**: A covered workshop in the South Lock for smaller jobs that don't need a full hall.
+- **P1-35 Crew Flats 6**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P1-36 Corner Shops 6**: A row of everyday shops in the South Lock, a grocer, café and pharmacy counter, with flats above.
+- **P1-37 Engineers' Offices 6**: Offices in the South Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-38 Works Shed 6**: A covered workshop in the South Lock for smaller jobs that don't need a full hall.
+- **P1-39 Crew Flats 7**: Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P1-40 South Lock Pod Stop 1**: A pod stop for the workplaces of South Lock: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P2 Drift Navigation
 
@@ -186,21 +188,21 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P2-05 Drift Navigation Utility Plant**: The Drift Navigation's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 - **P2-06 Drift Navigation Service Shaft**: The way down to the 60 m service layer under the Drift Navigation: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 - **P2-07 Engineers' Offices 1**: Offices in the Drift Navigation for the engineers and planners who design changes and keep the records for the plants around them.
-- **P2-08 Crew Flats 1**: Apartment flats in the Drift Navigation for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P2-09 Training Annex 1**: Classrooms and practice rigs in the Drift Navigation where apprentices learn the plant around them.
-- **P2-10 Pocket Park 1**: A small park in the Drift Navigation: lawn, benches and a playground under the work lights.
+- **P2-08 Training Annex 1**: Classrooms and practice rigs in the Drift Navigation where apprentices learn the plant around them.
+- **P2-09 Pocket Park 1**: A small park in the Drift Navigation: lawn, benches and a playground under the work lights.
+- **P2-10 Parts Store 1**: A covered store in the Drift Navigation for parts and tools in daily use.
 - **P2-11 Engineers' Offices 2**: Offices in the Drift Navigation for the engineers and planners who design changes and keep the records for the plants around them.
-- **P2-12 Crew Flats 2**: Apartment flats in the Drift Navigation for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P2-13 Training Annex 2**: Classrooms and practice rigs in the Drift Navigation where apprentices learn the plant around them.
-- **P2-14 Pocket Park 2**: A small park in the Drift Navigation: lawn, benches and a playground under the work lights.
+- **P2-12 Training Annex 2**: Classrooms and practice rigs in the Drift Navigation where apprentices learn the plant around them.
+- **P2-13 Pocket Park 2**: A small park in the Drift Navigation: lawn, benches and a playground under the work lights.
+- **P2-14 Parts Store 2**: A covered store in the Drift Navigation for parts and tools in daily use.
 - **P2-15 Engineers' Offices 3**: Offices in the Drift Navigation for the engineers and planners who design changes and keep the records for the plants around them.
-- **P2-16 Crew Flats 3**: Apartment flats in the Drift Navigation for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P2-17 Training Annex 3**: Classrooms and practice rigs in the Drift Navigation where apprentices learn the plant around them.
-- **P2-18 Pocket Park 3**: A small park in the Drift Navigation: lawn, benches and a playground under the work lights.
+- **P2-16 Training Annex 3**: Classrooms and practice rigs in the Drift Navigation where apprentices learn the plant around them.
+- **P2-17 Pocket Park 3**: A small park in the Drift Navigation: lawn, benches and a playground under the work lights.
+- **P2-18 Parts Store 3**: A covered store in the Drift Navigation for parts and tools in daily use.
 - **P2-19 Engineers' Offices 4**: Offices in the Drift Navigation for the engineers and planners who design changes and keep the records for the plants around them.
-- **P2-20 Crew Flats 4**: Apartment flats in the Drift Navigation for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P2-21 Training Annex 4**: Classrooms and practice rigs in the Drift Navigation where apprentices learn the plant around them.
-- **P2-22 Pocket Park 4**: A small park in the Drift Navigation: lawn, benches and a playground under the work lights.
+- **P2-20 Training Annex 4**: Classrooms and practice rigs in the Drift Navigation where apprentices learn the plant around them.
+- **P2-21 Pocket Park 4**: A small park in the Drift Navigation: lawn, benches and a playground under the work lights.
+- **P2-22 Parts Store 4**: A covered store in the Drift Navigation for parts and tools in daily use.
 
 ### P3 Drift Engine Root
 

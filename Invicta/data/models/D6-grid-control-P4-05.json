@@ -1,0 +1,3357 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-grid-control-P4-05",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  204.4,
+  145.3
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Appliance floor",
+   "z_m": 0.0,
+   "height_m": 7.0,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Crew floor",
+   "z_m": 7.0,
+   "height_m": 4.2,
+   "status": "proposed"
+  },
+  {
+   "id": "L3",
+   "name": "Level 3 · Training floor",
+   "z_m": 11.2,
+   "height_m": 4.2,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Pump 1",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     102.2,
+     20.5
+    ],
+    [
+     102.2,
+     0.0
+    ],
+    [
+     204.4,
+     0.0
+    ],
+    [
+     204.4,
+     20.5
+    ]
+   ],
+   "about": "One appliance bay with a hose reel, charging lead and exhaust extractor over the engine.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Pump 2",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     102.2,
+     20.5
+    ],
+    [
+     204.4,
+     20.5
+    ],
+    [
+     204.4,
+     41.1
+    ],
+    [
+     102.2,
+     41.1
+    ]
+   ],
+   "about": "One appliance bay with a hose reel, charging lead and exhaust extractor over the engine.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "room",
+   "name": "Hazmat",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     102.2,
+     41.1
+    ],
+    [
+     204.4,
+     41.1
+    ],
+    [
+     204.4,
+     61.6
+    ],
+    [
+     102.2,
+     61.6
+    ]
+   ],
+   "about": "One appliance bay with a hose reel, charging lead and exhaust extractor over the engine.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "room",
+   "name": "Pump 1",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     102.2,
+     61.6
+    ],
+    [
+     204.4,
+     61.6
+    ],
+    [
+     204.4,
+     82.2
+    ],
+    [
+     102.2,
+     82.2
+    ]
+   ],
+   "about": "One appliance bay with a hose reel, charging lead and exhaust extractor over the engine.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "room",
+   "name": "Pump 2",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     102.2,
+     82.2
+    ],
+    [
+     204.4,
+     82.2
+    ],
+    [
+     204.4,
+     102.7
+    ],
+    [
+     102.2,
+     102.7
+    ]
+   ],
+   "about": "One appliance bay with a hose reel, charging lead and exhaust extractor over the engine.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "room",
+   "name": "Hazmat",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     102.2,
+     102.7
+    ],
+    [
+     204.4,
+     102.7
+    ],
+    [
+     204.4,
+     123.3
+    ],
+    [
+     102.2,
+     123.3
+    ]
+   ],
+   "about": "One appliance bay with a hose reel, charging lead and exhaust extractor over the engine.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "zone",
+   "name": "Drill yard",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     123.3
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     102.2,
+     0.0
+    ],
+    [
+     102.2,
+     123.3
+    ]
+   ],
+   "about": "Open yard where crews practise ladders, hoses and rescues.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     22.8,
+     123.3
+    ],
+    [
+     30.8,
+     123.3
+    ],
+    [
+     30.8,
+     132.8
+    ],
+    [
+     22.8,
+     132.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     91.9,
+     123.3
+    ],
+    [
+     99.9,
+     123.3
+    ],
+    [
+     99.9,
+     132.8
+    ],
+    [
+     91.9,
+     132.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     161.1,
+     123.3
+    ],
+    [
+     169.1,
+     123.3
+    ],
+    [
+     169.1,
+     132.8
+    ],
+    [
+     161.1,
+     132.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     181.6,
+     145.3
+    ],
+    [
+     173.6,
+     145.3
+    ],
+    [
+     173.6,
+     135.8
+    ],
+    [
+     181.6,
+     135.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     112.5,
+     145.3
+    ],
+    [
+     104.5,
+     145.3
+    ],
+    [
+     104.5,
+     135.8
+    ],
+    [
+     112.5,
+     135.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     43.3,
+     145.3
+    ],
+    [
+     35.3,
+     145.3
+    ],
+    [
+     35.3,
+     135.8
+    ],
+    [
+     43.3,
+     135.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     9.5,
+     132.8
+    ],
+    [
+     194.9,
+     132.8
+    ],
+    [
+     194.9,
+     135.8
+    ],
+    [
+     9.5,
+     135.8
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "room",
+   "name": "Watch room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     140.6
+    ],
+    [
+     0.0,
+     134.2
+    ],
+    [
+     9.5,
+     134.2
+    ],
+    [
+     9.5,
+     135.8
+    ],
+    [
+     9.5,
+     140.6
+    ]
+   ],
+   "about": "The duty officer takes emergency calls here and sends crews out; the station's nerve centre.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "room",
+   "name": "Breathing apparatus room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     123.3
+    ],
+    [
+     7.0,
+     123.3
+    ],
+    [
+     7.0,
+     128.2
+    ],
+    [
+     7.0,
+     132.8
+    ],
+    [
+     9.5,
+     132.8
+    ],
+    [
+     9.5,
+     134.2
+    ],
+    [
+     0.0,
+     134.2
+    ]
+   ],
+   "about": "Air cylinders are refilled and masks cleaned and tested after every call.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Decontamination room",
+   "level": "L1",
+   "outline_m": [
+    [
+     7.0,
+     123.3
+    ],
+    [
+     13.3,
+     123.3
+    ],
+    [
+     13.3,
+     132.8
+    ],
+    [
+     9.5,
+     132.8
+    ],
+    [
+     7.0,
+     132.8
+    ]
+   ],
+   "about": "Crews wash smoke and chemicals off themselves and their kit before going any further into the station.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Turnout gear room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.3,
+     123.3
+    ],
+    [
+     22.8,
+     123.3
+    ],
+    [
+     22.8,
+     132.8
+    ],
+    [
+     13.3,
+     132.8
+    ]
+   ],
+   "about": "Each firefighter's helmet, coat, boots and gloves hang ready by the engine doors.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Hazardous materials store",
+   "level": "L1",
+   "outline_m": [
+    [
+     30.8,
+     123.3
+    ],
+    [
+     37.1,
+     123.3
+    ],
+    [
+     37.1,
+     132.8
+    ],
+    [
+     30.8,
+     132.8
+    ]
+   ],
+   "about": "Kit for chemical, gas and electrical incidents.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Hose store",
+   "level": "L1",
+   "outline_m": [
+    [
+     37.1,
+     123.3
+    ],
+    [
+     44.5,
+     123.3
+    ],
+    [
+     44.5,
+     132.8
+    ],
+    [
+     37.1,
+     132.8
+    ]
+   ],
+   "about": "Spare hoses, branches and couplings, and a rack for drying wet hoses.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "level": "L1",
+   "outline_m": [
+    [
+     44.5,
+     123.3
+    ],
+    [
+     51.9,
+     123.3
+    ],
+    [
+     51.9,
+     132.8
+    ],
+    [
+     44.5,
+     132.8
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Equipment store",
+   "level": "L1",
+   "outline_m": [
+    [
+     51.9,
+     123.3
+    ],
+    [
+     70.9,
+     123.3
+    ],
+    [
+     70.9,
+     132.8
+    ],
+    [
+     51.9,
+     132.8
+    ]
+   ],
+   "about": "Rescue tools, ladders, cutting gear and spare kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Equipment store",
+   "level": "L1",
+   "outline_m": [
+    [
+     70.9,
+     123.3
+    ],
+    [
+     91.9,
+     123.3
+    ],
+    [
+     91.9,
+     132.8
+    ],
+    [
+     70.9,
+     132.8
+    ]
+   ],
+   "about": "Rescue tools, ladders, cutting gear and spare kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Equipment store",
+   "level": "L1",
+   "outline_m": [
+    [
+     99.9,
+     123.3
+    ],
+    [
+     118.9,
+     123.3
+    ],
+    [
+     118.9,
+     132.8
+    ],
+    [
+     99.9,
+     132.8
+    ]
+   ],
+   "about": "Rescue tools, ladders, cutting gear and spare kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Equipment store",
+   "level": "L1",
+   "outline_m": [
+    [
+     118.9,
+     123.3
+    ],
+    [
+     137.9,
+     123.3
+    ],
+    [
+     137.9,
+     132.8
+    ],
+    [
+     118.9,
+     132.8
+    ]
+   ],
+   "about": "Rescue tools, ladders, cutting gear and spare kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Equipment store",
+   "level": "L1",
+   "outline_m": [
+    [
+     137.9,
+     123.3
+    ],
+    [
+     161.1,
+     123.3
+    ],
+    [
+     161.1,
+     132.8
+    ],
+    [
+     137.9,
+     132.8
+    ]
+   ],
+   "about": "Rescue tools, ladders, cutting gear and spare kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Equipment store",
+   "level": "L1",
+   "outline_m": [
+    [
+     169.1,
+     123.3
+    ],
+    [
+     188.1,
+     123.3
+    ],
+    [
+     188.1,
+     132.8
+    ],
+    [
+     169.1,
+     132.8
+    ]
+   ],
+   "about": "Rescue tools, ladders, cutting gear and spare kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Equipment store",
+   "level": "L1",
+   "outline_m": [
+    [
+     204.4,
+     123.3
+    ],
+    [
+     204.4,
+     135.4
+    ],
+    [
+     194.9,
+     135.4
+    ],
+    [
+     194.9,
+     132.8
+    ],
+    [
+     188.1,
+     132.8
+    ],
+    [
+     188.1,
+     123.3
+    ]
+   ],
+   "about": "Rescue tools, ladders, cutting gear and spare kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Equipment store",
+   "level": "L1",
+   "outline_m": [
+    [
+     204.4,
+     145.3
+    ],
+    [
+     181.6,
+     145.3
+    ],
+    [
+     181.6,
+     135.8
+    ],
+    [
+     194.9,
+     135.8
+    ],
+    [
+     194.9,
+     135.4
+    ],
+    [
+     204.4,
+     135.4
+    ]
+   ],
+   "about": "Rescue tools, ladders, cutting gear and spare kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Equipment store",
+   "level": "L1",
+   "outline_m": [
+    [
+     173.6,
+     145.3
+    ],
+    [
+     154.6,
+     145.3
+    ],
+    [
+     154.6,
+     135.8
+    ],
+    [
+     173.6,
+     135.8
+    ]
+   ],
+   "about": "Rescue tools, ladders, cutting gear and spare kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Equipment store",
+   "level": "L1",
+   "outline_m": [
+    [
+     154.6,
+     145.3
+    ],
+    [
+     135.7,
+     145.3
+    ],
+    [
+     135.7,
+     135.8
+    ],
+    [
+     154.6,
+     135.8
+    ]
+   ],
+   "about": "Rescue tools, ladders, cutting gear and spare kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Equipment store",
+   "level": "L1",
+   "outline_m": [
+    [
+     135.7,
+     145.3
+    ],
+    [
+     112.5,
+     145.3
+    ],
+    [
+     112.5,
+     135.8
+    ],
+    [
+     135.7,
+     135.8
+    ]
+   ],
+   "about": "Rescue tools, ladders, cutting gear and spare kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Equipment store",
+   "level": "L1",
+   "outline_m": [
+    [
+     104.5,
+     145.3
+    ],
+    [
+     85.5,
+     145.3
+    ],
+    [
+     85.5,
+     135.8
+    ],
+    [
+     104.5,
+     135.8
+    ]
+   ],
+   "about": "Rescue tools, ladders, cutting gear and spare kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Equipment store",
+   "level": "L1",
+   "outline_m": [
+    [
+     85.5,
+     145.3
+    ],
+    [
+     66.5,
+     145.3
+    ],
+    [
+     66.5,
+     135.8
+    ],
+    [
+     85.5,
+     135.8
+    ]
+   ],
+   "about": "Rescue tools, ladders, cutting gear and spare kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Equipment store",
+   "level": "L1",
+   "outline_m": [
+    [
+     66.5,
+     145.3
+    ],
+    [
+     43.3,
+     145.3
+    ],
+    [
+     43.3,
+     135.8
+    ],
+    [
+     66.5,
+     135.8
+    ]
+   ],
+   "about": "Rescue tools, ladders, cutting gear and spare kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Equipment store",
+   "level": "L1",
+   "outline_m": [
+    [
+     35.3,
+     145.3
+    ],
+    [
+     16.3,
+     145.3
+    ],
+    [
+     16.3,
+     135.8
+    ],
+    [
+     35.3,
+     135.8
+    ]
+   ],
+   "about": "Rescue tools, ladders, cutting gear and spare kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Equipment store",
+   "level": "L1",
+   "outline_m": [
+    [
+     16.3,
+     145.3
+    ],
+    [
+     4.7,
+     145.3
+    ],
+    [
+     4.7,
+     140.6
+    ],
+    [
+     9.5,
+     140.6
+    ],
+    [
+     9.5,
+     135.8
+    ],
+    [
+     16.3,
+     135.8
+    ]
+   ],
+   "about": "Rescue tools, ladders, cutting gear and spare kit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     9.5,
+     132.8
+    ],
+    [
+     194.9,
+     132.8
+    ],
+    [
+     194.9,
+     135.8
+    ],
+    [
+     9.5,
+     135.8
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     140.6
+    ],
+    [
+     0.0,
+     137.2
+    ],
+    [
+     9.5,
+     137.2
+    ],
+    [
+     9.5,
+     140.6
+    ]
+   ],
+   "about": "A small bedroom for a firefighter on a night watch.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     137.2
+    ],
+    [
+     0.0,
+     133.9
+    ],
+    [
+     9.5,
+     133.9
+    ],
+    [
+     9.5,
+     135.8
+    ],
+    [
+     9.5,
+     137.2
+    ]
+   ],
+   "about": "A small bedroom for a firefighter on a night watch.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     133.9
+    ],
+    [
+     0.0,
+     130.6
+    ],
+    [
+     9.5,
+     130.6
+    ],
+    [
+     9.5,
+     132.8
+    ],
+    [
+     9.5,
+     133.9
+    ]
+   ],
+   "about": "A small bedroom for a firefighter on a night watch.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     5.5,
+     130.6
+    ],
+    [
+     4.7,
+     130.6
+    ],
+    [
+     0.0,
+     130.6
+    ],
+    [
+     0.0,
+     123.3
+    ],
+    [
+     5.5,
+     123.3
+    ],
+    [
+     5.5,
+     129.7
+    ]
+   ],
+   "about": "A small bedroom for a firefighter on a night watch.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     5.5,
+     123.3
+    ],
+    [
+     8.8,
+     123.3
+    ],
+    [
+     8.8,
+     130.6
+    ],
+    [
+     5.5,
+     130.6
+    ]
+   ],
+   "about": "A small bedroom for a firefighter on a night watch.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.2,
+     123.3
+    ],
+    [
+     12.2,
+     132.8
+    ],
+    [
+     9.5,
+     132.8
+    ],
+    [
+     9.5,
+     130.6
+    ],
+    [
+     8.8,
+     130.6
+    ],
+    [
+     8.8,
+     123.3
+    ]
+   ],
+   "about": "A small bedroom for a firefighter on a night watch.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.2,
+     123.3
+    ],
+    [
+     15.5,
+     123.3
+    ],
+    [
+     15.5,
+     132.8
+    ],
+    [
+     12.2,
+     132.8
+    ]
+   ],
+   "about": "A small bedroom for a firefighter on a night watch.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     15.5,
+     123.3
+    ],
+    [
+     18.8,
+     123.3
+    ],
+    [
+     18.8,
+     132.8
+    ],
+    [
+     15.5,
+     132.8
+    ]
+   ],
+   "about": "A small bedroom for a firefighter on a night watch.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     18.8,
+     123.3
+    ],
+    [
+     22.8,
+     123.3
+    ],
+    [
+     22.8,
+     132.8
+    ],
+    [
+     18.8,
+     132.8
+    ]
+   ],
+   "about": "A small bedroom for a firefighter on a night watch.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     30.8,
+     123.3
+    ],
+    [
+     34.1,
+     123.3
+    ],
+    [
+     34.1,
+     132.8
+    ],
+    [
+     30.8,
+     132.8
+    ]
+   ],
+   "about": "A small bedroom for a firefighter on a night watch.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     34.1,
+     123.3
+    ],
+    [
+     37.4,
+     123.3
+    ],
+    [
+     37.4,
+     132.8
+    ],
+    [
+     34.1,
+     132.8
+    ]
+   ],
+   "about": "A small bedroom for a firefighter on a night watch.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     37.4,
+     123.3
+    ],
+    [
+     40.8,
+     123.3
+    ],
+    [
+     40.8,
+     132.8
+    ],
+    [
+     37.4,
+     132.8
+    ]
+   ],
+   "about": "A small bedroom for a firefighter on a night watch.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     40.8,
+     123.3
+    ],
+    [
+     44.1,
+     123.3
+    ],
+    [
+     44.1,
+     132.8
+    ],
+    [
+     40.8,
+     132.8
+    ]
+   ],
+   "about": "A small bedroom for a firefighter on a night watch.",
+   "status": "proposed"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     44.1,
+     123.3
+    ],
+    [
+     47.4,
+     123.3
+    ],
+    [
+     47.4,
+     132.8
+    ],
+    [
+     44.1,
+     132.8
+    ]
+   ],
+   "about": "A small bedroom for a firefighter on a night watch.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Bunk rooms",
+   "level": "L2",
+   "outline_m": [
+    [
+     47.4,
+     123.3
+    ],
+    [
+     50.7,
+     123.3
+    ],
+    [
+     50.7,
+     132.8
+    ],
+    [
+     47.4,
+     132.8
+    ]
+   ],
+   "about": "A small bedroom for a firefighter on a night watch.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Kitchen",
+   "level": "L2",
+   "outline_m": [
+    [
+     50.7,
+     123.3
+    ],
+    [
+     56.0,
+     123.3
+    ],
+    [
+     56.0,
+     132.8
+    ],
+    [
+     50.7,
+     132.8
+    ]
+   ],
+   "about": "The station kitchen, where the watch cooks its meals together.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Mess room",
+   "level": "L2",
+   "outline_m": [
+    [
+     56.0,
+     123.3
+    ],
+    [
+     65.5,
+     123.3
+    ],
+    [
+     65.5,
+     132.8
+    ],
+    [
+     56.0,
+     132.8
+    ]
+   ],
+   "about": "The crew's dining and sitting room, with a television and the call speaker.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Gym",
+   "level": "L2",
+   "outline_m": [
+    [
+     65.5,
+     123.3
+    ],
+    [
+     75.0,
+     123.3
+    ],
+    [
+     75.0,
+     132.8
+    ],
+    [
+     65.5,
+     132.8
+    ]
+   ],
+   "about": "Weights and rowing machines; firefighters must stay fit to carry kit up stairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Laundry",
+   "level": "L2",
+   "outline_m": [
+    [
+     75.0,
+     123.3
+    ],
+    [
+     78.3,
+     123.3
+    ],
+    [
+     78.3,
+     132.8
+    ],
+    [
+     75.0,
+     132.8
+    ]
+   ],
+   "about": "Washing machines for uniforms and bedding.",
+   "status": "proposed"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     78.3,
+     123.3
+    ],
+    [
+     91.9,
+     123.3
+    ],
+    [
+     91.9,
+     132.8
+    ],
+    [
+     78.3,
+     132.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     99.9,
+     123.3
+    ],
+    [
+     112.6,
+     123.3
+    ],
+    [
+     112.6,
+     132.8
+    ],
+    [
+     99.9,
+     132.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     112.6,
+     123.3
+    ],
+    [
+     125.2,
+     123.3
+    ],
+    [
+     125.2,
+     132.8
+    ],
+    [
+     112.6,
+     132.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     125.2,
+     123.3
+    ],
+    [
+     137.9,
+     123.3
+    ],
+    [
+     137.9,
+     132.8
+    ],
+    [
+     125.2,
+     132.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     137.9,
+     123.3
+    ],
+    [
+     150.5,
+     123.3
+    ],
+    [
+     150.5,
+     132.8
+    ],
+    [
+     137.9,
+     132.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     150.5,
+     123.3
+    ],
+    [
+     161.1,
+     123.3
+    ],
+    [
+     161.1,
+     132.8
+    ],
+    [
+     150.5,
+     132.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E064",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     169.1,
+     123.3
+    ],
+    [
+     181.7,
+     123.3
+    ],
+    [
+     181.7,
+     132.8
+    ],
+    [
+     169.1,
+     132.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E065",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     181.7,
+     123.3
+    ],
+    [
+     194.4,
+     123.3
+    ],
+    [
+     194.4,
+     132.8
+    ],
+    [
+     181.7,
+     132.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E066",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     204.4,
+     123.3
+    ],
+    [
+     204.4,
+     135.4
+    ],
+    [
+     194.9,
+     135.4
+    ],
+    [
+     194.9,
+     132.8
+    ],
+    [
+     194.4,
+     132.8
+    ],
+    [
+     194.4,
+     123.3
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E067",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     204.4,
+     145.3
+    ],
+    [
+     192.2,
+     145.3
+    ],
+    [
+     192.2,
+     135.8
+    ],
+    [
+     194.9,
+     135.8
+    ],
+    [
+     194.9,
+     135.4
+    ],
+    [
+     204.4,
+     135.4
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E068",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     192.2,
+     145.3
+    ],
+    [
+     181.6,
+     145.3
+    ],
+    [
+     181.6,
+     135.8
+    ],
+    [
+     192.2,
+     135.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E069",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     173.6,
+     145.3
+    ],
+    [
+     160.9,
+     145.3
+    ],
+    [
+     160.9,
+     135.8
+    ],
+    [
+     173.6,
+     135.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E070",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     160.9,
+     145.3
+    ],
+    [
+     148.3,
+     145.3
+    ],
+    [
+     148.3,
+     135.8
+    ],
+    [
+     160.9,
+     135.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E071",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     148.3,
+     145.3
+    ],
+    [
+     135.7,
+     145.3
+    ],
+    [
+     135.7,
+     135.8
+    ],
+    [
+     148.3,
+     135.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E072",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     135.7,
+     145.3
+    ],
+    [
+     123.0,
+     145.3
+    ],
+    [
+     123.0,
+     135.8
+    ],
+    [
+     135.7,
+     135.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E073",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     123.0,
+     145.3
+    ],
+    [
+     112.5,
+     145.3
+    ],
+    [
+     112.5,
+     135.8
+    ],
+    [
+     123.0,
+     135.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E074",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     104.5,
+     145.3
+    ],
+    [
+     91.8,
+     145.3
+    ],
+    [
+     91.8,
+     135.8
+    ],
+    [
+     104.5,
+     135.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E075",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     91.8,
+     145.3
+    ],
+    [
+     79.2,
+     145.3
+    ],
+    [
+     79.2,
+     135.8
+    ],
+    [
+     91.8,
+     135.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E076",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     79.2,
+     145.3
+    ],
+    [
+     66.5,
+     145.3
+    ],
+    [
+     66.5,
+     135.8
+    ],
+    [
+     79.2,
+     135.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E077",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     66.5,
+     145.3
+    ],
+    [
+     53.9,
+     145.3
+    ],
+    [
+     53.9,
+     135.8
+    ],
+    [
+     66.5,
+     135.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E078",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     53.9,
+     145.3
+    ],
+    [
+     43.3,
+     145.3
+    ],
+    [
+     43.3,
+     135.8
+    ],
+    [
+     53.9,
+     135.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E079",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     35.3,
+     145.3
+    ],
+    [
+     22.7,
+     145.3
+    ],
+    [
+     22.7,
+     135.8
+    ],
+    [
+     35.3,
+     135.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E080",
+   "type": "room",
+   "name": "Crew room",
+   "level": "L2",
+   "outline_m": [
+    [
+     22.7,
+     145.3
+    ],
+    [
+     4.7,
+     145.3
+    ],
+    [
+     4.7,
+     140.6
+    ],
+    [
+     9.5,
+     140.6
+    ],
+    [
+     9.5,
+     137.2
+    ],
+    [
+     9.5,
+     135.8
+    ],
+    [
+     22.7,
+     135.8
+    ]
+   ],
+   "about": "Quiet rooms for reading, study and rest between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E081",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L3",
+   "outline_m": [
+    [
+     9.5,
+     132.8
+    ],
+    [
+     194.9,
+     132.8
+    ],
+    [
+     194.9,
+     135.8
+    ],
+    [
+     9.5,
+     135.8
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E082",
+   "type": "room",
+   "name": "Station commander's office",
+   "level": "L3",
+   "outline_m": [
+    [
+     0.0,
+     140.6
+    ],
+    [
+     0.0,
+     137.2
+    ],
+    [
+     9.5,
+     137.2
+    ],
+    [
+     9.5,
+     140.6
+    ]
+   ],
+   "about": "The station commander plans the watches and keeps the station's records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E083",
+   "type": "room",
+   "name": "Training room",
+   "level": "L3",
+   "outline_m": [
+    [
+     0.0,
+     123.3
+    ],
+    [
+     6.1,
+     123.3
+    ],
+    [
+     6.1,
+     129.1
+    ],
+    [
+     6.1,
+     132.8
+    ],
+    [
+     9.5,
+     132.8
+    ],
+    [
+     9.5,
+     135.8
+    ],
+    [
+     4.7,
+     135.8
+    ],
+    [
+     4.7,
+     137.2
+    ],
+    [
+     0.0,
+     137.2
+    ]
+   ],
+   "about": "Classroom for lessons on new equipment, first aid and fire safety.",
+   "status": "proposed"
+  },
+  {
+   "id": "E084",
+   "type": "room",
+   "name": "Fire safety office",
+   "level": "L3",
+   "outline_m": [
+    [
+     6.1,
+     123.3
+    ],
+    [
+     10.3,
+     123.3
+    ],
+    [
+     10.3,
+     132.8
+    ],
+    [
+     9.5,
+     132.8
+    ],
+    [
+     6.1,
+     132.8
+    ]
+   ],
+   "about": "Inspectors who check buildings in Grid for fire risks work from here.",
+   "status": "proposed"
+  },
+  {
+   "id": "E085",
+   "type": "room",
+   "name": "Records room",
+   "level": "L3",
+   "outline_m": [
+    [
+     10.3,
+     123.3
+    ],
+    [
+     13.6,
+     123.3
+    ],
+    [
+     13.6,
+     132.8
+    ],
+    [
+     10.3,
+     132.8
+    ]
+   ],
+   "about": "Incident reports, inspection files and maintenance logs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E086",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     13.6,
+     123.3
+    ],
+    [
+     22.8,
+     123.3
+    ],
+    [
+     22.8,
+     132.8
+    ],
+    [
+     13.6,
+     132.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E087",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     30.8,
+     123.3
+    ],
+    [
+     40.3,
+     123.3
+    ],
+    [
+     40.3,
+     132.8
+    ],
+    [
+     30.8,
+     132.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E088",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     40.3,
+     123.3
+    ],
+    [
+     49.8,
+     123.3
+    ],
+    [
+     49.8,
+     132.8
+    ],
+    [
+     40.3,
+     132.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E089",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     49.8,
+     123.3
+    ],
+    [
+     59.3,
+     123.3
+    ],
+    [
+     59.3,
+     132.8
+    ],
+    [
+     49.8,
+     132.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E090",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     59.3,
+     123.3
+    ],
+    [
+     68.7,
+     123.3
+    ],
+    [
+     68.7,
+     132.8
+    ],
+    [
+     59.3,
+     132.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E091",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     68.7,
+     123.3
+    ],
+    [
+     78.2,
+     123.3
+    ],
+    [
+     78.2,
+     132.8
+    ],
+    [
+     68.7,
+     132.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E092",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     78.2,
+     123.3
+    ],
+    [
+     91.9,
+     123.3
+    ],
+    [
+     91.9,
+     132.8
+    ],
+    [
+     78.2,
+     132.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E093",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     99.9,
+     123.3
+    ],
+    [
+     109.4,
+     123.3
+    ],
+    [
+     109.4,
+     132.8
+    ],
+    [
+     99.9,
+     132.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E094",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     109.4,
+     123.3
+    ],
+    [
+     118.9,
+     123.3
+    ],
+    [
+     118.9,
+     132.8
+    ],
+    [
+     109.4,
+     132.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E095",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     118.9,
+     123.3
+    ],
+    [
+     128.4,
+     123.3
+    ],
+    [
+     128.4,
+     132.8
+    ],
+    [
+     118.9,
+     132.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E096",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     128.4,
+     123.3
+    ],
+    [
+     137.9,
+     123.3
+    ],
+    [
+     137.9,
+     132.8
+    ],
+    [
+     128.4,
+     132.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E097",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     137.9,
+     123.3
+    ],
+    [
+     147.4,
+     123.3
+    ],
+    [
+     147.4,
+     132.8
+    ],
+    [
+     137.9,
+     132.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E098",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     147.4,
+     123.3
+    ],
+    [
+     161.1,
+     123.3
+    ],
+    [
+     161.1,
+     132.8
+    ],
+    [
+     147.4,
+     132.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E099",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     169.1,
+     123.3
+    ],
+    [
+     178.6,
+     123.3
+    ],
+    [
+     178.6,
+     132.8
+    ],
+    [
+     169.1,
+     132.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E100",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     178.6,
+     123.3
+    ],
+    [
+     188.1,
+     123.3
+    ],
+    [
+     188.1,
+     132.8
+    ],
+    [
+     178.6,
+     132.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E101",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     188.1,
+     123.3
+    ],
+    [
+     197.5,
+     123.3
+    ],
+    [
+     197.5,
+     132.8
+    ],
+    [
+     194.9,
+     132.8
+    ],
+    [
+     188.1,
+     132.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E102",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     197.5,
+     132.8
+    ],
+    [
+     197.5,
+     128.3
+    ],
+    [
+     197.5,
+     123.3
+    ],
+    [
+     204.4,
+     123.3
+    ],
+    [
+     204.4,
+     135.4
+    ],
+    [
+     194.9,
+     135.4
+    ],
+    [
+     194.9,
+     132.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E103",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     195.3,
+     145.3
+    ],
+    [
+     195.3,
+     140.6
+    ],
+    [
+     194.9,
+     140.6
+    ],
+    [
+     194.9,
+     135.8
+    ],
+    [
+     194.9,
+     135.4
+    ],
+    [
+     204.4,
+     135.4
+    ],
+    [
+     204.4,
+     145.3
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E104",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     181.6,
+     145.3
+    ],
+    [
+     181.6,
+     135.8
+    ],
+    [
+     194.9,
+     135.8
+    ],
+    [
+     194.9,
+     140.6
+    ],
+    [
+     195.3,
+     140.6
+    ],
+    [
+     195.3,
+     145.3
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E105",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     173.6,
+     145.3
+    ],
+    [
+     164.1,
+     145.3
+    ],
+    [
+     164.1,
+     135.8
+    ],
+    [
+     173.6,
+     135.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E106",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     164.1,
+     145.3
+    ],
+    [
+     154.6,
+     145.3
+    ],
+    [
+     154.6,
+     135.8
+    ],
+    [
+     164.1,
+     135.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E107",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     154.6,
+     145.3
+    ],
+    [
+     145.1,
+     145.3
+    ],
+    [
+     145.1,
+     135.8
+    ],
+    [
+     154.6,
+     135.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E108",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     145.1,
+     145.3
+    ],
+    [
+     135.7,
+     145.3
+    ],
+    [
+     135.7,
+     135.8
+    ],
+    [
+     145.1,
+     135.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E109",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     135.7,
+     145.3
+    ],
+    [
+     126.2,
+     145.3
+    ],
+    [
+     126.2,
+     135.8
+    ],
+    [
+     135.7,
+     135.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E110",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     126.2,
+     145.3
+    ],
+    [
+     112.5,
+     145.3
+    ],
+    [
+     112.5,
+     135.8
+    ],
+    [
+     126.2,
+     135.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E111",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     104.5,
+     145.3
+    ],
+    [
+     95.0,
+     145.3
+    ],
+    [
+     95.0,
+     135.8
+    ],
+    [
+     104.5,
+     135.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E112",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     95.0,
+     145.3
+    ],
+    [
+     85.5,
+     145.3
+    ],
+    [
+     85.5,
+     135.8
+    ],
+    [
+     95.0,
+     135.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E113",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     85.5,
+     145.3
+    ],
+    [
+     76.0,
+     145.3
+    ],
+    [
+     76.0,
+     135.8
+    ],
+    [
+     85.5,
+     135.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E114",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     76.0,
+     145.3
+    ],
+    [
+     66.5,
+     145.3
+    ],
+    [
+     66.5,
+     135.8
+    ],
+    [
+     76.0,
+     135.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E115",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     66.5,
+     145.3
+    ],
+    [
+     57.0,
+     145.3
+    ],
+    [
+     57.0,
+     135.8
+    ],
+    [
+     66.5,
+     135.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E116",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     57.0,
+     145.3
+    ],
+    [
+     43.3,
+     145.3
+    ],
+    [
+     43.3,
+     135.8
+    ],
+    [
+     57.0,
+     135.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E117",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     35.3,
+     145.3
+    ],
+    [
+     25.8,
+     145.3
+    ],
+    [
+     25.8,
+     135.8
+    ],
+    [
+     35.3,
+     135.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E118",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     25.8,
+     145.3
+    ],
+    [
+     16.3,
+     145.3
+    ],
+    [
+     16.3,
+     135.8
+    ],
+    [
+     25.8,
+     135.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E119",
+   "type": "room",
+   "name": "Offices",
+   "level": "L3",
+   "outline_m": [
+    [
+     16.3,
+     145.3
+    ],
+    [
+     4.7,
+     145.3
+    ],
+    [
+     4.7,
+     140.6
+    ],
+    [
+     9.5,
+     140.6
+    ],
+    [
+     9.5,
+     137.2
+    ],
+    [
+     4.7,
+     137.2
+    ],
+    [
+     4.7,
+     135.8
+    ],
+    [
+     9.5,
+     135.8
+    ],
+    [
+     16.3,
+     135.8
+    ]
+   ],
+   "about": "Offices for the station's officers and fire safety staff.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

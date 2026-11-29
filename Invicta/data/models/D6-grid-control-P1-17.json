@@ -1,0 +1,2716 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-grid-control-P1-17",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  268.7,
+  295.9
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Hall floor",
+   "z_m": 0.0,
+   "height_m": 24.0,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Gallery floor",
+   "z_m": 24.0,
+   "height_m": 4.5,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Bank 1",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     24.0,
+     42.3
+    ],
+    [
+     24.0,
+     0.0
+    ],
+    [
+     268.7,
+     0.0
+    ],
+    [
+     268.7,
+     42.3
+    ]
+   ],
+   "about": "One bank of storage cells.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Bank 2",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     24.0,
+     42.3
+    ],
+    [
+     268.7,
+     42.3
+    ],
+    [
+     268.7,
+     84.5
+    ],
+    [
+     24.0,
+     84.5
+    ]
+   ],
+   "about": "One bank of storage cells.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "room",
+   "name": "Bank 3",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     24.0,
+     84.5
+    ],
+    [
+     268.7,
+     84.5
+    ],
+    [
+     268.7,
+     126.8
+    ],
+    [
+     24.0,
+     126.8
+    ]
+   ],
+   "about": "One bank of storage cells.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "room",
+   "name": "Bank 4",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     24.0,
+     126.8
+    ],
+    [
+     268.7,
+     126.8
+    ],
+    [
+     268.7,
+     169.1
+    ],
+    [
+     24.0,
+     169.1
+    ]
+   ],
+   "about": "One bank of storage cells.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "room",
+   "name": "Bank 5",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     24.0,
+     169.1
+    ],
+    [
+     268.7,
+     169.1
+    ],
+    [
+     268.7,
+     211.4
+    ],
+    [
+     24.0,
+     211.4
+    ]
+   ],
+   "about": "One bank of storage cells.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "room",
+   "name": "Bank 6",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     24.0,
+     211.4
+    ],
+    [
+     268.7,
+     211.4
+    ],
+    [
+     268.7,
+     253.6
+    ],
+    [
+     24.0,
+     253.6
+    ]
+   ],
+   "about": "One bank of storage cells.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "room",
+   "name": "Bank 7",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     24.0,
+     253.6
+    ],
+    [
+     268.7,
+     253.6
+    ],
+    [
+     268.7,
+     295.9
+    ],
+    [
+     24.0,
+     295.9
+    ]
+   ],
+   "about": "One bank of storage cells.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     24.0,
+     20.9
+    ],
+    [
+     24.0,
+     28.9
+    ],
+    [
+     13.5,
+     28.9
+    ],
+    [
+     13.5,
+     20.9
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     24.0,
+     87.4
+    ],
+    [
+     24.0,
+     95.4
+    ],
+    [
+     13.5,
+     95.4
+    ],
+    [
+     13.5,
+     87.4
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     24.0,
+     153.8
+    ],
+    [
+     24.0,
+     161.8
+    ],
+    [
+     13.5,
+     161.8
+    ],
+    [
+     13.5,
+     153.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     24.0,
+     220.2
+    ],
+    [
+     24.0,
+     228.2
+    ],
+    [
+     13.5,
+     228.2
+    ],
+    [
+     13.5,
+     220.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     14.8,
+     295.9
+    ],
+    [
+     14.8,
+     290.7
+    ],
+    [
+     13.5,
+     290.7
+    ],
+    [
+     13.5,
+     286.7
+    ],
+    [
+     14.8,
+     286.7
+    ],
+    [
+     14.8,
+     285.4
+    ],
+    [
+     18.8,
+     285.4
+    ],
+    [
+     18.8,
+     286.7
+    ],
+    [
+     24.0,
+     286.7
+    ],
+    [
+     24.0,
+     295.9
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     241.7
+    ],
+    [
+     0.0,
+     233.7
+    ],
+    [
+     10.5,
+     233.7
+    ],
+    [
+     10.5,
+     241.7
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     175.3
+    ],
+    [
+     0.0,
+     167.3
+    ],
+    [
+     10.5,
+     167.3
+    ],
+    [
+     10.5,
+     175.3
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     108.9
+    ],
+    [
+     0.0,
+     100.9
+    ],
+    [
+     10.5,
+     100.9
+    ],
+    [
+     10.5,
+     108.9
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     42.5
+    ],
+    [
+     0.0,
+     34.5
+    ],
+    [
+     10.5,
+     34.5
+    ],
+    [
+     10.5,
+     42.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     10.5
+    ],
+    [
+     13.5,
+     285.4
+    ],
+    [
+     10.5,
+     285.4
+    ],
+    [
+     10.5,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Hall control room",
+   "level": "L1",
+   "outline_m": [
+    [
+     5.2,
+     0.0
+    ],
+    [
+     14.8,
+     0.0
+    ],
+    [
+     14.8,
+     5.2
+    ],
+    [
+     13.5,
+     5.2
+    ],
+    [
+     13.5,
+     9.8
+    ],
+    [
+     13.5,
+     10.5
+    ],
+    [
+     10.5,
+     10.5
+    ],
+    [
+     5.2,
+     10.5
+    ]
+   ],
+   "about": "Operators run this hall's process.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Locker room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.8,
+     0.0
+    ],
+    [
+     24.0,
+     0.0
+    ],
+    [
+     24.0,
+     9.8
+    ],
+    [
+     18.8,
+     9.8
+    ],
+    [
+     14.8,
+     9.8
+    ],
+    [
+     13.5,
+     9.8
+    ],
+    [
+     13.5,
+     5.2
+    ],
+    [
+     14.8,
+     5.2
+    ]
+   ],
+   "about": "Lockers and changing benches for staff arriving for their shift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     9.8
+    ],
+    [
+     24.0,
+     16.5
+    ],
+    [
+     13.5,
+     16.5
+    ],
+    [
+     13.5,
+     10.5
+    ],
+    [
+     13.5,
+     9.8
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Staff break room",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     16.5
+    ],
+    [
+     24.0,
+     20.9
+    ],
+    [
+     13.5,
+     20.9
+    ],
+    [
+     13.5,
+     16.5
+    ]
+   ],
+   "about": "A kitchen and tables where staff eat and take their breaks.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     28.9
+    ],
+    [
+     24.0,
+     51.8
+    ],
+    [
+     13.5,
+     51.8
+    ],
+    [
+     13.5,
+     28.9
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     51.8
+    ],
+    [
+     24.0,
+     74.7
+    ],
+    [
+     13.5,
+     74.7
+    ],
+    [
+     13.5,
+     51.8
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     74.7
+    ],
+    [
+     24.0,
+     87.4
+    ],
+    [
+     13.5,
+     87.4
+    ],
+    [
+     13.5,
+     74.7
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     95.4
+    ],
+    [
+     24.0,
+     118.3
+    ],
+    [
+     13.5,
+     118.3
+    ],
+    [
+     13.5,
+     95.4
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     118.3
+    ],
+    [
+     24.0,
+     141.1
+    ],
+    [
+     13.5,
+     141.1
+    ],
+    [
+     13.5,
+     118.3
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     141.1
+    ],
+    [
+     24.0,
+     153.8
+    ],
+    [
+     13.5,
+     153.8
+    ],
+    [
+     13.5,
+     141.1
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     161.8
+    ],
+    [
+     24.0,
+     184.7
+    ],
+    [
+     13.5,
+     184.7
+    ],
+    [
+     13.5,
+     161.8
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     184.7
+    ],
+    [
+     24.0,
+     207.6
+    ],
+    [
+     13.5,
+     207.6
+    ],
+    [
+     13.5,
+     184.7
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     207.6
+    ],
+    [
+     24.0,
+     220.2
+    ],
+    [
+     13.5,
+     220.2
+    ],
+    [
+     13.5,
+     207.6
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     228.2
+    ],
+    [
+     24.0,
+     251.1
+    ],
+    [
+     13.5,
+     251.1
+    ],
+    [
+     13.5,
+     228.2
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     251.1
+    ],
+    [
+     24.0,
+     274.0
+    ],
+    [
+     13.5,
+     274.0
+    ],
+    [
+     13.5,
+     251.1
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     274.0
+    ],
+    [
+     24.0,
+     286.7
+    ],
+    [
+     18.8,
+     286.7
+    ],
+    [
+     18.8,
+     285.4
+    ],
+    [
+     14.8,
+     285.4
+    ],
+    [
+     14.8,
+     286.7
+    ],
+    [
+     13.5,
+     286.7
+    ],
+    [
+     13.5,
+     285.4
+    ],
+    [
+     13.5,
+     274.0
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     277.3
+    ],
+    [
+     10.5,
+     285.4
+    ],
+    [
+     13.5,
+     285.4
+    ],
+    [
+     13.5,
+     286.7
+    ],
+    [
+     13.5,
+     290.7
+    ],
+    [
+     14.8,
+     290.7
+    ],
+    [
+     14.8,
+     295.9
+    ],
+    [
+     0.0,
+     295.9
+    ],
+    [
+     0.0,
+     277.3
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     277.3
+    ],
+    [
+     0.0,
+     254.4
+    ],
+    [
+     10.5,
+     254.4
+    ],
+    [
+     10.5,
+     277.3
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     254.4
+    ],
+    [
+     0.0,
+     241.7
+    ],
+    [
+     10.5,
+     241.7
+    ],
+    [
+     10.5,
+     254.4
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     233.7
+    ],
+    [
+     0.0,
+     210.9
+    ],
+    [
+     10.5,
+     210.9
+    ],
+    [
+     10.5,
+     233.7
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     210.9
+    ],
+    [
+     0.0,
+     188.0
+    ],
+    [
+     10.5,
+     188.0
+    ],
+    [
+     10.5,
+     210.9
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     188.0
+    ],
+    [
+     0.0,
+     175.3
+    ],
+    [
+     10.5,
+     175.3
+    ],
+    [
+     10.5,
+     188.0
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     167.3
+    ],
+    [
+     0.0,
+     144.4
+    ],
+    [
+     10.5,
+     144.4
+    ],
+    [
+     10.5,
+     167.3
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     144.4
+    ],
+    [
+     0.0,
+     121.5
+    ],
+    [
+     10.5,
+     121.5
+    ],
+    [
+     10.5,
+     144.4
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     121.5
+    ],
+    [
+     0.0,
+     108.9
+    ],
+    [
+     10.5,
+     108.9
+    ],
+    [
+     10.5,
+     121.5
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     100.9
+    ],
+    [
+     0.0,
+     78.0
+    ],
+    [
+     10.5,
+     78.0
+    ],
+    [
+     10.5,
+     100.9
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     78.0
+    ],
+    [
+     0.0,
+     55.1
+    ],
+    [
+     10.5,
+     55.1
+    ],
+    [
+     10.5,
+     78.0
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     55.1
+    ],
+    [
+     0.0,
+     42.5
+    ],
+    [
+     10.5,
+     42.5
+    ],
+    [
+     10.5,
+     55.1
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     34.5
+    ],
+    [
+     0.0,
+     5.2
+    ],
+    [
+     5.2,
+     5.2
+    ],
+    [
+     5.2,
+     10.5
+    ],
+    [
+     10.5,
+     10.5
+    ],
+    [
+     10.5,
+     34.5
+    ]
+   ],
+   "about": "Spare parts for this hall's machines.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     10.5
+    ],
+    [
+     13.5,
+     285.4
+    ],
+    [
+     10.5,
+     285.4
+    ],
+    [
+     10.5,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Tea point",
+   "level": "L2",
+   "outline_m": [
+    [
+     5.2,
+     0.0
+    ],
+    [
+     8.9,
+     0.0
+    ],
+    [
+     8.9,
+     10.5
+    ],
+    [
+     5.2,
+     10.5
+    ]
+   ],
+   "about": "A small kitchen with a sink, fridge and drinks machine for staff on this floor.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     18.8,
+     10.5
+    ],
+    [
+     13.5,
+     10.5
+    ],
+    [
+     10.5,
+     10.5
+    ],
+    [
+     10.5,
+     5.2
+    ],
+    [
+     8.9,
+     5.2
+    ],
+    [
+     8.9,
+     0.0
+    ],
+    [
+     24.0,
+     0.0
+    ],
+    [
+     24.0,
+     6.8
+    ],
+    [
+     17.7,
+     6.8
+    ],
+    [
+     18.8,
+     7.9
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     20.9
+    ],
+    [
+     13.5,
+     20.9
+    ],
+    [
+     13.5,
+     10.5
+    ],
+    [
+     18.8,
+     10.5
+    ],
+    [
+     18.8,
+     7.9
+    ],
+    [
+     17.7,
+     6.8
+    ],
+    [
+     24.0,
+     6.8
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     28.9
+    ],
+    [
+     24.0,
+     40.4
+    ],
+    [
+     13.5,
+     40.4
+    ],
+    [
+     13.5,
+     28.9
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     40.4
+    ],
+    [
+     24.0,
+     51.8
+    ],
+    [
+     13.5,
+     51.8
+    ],
+    [
+     13.5,
+     40.4
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     51.8
+    ],
+    [
+     24.0,
+     63.3
+    ],
+    [
+     13.5,
+     63.3
+    ],
+    [
+     13.5,
+     51.8
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     63.3
+    ],
+    [
+     24.0,
+     74.7
+    ],
+    [
+     13.5,
+     74.7
+    ],
+    [
+     13.5,
+     63.3
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     74.7
+    ],
+    [
+     24.0,
+     87.4
+    ],
+    [
+     13.5,
+     87.4
+    ],
+    [
+     13.5,
+     74.7
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     95.4
+    ],
+    [
+     24.0,
+     106.8
+    ],
+    [
+     13.5,
+     106.8
+    ],
+    [
+     13.5,
+     95.4
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     106.8
+    ],
+    [
+     24.0,
+     118.3
+    ],
+    [
+     13.5,
+     118.3
+    ],
+    [
+     13.5,
+     106.8
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     118.3
+    ],
+    [
+     24.0,
+     129.7
+    ],
+    [
+     13.5,
+     129.7
+    ],
+    [
+     13.5,
+     118.3
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     129.7
+    ],
+    [
+     24.0,
+     141.1
+    ],
+    [
+     13.5,
+     141.1
+    ],
+    [
+     13.5,
+     129.7
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     141.1
+    ],
+    [
+     24.0,
+     153.8
+    ],
+    [
+     13.5,
+     153.8
+    ],
+    [
+     13.5,
+     141.1
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     161.8
+    ],
+    [
+     24.0,
+     173.2
+    ],
+    [
+     13.5,
+     173.2
+    ],
+    [
+     13.5,
+     161.8
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     173.2
+    ],
+    [
+     24.0,
+     184.7
+    ],
+    [
+     13.5,
+     184.7
+    ],
+    [
+     13.5,
+     173.2
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     184.7
+    ],
+    [
+     24.0,
+     196.1
+    ],
+    [
+     13.5,
+     196.1
+    ],
+    [
+     13.5,
+     184.7
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E064",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     196.1
+    ],
+    [
+     24.0,
+     207.6
+    ],
+    [
+     13.5,
+     207.6
+    ],
+    [
+     13.5,
+     196.1
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E065",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     207.6
+    ],
+    [
+     24.0,
+     220.2
+    ],
+    [
+     13.5,
+     220.2
+    ],
+    [
+     13.5,
+     207.6
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E066",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     228.2
+    ],
+    [
+     24.0,
+     239.7
+    ],
+    [
+     13.5,
+     239.7
+    ],
+    [
+     13.5,
+     228.2
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E067",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     239.7
+    ],
+    [
+     24.0,
+     251.1
+    ],
+    [
+     13.5,
+     251.1
+    ],
+    [
+     13.5,
+     239.7
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E068",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     251.1
+    ],
+    [
+     24.0,
+     262.6
+    ],
+    [
+     13.5,
+     262.6
+    ],
+    [
+     13.5,
+     251.1
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E069",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     262.6
+    ],
+    [
+     24.0,
+     274.0
+    ],
+    [
+     13.5,
+     274.0
+    ],
+    [
+     13.5,
+     262.6
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E070",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     274.0
+    ],
+    [
+     24.0,
+     286.7
+    ],
+    [
+     18.8,
+     286.7
+    ],
+    [
+     18.8,
+     285.4
+    ],
+    [
+     14.8,
+     285.4
+    ],
+    [
+     14.8,
+     286.7
+    ],
+    [
+     13.5,
+     286.7
+    ],
+    [
+     13.5,
+     285.4
+    ],
+    [
+     13.5,
+     274.0
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E071",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     10.5,
+     288.7
+    ],
+    [
+     10.5,
+     285.4
+    ],
+    [
+     13.5,
+     285.4
+    ],
+    [
+     13.5,
+     286.7
+    ],
+    [
+     13.5,
+     290.7
+    ],
+    [
+     14.8,
+     290.7
+    ],
+    [
+     14.8,
+     295.9
+    ],
+    [
+     0.0,
+     295.9
+    ],
+    [
+     0.0,
+     288.7
+    ],
+    [
+     6.0,
+     288.7
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E072",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     288.7
+    ],
+    [
+     0.0,
+     277.3
+    ],
+    [
+     10.5,
+     277.3
+    ],
+    [
+     10.5,
+     285.4
+    ],
+    [
+     10.5,
+     288.7
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E073",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     277.3
+    ],
+    [
+     0.0,
+     265.8
+    ],
+    [
+     10.5,
+     265.8
+    ],
+    [
+     10.5,
+     277.3
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E074",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     265.8
+    ],
+    [
+     0.0,
+     254.4
+    ],
+    [
+     10.5,
+     254.4
+    ],
+    [
+     10.5,
+     265.8
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E075",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     254.4
+    ],
+    [
+     0.0,
+     241.7
+    ],
+    [
+     10.5,
+     241.7
+    ],
+    [
+     10.5,
+     254.4
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E076",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     233.7
+    ],
+    [
+     0.0,
+     222.3
+    ],
+    [
+     10.5,
+     222.3
+    ],
+    [
+     10.5,
+     233.7
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E077",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     222.3
+    ],
+    [
+     0.0,
+     210.9
+    ],
+    [
+     10.5,
+     210.9
+    ],
+    [
+     10.5,
+     222.3
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E078",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     210.9
+    ],
+    [
+     0.0,
+     199.4
+    ],
+    [
+     10.5,
+     199.4
+    ],
+    [
+     10.5,
+     210.9
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E079",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     199.4
+    ],
+    [
+     0.0,
+     188.0
+    ],
+    [
+     10.5,
+     188.0
+    ],
+    [
+     10.5,
+     199.4
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E080",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     188.0
+    ],
+    [
+     0.0,
+     175.3
+    ],
+    [
+     10.5,
+     175.3
+    ],
+    [
+     10.5,
+     188.0
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E081",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     167.3
+    ],
+    [
+     0.0,
+     155.9
+    ],
+    [
+     10.5,
+     155.9
+    ],
+    [
+     10.5,
+     167.3
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E082",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     155.9
+    ],
+    [
+     0.0,
+     144.4
+    ],
+    [
+     10.5,
+     144.4
+    ],
+    [
+     10.5,
+     155.9
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E083",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     144.4
+    ],
+    [
+     0.0,
+     133.0
+    ],
+    [
+     10.5,
+     133.0
+    ],
+    [
+     10.5,
+     144.4
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E084",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     133.0
+    ],
+    [
+     0.0,
+     121.5
+    ],
+    [
+     10.5,
+     121.5
+    ],
+    [
+     10.5,
+     133.0
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E085",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     121.5
+    ],
+    [
+     0.0,
+     108.9
+    ],
+    [
+     10.5,
+     108.9
+    ],
+    [
+     10.5,
+     121.5
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E086",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     100.9
+    ],
+    [
+     0.0,
+     89.4
+    ],
+    [
+     10.5,
+     89.4
+    ],
+    [
+     10.5,
+     100.9
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E087",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     89.4
+    ],
+    [
+     0.0,
+     78.0
+    ],
+    [
+     10.5,
+     78.0
+    ],
+    [
+     10.5,
+     89.4
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E088",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     78.0
+    ],
+    [
+     0.0,
+     66.6
+    ],
+    [
+     10.5,
+     66.6
+    ],
+    [
+     10.5,
+     78.0
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E089",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     66.6
+    ],
+    [
+     0.0,
+     55.1
+    ],
+    [
+     10.5,
+     55.1
+    ],
+    [
+     10.5,
+     66.6
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E090",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     55.1
+    ],
+    [
+     0.0,
+     42.5
+    ],
+    [
+     10.5,
+     42.5
+    ],
+    [
+     10.5,
+     55.1
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E091",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     34.5
+    ],
+    [
+     0.0,
+     23.0
+    ],
+    [
+     10.5,
+     23.0
+    ],
+    [
+     10.5,
+     34.5
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E092",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     23.0
+    ],
+    [
+     0.0,
+     11.6
+    ],
+    [
+     10.5,
+     11.6
+    ],
+    [
+     10.5,
+     23.0
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E093",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     11.6
+    ],
+    [
+     0.0,
+     5.2
+    ],
+    [
+     5.2,
+     5.2
+    ],
+    [
+     5.2,
+     10.5
+    ],
+    [
+     8.9,
+     10.5
+    ],
+    [
+     8.9,
+     5.2
+    ],
+    [
+     10.5,
+     5.2
+    ],
+    [
+     10.5,
+     10.5
+    ],
+    [
+     10.5,
+     11.6
+    ]
+   ],
+   "about": "Engineers who look after this hall's plant.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

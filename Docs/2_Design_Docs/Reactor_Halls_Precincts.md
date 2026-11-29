@@ -12,8 +12,8 @@ Common sizes (proposed, as on Deck 5): main roads 131 ft (40 m), streets 98 ft (
 |---|---|---|---|---|---|---|
 | P1 | North Lock | F51–F56 | A–H | 8,173 × 10,190 ft (2.49 × 3.11 km) | 2.99 sq mi (7.74 km²) | Cross-line stop North Lock (canon, F52), the reactor zone's port entrance: checks, decontamination, safety |
 | P2 | The Hex | F56–F62 | F–M | 9,843 × 10,499 ft (3.00 × 3.20 km) | 3.71 sq mi (9.60 km²) | The Hex (canon landmark) and the six fusion core halls round it (canon) |
-| P3 | Void Reactor | F56–F62 | A–E | 9,843 × 6,909 ft (3.00 × 2.11 km) | 2.40 sq mi (6.21 km²) | The Void Reactor (canon), Void Ore fuel vault and handling |
-| P4 | Drive Halls | F62–F66 | A–K | 7,208 × 14,376 ft (2.20 × 4.38 km) | 3.09 sq mi (7.99 km²) | The Dark Matter Drive (canon) and its feeds to the five main engines |
+| P3 | Void Reactor | F56–F62 | A–E | 9,843 × 6,909 ft (3.00 × 2.11 km) | 2.40 sq mi (6.21 km²) | The Void Reactor (canon), Void Ore fuel, time travel and inter-dimensional travel (canon D15) |
+| P4 | Drive Halls | F62–F66 | A–K | 7,208 × 14,376 ft (2.20 × 4.38 km) | 3.09 sq mi (7.99 km²) | The Dark Matter Drive (canon), engine feeds, teleporting and terraforming (canon D15) |
 | P5 | Reactor Station | F62–F66 | L–Q | 7,208 × 10,045 ft (2.20 × 3.06 km) | 2.60 sq mi (6.73 km²) | Keelway stop Reactor Halls (canon, F65), the stern lock, coolant plant |
 | P6 | Reactor Services | F51–F56 | H–Q | 8,173 × 14,967 ft (2.49 × 4.56 km) | 1.79 sq mi (4.63 km²) | Workshops, stores, labs and lodges for the reactor crews, beside the Core Plaza |
 | P7 | Operators' Row | F56–F62 | M–Q | 9,843 × 7,749 ft (3.00 × 2.36 km) | 2.74 sq mi (7.09 km²) | Homes, shops and a clinic for the reactor zone's operators |
@@ -39,31 +39,31 @@ Streets: Cross-line, 131 ft (40 m); Lock Road, 131 ft (40 m).
 | North Lock Service Shaft | 663 × 154 ft (202 × 47 m) | access to the 60 m service layer | D6F7P1B18A1 |
 | Lock Yard 1 | 466 × 869 ft (142 × 265 m) | open yard for crew carts and drone carriers waiting at the lock | D6F7P1B1A2 |
 | Training Annex 1 | 1,348 × 1,444 ft (411 × 440 m) | classrooms and practice rigs · shape: L-shape | D6F7P1B2A1 |
-| Crew Flats 1 | 535 × 525 ft (163 × 160 m) | apartment flats for shift crews and their families · shape: curved front | D6F7P1B3A2 |
-| Engineers' Offices 1 | 1,348 × 886 ft (411 × 270 m) | offices for engineers and planners · shape: L-shape | D6F7P1B4A1 |
+| Engineers' Offices 1 | 535 × 525 ft (163 × 160 m) | offices for engineers and planners · shape: curved front | D6F7P1B3A2 |
+| Parts Store 1 | 1,348 × 886 ft (411 × 270 m) | covered store | D6F7P1B4A1 |
 | Lock Yard 2 | 1,348 × 2,264 ft (411 × 690 m) | open yard for crew carts and drone carriers waiting at the lock | D6F7P1B5A1 |
 | Training Annex 2 | 545 × 791 ft (166 × 241 m) | classrooms and practice rigs · shape: curved front | D6F7P1B6A2 |
-| Crew Flats 2 | 1,378 × 2,264 ft (420 × 690 m) | apartment flats for shift crews and their families · shape: courtyard | D6F7P1B7A1 |
-| Engineers' Offices 2 | 1,378 × 1,870 ft (420 × 570 m) | offices for engineers and planners · shape: L-shape | D6F7P1B9A1 |
+| Engineers' Offices 2 | 1,378 × 2,264 ft (420 × 690 m) | offices for engineers and planners · shape: courtyard | D6F7P1B7A1 |
+| Parts Store 2 | 1,378 × 1,870 ft (420 × 570 m) | covered store | D6F7P1B9A1 |
 | Lock Yard 3 | 1,378 × 886 ft (420 × 270 m) | open yard for crew carts and drone carriers waiting at the lock | D6F7P1B10A1 |
 | Training Annex 3 | 1,109 × 663 ft (338 × 202 m) | classrooms and practice rigs · shape: curved front | D6F7P1B11A2 |
-| Crew Flats 3 | 1,444 × 1,444 ft (440 × 440 m) | apartment flats for shift crews and their families · shape: courtyard | D6F7P1B12A1 |
-| Engineers' Offices 3 | 1,086 × 472 ft (331 × 144 m) | offices for engineers and planners · shape: curved front | D6F7P1B13A2 |
+| Engineers' Offices 3 | 1,444 × 1,444 ft (440 × 440 m) | offices for engineers and planners · shape: courtyard | D6F7P1B12A1 |
+| Parts Store 3 | 1,086 × 472 ft (331 × 144 m) | covered store | D6F7P1B13A2 |
 | Lock Yard 4 | 1,444 × 886 ft (440 × 270 m) | open yard for crew carts and drone carriers waiting at the lock | D6F7P1B14A1 |
 | Training Annex 4 | 1,444 × 2,264 ft (440 × 690 m) | classrooms and practice rigs · shape: U-shape | D6F7P1B15A1 |
-| Crew Flats 4 | 732 × 2,185 ft (223 × 666 m) | apartment flats for shift crews and their families · shape: courtyard | D6F7P1B16A2 |
-| Engineers' Offices 4 | 3,084 × 1,444 ft (940 × 440 m) | offices for engineers and planners · shape: U-shape | D6F7P1B17A1 |
+| Engineers' Offices 4 | 732 × 2,185 ft (223 × 666 m) | offices for engineers and planners · shape: courtyard | D6F7P1B16A2 |
+| Parts Store 4 | 3,084 × 1,444 ft (940 × 440 m) | covered store | D6F7P1B17A1 |
 | Lock Yard 5 | 663 × 1,650 ft (202 × 503 m) | open yard for crew carts and drone carriers waiting at the lock | D6F7P1B18A2 |
 | Training Annex 5 | 3,084 × 886 ft (940 × 270 m) | classrooms and practice rigs · shape: U-shape | D6F7P1B19A1 |
-| Crew Flats 5 | 3,084 × 2,264 ft (940 × 690 m) | apartment flats for shift crews and their families · shape: courtyard | D6F7P1B20A1 |
-| Engineers' Offices 5 | 1,348 × 1,677 ft (411 × 511 m) | offices for engineers and planners · shape: courtyard | D6F7P1B1A3 |
+| Engineers' Offices 5 | 3,084 × 2,264 ft (940 × 690 m) | offices for engineers and planners · shape: courtyard | D6F7P1B20A1 |
+| Parts Store 5 | 1,348 × 1,677 ft (411 × 511 m) | covered store | D6F7P1B1A3 |
 | Lock Yard 6 | 1,348 × 1,280 ft (411 × 390 m) | open yard for crew carts and drone carriers waiting at the lock | D6F7P1B3A3 |
 | Training Annex 6 | 1,378 × 1,755 ft (420 × 535 m) | classrooms and practice rigs · shape: L-shape | D6F7P1B6A3 |
-| Crew Flats 6 | 682 × 492 ft (208 × 150 m) | apartment flats for shift crews and their families · shape: U-shape | D6F7P1B8A3 |
-| Engineers' Offices 6 | 1,444 × 1,883 ft (440 × 574 m) | offices for engineers and planners · shape: L-shape | D6F7P1B11A3 |
+| Engineers' Offices 6 | 682 × 492 ft (208 × 150 m) | offices for engineers and planners · shape: U-shape | D6F7P1B8A3 |
+| Parts Store 6 | 1,444 × 1,883 ft (440 × 574 m) | covered store | D6F7P1B11A3 |
 | Lock Yard 7 | 1,444 × 1,332 ft (440 × 406 m) | open yard for crew carts and drone carriers waiting at the lock | D6F7P1B13A3 |
 | Training Annex 7 | 2,287 × 2,612 ft (697 × 796 m) | classrooms and practice rigs · shape: courtyard | D6F7P1B16A3 |
-| Crew Flats 7 | 2,356 × 1,870 ft (718 × 570 m) | apartment flats for shift crews and their families · shape: courtyard | D6F7P1B18A3 |
+| Engineers' Offices 7 | 2,356 × 1,870 ft (718 × 570 m) | offices for engineers and planners · shape: courtyard | D6F7P1B18A3 |
 
 ## P2 · The Hex — F56 to F62, lanes F–M
 
@@ -78,6 +78,20 @@ Streets: Cross-line, 131 ft (40 m); Lock Road, 131 ft (40 m).
 | Fusion Core 4 | 1,378 × 1,378 ft (420 × 420 m) | Canon core; round hall 1,378 ft (420 m) across (assumption) · shape: round | D6F7P2B6A5 |
 | Fusion Core 5 | 1,378 × 1,378 ft (420 × 420 m) | Canon core; round hall 1,378 ft (420 m) across (assumption) · shape: round | D6F7P2B6A6 |
 | Fusion Core 6 | 1,378 × 1,378 ft (420 × 420 m) | Canon core; round hall 1,378 ft (420 m) across (assumption) · shape: round | D6F7P2B6A7 |
+| The Hex Service Shaft | 328 × 295 ft (100 × 90 m) | access to the 60 m service layer | D6F7P2B1A1 |
+| The Hex Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P2B6A8 |
+| The Hex Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P2B6A9 |
+| The Hex Pod Stop 3 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P2B6A10 |
+| The Hex Pod Stop 4 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P2B6A11 |
+| The Hex Pod Stop 5 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P2B6A12 |
+| The Hex Pod Stop 6 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P2B6A13 |
+| The Hex Pod Stop 7 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P2B13A1 |
+| The Hex Pod Stop 8 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P2B11A1 |
+| The Hex Pod Stop 9 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P2B13A2 |
+| The Hex Pod Stop 10 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P2B1A2 |
+| The Hex Pod Stop 11 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P2B6A14 |
+| The Hex Emergency Post 1 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) | D6F7P2B10A1 |
+| The Hex Emergency Post 2 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) | D6F7P2B5A1 |
 
 ## P3 · Void Reactor — F56 to F62, lanes A–E
 
@@ -87,27 +101,28 @@ Streets: Void Road, 131 ft (40 m).
 
 | Item | Size | Notes | Code |
 |---|---|---|---|
-| Void Reactor Hall | 1,444 × 2,526 ft (440 × 770 m) | **Canon** ·  · shape: U-shape | D6F7P3B2A1 |
-| Void Ore Fuel Vault | 456 × 902 ft (139 × 275 m) |  | D6F7P3B3A1 |
-| Void Reactor Control Room | 745 × 377 ft (227 × 115 m) | · shape: curved front | D6F7P3B5A1 |
-| Fuel Handling Hall | 761 × 968 ft (232 × 295 m) |  | D6F7P3B7A1 |
-| Void Reactor Utility Plant | 361 × 778 ft (110 × 237 m) | substation · air · water | D6F7P3B9A1 |
+| Void Reactor Hall | 1,444 × 2,526 ft (440 × 770 m) | **Canon** ·  · shape: courtyard | D6F7P3B2A1 |
+| Void Ore Fuel Vault | 427 × 971 ft (130 × 296 m) |  | D6F7P3B1A1 |
+| Void Reactor Control Room | 607 × 443 ft (185 × 135 m) | · shape: curved front | D6F7P3B4A1 |
+| Fuel Handling Hall | 525 × 912 ft (160 × 278 m) |  | D6F7P3B5A1 |
+| Temporal Engine Hall | 1,444 × 968 ft (440 × 295 m) | time travel (canon, errata D15) · shape: L-shape | D6F7P3B7A1 |
+| Dimensional Gate Hall | 1,444 × 1,404 ft (440 × 428 m) | inter-dimensional travel (canon, errata D15) | D6F7P3B8A1 |
+| Void Reactor Utility Plant | 833 × 410 ft (254 × 125 m) | substation · air · water | D6F7P3B10A1 |
 | Void Reactor Service Shaft | 646 × 157 ft (197 × 48 m) | access to the 60 m service layer | D6F7P3B11A1 |
-| Blast Berm 1 | 1,444 × 971 ft (440 × 296 m) | armoured berm between the reactor halls | D6F7P3B1A1 |
-| Parts Store 1 | 919 × 902 ft (280 × 275 m) | covered store | D6F7P3B3A2 |
-| Blast Berm 2 | 3,084 × 971 ft (940 × 296 m) | armoured berm between the reactor halls | D6F7P3B4A1 |
-| Parts Store 2 | 745 × 2,083 ft (227 × 635 m) | covered store | D6F7P3B5A2 |
-| Blast Berm 3 | 3,084 × 2,690 ft (940 × 820 m) | armoured berm between the reactor halls | D6F7P3B6A1 |
-| Parts Store 3 | 1,444 × 2,526 ft (440 × 770 m) | covered store | D6F7P3B8A1 |
-| Blast Berm 4 | 1,017 × 778 ft (310 × 237 m) | armoured berm between the reactor halls | D6F7P3B9A2 |
-| Parts Store 4 | 3,084 × 876 ft (940 × 267 m) | covered store | D6F7P3B10A1 |
-| Blast Berm 5 | 646 × 2,303 ft (197 × 702 m) | armoured berm between the reactor halls | D6F7P3B11A2 |
-| Parts Store 5 | 3,084 × 2,690 ft (940 × 820 m) | covered store | D6F7P3B12A1 |
-| Blast Berm 6 | 1,444 × 1,722 ft (440 × 525 m) | armoured berm between the reactor halls | D6F7P3B3A3 |
-| Parts Store 6 | 2,270 × 2,526 ft (692 × 770 m) | covered store | D6F7P3B5A3 |
-| Blast Berm 7 | 617 × 938 ft (188 × 286 m) | armoured berm between the reactor halls | D6F7P3B7A2 |
-| Parts Store 7 | 1,444 × 1,847 ft (440 × 563 m) | covered store | D6F7P3B9A3 |
-| Blast Berm 8 | 2,372 × 2,526 ft (723 × 770 m) | armoured berm between the reactor halls | D6F7P3B11A3 |
+| Blast Berm 1 | 1,444 × 2,690 ft (440 × 820 m) | armoured berm between the reactor halls | D6F7P3B3A1 |
+| Parts Store 1 | 607 × 463 ft (185 × 141 m) | covered store | D6F7P3B4A2 |
+| Blast Berm 2 | 525 × 1,549 ft (160 × 472 m) | armoured berm between the reactor halls | D6F7P3B5A2 |
+| Parts Store 2 | 3,084 × 2,690 ft (940 × 820 m) | covered store | D6F7P3B6A1 |
+| Blast Berm 3 | 1,444 × 2,690 ft (440 × 820 m) | armoured berm between the reactor halls | D6F7P3B9A1 |
+| Parts Store 3 | 833 × 400 ft (254 × 122 m) | covered store | D6F7P3B10A2 |
+| Blast Berm 4 | 646 × 2,303 ft (197 × 702 m) | armoured berm between the reactor halls | D6F7P3B11A2 |
+| Parts Store 4 | 3,084 × 2,690 ft (940 × 820 m) | covered store | D6F7P3B12A1 |
+| Blast Berm 5 | 951 × 971 ft (290 × 296 m) | armoured berm between the reactor halls | D6F7P3B1A2 |
+| Parts Store 5 | 2,411 × 971 ft (735 × 296 m) | covered store | D6F7P3B4A3 |
+| Blast Berm 6 | 2,493 × 2,526 ft (760 × 770 m) | armoured berm between the reactor halls | D6F7P3B5A3 |
+| Parts Store 6 | 1,444 × 1,056 ft (440 × 322 m) | covered store | D6F7P3B8A2 |
+| Blast Berm 7 | 2,185 × 768 ft (666 × 234 m) | armoured berm between the reactor halls | D6F7P3B10A3 |
+| Parts Store 7 | 2,372 × 2,526 ft (723 × 770 m) | covered store | D6F7P3B11A3 |
 
 ## P4 · Drive Halls — F62 to F66, lanes A–K
 
@@ -118,32 +133,32 @@ Streets: Drive Road, 131 ft (40 m).
 | Item | Size | Notes | Code |
 |---|---|---|---|
 | Dark Matter Drive Hall | 3,084 × 1,444 ft (940 × 440 m) | **Canon** ·  · shape: U-shape | D6F7P4B2A1 |
-| Drive Control Room | 502 × 515 ft (153 × 157 m) | · shape: L-shape | D6F7P4B4A1 |
-| Engine Feed Hall | 722 × 1,138 ft (220 × 347 m) | · shape: L-shape | D6F7P4B7A1 |
-| Drive Workshops | 1,444 × 410 ft (440 × 125 m) |  | D6F7P4B11A1 |
-| Drive Halls Utility Plant | 410 × 702 ft (125 × 214 m) | substation · air · water | D6F7P4B14A1 |
-| Drive Halls Service Shaft | 285 × 358 ft (87 × 109 m) | access to the 60 m service layer | D6F7P4B17A1 |
+| Drive Control Room | 515 × 505 ft (157 × 154 m) | · shape: L-shape | D6F7P4B3A1 |
+| Engine Feed Hall | 1,073 × 866 ft (327 × 264 m) | · shape: courtyard | D6F7P4B6A1 |
+| Drive Workshops | 568 × 932 ft (173 × 284 m) |  | D6F7P4B7A1 |
+| Teleport Core Hall | 1,444 × 1,542 ft (440 × 470 m) | teleporting (canon, errata D15) · shape: L-shape | D6F7P4B11A1 |
+| Terraforming Engine Hall | 1,444 × 1,444 ft (440 × 440 m) | planet terraforming (canon, errata D15) · shape: U-shape | D6F7P4B13A1 |
+| Drive Halls Utility Plant | 689 × 620 ft (210 × 189 m) | substation · air · water | D6F7P4B16A1 |
+| Drive Halls Service Shaft | 157 × 663 ft (48 × 202 m) | access to the 60 m service layer | D6F7P4B18A1 |
 | Blast Berm 1 | 3,084 × 1,837 ft (940 × 560 m) | armoured berm between the drive halls | D6F7P4B1A1 |
-| Works Shed 1 | 3,084 × 1,444 ft (940 × 440 m) | covered workshop | D6F7P4B3A1 |
-| Parts Store 1 | 502 × 961 ft (153 × 293 m) | covered store | D6F7P4B4A2 |
+| Works Shed 1 | 515 × 873 ft (157 × 266 m) | covered workshop | D6F7P4B3A2 |
+| Parts Store 1 | 3,084 × 1,542 ft (940 × 470 m) | covered store | D6F7P4B4A1 |
 | Blast Berm 2 | 3,084 × 2,854 ft (940 × 870 m) | armoured berm between the drive halls | D6F7P4B5A1 |
-| Works Shed 2 | 3,084 × 1,444 ft (940 × 440 m) | covered workshop | D6F7P4B6A1 |
-| Parts Store 2 | 722 × 1,060 ft (220 × 323 m) | covered store | D6F7P4B7A2 |
+| Works Shed 2 | 1,073 × 512 ft (327 × 156 m) | covered workshop | D6F7P4B6A2 |
+| Parts Store 2 | 568 × 1,266 ft (173 × 386 m) | covered store | D6F7P4B7A2 |
 | Blast Berm 3 | 1,444 × 1,444 ft (440 × 440 m) | armoured berm between the drive halls | D6F7P4B9A1 |
 | Works Shed 3 | 1,444 × 1,444 ft (440 × 440 m) | covered workshop | D6F7P4B10A1 |
 | Parts Store 3 | 1,444 × 2,854 ft (440 × 870 m) | covered store | D6F7P4B12A1 |
-| Blast Berm 4 | 1,444 × 1,444 ft (440 × 440 m) | armoured berm between the drive halls | D6F7P4B13A1 |
-| Works Shed 4 | 968 × 702 ft (295 × 214 m) | covered workshop | D6F7P4B14A2 |
-| Parts Store 4 | 1,198 × 1,444 ft (365 × 440 m) | covered store | D6F7P4B16A1 |
-| Blast Berm 5 | 285 × 1,119 ft (87 × 341 m) | armoured berm between the drive halls | D6F7P4B17A2 |
-| Works Shed 5 | 2,090 × 2,854 ft (637 × 870 m) | covered workshop | D6F7P4B18A1 |
-| Parts Store 5 | 2,090 × 1,444 ft (637 × 440 m) | covered store | D6F7P4B19A1 |
-| Blast Berm 6 | 2,090 × 2,264 ft (637 × 690 m) | armoured berm between the drive halls | D6F7P4B20A1 |
-| Works Shed 6 | 2,516 × 1,542 ft (767 × 470 m) | covered workshop | D6F7P4B4A3 |
-| Parts Store 6 | 2,297 × 2,264 ft (700 × 690 m) | covered store | D6F7P4B7A3 |
-| Blast Berm 7 | 1,444 × 1,066 ft (440 × 325 m) | armoured berm between the drive halls | D6F7P4B11A2 |
-| Works Shed 7 | 1,444 × 1,496 ft (440 × 456 m) | covered workshop | D6F7P4B14A3 |
-| Parts Store 7 | 1,683 × 1,542 ft (513 × 470 m) | covered store | D6F7P4B17A3 |
+| Blast Berm 4 | 1,444 × 2,264 ft (440 × 690 m) | armoured berm between the drive halls | D6F7P4B14A1 |
+| Works Shed 4 | 2,034 × 1,542 ft (620 × 470 m) | covered workshop | D6F7P4B17A1 |
+| Parts Store 4 | 1,867 × 663 ft (569 × 202 m) | covered store | D6F7P4B18A2 |
+| Blast Berm 5 | 2,090 × 1,444 ft (637 × 440 m) | armoured berm between the drive halls | D6F7P4B19A1 |
+| Works Shed 5 | 2,090 × 2,264 ft (637 × 690 m) | covered workshop | D6F7P4B20A1 |
+| Parts Store 5 | 2,503 × 1,444 ft (763 × 440 m) | covered store | D6F7P4B3A3 |
+| Blast Berm 6 | 1,946 × 1,444 ft (593 × 440 m) | armoured berm between the drive halls | D6F7P4B6A3 |
+| Works Shed 6 | 2,451 × 2,264 ft (747 × 690 m) | covered workshop | D6F7P4B7A3 |
+| Parts Store 6 | 1,198 × 758 ft (365 × 231 m) | covered store | D6F7P4B16A2 |
+| Blast Berm 7 | 2,090 × 2,126 ft (637 × 648 m) | armoured berm between the drive halls | D6F7P4B18A3 |
 
 ## P5 · Reactor Station — F62 to F66, lanes L–Q
 
@@ -174,6 +189,9 @@ Streets: Keelway, 197 ft (60 m).
 | Blast Berm 4 | 1,444 × 2,119 ft (440 × 646 m) | armoured berm between the stern lock and the plant | D6F7P5B5A3 |
 | Parts Store 4 | 2,257 × 2,467 ft (688 × 752 m) | covered store | D6F7P5B8A3 |
 | Works Shed 4 | 449 × 1,880 ft (137 × 573 m) | covered workshop | D6F7P5B10A2 |
+| Reactor Station Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P5B6A3 |
+| Reactor Station Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P5B6A4 |
+| Reactor Station Emergency Post 1 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) | D6F7P5B6A5 |
 
 ## P6 · Reactor Services — F51 to F56, lanes H–Q
 
@@ -193,17 +211,19 @@ Streets: Keelway, 197 ft (60 m); Cross-line, 131 ft (40 m).
 | Crew Flats 1 | 712 × 764 ft (217 × 233 m) | apartment flats for shift crews and their families · shape: courtyard | D6F7P6B3A1 |
 | Works Shed 1 | 499 × 1,339 ft (152 × 408 m) | covered workshop | D6F7P6B4A2 |
 | Corner Shops 1 | 3,084 × 2,264 ft (940 × 690 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F7P6B7A1 |
-| Crew Flats 2 | 751 × 604 ft (229 × 184 m) | apartment flats for shift crews and their families · shape: L-shape | D6F7P6B8A2 |
-| Engineers' Offices 1 | 1,381 × 1,444 ft (421 × 440 m) | offices for engineers and planners · shape: courtyard | D6F7P6B9A1 |
-| Pocket Park 1 | 919 × 427 ft (280 × 130 m) | small park · shape: rounded corners | D6F7P6B12A2 |
-| Crew Flats 3 | 3,084 × 2,467 ft (940 × 752 m) | apartment flats for shift crews and their families · shape: courtyard | D6F7P6B13A1 |
+| Engineers' Offices 1 | 751 × 604 ft (229 × 184 m) | offices for engineers and planners · shape: L-shape | D6F7P6B8A2 |
+| Pocket Park 1 | 1,227 × 1,444 ft (374 × 440 m) | small park · shape: rounded corners | D6F7P6B9A1 |
+| Parts Store 1 | 919 × 427 ft (280 × 130 m) | covered store | D6F7P6B12A2 |
+| Crew Flats 2 | 3,084 × 2,467 ft (940 × 752 m) | apartment flats for shift crews and their families · shape: courtyard | D6F7P6B13A1 |
 | Works Shed 2 | 1,348 × 1,522 ft (411 × 464 m) | covered workshop | D6F7P6B1A2 |
 | Corner Shops 2 | 600 × 902 ft (183 × 275 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F7P6B3A2 |
-| Crew Flats 4 | 2,454 × 2,264 ft (748 × 690 m) | apartment flats for shift crews and their families · shape: L-shape | D6F7P6B4A3 |
-| Engineers' Offices 2 | 1,444 × 722 ft (440 × 220 m) | offices for engineers and planners · shape: U-shape | D6F7P6B6A2 |
-| Pocket Park 2 | 2,267 × 1,444 ft (691 × 440 m) | small park · shape: rounded corners | D6F7P6B8A3 |
-| Crew Flats 5 | 591 × 1,444 ft (180 × 440 m) | apartment flats for shift crews and their families · shape: L-shape | D6F7P6B9A2 |
+| Engineers' Offices 2 | 2,454 × 2,264 ft (748 × 690 m) | offices for engineers and planners · shape: L-shape | D6F7P6B4A3 |
+| Pocket Park 2 | 1,444 × 722 ft (440 × 220 m) | small park · shape: rounded corners | D6F7P6B6A2 |
+| Parts Store 2 | 2,267 × 1,444 ft (691 × 440 m) | covered store | D6F7P6B8A3 |
+| Crew Flats 3 | 591 × 1,444 ft (180 × 440 m) | apartment flats for shift crews and their families · shape: L-shape | D6F7P6B9A2 |
 | Works Shed 3 | 850 × 1,824 ft (259 × 556 m) | covered workshop | D6F7P6B10A2 |
+| Reactor Services Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P6B12A3 |
+| Reactor Services Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P6B12A4 |
 
 ## P7 · Operators' Row — F56 to F62, lanes M–Q
 
@@ -214,24 +234,26 @@ Streets: Keelway, 197 ft (60 m).
 | Item | Size | Notes | Code |
 |---|---|---|---|
 | Operators' Row Shops | 581 × 689 ft (177 × 210 m) | · shape: L-shape | D6F7P7B1A1 |
-| Operators' Row Clinic | 384 × 367 ft (117 × 112 m) | · shape: curved front | D6F7P7B9A1 |
+| Operators' Row Clinic | 686 × 187 ft (209 × 57 m) | · shape: rounded corners | D6F7P7B6A1 |
+| Operators' Row Service Shaft | 469 × 210 ft (143 × 64 m) | access to the 60 m service layer | D6F7P7B11A1 |
 | Apartment Block 1 | 1,444 × 2,165 ft (440 × 660 m) | apartment flats for engineers' families · shape: courtyard | D6F7P7B2A1 |
-| Gallery Flats 1 | 1,444 × 1,444 ft (440 × 440 m) | flats built along a covered pipe gallery, the pipes running overhead · shape: L-shape | D6F7P7B3A1 |
+| Engineers' Offices 1 | 1,444 × 1,444 ft (440 × 440 m) | offices for engineers and planners · shape: L-shape | D6F7P7B3A1 |
 | Garden Court 1 | 1,444 × 2,467 ft (440 × 752 m) | homes round a shared garden · shape: courtyard | D6F7P7B4A1 |
-| Apartment Block 2 | 3,084 × 689 ft (940 × 210 m) | apartment flats for engineers' families · shape: curved front | D6F7P7B5A1 |
-| Terrace Row 1 | 3,084 × 2,165 ft (940 × 660 m) | row houses · shape: courtyard | D6F7P7B6A1 |
-| Pocket Park 1 | 3,084 × 1,444 ft (940 × 440 m) | playground and lawn · shape: rounded corners | D6F7P7B7A1 |
-| Apartment Block 3 | 3,084 × 2,467 ft (940 × 752 m) | apartment flats for engineers' families · shape: courtyard | D6F7P7B8A1 |
-| Gallery Flats 2 | 384 × 256 ft (117 × 78 m) | flats built along a covered pipe gallery, the pipes running overhead · shape: rounded corners | D6F7P7B9A2 |
+| Works Shed 1 | 3,084 × 689 ft (940 × 210 m) | covered workshop | D6F7P7B5A1 |
+| Pocket Park 1 | 686 × 1,913 ft (209 × 583 m) | small park · shape: rounded corners | D6F7P7B6A2 |
+| Corner Shops 1 | 3,084 × 1,444 ft (940 × 440 m) | a grocer, café and everyday shops with flats above · shape: U-shape | D6F7P7B7A1 |
+| Apartment Block 2 | 3,084 × 2,467 ft (940 × 752 m) | apartment flats for engineers' families · shape: courtyard | D6F7P7B8A1 |
+| Engineers' Offices 2 | 1,444 × 689 ft (440 × 210 m) | offices for engineers and planners · shape: L-shape | D6F7P7B9A1 |
 | Garden Court 2 | 1,444 × 2,165 ft (440 × 660 m) | homes round a shared garden · shape: courtyard | D6F7P7B10A1 |
-| Apartment Block 4 | 1,444 × 1,444 ft (440 × 440 m) | apartment flats for engineers' families · shape: U-shape | D6F7P7B11A1 |
-| Terrace Row 2 | 1,444 × 2,467 ft (440 × 752 m) | row houses · shape: courtyard | D6F7P7B12A1 |
-| Pocket Park 2 | 3,084 × 689 ft (940 × 210 m) | playground and lawn · shape: rounded corners | D6F7P7B13A1 |
-| Apartment Block 5 | 3,084 × 2,165 ft (940 × 660 m) | apartment flats for engineers' families · shape: courtyard | D6F7P7B14A1 |
-| Gallery Flats 3 | 3,084 × 1,444 ft (940 × 440 m) | flats built along a covered pipe gallery, the pipes running overhead · shape: U-shape | D6F7P7B15A1 |
+| Works Shed 2 | 909 × 210 ft (277 × 64 m) | covered workshop | D6F7P7B11A2 |
+| Pocket Park 2 | 1,444 × 2,467 ft (440 × 752 m) | small park · shape: rounded corners | D6F7P7B12A1 |
+| Corner Shops 2 | 3,084 × 689 ft (940 × 210 m) | a grocer, café and everyday shops with flats above · shape: curved front | D6F7P7B13A1 |
+| Apartment Block 3 | 3,084 × 2,165 ft (940 × 660 m) | apartment flats for engineers' families · shape: courtyard | D6F7P7B14A1 |
+| Engineers' Offices 3 | 3,084 × 1,444 ft (940 × 440 m) | offices for engineers and planners · shape: L-shape | D6F7P7B15A1 |
 | Garden Court 3 | 3,084 × 2,467 ft (940 × 752 m) | homes round a shared garden · shape: courtyard | D6F7P7B16A1 |
-| Apartment Block 6 | 797 × 689 ft (243 × 210 m) | apartment flats for engineers' families · shape: curved front | D6F7P7B1A2 |
-| Terrace Row 3 | 994 × 689 ft (303 × 210 m) | row houses · shape: L-shape | D6F7P7B9A3 |
+| Works Shed 3 | 797 × 689 ft (243 × 210 m) | covered workshop | D6F7P7B1A2 |
+| Pocket Park 3 | 2,333 × 2,165 ft (711 × 660 m) | small park · shape: rounded corners | D6F7P7B6A3 |
+| Corner Shops 3 | 1,444 × 1,168 ft (440 × 356 m) | a grocer, café and everyday shops with flats above · shape: L-shape | D6F7P7B11A3 |
 
 <!-- purposes:start -->
 ## What each building is for
@@ -251,31 +273,31 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P1-09 North Lock Service Shaft**: The way down to the 60 m service layer under the North Lock: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 - **P1-10 Lock Yard 1**: A lock yard in the North Lock: open yard for crew carts and drone carriers waiting at the lock.
 - **P1-11 Training Annex 1**: Classrooms and practice rigs in the North Lock where apprentices learn the plant around them.
-- **P1-12 Crew Flats 1**: Apartment flats in the North Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-13 Engineers' Offices 1**: Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-12 Engineers' Offices 1**: Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-13 Parts Store 1**: A covered store in the North Lock for parts and tools in daily use.
 - **P1-14 Lock Yard 2**: A lock yard in the North Lock: open yard for crew carts and drone carriers waiting at the lock.
 - **P1-15 Training Annex 2**: Classrooms and practice rigs in the North Lock where apprentices learn the plant around them.
-- **P1-16 Crew Flats 2**: Apartment flats in the North Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-17 Engineers' Offices 2**: Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-16 Engineers' Offices 2**: Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-17 Parts Store 2**: A covered store in the North Lock for parts and tools in daily use.
 - **P1-18 Lock Yard 3**: A lock yard in the North Lock: open yard for crew carts and drone carriers waiting at the lock.
 - **P1-19 Training Annex 3**: Classrooms and practice rigs in the North Lock where apprentices learn the plant around them.
-- **P1-20 Crew Flats 3**: Apartment flats in the North Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-21 Engineers' Offices 3**: Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-20 Engineers' Offices 3**: Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-21 Parts Store 3**: A covered store in the North Lock for parts and tools in daily use.
 - **P1-22 Lock Yard 4**: A lock yard in the North Lock: open yard for crew carts and drone carriers waiting at the lock.
 - **P1-23 Training Annex 4**: Classrooms and practice rigs in the North Lock where apprentices learn the plant around them.
-- **P1-24 Crew Flats 4**: Apartment flats in the North Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-25 Engineers' Offices 4**: Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-24 Engineers' Offices 4**: Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-25 Parts Store 4**: A covered store in the North Lock for parts and tools in daily use.
 - **P1-26 Lock Yard 5**: A lock yard in the North Lock: open yard for crew carts and drone carriers waiting at the lock.
 - **P1-27 Training Annex 5**: Classrooms and practice rigs in the North Lock where apprentices learn the plant around them.
-- **P1-28 Crew Flats 5**: Apartment flats in the North Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-29 Engineers' Offices 5**: Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-28 Engineers' Offices 5**: Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-29 Parts Store 5**: A covered store in the North Lock for parts and tools in daily use.
 - **P1-30 Lock Yard 6**: A lock yard in the North Lock: open yard for crew carts and drone carriers waiting at the lock.
 - **P1-31 Training Annex 6**: Classrooms and practice rigs in the North Lock where apprentices learn the plant around them.
-- **P1-32 Crew Flats 6**: Apartment flats in the North Lock for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-33 Engineers' Offices 6**: Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-32 Engineers' Offices 6**: Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-33 Parts Store 6**: A covered store in the North Lock for parts and tools in daily use.
 - **P1-34 Lock Yard 7**: A lock yard in the North Lock: open yard for crew carts and drone carriers waiting at the lock.
 - **P1-35 Training Annex 7**: Classrooms and practice rigs in the North Lock where apprentices learn the plant around them.
-- **P1-36 Crew Flats 7**: Apartment flats in the North Lock for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P1-36 Engineers' Offices 7**: Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
 
 ### P2 The Hex
 
@@ -286,6 +308,20 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P2-05 Fusion Core 4**: Canon: one of the Fusion Reactor's six Sovereign-class cores (15 TW in all for battle and backup; any four can run the whole ship). A round containment hall round a glowing blue core sphere, its control window facing the Hex. Hall size an assumption.
 - **P2-06 Fusion Core 5**: Canon: one of the Fusion Reactor's six Sovereign-class cores (15 TW in all for battle and backup; any four can run the whole ship). A round containment hall round a glowing blue core sphere, its control window facing the Hex. Hall size an assumption.
 - **P2-07 Fusion Core 6**: Canon: one of the Fusion Reactor's six Sovereign-class cores (15 TW in all for battle and backup; any four can run the whole ship). A round containment hall round a glowing blue core sphere, its control window facing the Hex. Hall size an assumption.
+- **P2-08 The Hex Service Shaft**: The way down to the 60 m service layer under the The Hex: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
+- **P2-09 The Hex Pod Stop 1**: A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-10 The Hex Pod Stop 2**: A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-11 The Hex Pod Stop 3**: A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-12 The Hex Pod Stop 4**: A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-13 The Hex Pod Stop 5**: A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-14 The Hex Pod Stop 6**: A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-15 The Hex Pod Stop 7**: A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-16 The Hex Pod Stop 8**: A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-17 The Hex Pod Stop 9**: A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-18 The Hex Pod Stop 10**: A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-19 The Hex Pod Stop 11**: A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-20 The Hex Emergency Post 1**: An emergency post for The Hex: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
+- **P2-21 The Hex Emergency Post 2**: An emergency post for The Hex: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
 ### P3 Void Reactor
 
@@ -293,23 +329,24 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P3-02 Void Ore Fuel Vault**: The guarded vault for the refined Void Ore that fuels the reactor, delivered from Ferrum.
 - **P3-03 Void Reactor Control Room**: Operators running the Void Reactor.
 - **P3-04 Fuel Handling Hall**: Where Void Ore fuel is loaded into the reactor by remote handlers.
-- **P3-05 Void Reactor Utility Plant**: The Void Reactor's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
-- **P3-06 Void Reactor Service Shaft**: The way down to the 60 m service layer under the Void Reactor: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
-- **P3-07 Blast Berm 1**: A blast berm in the Void Reactor: armoured berm between the reactor halls.
-- **P3-08 Parts Store 1**: A covered store in the Void Reactor for parts and tools in daily use.
-- **P3-09 Blast Berm 2**: A blast berm in the Void Reactor: armoured berm between the reactor halls.
-- **P3-10 Parts Store 2**: A covered store in the Void Reactor for parts and tools in daily use.
-- **P3-11 Blast Berm 3**: A blast berm in the Void Reactor: armoured berm between the reactor halls.
-- **P3-12 Parts Store 3**: A covered store in the Void Reactor for parts and tools in daily use.
-- **P3-13 Blast Berm 4**: A blast berm in the Void Reactor: armoured berm between the reactor halls.
-- **P3-14 Parts Store 4**: A covered store in the Void Reactor for parts and tools in daily use.
-- **P3-15 Blast Berm 5**: A blast berm in the Void Reactor: armoured berm between the reactor halls.
-- **P3-16 Parts Store 5**: A covered store in the Void Reactor for parts and tools in daily use.
-- **P3-17 Blast Berm 6**: A blast berm in the Void Reactor: armoured berm between the reactor halls.
-- **P3-18 Parts Store 6**: A covered store in the Void Reactor for parts and tools in daily use.
-- **P3-19 Blast Berm 7**: A blast berm in the Void Reactor: armoured berm between the reactor halls.
-- **P3-20 Parts Store 7**: A covered store in the Void Reactor for parts and tools in daily use.
-- **P3-21 Blast Berm 8**: A blast berm in the Void Reactor: armoured berm between the reactor halls.
+- **P3-05 Temporal Engine Hall**: The ship's time travel system. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. It sits beside the Void Reactor, which feeds it. How it works is not designed yet; hall name, size and place are proposed.
+- **P3-06 Dimensional Gate Hall**: The ship's inter-dimensional travel system, the way between dimensions. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. How it works is not designed yet; hall name, size and place are proposed.
+- **P3-07 Void Reactor Utility Plant**: The Void Reactor's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
+- **P3-08 Void Reactor Service Shaft**: The way down to the 60 m service layer under the Void Reactor: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
+- **P3-09 Blast Berm 1**: A blast berm in the Void Reactor: armoured berm between the reactor halls.
+- **P3-10 Parts Store 1**: A covered store in the Void Reactor for parts and tools in daily use.
+- **P3-11 Blast Berm 2**: A blast berm in the Void Reactor: armoured berm between the reactor halls.
+- **P3-12 Parts Store 2**: A covered store in the Void Reactor for parts and tools in daily use.
+- **P3-13 Blast Berm 3**: A blast berm in the Void Reactor: armoured berm between the reactor halls.
+- **P3-14 Parts Store 3**: A covered store in the Void Reactor for parts and tools in daily use.
+- **P3-15 Blast Berm 4**: A blast berm in the Void Reactor: armoured berm between the reactor halls.
+- **P3-16 Parts Store 4**: A covered store in the Void Reactor for parts and tools in daily use.
+- **P3-17 Blast Berm 5**: A blast berm in the Void Reactor: armoured berm between the reactor halls.
+- **P3-18 Parts Store 5**: A covered store in the Void Reactor for parts and tools in daily use.
+- **P3-19 Blast Berm 6**: A blast berm in the Void Reactor: armoured berm between the reactor halls.
+- **P3-20 Parts Store 6**: A covered store in the Void Reactor for parts and tools in daily use.
+- **P3-21 Blast Berm 7**: A blast berm in the Void Reactor: armoured berm between the reactor halls.
+- **P3-22 Parts Store 7**: A covered store in the Void Reactor for parts and tools in daily use.
 
 ### P4 Drive Halls
 
@@ -317,29 +354,29 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P4-02 Drive Control Room**: Engineers running the drive and talking to the Bridge's helm.
 - **P4-03 Engine Feed Hall**: Where the drive's output is split to the five main engines (3 large, 2 small, canon).
 - **P4-04 Drive Workshops**: Repairs for drive parts that can be brought out of the hall.
-- **P4-05 Drive Halls Utility Plant**: The Drive Halls's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
-- **P4-06 Drive Halls Service Shaft**: The way down to the 60 m service layer under the Drive Halls: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
-- **P4-07 Blast Berm 1**: A blast berm in the Drive Halls: armoured berm between the drive halls.
-- **P4-08 Works Shed 1**: A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
-- **P4-09 Parts Store 1**: A covered store in the Drive Halls for parts and tools in daily use.
-- **P4-10 Blast Berm 2**: A blast berm in the Drive Halls: armoured berm between the drive halls.
-- **P4-11 Works Shed 2**: A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
-- **P4-12 Parts Store 2**: A covered store in the Drive Halls for parts and tools in daily use.
-- **P4-13 Blast Berm 3**: A blast berm in the Drive Halls: armoured berm between the drive halls.
-- **P4-14 Works Shed 3**: A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
-- **P4-15 Parts Store 3**: A covered store in the Drive Halls for parts and tools in daily use.
-- **P4-16 Blast Berm 4**: A blast berm in the Drive Halls: armoured berm between the drive halls.
-- **P4-17 Works Shed 4**: A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
-- **P4-18 Parts Store 4**: A covered store in the Drive Halls for parts and tools in daily use.
-- **P4-19 Blast Berm 5**: A blast berm in the Drive Halls: armoured berm between the drive halls.
-- **P4-20 Works Shed 5**: A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
-- **P4-21 Parts Store 5**: A covered store in the Drive Halls for parts and tools in daily use.
-- **P4-22 Blast Berm 6**: A blast berm in the Drive Halls: armoured berm between the drive halls.
-- **P4-23 Works Shed 6**: A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
-- **P4-24 Parts Store 6**: A covered store in the Drive Halls for parts and tools in daily use.
-- **P4-25 Blast Berm 7**: A blast berm in the Drive Halls: armoured berm between the drive halls.
-- **P4-26 Works Shed 7**: A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
-- **P4-27 Parts Store 7**: A covered store in the Drive Halls for parts and tools in daily use.
+- **P4-05 Teleport Core Hall**: The heart of the ship's teleporting: the core that powers and keeps in step the teleport pads across the ship. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. How it works is not designed yet; hall name, size and place are proposed.
+- **P4-06 Terraforming Engine Hall**: The ship's planet terraforming system, used to make a planet fit to live on. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. How it works is not designed yet; hall name, size and place are proposed.
+- **P4-07 Drive Halls Utility Plant**: The Drive Halls's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
+- **P4-08 Drive Halls Service Shaft**: The way down to the 60 m service layer under the Drive Halls: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
+- **P4-09 Blast Berm 1**: A blast berm in the Drive Halls: armoured berm between the drive halls.
+- **P4-10 Works Shed 1**: A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
+- **P4-11 Parts Store 1**: A covered store in the Drive Halls for parts and tools in daily use.
+- **P4-12 Blast Berm 2**: A blast berm in the Drive Halls: armoured berm between the drive halls.
+- **P4-13 Works Shed 2**: A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
+- **P4-14 Parts Store 2**: A covered store in the Drive Halls for parts and tools in daily use.
+- **P4-15 Blast Berm 3**: A blast berm in the Drive Halls: armoured berm between the drive halls.
+- **P4-16 Works Shed 3**: A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
+- **P4-17 Parts Store 3**: A covered store in the Drive Halls for parts and tools in daily use.
+- **P4-18 Blast Berm 4**: A blast berm in the Drive Halls: armoured berm between the drive halls.
+- **P4-19 Works Shed 4**: A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
+- **P4-20 Parts Store 4**: A covered store in the Drive Halls for parts and tools in daily use.
+- **P4-21 Blast Berm 5**: A blast berm in the Drive Halls: armoured berm between the drive halls.
+- **P4-22 Works Shed 5**: A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
+- **P4-23 Parts Store 5**: A covered store in the Drive Halls for parts and tools in daily use.
+- **P4-24 Blast Berm 6**: A blast berm in the Drive Halls: armoured berm between the drive halls.
+- **P4-25 Works Shed 6**: A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
+- **P4-26 Parts Store 6**: A covered store in the Drive Halls for parts and tools in daily use.
+- **P4-27 Blast Berm 7**: A blast berm in the Drive Halls: armoured berm between the drive halls.
 
 ### P5 Reactor Station
 
@@ -364,6 +401,9 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P5-19 Blast Berm 4**: A blast berm in the Reactor Station: armoured berm between the stern lock and the plant.
 - **P5-20 Parts Store 4**: A covered store in the Reactor Station for parts and tools in daily use.
 - **P5-21 Works Shed 4**: A covered workshop in the Reactor Station for smaller jobs that don't need a full hall.
+- **P5-22 Reactor Station Pod Stop 1**: A pod stop for the workplaces of Reactor Station: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P5-23 Reactor Station Pod Stop 2**: A pod stop for the workplaces of Reactor Station: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P5-24 Reactor Station Emergency Post 1**: An emergency post for Reactor Station: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
 ### P6 Reactor Services
 
@@ -377,38 +417,42 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P6-08 Crew Flats 1**: Apartment flats in the Reactor Services for plant crews and their families, so night-shift workers live a short walk from their work.
 - **P6-09 Works Shed 1**: A covered workshop in the Reactor Services for smaller jobs that don't need a full hall.
 - **P6-10 Corner Shops 1**: A row of everyday shops in the Reactor Services, a grocer, café and pharmacy counter, with flats above.
-- **P6-11 Crew Flats 2**: Apartment flats in the Reactor Services for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P6-12 Engineers' Offices 1**: Offices in the Reactor Services for the engineers and planners who design changes and keep the records for the plants around them.
-- **P6-13 Pocket Park 1**: A small park in the Reactor Services: lawn, benches and a playground under the work lights.
-- **P6-14 Crew Flats 3**: Apartment flats in the Reactor Services for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P6-11 Engineers' Offices 1**: Offices in the Reactor Services for the engineers and planners who design changes and keep the records for the plants around them.
+- **P6-12 Pocket Park 1**: A small park in the Reactor Services: lawn, benches and a playground under the work lights.
+- **P6-13 Parts Store 1**: A covered store in the Reactor Services for parts and tools in daily use.
+- **P6-14 Crew Flats 2**: Apartment flats in the Reactor Services for plant crews and their families, so night-shift workers live a short walk from their work.
 - **P6-15 Works Shed 2**: A covered workshop in the Reactor Services for smaller jobs that don't need a full hall.
 - **P6-16 Corner Shops 2**: A row of everyday shops in the Reactor Services, a grocer, café and pharmacy counter, with flats above.
-- **P6-17 Crew Flats 4**: Apartment flats in the Reactor Services for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P6-18 Engineers' Offices 2**: Offices in the Reactor Services for the engineers and planners who design changes and keep the records for the plants around them.
-- **P6-19 Pocket Park 2**: A small park in the Reactor Services: lawn, benches and a playground under the work lights.
-- **P6-20 Crew Flats 5**: Apartment flats in the Reactor Services for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P6-17 Engineers' Offices 2**: Offices in the Reactor Services for the engineers and planners who design changes and keep the records for the plants around them.
+- **P6-18 Pocket Park 2**: A small park in the Reactor Services: lawn, benches and a playground under the work lights.
+- **P6-19 Parts Store 2**: A covered store in the Reactor Services for parts and tools in daily use.
+- **P6-20 Crew Flats 3**: Apartment flats in the Reactor Services for plant crews and their families, so night-shift workers live a short walk from their work.
 - **P6-21 Works Shed 3**: A covered workshop in the Reactor Services for smaller jobs that don't need a full hall.
+- **P6-22 Reactor Services Pod Stop 1**: A pod stop for the workplaces of Reactor Services: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P6-23 Reactor Services Pod Stop 2**: A pod stop for the workplaces of Reactor Services: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P7 Operators' Row
 
 - **P7-01 Operators' Row Shops**: A grocer, café and everyday shops.
 - **P7-02 Operators' Row Clinic**: A neighbourhood clinic and pharmacy.
-- **P7-03 Apartment Block 1**: An apartment block in the Operators' Row with one- to three-bedroom flats for engineers, plant operators and their families.
-- **P7-04 Gallery Flats 1**: Flats for engineers and their families in the Operators' Row, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
-- **P7-05 Garden Court 1**: Family homes round a shared inner garden in the Operators' Row, quieter homes away from the plant halls.
-- **P7-06 Apartment Block 2**: An apartment block in the Operators' Row with one- to three-bedroom flats for engineers, plant operators and their families.
-- **P7-07 Terrace Row 1**: A row of narrow row houses in the Operators' Row for families who want their own front door.
-- **P7-08 Pocket Park 1**: A small park in the Operators' Row: a playground, lawn and benches under the work lights, a few minutes' walk from every home.
-- **P7-09 Apartment Block 3**: An apartment block in the Operators' Row with one- to three-bedroom flats for engineers, plant operators and their families.
-- **P7-10 Gallery Flats 2**: Flats for engineers and their families in the Operators' Row, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
-- **P7-11 Garden Court 2**: Family homes round a shared inner garden in the Operators' Row, quieter homes away from the plant halls.
-- **P7-12 Apartment Block 4**: An apartment block in the Operators' Row with one- to three-bedroom flats for engineers, plant operators and their families.
-- **P7-13 Terrace Row 2**: A row of narrow row houses in the Operators' Row for families who want their own front door.
-- **P7-14 Pocket Park 2**: A small park in the Operators' Row: a playground, lawn and benches under the work lights, a few minutes' walk from every home.
-- **P7-15 Apartment Block 5**: An apartment block in the Operators' Row with one- to three-bedroom flats for engineers, plant operators and their families.
-- **P7-16 Gallery Flats 3**: Flats for engineers and their families in the Operators' Row, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
-- **P7-17 Garden Court 3**: Family homes round a shared inner garden in the Operators' Row, quieter homes away from the plant halls.
-- **P7-18 Apartment Block 6**: An apartment block in the Operators' Row with one- to three-bedroom flats for engineers, plant operators and their families.
-- **P7-19 Terrace Row 3**: A row of narrow row houses in the Operators' Row for families who want their own front door.
+- **P7-03 Operators' Row Service Shaft**: The way down to the 60 m service layer under the Operators' Row: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
+- **P7-04 Apartment Block 1**: An apartment block in the Operators' Row with one- to three-bedroom flats for engineers, plant operators and their families.
+- **P7-05 Engineers' Offices 1**: Offices in the Operators' Row for the engineers and planners who design changes and keep the records for the plants around them.
+- **P7-06 Garden Court 1**: Family homes round a shared inner garden in the Operators' Row, quieter homes away from the plant halls.
+- **P7-07 Works Shed 1**: A covered workshop in the Operators' Row for smaller jobs that don't need a full hall.
+- **P7-08 Pocket Park 1**: A small park in the Operators' Row: lawn, benches and a playground under the work lights.
+- **P7-09 Corner Shops 1**: A row of everyday shops in the Operators' Row, a grocer, café and pharmacy counter, with flats above.
+- **P7-10 Apartment Block 2**: An apartment block in the Operators' Row with one- to three-bedroom flats for engineers, plant operators and their families.
+- **P7-11 Engineers' Offices 2**: Offices in the Operators' Row for the engineers and planners who design changes and keep the records for the plants around them.
+- **P7-12 Garden Court 2**: Family homes round a shared inner garden in the Operators' Row, quieter homes away from the plant halls.
+- **P7-13 Works Shed 2**: A covered workshop in the Operators' Row for smaller jobs that don't need a full hall.
+- **P7-14 Pocket Park 2**: A small park in the Operators' Row: lawn, benches and a playground under the work lights.
+- **P7-15 Corner Shops 2**: A row of everyday shops in the Operators' Row, a grocer, café and pharmacy counter, with flats above.
+- **P7-16 Apartment Block 3**: An apartment block in the Operators' Row with one- to three-bedroom flats for engineers, plant operators and their families.
+- **P7-17 Engineers' Offices 3**: Offices in the Operators' Row for the engineers and planners who design changes and keep the records for the plants around them.
+- **P7-18 Garden Court 3**: Family homes round a shared inner garden in the Operators' Row, quieter homes away from the plant halls.
+- **P7-19 Works Shed 3**: A covered workshop in the Operators' Row for smaller jobs that don't need a full hall.
+- **P7-20 Pocket Park 3**: A small park in the Operators' Row: lawn, benches and a playground under the work lights.
+- **P7-21 Corner Shops 3**: A row of everyday shops in the Operators' Row, a grocer, café and pharmacy counter, with flats above.
 
 <!-- purposes:end -->

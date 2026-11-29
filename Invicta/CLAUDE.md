@@ -136,5 +136,10 @@ to keep in sync and no build step.
 - Label everything. Anything without its own name gets a generic one: Street A, Warehouse 3,
   Berth 2. Real names always win.
 - Keep game data separate from website data.
+- Deck 6 engineering math (Jordan, 29 Nov 2026: "I want to apply all realistic and theoretical mathematic approaches to deck 6"):
+  `python tools/machina_math.py --write` works out power, grid, heat, water, air and fuel for the whole ship from the canon sheets, plus
+  reference physics for the Reactor Halls' systems (errata D15), into `data/systems/D6_math.json` and `Game/Docs/Machina_Engineering_Math.md`.
+  Every input names its source (canon sheet, errata, standards.json, physics reference, or assumption); `tests/test_machina_math.py` checks
+  the canon sheets agree. Change an input there, never a result.
 
 See `data/README.md` for the data file format.

@@ -207,9 +207,9 @@ The Invicta carries 260,000 drones (errata D4): 120,000 worker, 60,000 maintenan
 
 ## 9. Deck 6 Machina precincts (⏳ proposed, 29 Nov 2026, awaiting Jordan)
 
-Jordan asked (29 Nov 2026): "Lets build deck 6". Every Deck 6 district now has a precinct plan in the Deck 5 pattern, inside the locked canon district outlines (Rev C). All proposed. Canon kept: the Keelway stops Systems Yards (F16, errata C10), Waterworks (F46), Atrium Central (F52) and Reactor Halls (F65); the cross-line stops North Lock and South Lock (F52); the Governor's Hall, engineers' guild and Spine Bus control in the Core Plaza; the drone depot beside the plaza; the Hex at the centre of the Reactor Halls with the six fusion cores round it; the Void Reactor; the Dark Matter Drive; the base of the Drift Engine; the Aegis Lattice generators. Sizes of the Hex, the cores and the big halls are assumptions. Homes are mostly in the Engineers' Quarter (housing among the pipe galleries, canon), with lodges for shift crews in each district. Made by `Invicta/tools/seed_deck6_districts.py`.
+Jordan asked (29 Nov 2026): "Lets build deck 6". Every Deck 6 district now has a precinct plan in the Deck 5 pattern, inside the locked canon district outlines (Rev C). All proposed. Canon kept: the Keelway stops Systems Yards (F16, errata C10), Waterworks (F46), Atrium Central (F52) and Reactor Halls (F65); the cross-line stops North Lock and South Lock (F52); the Governor's Hall, engineers' guild and Spine Bus control in the Core Plaza; the drone depot beside the plaza; the Hex at the centre of the Reactor Halls with the six fusion cores round it; the Void Reactor; the Dark Matter Drive; the base of the Drift Engine; the Aegis Lattice generators. Sizes of the Hex, the cores and the big halls are assumptions. Homes are mostly in the Engineers' Quarter (housing among the pipe galleries, canon), with lodges for shift crews in each district. Made by `Invicta/tools/seed_deck6_districts.py`. Jordan, 29 Nov 2026 (errata D15): Machina is the engineering heart of the whole ship, and the Reactor Halls hold everything for time travel, inter-dimensional travel, teleporting and planet terraforming; each has a hall (Temporal Engine Hall, Dimensional Gate Hall, Teleport Core Hall, Terraforming Engine Hall), names, sizes and places proposed. The systems audit (`Machina_Systems_Audit.md`) and city review (`Machina_City_Review.md`) added service shafts, neighbourhood hubs, workplace pod stops, emergency posts, the Machina Hospital, schools and nurseries (all proposed).
 
-**Core Plaza** (4 precincts, 47 items, 3.09 sq mi (8.00 km²)). Details: `Core_Plaza_Precincts.md`.
+**Core Plaza** (4 precincts, 56 items, 3.09 sq mi (8.00 km²)). Details: `Core_Plaza_Precincts.md`.
 
 | # | Precinct | Frames | Lanes | Area | What is there |
 |---|---|---|---|---|---|
@@ -218,7 +218,7 @@ Jordan asked (29 Nov 2026): "Lets build deck 6". Every Deck 6 district now has a
 | P3 | Guild Quarter | F52–F55.6 | I–M | 0.77 sq mi (2.00 km²) | The engineers' guild (canon), Machina Drone Depot (canon), certification |
 | P4 | Spine Bus Quarter | F52–F55.6 | M–Q | 0.77 sq mi (2.00 km²) | Spine Bus control (canon), ring main feed, clinic, gardens |
 
-**Systems Yards** (4 precincts, 139 items, 14.98 sq mi (38.79 km²)). Details: `Systems_Yards_Precincts.md`.
+**Systems Yards** (4 precincts, 143 items, 14.98 sq mi (38.79 km²)). Details: `Systems_Yards_Precincts.md`.
 
 | # | Precinct | Frames | Lanes | Area | What is there |
 |---|---|---|---|---|---|
@@ -227,7 +227,7 @@ Jordan asked (29 Nov 2026): "Lets build deck 6". Every Deck 6 district now has a
 | P3 | Maintenance Depots | F18–F25 | L–N | 2.77 sq mi (7.17 km²) | Depots that send maintenance crews and drones ship-wide, along the Keelway |
 | P4 | Spare Systems Stores | F18–F25 | N–V | 4.09 sq mi (10.59 km²) | Strategic stores of spare systems and components (canon Q128) |
 
-**Waterworks** (5 precincts, 132 items, 15.44 sq mi (39.99 km²)). Details: `Waterworks_Precincts.md`.
+**Waterworks** (5 precincts, 142 items, 15.44 sq mi (39.99 km²)). Details: `Waterworks_Precincts.md`.
 
 | # | Precinct | Frames | Lanes | Area | What is there |
 |---|---|---|---|---|---|
@@ -237,7 +237,7 @@ Jordan asked (29 Nov 2026): "Lets build deck 6". Every Deck 6 district now has a
 | P4 | Reservoir Halls | F31–F36 | H–M | 2.75 sq mi (7.11 km²) | Covered clean-water reservoirs and the main pump station to every deck |
 | P5 | Waterworks Centre | F36–F40 | H–M | 2.05 sq mi (5.30 km²) | Waterworks control centre, labs, training, clinic and homes for shift crews |
 
-**Air Plant** (5 precincts, 120 items, 13.51 sq mi (34.98 km²)). Details: `Air_Plant_Precincts.md`.
+**Air Plant** (5 precincts, 128 items, 13.51 sq mi (34.98 km²)). Details: `Air_Plant_Precincts.md`.
 
 | # | Precinct | Frames | Lanes | Area | What is there |
 |---|---|---|---|---|---|
@@ -247,7 +247,7 @@ Jordan asked (29 Nov 2026): "Lets build deck 6". Every Deck 6 district now has a
 | P4 | Climate Control | F31–F36 | N–R | 2.08 sq mi (5.39 km²) | Heating, cooling, humidity, and the supply fans to every deck |
 | P5 | Air Plant Centre | F36–F40 | N–R | 1.55 sq mi (4.02 km²) | Air Plant control centre, labs, training, clinic and homes for shift crews |
 
-**Grid Control** (4 precincts, 104 items, 11.59 sq mi (30.01 km²)). Details: `Grid_Control_Precincts.md`.
+**Grid Control** (4 precincts, 109 items, 11.59 sq mi (30.01 km²)). Details: `Grid_Control_Precincts.md`.
 
 | # | Precinct | Frames | Lanes | Area | What is there |
 |---|---|---|---|---|---|
@@ -256,7 +256,7 @@ Jordan asked (29 Nov 2026): "Lets build deck 6". Every Deck 6 district now has a
 | P3 | Ring Main Switchyards | F40–F45.5 | G–M | 3.90 sq mi (10.10 km²) | Deck 6's 100 kV ring main switchyards, transformer halls, cable works |
 | P4 | Grid Control Centre | F45.5–F51 | G–M | 3.10 sq mi (8.02 km²) | Grid Control Centre, power planning, grid training, clinic, fire and police, homes for shift crews |
 
-**Engineers' Quarter** (4 precincts, 100 items, 11.58 sq mi (30.00 km²)). Details: `Engineers_Quarter_Precincts.md`.
+**Engineers' Quarter** (4 precincts, 113 items, 11.58 sq mi (30.00 km²)). Details: `Engineers_Quarter_Precincts.md`.
 
 | # | Precinct | Frames | Lanes | Area | What is there |
 |---|---|---|---|---|---|
@@ -265,19 +265,19 @@ Jordan asked (29 Nov 2026): "Lets build deck 6". Every Deck 6 district now has a
 | P3 | Gallery Homes | F40–F45.5 | R–Y | 3.46 sq mi (8.96 km²) | Homes along covered pipe galleries (canon), parks, school |
 | P4 | Hullside Homes | F45.5–F51 | R–Y | 3.31 sq mi (8.57 km²) | Homes along the starboard hull, park, school |
 
-**Reactor Halls** (7 precincts, 152 items, 19.30 sq mi (49.99 km²)). Details: `Reactor_Halls_Precincts.md`.
+**Reactor Halls** (7 precincts, 174 items, 19.30 sq mi (49.99 km²)). Details: `Reactor_Halls_Precincts.md`.
 
 | # | Precinct | Frames | Lanes | Area | What is there |
 |---|---|---|---|---|---|
 | P1 | North Lock | F51–F56 | A–H | 2.99 sq mi (7.74 km²) | Cross-line stop North Lock (canon, F52), the reactor zone's port entrance: checks, decontamination, safety |
 | P2 | The Hex | F56–F62 | F–M | 3.71 sq mi (9.60 km²) | The Hex (canon landmark) and the six fusion core halls round it (canon) |
-| P3 | Void Reactor | F56–F62 | A–E | 2.40 sq mi (6.21 km²) | The Void Reactor (canon), Void Ore fuel vault and handling |
-| P4 | Drive Halls | F62–F66 | A–K | 3.08 sq mi (7.99 km²) | The Dark Matter Drive (canon) and its feeds to the five main engines |
+| P3 | Void Reactor | F56–F62 | A–E | 2.40 sq mi (6.21 km²) | The Void Reactor (canon), Void Ore fuel, time travel and inter-dimensional travel (canon D15) |
+| P4 | Drive Halls | F62–F66 | A–K | 3.08 sq mi (7.99 km²) | The Dark Matter Drive (canon), engine feeds, teleporting and terraforming (canon D15) |
 | P5 | Reactor Station | F62–F66 | L–Q | 2.60 sq mi (6.73 km²) | Keelway stop Reactor Halls (canon, F65), the stern lock, coolant plant |
 | P6 | Reactor Services | F51–F56 | H–Q | 1.79 sq mi (4.63 km²) | Workshops, stores, labs and lodges for the reactor crews, beside the Core Plaza |
 | P7 | Operators' Row | F56–F62 | M–Q | 2.74 sq mi (7.09 km²) | Homes, shops and a clinic for the reactor zone's operators |
 
-**Drift Root** (3 precincts, 87 items, 9.66 sq mi (25.01 km²)). Details: `Drift_Root_Precincts.md`.
+**Drift Root** (3 precincts, 88 items, 9.66 sq mi (25.01 km²)). Details: `Drift_Root_Precincts.md`.
 
 | # | Precinct | Frames | Lanes | Area | What is there |
 |---|---|---|---|---|---|

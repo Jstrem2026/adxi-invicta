@@ -1,0 +1,12302 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-waterworks-P5-04",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  132.4,
+  191.6
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground floor",
+   "z_m": 0.0,
+   "height_m": 4.8,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Upper floor",
+   "z_m": 4.8,
+   "height_m": 4.2,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Healing garden",
+   "level": "L1",
+   "outline_m": [
+    [
+     26.0,
+     113.2
+    ],
+    [
+     26.0,
+     26.0
+    ],
+    [
+     106.4,
+     26.0
+    ],
+    [
+     106.4,
+     113.2
+    ]
+   ],
+   "about": "A planted courtyard where patients wait in quiet and recover in fresh air.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "zone",
+   "name": "Light court",
+   "level": "L1",
+   "outline_m": [
+    [
+     106.4,
+     165.6
+    ],
+    [
+     26.0,
+     165.6
+    ],
+    [
+     26.0,
+     113.2
+    ],
+    [
+     106.4,
+     113.2
+    ]
+   ],
+   "about": "A planted court that brings light into the middle of the clinic.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     165.0
+    ],
+    [
+     14.5,
+     177.1
+    ],
+    [
+     117.9,
+     177.1
+    ],
+    [
+     117.9,
+     178.6
+    ],
+    [
+     119.4,
+     178.6
+    ],
+    [
+     119.4,
+     180.1
+    ],
+    [
+     11.5,
+     180.1
+    ],
+    [
+     11.5,
+     165.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     11.5,
+     165.0
+    ],
+    [
+     11.5,
+     45.0
+    ],
+    [
+     14.5,
+     45.0
+    ],
+    [
+     14.5,
+     165.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     11.5,
+     11.5
+    ],
+    [
+     101.0,
+     11.5
+    ],
+    [
+     101.0,
+     14.5
+    ],
+    [
+     14.5,
+     14.5
+    ],
+    [
+     14.5,
+     45.0
+    ],
+    [
+     11.5,
+     45.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     120.9,
+     11.5
+    ],
+    [
+     120.9,
+     114.6
+    ],
+    [
+     117.9,
+     114.6
+    ],
+    [
+     117.9,
+     14.5
+    ],
+    [
+     101.0,
+     14.5
+    ],
+    [
+     101.0,
+     11.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     120.9,
+     114.6
+    ],
+    [
+     120.9,
+     178.6
+    ],
+    [
+     117.9,
+     178.6
+    ],
+    [
+     117.9,
+     177.1
+    ],
+    [
+     117.9,
+     114.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     81.4,
+     177.1
+    ],
+    [
+     73.4,
+     177.1
+    ],
+    [
+     73.4,
+     165.6
+    ],
+    [
+     81.4,
+     165.6
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     14.5,
+     163.1
+    ],
+    [
+     14.5,
+     155.1
+    ],
+    [
+     26.0,
+     155.1
+    ],
+    [
+     26.0,
+     163.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     14.5,
+     93.7
+    ],
+    [
+     14.5,
+     85.7
+    ],
+    [
+     26.0,
+     85.7
+    ],
+    [
+     26.0,
+     93.7
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     24.2,
+     26.1
+    ],
+    [
+     20.2,
+     26.1
+    ],
+    [
+     20.2,
+     24.2
+    ],
+    [
+     14.5,
+     24.2
+    ],
+    [
+     14.5,
+     14.5
+    ],
+    [
+     24.2,
+     14.5
+    ],
+    [
+     24.2,
+     20.2
+    ],
+    [
+     26.1,
+     20.2
+    ],
+    [
+     26.1,
+     24.2
+    ],
+    [
+     24.2,
+     24.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     85.7,
+     14.5
+    ],
+    [
+     93.7,
+     14.5
+    ],
+    [
+     93.7,
+     26.0
+    ],
+    [
+     85.7,
+     26.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     117.9,
+     63.2
+    ],
+    [
+     117.9,
+     71.2
+    ],
+    [
+     106.4,
+     71.2
+    ],
+    [
+     106.4,
+     63.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     117.9,
+     132.6
+    ],
+    [
+     117.9,
+     140.6
+    ],
+    [
+     106.4,
+     140.6
+    ],
+    [
+     106.4,
+     132.6
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "room",
+   "name": "Entrance and reception",
+   "level": "L1",
+   "outline_m": [
+    [
+     116.2,
+     191.6
+    ],
+    [
+     116.2,
+     180.1
+    ],
+    [
+     120.9,
+     180.1
+    ],
+    [
+     120.9,
+     181.5
+    ],
+    [
+     120.9,
+     185.8
+    ],
+    [
+     126.7,
+     185.8
+    ],
+    [
+     126.7,
+     191.6
+    ]
+   ],
+   "about": "Patients check in at the front desk and are directed to the right room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "room",
+   "name": "Waiting area",
+   "level": "L1",
+   "outline_m": [
+    [
+     116.2,
+     191.6
+    ],
+    [
+     103.2,
+     191.6
+    ],
+    [
+     103.2,
+     180.1
+    ],
+    [
+     116.2,
+     180.1
+    ]
+   ],
+   "about": "Seats, water and a children's corner for patients waiting to be seen.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Triage room",
+   "level": "L1",
+   "outline_m": [
+    [
+     103.2,
+     191.6
+    ],
+    [
+     99.1,
+     191.6
+    ],
+    [
+     99.1,
+     180.1
+    ],
+    [
+     103.2,
+     180.1
+    ]
+   ],
+   "about": "A nurse checks each patient first and decides how urgently they need treatment.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Triage room",
+   "level": "L1",
+   "outline_m": [
+    [
+     99.1,
+     191.6
+    ],
+    [
+     95.1,
+     191.6
+    ],
+    [
+     95.1,
+     180.1
+    ],
+    [
+     99.1,
+     180.1
+    ]
+   ],
+   "about": "A nurse checks each patient first and decides how urgently they need treatment.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     95.1,
+     191.6
+    ],
+    [
+     91.1,
+     191.6
+    ],
+    [
+     91.1,
+     180.1
+    ],
+    [
+     95.1,
+     180.1
+    ]
+   ],
+   "about": "A room with a couch, lights and supplies for treating injuries and illnesses.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     91.1,
+     191.6
+    ],
+    [
+     87.1,
+     191.6
+    ],
+    [
+     87.1,
+     180.1
+    ],
+    [
+     91.1,
+     180.1
+    ]
+   ],
+   "about": "A room with a couch, lights and supplies for treating injuries and illnesses.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     87.1,
+     191.6
+    ],
+    [
+     83.0,
+     191.6
+    ],
+    [
+     83.0,
+     180.1
+    ],
+    [
+     87.1,
+     180.1
+    ]
+   ],
+   "about": "A room with a couch, lights and supplies for treating injuries and illnesses.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     83.0,
+     191.6
+    ],
+    [
+     79.0,
+     191.6
+    ],
+    [
+     79.0,
+     180.1
+    ],
+    [
+     83.0,
+     180.1
+    ]
+   ],
+   "about": "A room with a couch, lights and supplies for treating injuries and illnesses.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     79.0,
+     191.6
+    ],
+    [
+     75.0,
+     191.6
+    ],
+    [
+     75.0,
+     180.1
+    ],
+    [
+     79.0,
+     180.1
+    ]
+   ],
+   "about": "A room with a couch, lights and supplies for treating injuries and illnesses.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Resuscitation bay",
+   "level": "L1",
+   "outline_m": [
+    [
+     75.0,
+     191.6
+    ],
+    [
+     71.0,
+     191.6
+    ],
+    [
+     71.0,
+     180.1
+    ],
+    [
+     75.0,
+     180.1
+    ]
+   ],
+   "about": "A fully equipped bay for patients in a life-threatening state.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Pharmacy",
+   "level": "L1",
+   "outline_m": [
+    [
+     71.0,
+     191.6
+    ],
+    [
+     65.8,
+     191.6
+    ],
+    [
+     65.8,
+     180.1
+    ],
+    [
+     71.0,
+     180.1
+    ]
+   ],
+   "about": "Medicines are dispensed to patients after their visit.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Ambulance bay",
+   "level": "L1",
+   "outline_m": [
+    [
+     65.8,
+     191.6
+    ],
+    [
+     58.8,
+     191.6
+    ],
+    [
+     58.8,
+     180.1
+    ],
+    [
+     65.8,
+     180.1
+    ]
+   ],
+   "about": "A covered bay where ambulances drop off and pick up patients.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     58.8,
+     191.6
+    ],
+    [
+     53.6,
+     191.6
+    ],
+    [
+     53.6,
+     180.1
+    ],
+    [
+     58.8,
+     180.1
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Clean utility",
+   "level": "L1",
+   "outline_m": [
+    [
+     53.6,
+     191.6
+    ],
+    [
+     49.6,
+     191.6
+    ],
+    [
+     49.6,
+     180.1
+    ],
+    [
+     53.6,
+     180.1
+    ]
+   ],
+   "about": "Sterile supplies and dressings ready for use.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Dirty utility",
+   "level": "L1",
+   "outline_m": [
+    [
+     49.6,
+     191.6
+    ],
+    [
+     45.5,
+     191.6
+    ],
+    [
+     45.5,
+     180.1
+    ],
+    [
+     49.6,
+     180.1
+    ]
+   ],
+   "about": "Where used equipment is cleaned and clinical waste is sealed for removal.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     45.5,
+     191.6
+    ],
+    [
+     40.8,
+     191.6
+    ],
+    [
+     40.8,
+     180.1
+    ],
+    [
+     45.5,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     40.8,
+     191.6
+    ],
+    [
+     36.1,
+     191.6
+    ],
+    [
+     36.1,
+     180.1
+    ],
+    [
+     40.8,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     36.1,
+     191.6
+    ],
+    [
+     31.4,
+     191.6
+    ],
+    [
+     31.4,
+     180.1
+    ],
+    [
+     36.1,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     31.4,
+     191.6
+    ],
+    [
+     26.7,
+     191.6
+    ],
+    [
+     26.7,
+     180.1
+    ],
+    [
+     31.4,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     26.7,
+     191.6
+    ],
+    [
+     22.1,
+     191.6
+    ],
+    [
+     22.1,
+     180.1
+    ],
+    [
+     26.7,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     22.1,
+     191.6
+    ],
+    [
+     17.4,
+     191.6
+    ],
+    [
+     17.4,
+     180.1
+    ],
+    [
+     22.1,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     17.4,
+     191.6
+    ],
+    [
+     12.7,
+     191.6
+    ],
+    [
+     12.7,
+     180.1
+    ],
+    [
+     17.4,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.7,
+     191.6
+    ],
+    [
+     8.0,
+     191.6
+    ],
+    [
+     8.0,
+     180.0
+    ],
+    [
+     11.5,
+     180.0
+    ],
+    [
+     11.5,
+     180.1
+    ],
+    [
+     12.7,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     8.0,
+     183.4
+    ],
+    [
+     8.0,
+     185.2
+    ],
+    [
+     8.0,
+     191.6
+    ],
+    [
+     0.0,
+     191.6
+    ],
+    [
+     0.0,
+     183.4
+    ],
+    [
+     6.2,
+     183.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     178.7
+    ],
+    [
+     11.5,
+     178.7
+    ],
+    [
+     11.5,
+     180.0
+    ],
+    [
+     8.0,
+     180.0
+    ],
+    [
+     8.0,
+     183.4
+    ],
+    [
+     0.0,
+     183.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     178.7
+    ],
+    [
+     0.0,
+     174.0
+    ],
+    [
+     11.5,
+     174.0
+    ],
+    [
+     11.5,
+     178.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     174.0
+    ],
+    [
+     0.0,
+     169.3
+    ],
+    [
+     11.5,
+     169.3
+    ],
+    [
+     11.5,
+     174.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     169.3
+    ],
+    [
+     0.0,
+     164.6
+    ],
+    [
+     11.5,
+     164.6
+    ],
+    [
+     11.5,
+     169.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     164.6
+    ],
+    [
+     0.0,
+     159.9
+    ],
+    [
+     11.5,
+     159.9
+    ],
+    [
+     11.5,
+     164.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     159.9
+    ],
+    [
+     0.0,
+     155.2
+    ],
+    [
+     11.5,
+     155.2
+    ],
+    [
+     11.5,
+     159.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     155.2
+    ],
+    [
+     0.0,
+     150.5
+    ],
+    [
+     11.5,
+     150.5
+    ],
+    [
+     11.5,
+     155.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     150.5
+    ],
+    [
+     0.0,
+     145.8
+    ],
+    [
+     11.5,
+     145.8
+    ],
+    [
+     11.5,
+     150.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     145.8
+    ],
+    [
+     0.0,
+     141.1
+    ],
+    [
+     11.5,
+     141.1
+    ],
+    [
+     11.5,
+     145.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     141.1
+    ],
+    [
+     0.0,
+     136.4
+    ],
+    [
+     11.5,
+     136.4
+    ],
+    [
+     11.5,
+     141.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     136.4
+    ],
+    [
+     0.0,
+     131.7
+    ],
+    [
+     11.5,
+     131.7
+    ],
+    [
+     11.5,
+     136.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     131.7
+    ],
+    [
+     0.0,
+     127.0
+    ],
+    [
+     11.5,
+     127.0
+    ],
+    [
+     11.5,
+     131.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     127.0
+    ],
+    [
+     0.0,
+     122.3
+    ],
+    [
+     11.5,
+     122.3
+    ],
+    [
+     11.5,
+     127.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     122.3
+    ],
+    [
+     0.0,
+     117.6
+    ],
+    [
+     11.5,
+     117.6
+    ],
+    [
+     11.5,
+     122.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     117.6
+    ],
+    [
+     0.0,
+     112.9
+    ],
+    [
+     11.5,
+     112.9
+    ],
+    [
+     11.5,
+     117.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     112.9
+    ],
+    [
+     0.0,
+     108.2
+    ],
+    [
+     11.5,
+     108.2
+    ],
+    [
+     11.5,
+     112.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     108.2
+    ],
+    [
+     0.0,
+     103.5
+    ],
+    [
+     11.5,
+     103.5
+    ],
+    [
+     11.5,
+     108.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     103.5
+    ],
+    [
+     0.0,
+     98.8
+    ],
+    [
+     11.5,
+     98.8
+    ],
+    [
+     11.5,
+     103.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     98.8
+    ],
+    [
+     0.0,
+     94.2
+    ],
+    [
+     11.5,
+     94.2
+    ],
+    [
+     11.5,
+     98.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     94.2
+    ],
+    [
+     0.0,
+     89.5
+    ],
+    [
+     11.5,
+     89.5
+    ],
+    [
+     11.5,
+     94.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     89.5
+    ],
+    [
+     0.0,
+     84.8
+    ],
+    [
+     11.5,
+     84.8
+    ],
+    [
+     11.5,
+     89.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     84.8
+    ],
+    [
+     0.0,
+     80.1
+    ],
+    [
+     11.5,
+     80.1
+    ],
+    [
+     11.5,
+     84.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     80.1
+    ],
+    [
+     0.0,
+     75.4
+    ],
+    [
+     11.5,
+     75.4
+    ],
+    [
+     11.5,
+     80.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     75.4
+    ],
+    [
+     0.0,
+     70.7
+    ],
+    [
+     11.5,
+     70.7
+    ],
+    [
+     11.5,
+     75.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     70.7
+    ],
+    [
+     0.0,
+     66.0
+    ],
+    [
+     11.5,
+     66.0
+    ],
+    [
+     11.5,
+     70.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E064",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     66.0
+    ],
+    [
+     0.0,
+     61.3
+    ],
+    [
+     11.5,
+     61.3
+    ],
+    [
+     11.5,
+     66.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E065",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     61.3
+    ],
+    [
+     0.0,
+     56.6
+    ],
+    [
+     11.5,
+     56.6
+    ],
+    [
+     11.5,
+     61.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E066",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     56.6
+    ],
+    [
+     0.0,
+     51.9
+    ],
+    [
+     11.5,
+     51.9
+    ],
+    [
+     11.5,
+     56.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E067",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     51.9
+    ],
+    [
+     0.0,
+     47.2
+    ],
+    [
+     11.5,
+     47.2
+    ],
+    [
+     11.5,
+     51.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E068",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     47.2
+    ],
+    [
+     0.0,
+     42.5
+    ],
+    [
+     11.5,
+     42.5
+    ],
+    [
+     11.5,
+     47.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E069",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     42.5
+    ],
+    [
+     0.0,
+     37.8
+    ],
+    [
+     11.5,
+     37.8
+    ],
+    [
+     11.5,
+     42.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E070",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     37.8
+    ],
+    [
+     0.0,
+     33.1
+    ],
+    [
+     11.5,
+     33.1
+    ],
+    [
+     11.5,
+     37.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E071",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     33.1
+    ],
+    [
+     0.0,
+     28.4
+    ],
+    [
+     11.5,
+     28.4
+    ],
+    [
+     11.5,
+     33.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E072",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     28.4
+    ],
+    [
+     0.0,
+     23.7
+    ],
+    [
+     11.5,
+     23.7
+    ],
+    [
+     11.5,
+     28.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E073",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     23.7
+    ],
+    [
+     0.0,
+     19.0
+    ],
+    [
+     11.5,
+     19.0
+    ],
+    [
+     11.5,
+     23.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E074",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     19.0
+    ],
+    [
+     0.0,
+     14.3
+    ],
+    [
+     11.5,
+     14.3
+    ],
+    [
+     11.5,
+     19.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E075",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     14.3
+    ],
+    [
+     0.0,
+     9.6
+    ],
+    [
+     11.3,
+     9.6
+    ],
+    [
+     11.3,
+     11.6
+    ],
+    [
+     11.5,
+     11.6
+    ],
+    [
+     11.5,
+     14.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E076",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     6.6,
+     9.6
+    ],
+    [
+     5.8,
+     9.6
+    ],
+    [
+     0.0,
+     9.6
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     6.6,
+     0.0
+    ],
+    [
+     6.6,
+     7.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E077",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     6.6,
+     0.0
+    ],
+    [
+     11.3,
+     0.0
+    ],
+    [
+     11.3,
+     9.6
+    ],
+    [
+     6.6,
+     9.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E078",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     11.3,
+     0.0
+    ],
+    [
+     16.0,
+     0.0
+    ],
+    [
+     16.0,
+     11.5
+    ],
+    [
+     11.5,
+     11.5
+    ],
+    [
+     11.5,
+     11.6
+    ],
+    [
+     11.3,
+     11.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E079",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     16.0,
+     0.0
+    ],
+    [
+     20.7,
+     0.0
+    ],
+    [
+     20.7,
+     11.5
+    ],
+    [
+     16.0,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E080",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     20.7,
+     0.0
+    ],
+    [
+     25.3,
+     0.0
+    ],
+    [
+     25.3,
+     11.5
+    ],
+    [
+     20.7,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E081",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     25.3,
+     0.0
+    ],
+    [
+     30.0,
+     0.0
+    ],
+    [
+     30.0,
+     11.5
+    ],
+    [
+     25.3,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E082",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     30.0,
+     0.0
+    ],
+    [
+     34.7,
+     0.0
+    ],
+    [
+     34.7,
+     11.5
+    ],
+    [
+     30.0,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E083",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     34.7,
+     0.0
+    ],
+    [
+     39.4,
+     0.0
+    ],
+    [
+     39.4,
+     11.5
+    ],
+    [
+     34.7,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E084",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     39.4,
+     0.0
+    ],
+    [
+     44.1,
+     0.0
+    ],
+    [
+     44.1,
+     11.5
+    ],
+    [
+     39.4,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E085",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     44.1,
+     0.0
+    ],
+    [
+     48.8,
+     0.0
+    ],
+    [
+     48.8,
+     11.5
+    ],
+    [
+     44.1,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E086",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     48.8,
+     0.0
+    ],
+    [
+     53.5,
+     0.0
+    ],
+    [
+     53.5,
+     11.5
+    ],
+    [
+     48.8,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E087",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     53.5,
+     0.0
+    ],
+    [
+     58.2,
+     0.0
+    ],
+    [
+     58.2,
+     11.5
+    ],
+    [
+     53.5,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E088",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     58.2,
+     0.0
+    ],
+    [
+     62.9,
+     0.0
+    ],
+    [
+     62.9,
+     11.5
+    ],
+    [
+     58.2,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E089",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     62.9,
+     0.0
+    ],
+    [
+     67.6,
+     0.0
+    ],
+    [
+     67.6,
+     11.5
+    ],
+    [
+     62.9,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E090",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     67.6,
+     0.0
+    ],
+    [
+     72.3,
+     0.0
+    ],
+    [
+     72.3,
+     11.5
+    ],
+    [
+     67.6,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E091",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.3,
+     0.0
+    ],
+    [
+     77.0,
+     0.0
+    ],
+    [
+     77.0,
+     11.5
+    ],
+    [
+     72.3,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E092",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     77.0,
+     0.0
+    ],
+    [
+     81.7,
+     0.0
+    ],
+    [
+     81.7,
+     11.5
+    ],
+    [
+     77.0,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E093",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     81.7,
+     0.0
+    ],
+    [
+     86.4,
+     0.0
+    ],
+    [
+     86.4,
+     11.5
+    ],
+    [
+     81.7,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E094",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.4,
+     0.0
+    ],
+    [
+     91.1,
+     0.0
+    ],
+    [
+     91.1,
+     11.5
+    ],
+    [
+     86.4,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E095",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     91.1,
+     0.0
+    ],
+    [
+     95.8,
+     0.0
+    ],
+    [
+     95.8,
+     11.5
+    ],
+    [
+     91.1,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E096",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     95.8,
+     0.0
+    ],
+    [
+     100.5,
+     0.0
+    ],
+    [
+     100.5,
+     11.5
+    ],
+    [
+     95.8,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E097",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     100.5,
+     0.0
+    ],
+    [
+     105.2,
+     0.0
+    ],
+    [
+     105.2,
+     11.5
+    ],
+    [
+     100.5,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E098",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     105.2,
+     0.0
+    ],
+    [
+     109.9,
+     0.0
+    ],
+    [
+     109.9,
+     11.5
+    ],
+    [
+     105.2,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E099",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     109.9,
+     0.0
+    ],
+    [
+     114.6,
+     0.0
+    ],
+    [
+     114.6,
+     11.5
+    ],
+    [
+     109.9,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E100",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     114.6,
+     0.0
+    ],
+    [
+     119.3,
+     0.0
+    ],
+    [
+     119.3,
+     11.5
+    ],
+    [
+     114.6,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E101",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     119.3,
+     0.0
+    ],
+    [
+     124.0,
+     0.0
+    ],
+    [
+     124.0,
+     7.8
+    ],
+    [
+     120.9,
+     7.8
+    ],
+    [
+     120.9,
+     11.5
+    ],
+    [
+     119.3,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E102",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     124.0,
+     7.8
+    ],
+    [
+     124.0,
+     6.0
+    ],
+    [
+     124.0,
+     0.0
+    ],
+    [
+     132.4,
+     0.0
+    ],
+    [
+     132.4,
+     7.8
+    ],
+    [
+     125.8,
+     7.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E103",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     7.8
+    ],
+    [
+     132.4,
+     12.4
+    ],
+    [
+     120.9,
+     12.4
+    ],
+    [
+     120.9,
+     11.5
+    ],
+    [
+     120.9,
+     7.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E104",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     12.4
+    ],
+    [
+     132.4,
+     17.1
+    ],
+    [
+     120.9,
+     17.1
+    ],
+    [
+     120.9,
+     12.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E105",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     17.1
+    ],
+    [
+     132.4,
+     21.8
+    ],
+    [
+     120.9,
+     21.8
+    ],
+    [
+     120.9,
+     17.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E106",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     21.8
+    ],
+    [
+     132.4,
+     26.5
+    ],
+    [
+     120.9,
+     26.5
+    ],
+    [
+     120.9,
+     21.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E107",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     26.5
+    ],
+    [
+     132.4,
+     31.2
+    ],
+    [
+     120.9,
+     31.2
+    ],
+    [
+     120.9,
+     26.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E108",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     31.2
+    ],
+    [
+     132.4,
+     35.9
+    ],
+    [
+     120.9,
+     35.9
+    ],
+    [
+     120.9,
+     31.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E109",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     35.9
+    ],
+    [
+     132.4,
+     40.6
+    ],
+    [
+     120.9,
+     40.6
+    ],
+    [
+     120.9,
+     35.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E110",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     40.6
+    ],
+    [
+     132.4,
+     45.3
+    ],
+    [
+     120.9,
+     45.3
+    ],
+    [
+     120.9,
+     40.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E111",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     45.3
+    ],
+    [
+     132.4,
+     50.0
+    ],
+    [
+     120.9,
+     50.0
+    ],
+    [
+     120.9,
+     45.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E112",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     50.0
+    ],
+    [
+     132.4,
+     54.7
+    ],
+    [
+     120.9,
+     54.7
+    ],
+    [
+     120.9,
+     50.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E113",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     54.7
+    ],
+    [
+     132.4,
+     59.4
+    ],
+    [
+     120.9,
+     59.4
+    ],
+    [
+     120.9,
+     54.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E114",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     59.4
+    ],
+    [
+     132.4,
+     64.1
+    ],
+    [
+     120.9,
+     64.1
+    ],
+    [
+     120.9,
+     59.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E115",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     64.1
+    ],
+    [
+     132.4,
+     68.8
+    ],
+    [
+     120.9,
+     68.8
+    ],
+    [
+     120.9,
+     64.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E116",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     68.8
+    ],
+    [
+     132.4,
+     73.5
+    ],
+    [
+     120.9,
+     73.5
+    ],
+    [
+     120.9,
+     68.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E117",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     73.5
+    ],
+    [
+     132.4,
+     78.2
+    ],
+    [
+     120.9,
+     78.2
+    ],
+    [
+     120.9,
+     73.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E118",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     78.2
+    ],
+    [
+     132.4,
+     82.9
+    ],
+    [
+     120.9,
+     82.9
+    ],
+    [
+     120.9,
+     78.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E119",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     82.9
+    ],
+    [
+     132.4,
+     87.6
+    ],
+    [
+     120.9,
+     87.6
+    ],
+    [
+     120.9,
+     82.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E120",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     87.6
+    ],
+    [
+     132.4,
+     92.3
+    ],
+    [
+     120.9,
+     92.3
+    ],
+    [
+     120.9,
+     87.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E121",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     92.3
+    ],
+    [
+     132.4,
+     97.0
+    ],
+    [
+     120.9,
+     97.0
+    ],
+    [
+     120.9,
+     92.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E122",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     97.0
+    ],
+    [
+     132.4,
+     101.7
+    ],
+    [
+     120.9,
+     101.7
+    ],
+    [
+     120.9,
+     97.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E123",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     101.7
+    ],
+    [
+     132.4,
+     106.4
+    ],
+    [
+     120.9,
+     106.4
+    ],
+    [
+     120.9,
+     101.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E124",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     106.4
+    ],
+    [
+     132.4,
+     111.1
+    ],
+    [
+     120.9,
+     111.1
+    ],
+    [
+     120.9,
+     106.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E125",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     111.1
+    ],
+    [
+     132.4,
+     115.8
+    ],
+    [
+     120.9,
+     115.8
+    ],
+    [
+     120.9,
+     111.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E126",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     115.8
+    ],
+    [
+     132.4,
+     120.4
+    ],
+    [
+     120.9,
+     120.4
+    ],
+    [
+     120.9,
+     115.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E127",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     120.4
+    ],
+    [
+     132.4,
+     125.1
+    ],
+    [
+     120.9,
+     125.1
+    ],
+    [
+     120.9,
+     120.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E128",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     125.1
+    ],
+    [
+     132.4,
+     129.8
+    ],
+    [
+     120.9,
+     129.8
+    ],
+    [
+     120.9,
+     125.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E129",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     129.8
+    ],
+    [
+     132.4,
+     134.5
+    ],
+    [
+     120.9,
+     134.5
+    ],
+    [
+     120.9,
+     129.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E130",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     134.5
+    ],
+    [
+     132.4,
+     139.2
+    ],
+    [
+     120.9,
+     139.2
+    ],
+    [
+     120.9,
+     134.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E131",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     139.2
+    ],
+    [
+     132.4,
+     143.9
+    ],
+    [
+     120.9,
+     143.9
+    ],
+    [
+     120.9,
+     139.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E132",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     143.9
+    ],
+    [
+     132.4,
+     148.6
+    ],
+    [
+     120.9,
+     148.6
+    ],
+    [
+     120.9,
+     143.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E133",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     148.6
+    ],
+    [
+     132.4,
+     153.3
+    ],
+    [
+     120.9,
+     153.3
+    ],
+    [
+     120.9,
+     148.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E134",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     153.3
+    ],
+    [
+     132.4,
+     158.0
+    ],
+    [
+     120.9,
+     158.0
+    ],
+    [
+     120.9,
+     153.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E135",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     158.0
+    ],
+    [
+     132.4,
+     162.7
+    ],
+    [
+     120.9,
+     162.7
+    ],
+    [
+     120.9,
+     158.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E136",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     162.7
+    ],
+    [
+     132.4,
+     167.4
+    ],
+    [
+     120.9,
+     167.4
+    ],
+    [
+     120.9,
+     162.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E137",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     167.4
+    ],
+    [
+     132.4,
+     172.1
+    ],
+    [
+     120.9,
+     172.1
+    ],
+    [
+     120.9,
+     167.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E138",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     172.1
+    ],
+    [
+     132.4,
+     176.8
+    ],
+    [
+     120.9,
+     176.8
+    ],
+    [
+     120.9,
+     172.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E139",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     176.8
+    ],
+    [
+     132.4,
+     181.5
+    ],
+    [
+     120.9,
+     181.5
+    ],
+    [
+     120.9,
+     180.1
+    ],
+    [
+     120.9,
+     176.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E140",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     181.5
+    ],
+    [
+     132.4,
+     185.8
+    ],
+    [
+     120.9,
+     185.8
+    ],
+    [
+     120.9,
+     181.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E141",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     112.2,
+     177.1
+    ],
+    [
+     107.5,
+     177.1
+    ],
+    [
+     107.5,
+     165.5
+    ],
+    [
+     112.2,
+     165.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E142",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     107.5,
+     177.1
+    ],
+    [
+     102.8,
+     177.1
+    ],
+    [
+     102.8,
+     165.6
+    ],
+    [
+     106.4,
+     165.6
+    ],
+    [
+     106.4,
+     165.5
+    ],
+    [
+     107.5,
+     165.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E143",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     102.8,
+     177.1
+    ],
+    [
+     98.1,
+     177.1
+    ],
+    [
+     98.1,
+     165.6
+    ],
+    [
+     102.8,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E144",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     98.1,
+     177.1
+    ],
+    [
+     93.4,
+     177.1
+    ],
+    [
+     93.4,
+     165.6
+    ],
+    [
+     98.1,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E145",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     93.4,
+     177.1
+    ],
+    [
+     88.7,
+     177.1
+    ],
+    [
+     88.7,
+     165.6
+    ],
+    [
+     93.4,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E146",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     88.7,
+     177.1
+    ],
+    [
+     81.4,
+     177.1
+    ],
+    [
+     81.4,
+     165.6
+    ],
+    [
+     88.7,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E147",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     73.4,
+     177.1
+    ],
+    [
+     68.7,
+     177.1
+    ],
+    [
+     68.7,
+     165.6
+    ],
+    [
+     73.4,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E148",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     68.7,
+     177.1
+    ],
+    [
+     64.0,
+     177.1
+    ],
+    [
+     64.0,
+     165.6
+    ],
+    [
+     68.7,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E149",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     64.0,
+     177.1
+    ],
+    [
+     59.3,
+     177.1
+    ],
+    [
+     59.3,
+     165.6
+    ],
+    [
+     64.0,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E150",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     59.3,
+     177.1
+    ],
+    [
+     54.7,
+     177.1
+    ],
+    [
+     54.7,
+     165.6
+    ],
+    [
+     59.3,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E151",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     54.7,
+     177.1
+    ],
+    [
+     50.0,
+     177.1
+    ],
+    [
+     50.0,
+     165.6
+    ],
+    [
+     54.7,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E152",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     50.0,
+     177.1
+    ],
+    [
+     45.3,
+     177.1
+    ],
+    [
+     45.3,
+     165.6
+    ],
+    [
+     50.0,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E153",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     45.3,
+     177.1
+    ],
+    [
+     40.6,
+     177.1
+    ],
+    [
+     40.6,
+     165.6
+    ],
+    [
+     45.3,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E154",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     40.6,
+     177.1
+    ],
+    [
+     35.9,
+     177.1
+    ],
+    [
+     35.9,
+     165.6
+    ],
+    [
+     40.6,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E155",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     35.9,
+     177.1
+    ],
+    [
+     31.2,
+     177.1
+    ],
+    [
+     31.2,
+     165.6
+    ],
+    [
+     35.9,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E156",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     31.2,
+     177.1
+    ],
+    [
+     26.5,
+     177.1
+    ],
+    [
+     26.5,
+     165.6
+    ],
+    [
+     31.2,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E157",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     26.5,
+     177.1
+    ],
+    [
+     21.8,
+     177.1
+    ],
+    [
+     21.8,
+     168.2
+    ],
+    [
+     26.1,
+     168.2
+    ],
+    [
+     26.1,
+     165.6
+    ],
+    [
+     26.5,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E158",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     21.8,
+     168.2
+    ],
+    [
+     21.8,
+     170.0
+    ],
+    [
+     21.8,
+     177.1
+    ],
+    [
+     14.5,
+     177.1
+    ],
+    [
+     14.5,
+     168.2
+    ],
+    [
+     20.2,
+     168.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E159",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     168.2
+    ],
+    [
+     14.5,
+     163.5
+    ],
+    [
+     26.0,
+     163.5
+    ],
+    [
+     26.0,
+     165.6
+    ],
+    [
+     26.1,
+     165.6
+    ],
+    [
+     26.1,
+     168.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E160",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     155.1
+    ],
+    [
+     14.5,
+     150.4
+    ],
+    [
+     26.0,
+     150.4
+    ],
+    [
+     26.0,
+     155.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E161",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     150.4
+    ],
+    [
+     14.5,
+     145.7
+    ],
+    [
+     26.0,
+     145.7
+    ],
+    [
+     26.0,
+     150.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E162",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     145.7
+    ],
+    [
+     14.5,
+     141.0
+    ],
+    [
+     26.0,
+     141.0
+    ],
+    [
+     26.0,
+     145.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E163",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     141.0
+    ],
+    [
+     14.5,
+     136.3
+    ],
+    [
+     26.0,
+     136.3
+    ],
+    [
+     26.0,
+     141.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E164",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     136.3
+    ],
+    [
+     14.5,
+     131.6
+    ],
+    [
+     26.0,
+     131.6
+    ],
+    [
+     26.0,
+     136.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E165",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     131.6
+    ],
+    [
+     14.5,
+     126.9
+    ],
+    [
+     26.0,
+     126.9
+    ],
+    [
+     26.0,
+     131.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E166",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     126.9
+    ],
+    [
+     14.5,
+     122.2
+    ],
+    [
+     26.0,
+     122.2
+    ],
+    [
+     26.0,
+     126.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E167",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     122.2
+    ],
+    [
+     14.5,
+     117.5
+    ],
+    [
+     26.0,
+     117.5
+    ],
+    [
+     26.0,
+     122.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E168",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     117.5
+    ],
+    [
+     14.5,
+     112.8
+    ],
+    [
+     26.0,
+     112.8
+    ],
+    [
+     26.0,
+     117.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E169",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     112.8
+    ],
+    [
+     14.5,
+     108.2
+    ],
+    [
+     26.0,
+     108.2
+    ],
+    [
+     26.0,
+     112.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E170",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     108.2
+    ],
+    [
+     14.5,
+     103.5
+    ],
+    [
+     26.0,
+     103.5
+    ],
+    [
+     26.0,
+     108.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E171",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     103.5
+    ],
+    [
+     14.5,
+     98.8
+    ],
+    [
+     26.0,
+     98.8
+    ],
+    [
+     26.0,
+     103.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E172",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     98.8
+    ],
+    [
+     14.5,
+     94.1
+    ],
+    [
+     26.0,
+     94.1
+    ],
+    [
+     26.0,
+     98.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E173",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     85.7
+    ],
+    [
+     14.5,
+     81.0
+    ],
+    [
+     26.0,
+     81.0
+    ],
+    [
+     26.0,
+     85.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E174",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     81.0
+    ],
+    [
+     14.5,
+     76.3
+    ],
+    [
+     26.0,
+     76.3
+    ],
+    [
+     26.0,
+     81.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E175",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     76.3
+    ],
+    [
+     14.5,
+     71.6
+    ],
+    [
+     26.0,
+     71.6
+    ],
+    [
+     26.0,
+     76.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E176",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     71.6
+    ],
+    [
+     14.5,
+     66.9
+    ],
+    [
+     26.0,
+     66.9
+    ],
+    [
+     26.0,
+     71.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E177",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     66.9
+    ],
+    [
+     14.5,
+     62.2
+    ],
+    [
+     26.0,
+     62.2
+    ],
+    [
+     26.0,
+     66.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E178",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     62.2
+    ],
+    [
+     14.5,
+     57.5
+    ],
+    [
+     26.0,
+     57.5
+    ],
+    [
+     26.0,
+     62.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E179",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     57.5
+    ],
+    [
+     14.5,
+     52.8
+    ],
+    [
+     26.0,
+     52.8
+    ],
+    [
+     26.0,
+     57.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E180",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     52.8
+    ],
+    [
+     14.5,
+     48.1
+    ],
+    [
+     26.0,
+     48.1
+    ],
+    [
+     26.0,
+     52.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E181",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     48.1
+    ],
+    [
+     14.5,
+     43.4
+    ],
+    [
+     26.0,
+     43.4
+    ],
+    [
+     26.0,
+     48.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E182",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     43.4
+    ],
+    [
+     14.5,
+     38.7
+    ],
+    [
+     26.0,
+     38.7
+    ],
+    [
+     26.0,
+     43.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E183",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     38.7
+    ],
+    [
+     14.5,
+     34.0
+    ],
+    [
+     26.0,
+     34.0
+    ],
+    [
+     26.0,
+     38.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E184",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     34.0
+    ],
+    [
+     14.5,
+     29.3
+    ],
+    [
+     26.0,
+     29.3
+    ],
+    [
+     26.0,
+     34.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E185",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.5,
+     29.3
+    ],
+    [
+     14.5,
+     24.6
+    ],
+    [
+     20.2,
+     24.6
+    ],
+    [
+     20.2,
+     26.1
+    ],
+    [
+     24.2,
+     26.1
+    ],
+    [
+     24.2,
+     24.6
+    ],
+    [
+     26.1,
+     24.6
+    ],
+    [
+     26.1,
+     26.0
+    ],
+    [
+     26.0,
+     26.0
+    ],
+    [
+     26.0,
+     29.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E186",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     28.9,
+     14.5
+    ],
+    [
+     28.9,
+     26.0
+    ],
+    [
+     26.1,
+     26.0
+    ],
+    [
+     26.1,
+     24.6
+    ],
+    [
+     24.2,
+     24.6
+    ],
+    [
+     24.2,
+     24.2
+    ],
+    [
+     26.1,
+     24.2
+    ],
+    [
+     26.1,
+     20.2
+    ],
+    [
+     24.2,
+     20.2
+    ],
+    [
+     24.2,
+     14.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E187",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     28.9,
+     14.5
+    ],
+    [
+     33.6,
+     14.5
+    ],
+    [
+     33.6,
+     26.0
+    ],
+    [
+     28.9,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E188",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     33.6,
+     14.5
+    ],
+    [
+     38.3,
+     14.5
+    ],
+    [
+     38.3,
+     26.0
+    ],
+    [
+     33.6,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E189",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     38.3,
+     14.5
+    ],
+    [
+     43.0,
+     14.5
+    ],
+    [
+     43.0,
+     26.0
+    ],
+    [
+     38.3,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E190",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     43.0,
+     14.5
+    ],
+    [
+     47.7,
+     14.5
+    ],
+    [
+     47.7,
+     26.0
+    ],
+    [
+     43.0,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E191",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     47.7,
+     14.5
+    ],
+    [
+     52.4,
+     14.5
+    ],
+    [
+     52.4,
+     26.0
+    ],
+    [
+     47.7,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E192",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     52.4,
+     14.5
+    ],
+    [
+     57.1,
+     14.5
+    ],
+    [
+     57.1,
+     26.0
+    ],
+    [
+     52.4,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E193",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     57.1,
+     14.5
+    ],
+    [
+     61.8,
+     14.5
+    ],
+    [
+     61.8,
+     26.0
+    ],
+    [
+     57.1,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E194",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     61.8,
+     14.5
+    ],
+    [
+     66.5,
+     14.5
+    ],
+    [
+     66.5,
+     26.0
+    ],
+    [
+     61.8,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E195",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     66.5,
+     14.5
+    ],
+    [
+     71.2,
+     14.5
+    ],
+    [
+     71.2,
+     26.0
+    ],
+    [
+     66.5,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E196",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     71.2,
+     14.5
+    ],
+    [
+     75.9,
+     14.5
+    ],
+    [
+     75.9,
+     26.0
+    ],
+    [
+     71.2,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E197",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     75.9,
+     14.5
+    ],
+    [
+     80.6,
+     14.5
+    ],
+    [
+     80.6,
+     26.0
+    ],
+    [
+     75.9,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E198",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     80.6,
+     14.5
+    ],
+    [
+     85.3,
+     14.5
+    ],
+    [
+     85.3,
+     26.0
+    ],
+    [
+     80.6,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E199",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     93.7,
+     14.5
+    ],
+    [
+     98.4,
+     14.5
+    ],
+    [
+     98.4,
+     26.0
+    ],
+    [
+     93.7,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E200",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     98.4,
+     14.5
+    ],
+    [
+     103.1,
+     14.5
+    ],
+    [
+     103.1,
+     26.0
+    ],
+    [
+     98.4,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E201",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     103.1,
+     14.5
+    ],
+    [
+     107.8,
+     14.5
+    ],
+    [
+     107.8,
+     20.6
+    ],
+    [
+     106.4,
+     20.6
+    ],
+    [
+     106.4,
+     25.3
+    ],
+    [
+     106.4,
+     26.0
+    ],
+    [
+     103.1,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E202",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     107.8,
+     20.6
+    ],
+    [
+     107.8,
+     20.2
+    ],
+    [
+     107.8,
+     14.5
+    ],
+    [
+     117.9,
+     14.5
+    ],
+    [
+     117.9,
+     20.6
+    ],
+    [
+     109.6,
+     20.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E203",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     20.6
+    ],
+    [
+     117.9,
+     25.3
+    ],
+    [
+     106.4,
+     25.3
+    ],
+    [
+     106.4,
+     20.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E204",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     25.3
+    ],
+    [
+     117.9,
+     30.0
+    ],
+    [
+     106.4,
+     30.0
+    ],
+    [
+     106.4,
+     26.0
+    ],
+    [
+     106.4,
+     25.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E205",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     30.0
+    ],
+    [
+     117.9,
+     34.6
+    ],
+    [
+     106.4,
+     34.6
+    ],
+    [
+     106.4,
+     30.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E206",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     34.6
+    ],
+    [
+     117.9,
+     39.3
+    ],
+    [
+     106.4,
+     39.3
+    ],
+    [
+     106.4,
+     34.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E207",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     39.3
+    ],
+    [
+     117.9,
+     44.0
+    ],
+    [
+     106.4,
+     44.0
+    ],
+    [
+     106.4,
+     39.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E208",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     44.0
+    ],
+    [
+     117.9,
+     48.7
+    ],
+    [
+     106.4,
+     48.7
+    ],
+    [
+     106.4,
+     44.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E209",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     48.7
+    ],
+    [
+     117.9,
+     53.4
+    ],
+    [
+     106.4,
+     53.4
+    ],
+    [
+     106.4,
+     48.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E210",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     53.4
+    ],
+    [
+     117.9,
+     58.1
+    ],
+    [
+     106.4,
+     58.1
+    ],
+    [
+     106.4,
+     53.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E211",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     58.1
+    ],
+    [
+     117.9,
+     62.8
+    ],
+    [
+     106.4,
+     62.8
+    ],
+    [
+     106.4,
+     58.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E212",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     71.2
+    ],
+    [
+     117.9,
+     75.9
+    ],
+    [
+     106.4,
+     75.9
+    ],
+    [
+     106.4,
+     71.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E213",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     75.9
+    ],
+    [
+     117.9,
+     80.6
+    ],
+    [
+     106.4,
+     80.6
+    ],
+    [
+     106.4,
+     75.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E214",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     80.6
+    ],
+    [
+     117.9,
+     85.3
+    ],
+    [
+     106.4,
+     85.3
+    ],
+    [
+     106.4,
+     80.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E215",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     85.3
+    ],
+    [
+     117.9,
+     90.0
+    ],
+    [
+     106.4,
+     90.0
+    ],
+    [
+     106.4,
+     85.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E216",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     90.0
+    ],
+    [
+     117.9,
+     94.7
+    ],
+    [
+     106.4,
+     94.7
+    ],
+    [
+     106.4,
+     90.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E217",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     94.7
+    ],
+    [
+     117.9,
+     99.4
+    ],
+    [
+     106.4,
+     99.4
+    ],
+    [
+     106.4,
+     94.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E218",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     99.4
+    ],
+    [
+     117.9,
+     104.1
+    ],
+    [
+     106.4,
+     104.1
+    ],
+    [
+     106.4,
+     99.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E219",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     104.1
+    ],
+    [
+     117.9,
+     108.8
+    ],
+    [
+     106.4,
+     108.8
+    ],
+    [
+     106.4,
+     104.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E220",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     108.8
+    ],
+    [
+     117.9,
+     113.5
+    ],
+    [
+     106.4,
+     113.5
+    ],
+    [
+     106.4,
+     108.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E221",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     113.5
+    ],
+    [
+     117.9,
+     118.2
+    ],
+    [
+     106.4,
+     118.2
+    ],
+    [
+     106.4,
+     113.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E222",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     118.2
+    ],
+    [
+     117.9,
+     122.9
+    ],
+    [
+     106.4,
+     122.9
+    ],
+    [
+     106.4,
+     118.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E223",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     122.9
+    ],
+    [
+     117.9,
+     127.6
+    ],
+    [
+     106.4,
+     127.6
+    ],
+    [
+     106.4,
+     122.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E224",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     127.6
+    ],
+    [
+     117.9,
+     132.3
+    ],
+    [
+     106.4,
+     132.3
+    ],
+    [
+     106.4,
+     127.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E225",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     140.6
+    ],
+    [
+     117.9,
+     145.3
+    ],
+    [
+     106.4,
+     145.3
+    ],
+    [
+     106.4,
+     140.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E226",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     145.3
+    ],
+    [
+     117.9,
+     150.0
+    ],
+    [
+     106.4,
+     150.0
+    ],
+    [
+     106.4,
+     145.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E227",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     150.0
+    ],
+    [
+     117.9,
+     154.7
+    ],
+    [
+     106.4,
+     154.7
+    ],
+    [
+     106.4,
+     150.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E228",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     154.7
+    ],
+    [
+     117.9,
+     159.4
+    ],
+    [
+     106.4,
+     159.4
+    ],
+    [
+     106.4,
+     154.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E229",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     159.4
+    ],
+    [
+     117.9,
+     164.1
+    ],
+    [
+     106.4,
+     164.1
+    ],
+    [
+     106.4,
+     159.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E230",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.9,
+     164.1
+    ],
+    [
+     117.9,
+     171.3
+    ],
+    [
+     112.2,
+     171.3
+    ],
+    [
+     112.2,
+     165.5
+    ],
+    [
+     107.5,
+     165.5
+    ],
+    [
+     106.4,
+     165.5
+    ],
+    [
+     106.4,
+     164.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E231",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     165.0
+    ],
+    [
+     14.5,
+     177.1
+    ],
+    [
+     117.9,
+     177.1
+    ],
+    [
+     117.9,
+     178.6
+    ],
+    [
+     119.4,
+     178.6
+    ],
+    [
+     119.4,
+     180.1
+    ],
+    [
+     11.5,
+     180.1
+    ],
+    [
+     11.5,
+     165.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E232",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     11.5,
+     165.0
+    ],
+    [
+     11.5,
+     45.0
+    ],
+    [
+     14.5,
+     45.0
+    ],
+    [
+     14.5,
+     165.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E233",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     11.5,
+     11.5
+    ],
+    [
+     101.0,
+     11.5
+    ],
+    [
+     101.0,
+     14.5
+    ],
+    [
+     14.5,
+     14.5
+    ],
+    [
+     14.5,
+     45.0
+    ],
+    [
+     11.5,
+     45.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E234",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     120.9,
+     11.5
+    ],
+    [
+     120.9,
+     114.6
+    ],
+    [
+     117.9,
+     114.6
+    ],
+    [
+     117.9,
+     14.5
+    ],
+    [
+     101.0,
+     14.5
+    ],
+    [
+     101.0,
+     11.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E235",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     120.9,
+     114.6
+    ],
+    [
+     120.9,
+     178.6
+    ],
+    [
+     117.9,
+     178.6
+    ],
+    [
+     117.9,
+     177.1
+    ],
+    [
+     117.9,
+     114.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E236",
+   "type": "room",
+   "name": "Observation ward",
+   "level": "L2",
+   "outline_m": [
+    [
+     116.2,
+     191.6
+    ],
+    [
+     116.2,
+     180.1
+    ],
+    [
+     120.9,
+     180.1
+    ],
+    [
+     120.9,
+     185.8
+    ],
+    [
+     126.7,
+     185.8
+    ],
+    [
+     126.7,
+     191.6
+    ]
+   ],
+   "about": "A few beds where patients are watched for some hours before going home or to hospital.",
+   "status": "proposed"
+  },
+  {
+   "id": "E237",
+   "type": "room",
+   "name": "Nurses' station",
+   "level": "L2",
+   "outline_m": [
+    [
+     116.2,
+     191.6
+    ],
+    [
+     112.2,
+     191.6
+    ],
+    [
+     112.2,
+     180.1
+    ],
+    [
+     116.2,
+     180.1
+    ]
+   ],
+   "about": "The nurses' desk, with views of the ward beds.",
+   "status": "proposed"
+  },
+  {
+   "id": "E238",
+   "type": "room",
+   "name": "X-ray room",
+   "level": "L2",
+   "outline_m": [
+    [
+     112.2,
+     191.6
+    ],
+    [
+     108.2,
+     191.6
+    ],
+    [
+     108.2,
+     180.1
+    ],
+    [
+     112.2,
+     180.1
+    ]
+   ],
+   "about": "Takes X-ray images of broken bones and chests.",
+   "status": "proposed"
+  },
+  {
+   "id": "E239",
+   "type": "room",
+   "name": "Staff room",
+   "level": "L2",
+   "outline_m": [
+    [
+     108.2,
+     191.6
+    ],
+    [
+     104.1,
+     191.6
+    ],
+    [
+     104.1,
+     180.1
+    ],
+    [
+     108.2,
+     180.1
+    ]
+   ],
+   "about": "Where clinic staff take their breaks.",
+   "status": "proposed"
+  },
+  {
+   "id": "E240",
+   "type": "room",
+   "name": "Clinic manager's office",
+   "level": "L2",
+   "outline_m": [
+    [
+     104.1,
+     191.6
+    ],
+    [
+     100.1,
+     191.6
+    ],
+    [
+     100.1,
+     180.1
+    ],
+    [
+     104.1,
+     180.1
+    ]
+   ],
+   "about": "The clinic manager runs rotas, supplies and records from here.",
+   "status": "proposed"
+  },
+  {
+   "id": "E241",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "level": "L2",
+   "outline_m": [
+    [
+     100.1,
+     191.6
+    ],
+    [
+     94.0,
+     191.6
+    ],
+    [
+     94.0,
+     180.1
+    ],
+    [
+     100.1,
+     180.1
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E242",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     94.0,
+     191.6
+    ],
+    [
+     89.3,
+     191.6
+    ],
+    [
+     89.3,
+     180.1
+    ],
+    [
+     94.0,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E243",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     89.3,
+     191.6
+    ],
+    [
+     84.6,
+     191.6
+    ],
+    [
+     84.6,
+     180.1
+    ],
+    [
+     89.3,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E244",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     84.6,
+     191.6
+    ],
+    [
+     79.9,
+     191.6
+    ],
+    [
+     79.9,
+     180.1
+    ],
+    [
+     84.6,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E245",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     79.9,
+     191.6
+    ],
+    [
+     75.2,
+     191.6
+    ],
+    [
+     75.2,
+     180.1
+    ],
+    [
+     79.9,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E246",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     75.2,
+     191.6
+    ],
+    [
+     70.6,
+     191.6
+    ],
+    [
+     70.6,
+     180.1
+    ],
+    [
+     75.2,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E247",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     70.6,
+     191.6
+    ],
+    [
+     65.9,
+     191.6
+    ],
+    [
+     65.9,
+     180.1
+    ],
+    [
+     70.6,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E248",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     65.9,
+     191.6
+    ],
+    [
+     61.2,
+     191.6
+    ],
+    [
+     61.2,
+     180.1
+    ],
+    [
+     65.9,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E249",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     61.2,
+     191.6
+    ],
+    [
+     56.5,
+     191.6
+    ],
+    [
+     56.5,
+     180.1
+    ],
+    [
+     61.2,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E250",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     56.5,
+     191.6
+    ],
+    [
+     51.8,
+     191.6
+    ],
+    [
+     51.8,
+     180.1
+    ],
+    [
+     56.5,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E251",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     51.8,
+     191.6
+    ],
+    [
+     47.1,
+     191.6
+    ],
+    [
+     47.1,
+     180.1
+    ],
+    [
+     51.8,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E252",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     47.1,
+     191.6
+    ],
+    [
+     42.4,
+     191.6
+    ],
+    [
+     42.4,
+     180.1
+    ],
+    [
+     47.1,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E253",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     42.4,
+     191.6
+    ],
+    [
+     37.7,
+     191.6
+    ],
+    [
+     37.7,
+     180.1
+    ],
+    [
+     42.4,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E254",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     37.7,
+     191.6
+    ],
+    [
+     33.0,
+     191.6
+    ],
+    [
+     33.0,
+     180.1
+    ],
+    [
+     37.7,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E255",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     33.0,
+     191.6
+    ],
+    [
+     28.3,
+     191.6
+    ],
+    [
+     28.3,
+     180.1
+    ],
+    [
+     33.0,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E256",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     28.3,
+     191.6
+    ],
+    [
+     23.6,
+     191.6
+    ],
+    [
+     23.6,
+     180.1
+    ],
+    [
+     28.3,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E257",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     23.6,
+     191.6
+    ],
+    [
+     18.9,
+     191.6
+    ],
+    [
+     18.9,
+     180.1
+    ],
+    [
+     23.6,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E258",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     18.9,
+     191.6
+    ],
+    [
+     14.2,
+     191.6
+    ],
+    [
+     14.2,
+     180.1
+    ],
+    [
+     18.9,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E259",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.2,
+     191.6
+    ],
+    [
+     9.5,
+     191.6
+    ],
+    [
+     9.5,
+     180.2
+    ],
+    [
+     11.6,
+     180.2
+    ],
+    [
+     11.6,
+     180.1
+    ],
+    [
+     14.2,
+     180.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E260",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     9.5,
+     184.9
+    ],
+    [
+     9.5,
+     185.8
+    ],
+    [
+     9.5,
+     191.6
+    ],
+    [
+     0.0,
+     191.6
+    ],
+    [
+     0.0,
+     184.9
+    ],
+    [
+     7.7,
+     184.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E261",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     184.9
+    ],
+    [
+     0.0,
+     180.2
+    ],
+    [
+     9.5,
+     180.2
+    ],
+    [
+     9.5,
+     184.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E262",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     180.2
+    ],
+    [
+     0.0,
+     175.5
+    ],
+    [
+     11.5,
+     175.5
+    ],
+    [
+     11.5,
+     180.1
+    ],
+    [
+     11.6,
+     180.1
+    ],
+    [
+     11.6,
+     180.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E263",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     175.5
+    ],
+    [
+     0.0,
+     170.8
+    ],
+    [
+     11.5,
+     170.8
+    ],
+    [
+     11.5,
+     175.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E264",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     170.8
+    ],
+    [
+     0.0,
+     166.1
+    ],
+    [
+     11.5,
+     166.1
+    ],
+    [
+     11.5,
+     170.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E265",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     166.1
+    ],
+    [
+     0.0,
+     161.4
+    ],
+    [
+     11.5,
+     161.4
+    ],
+    [
+     11.5,
+     166.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E266",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     161.4
+    ],
+    [
+     0.0,
+     156.7
+    ],
+    [
+     11.5,
+     156.7
+    ],
+    [
+     11.5,
+     161.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E267",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     156.7
+    ],
+    [
+     0.0,
+     152.0
+    ],
+    [
+     11.5,
+     152.0
+    ],
+    [
+     11.5,
+     156.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E268",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     152.0
+    ],
+    [
+     0.0,
+     147.3
+    ],
+    [
+     11.5,
+     147.3
+    ],
+    [
+     11.5,
+     152.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E269",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     147.3
+    ],
+    [
+     0.0,
+     142.7
+    ],
+    [
+     11.5,
+     142.7
+    ],
+    [
+     11.5,
+     147.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E270",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     142.7
+    ],
+    [
+     0.0,
+     138.0
+    ],
+    [
+     11.5,
+     138.0
+    ],
+    [
+     11.5,
+     142.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E271",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     138.0
+    ],
+    [
+     0.0,
+     133.3
+    ],
+    [
+     11.5,
+     133.3
+    ],
+    [
+     11.5,
+     138.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E272",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     133.3
+    ],
+    [
+     0.0,
+     128.6
+    ],
+    [
+     11.5,
+     128.6
+    ],
+    [
+     11.5,
+     133.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E273",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     128.6
+    ],
+    [
+     0.0,
+     123.9
+    ],
+    [
+     11.5,
+     123.9
+    ],
+    [
+     11.5,
+     128.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E274",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     123.9
+    ],
+    [
+     0.0,
+     119.2
+    ],
+    [
+     11.5,
+     119.2
+    ],
+    [
+     11.5,
+     123.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E275",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     119.2
+    ],
+    [
+     0.0,
+     114.5
+    ],
+    [
+     11.5,
+     114.5
+    ],
+    [
+     11.5,
+     119.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E276",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     114.5
+    ],
+    [
+     0.0,
+     109.8
+    ],
+    [
+     11.5,
+     109.8
+    ],
+    [
+     11.5,
+     114.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E277",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     109.8
+    ],
+    [
+     0.0,
+     105.1
+    ],
+    [
+     11.5,
+     105.1
+    ],
+    [
+     11.5,
+     109.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E278",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     105.1
+    ],
+    [
+     0.0,
+     100.4
+    ],
+    [
+     11.5,
+     100.4
+    ],
+    [
+     11.5,
+     105.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E279",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     100.4
+    ],
+    [
+     0.0,
+     95.7
+    ],
+    [
+     11.5,
+     95.7
+    ],
+    [
+     11.5,
+     100.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E280",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     95.7
+    ],
+    [
+     0.0,
+     91.0
+    ],
+    [
+     11.5,
+     91.0
+    ],
+    [
+     11.5,
+     95.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E281",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     91.0
+    ],
+    [
+     0.0,
+     86.3
+    ],
+    [
+     11.5,
+     86.3
+    ],
+    [
+     11.5,
+     91.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E282",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     86.3
+    ],
+    [
+     0.0,
+     81.6
+    ],
+    [
+     11.5,
+     81.6
+    ],
+    [
+     11.5,
+     86.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E283",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     81.6
+    ],
+    [
+     0.0,
+     76.9
+    ],
+    [
+     11.5,
+     76.9
+    ],
+    [
+     11.5,
+     81.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E284",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     76.9
+    ],
+    [
+     0.0,
+     72.2
+    ],
+    [
+     11.5,
+     72.2
+    ],
+    [
+     11.5,
+     76.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E285",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     72.2
+    ],
+    [
+     0.0,
+     67.5
+    ],
+    [
+     11.5,
+     67.5
+    ],
+    [
+     11.5,
+     72.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E286",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     67.5
+    ],
+    [
+     0.0,
+     62.8
+    ],
+    [
+     11.5,
+     62.8
+    ],
+    [
+     11.5,
+     67.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E287",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     62.8
+    ],
+    [
+     0.0,
+     58.1
+    ],
+    [
+     11.5,
+     58.1
+    ],
+    [
+     11.5,
+     62.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E288",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     58.1
+    ],
+    [
+     0.0,
+     53.4
+    ],
+    [
+     11.5,
+     53.4
+    ],
+    [
+     11.5,
+     58.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E289",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     53.4
+    ],
+    [
+     0.0,
+     48.7
+    ],
+    [
+     11.5,
+     48.7
+    ],
+    [
+     11.5,
+     53.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E290",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     48.7
+    ],
+    [
+     0.0,
+     44.0
+    ],
+    [
+     11.5,
+     44.0
+    ],
+    [
+     11.5,
+     48.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E291",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     44.0
+    ],
+    [
+     0.0,
+     39.3
+    ],
+    [
+     11.5,
+     39.3
+    ],
+    [
+     11.5,
+     44.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E292",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     39.3
+    ],
+    [
+     0.0,
+     34.7
+    ],
+    [
+     11.5,
+     34.7
+    ],
+    [
+     11.5,
+     39.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E293",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     34.7
+    ],
+    [
+     0.0,
+     30.0
+    ],
+    [
+     11.5,
+     30.0
+    ],
+    [
+     11.5,
+     34.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E294",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     30.0
+    ],
+    [
+     0.0,
+     25.3
+    ],
+    [
+     11.5,
+     25.3
+    ],
+    [
+     11.5,
+     30.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E295",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     25.3
+    ],
+    [
+     0.0,
+     20.6
+    ],
+    [
+     11.5,
+     20.6
+    ],
+    [
+     11.5,
+     25.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E296",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     20.6
+    ],
+    [
+     0.0,
+     15.9
+    ],
+    [
+     11.5,
+     15.9
+    ],
+    [
+     11.5,
+     20.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E297",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     15.9
+    ],
+    [
+     0.0,
+     11.2
+    ],
+    [
+     11.6,
+     11.2
+    ],
+    [
+     11.6,
+     11.5
+    ],
+    [
+     11.5,
+     11.5
+    ],
+    [
+     11.5,
+     15.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E298",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     11.2
+    ],
+    [
+     0.0,
+     6.5
+    ],
+    [
+     9.7,
+     6.5
+    ],
+    [
+     9.7,
+     11.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E299",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     9.7,
+     6.5
+    ],
+    [
+     7.9,
+     6.5
+    ],
+    [
+     0.0,
+     6.5
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     9.7,
+     0.0
+    ],
+    [
+     9.7,
+     5.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E300",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.4,
+     0.0
+    ],
+    [
+     14.4,
+     11.5
+    ],
+    [
+     11.6,
+     11.5
+    ],
+    [
+     11.6,
+     11.2
+    ],
+    [
+     9.7,
+     11.2
+    ],
+    [
+     9.7,
+     0.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E301",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.4,
+     0.0
+    ],
+    [
+     19.1,
+     0.0
+    ],
+    [
+     19.1,
+     11.5
+    ],
+    [
+     14.4,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E302",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     19.1,
+     0.0
+    ],
+    [
+     23.8,
+     0.0
+    ],
+    [
+     23.8,
+     11.5
+    ],
+    [
+     19.1,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E303",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     23.8,
+     0.0
+    ],
+    [
+     28.5,
+     0.0
+    ],
+    [
+     28.5,
+     11.5
+    ],
+    [
+     23.8,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E304",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     28.5,
+     0.0
+    ],
+    [
+     33.2,
+     0.0
+    ],
+    [
+     33.2,
+     11.5
+    ],
+    [
+     28.5,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E305",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     33.2,
+     0.0
+    ],
+    [
+     37.9,
+     0.0
+    ],
+    [
+     37.9,
+     11.5
+    ],
+    [
+     33.2,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E306",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     37.9,
+     0.0
+    ],
+    [
+     42.6,
+     0.0
+    ],
+    [
+     42.6,
+     11.5
+    ],
+    [
+     37.9,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E307",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     42.6,
+     0.0
+    ],
+    [
+     47.3,
+     0.0
+    ],
+    [
+     47.3,
+     11.5
+    ],
+    [
+     42.6,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E308",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     47.3,
+     0.0
+    ],
+    [
+     52.0,
+     0.0
+    ],
+    [
+     52.0,
+     11.5
+    ],
+    [
+     47.3,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E309",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     52.0,
+     0.0
+    ],
+    [
+     56.7,
+     0.0
+    ],
+    [
+     56.7,
+     11.5
+    ],
+    [
+     52.0,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E310",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     56.7,
+     0.0
+    ],
+    [
+     61.4,
+     0.0
+    ],
+    [
+     61.4,
+     11.5
+    ],
+    [
+     56.7,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E311",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     61.4,
+     0.0
+    ],
+    [
+     66.1,
+     0.0
+    ],
+    [
+     66.1,
+     11.5
+    ],
+    [
+     61.4,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E312",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     66.1,
+     0.0
+    ],
+    [
+     70.8,
+     0.0
+    ],
+    [
+     70.8,
+     11.5
+    ],
+    [
+     66.1,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E313",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     70.8,
+     0.0
+    ],
+    [
+     75.5,
+     0.0
+    ],
+    [
+     75.5,
+     11.5
+    ],
+    [
+     70.8,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E314",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     75.5,
+     0.0
+    ],
+    [
+     80.2,
+     0.0
+    ],
+    [
+     80.2,
+     11.5
+    ],
+    [
+     75.5,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E315",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     80.2,
+     0.0
+    ],
+    [
+     84.8,
+     0.0
+    ],
+    [
+     84.8,
+     11.5
+    ],
+    [
+     80.2,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E316",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     84.8,
+     0.0
+    ],
+    [
+     89.5,
+     0.0
+    ],
+    [
+     89.5,
+     11.5
+    ],
+    [
+     84.8,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E317",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     89.5,
+     0.0
+    ],
+    [
+     94.2,
+     0.0
+    ],
+    [
+     94.2,
+     11.5
+    ],
+    [
+     89.5,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E318",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     94.2,
+     0.0
+    ],
+    [
+     98.9,
+     0.0
+    ],
+    [
+     98.9,
+     11.5
+    ],
+    [
+     94.2,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E319",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     98.9,
+     0.0
+    ],
+    [
+     103.6,
+     0.0
+    ],
+    [
+     103.6,
+     11.5
+    ],
+    [
+     98.9,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E320",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     103.6,
+     0.0
+    ],
+    [
+     108.3,
+     0.0
+    ],
+    [
+     108.3,
+     11.5
+    ],
+    [
+     103.6,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E321",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     108.3,
+     0.0
+    ],
+    [
+     113.0,
+     0.0
+    ],
+    [
+     113.0,
+     11.5
+    ],
+    [
+     108.3,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E322",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     113.0,
+     0.0
+    ],
+    [
+     117.7,
+     0.0
+    ],
+    [
+     117.7,
+     11.5
+    ],
+    [
+     113.0,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E323",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.7,
+     0.0
+    ],
+    [
+     122.4,
+     0.0
+    ],
+    [
+     122.4,
+     6.2
+    ],
+    [
+     120.9,
+     6.2
+    ],
+    [
+     120.9,
+     10.9
+    ],
+    [
+     120.9,
+     11.5
+    ],
+    [
+     117.7,
+     11.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E324",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     122.4,
+     6.2
+    ],
+    [
+     122.4,
+     5.8
+    ],
+    [
+     122.4,
+     0.0
+    ],
+    [
+     132.4,
+     0.0
+    ],
+    [
+     132.4,
+     6.2
+    ],
+    [
+     124.2,
+     6.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E325",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     6.2
+    ],
+    [
+     132.4,
+     10.9
+    ],
+    [
+     120.9,
+     10.9
+    ],
+    [
+     120.9,
+     6.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E326",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     10.9
+    ],
+    [
+     132.4,
+     15.6
+    ],
+    [
+     120.9,
+     15.6
+    ],
+    [
+     120.9,
+     11.5
+    ],
+    [
+     120.9,
+     10.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E327",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     15.6
+    ],
+    [
+     132.4,
+     20.3
+    ],
+    [
+     120.9,
+     20.3
+    ],
+    [
+     120.9,
+     15.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E328",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     20.3
+    ],
+    [
+     132.4,
+     25.0
+    ],
+    [
+     120.9,
+     25.0
+    ],
+    [
+     120.9,
+     20.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E329",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     25.0
+    ],
+    [
+     132.4,
+     29.7
+    ],
+    [
+     120.9,
+     29.7
+    ],
+    [
+     120.9,
+     25.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E330",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     29.7
+    ],
+    [
+     132.4,
+     34.4
+    ],
+    [
+     120.9,
+     34.4
+    ],
+    [
+     120.9,
+     29.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E331",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     34.4
+    ],
+    [
+     132.4,
+     39.1
+    ],
+    [
+     120.9,
+     39.1
+    ],
+    [
+     120.9,
+     34.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E332",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     39.1
+    ],
+    [
+     132.4,
+     43.8
+    ],
+    [
+     120.9,
+     43.8
+    ],
+    [
+     120.9,
+     39.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E333",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     43.8
+    ],
+    [
+     132.4,
+     48.5
+    ],
+    [
+     120.9,
+     48.5
+    ],
+    [
+     120.9,
+     43.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E334",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     48.5
+    ],
+    [
+     132.4,
+     53.2
+    ],
+    [
+     120.9,
+     53.2
+    ],
+    [
+     120.9,
+     48.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E335",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     53.2
+    ],
+    [
+     132.4,
+     57.9
+    ],
+    [
+     120.9,
+     57.9
+    ],
+    [
+     120.9,
+     53.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E336",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     57.9
+    ],
+    [
+     132.4,
+     62.6
+    ],
+    [
+     120.9,
+     62.6
+    ],
+    [
+     120.9,
+     57.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E337",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     62.6
+    ],
+    [
+     132.4,
+     67.3
+    ],
+    [
+     120.9,
+     67.3
+    ],
+    [
+     120.9,
+     62.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E338",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     67.3
+    ],
+    [
+     132.4,
+     71.9
+    ],
+    [
+     120.9,
+     71.9
+    ],
+    [
+     120.9,
+     67.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E339",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     71.9
+    ],
+    [
+     132.4,
+     76.6
+    ],
+    [
+     120.9,
+     76.6
+    ],
+    [
+     120.9,
+     71.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E340",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     76.6
+    ],
+    [
+     132.4,
+     81.3
+    ],
+    [
+     120.9,
+     81.3
+    ],
+    [
+     120.9,
+     76.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E341",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     81.3
+    ],
+    [
+     132.4,
+     86.0
+    ],
+    [
+     120.9,
+     86.0
+    ],
+    [
+     120.9,
+     81.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E342",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     86.0
+    ],
+    [
+     132.4,
+     90.7
+    ],
+    [
+     120.9,
+     90.7
+    ],
+    [
+     120.9,
+     86.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E343",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     90.7
+    ],
+    [
+     132.4,
+     95.4
+    ],
+    [
+     120.9,
+     95.4
+    ],
+    [
+     120.9,
+     90.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E344",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     95.4
+    ],
+    [
+     132.4,
+     100.1
+    ],
+    [
+     120.9,
+     100.1
+    ],
+    [
+     120.9,
+     95.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E345",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     100.1
+    ],
+    [
+     132.4,
+     104.8
+    ],
+    [
+     120.9,
+     104.8
+    ],
+    [
+     120.9,
+     100.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E346",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     104.8
+    ],
+    [
+     132.4,
+     109.5
+    ],
+    [
+     120.9,
+     109.5
+    ],
+    [
+     120.9,
+     104.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E347",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     109.5
+    ],
+    [
+     132.4,
+     114.2
+    ],
+    [
+     120.9,
+     114.2
+    ],
+    [
+     120.9,
+     109.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E348",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     114.2
+    ],
+    [
+     132.4,
+     118.9
+    ],
+    [
+     120.9,
+     118.9
+    ],
+    [
+     120.9,
+     114.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E349",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     118.9
+    ],
+    [
+     132.4,
+     123.6
+    ],
+    [
+     120.9,
+     123.6
+    ],
+    [
+     120.9,
+     118.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E350",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     123.6
+    ],
+    [
+     132.4,
+     128.3
+    ],
+    [
+     120.9,
+     128.3
+    ],
+    [
+     120.9,
+     123.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E351",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     128.3
+    ],
+    [
+     132.4,
+     133.0
+    ],
+    [
+     120.9,
+     133.0
+    ],
+    [
+     120.9,
+     128.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E352",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     133.0
+    ],
+    [
+     132.4,
+     137.7
+    ],
+    [
+     120.9,
+     137.7
+    ],
+    [
+     120.9,
+     133.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E353",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     137.7
+    ],
+    [
+     132.4,
+     142.4
+    ],
+    [
+     120.9,
+     142.4
+    ],
+    [
+     120.9,
+     137.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E354",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     142.4
+    ],
+    [
+     132.4,
+     147.1
+    ],
+    [
+     120.9,
+     147.1
+    ],
+    [
+     120.9,
+     142.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E355",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     147.1
+    ],
+    [
+     132.4,
+     151.8
+    ],
+    [
+     120.9,
+     151.8
+    ],
+    [
+     120.9,
+     147.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E356",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     151.8
+    ],
+    [
+     132.4,
+     156.5
+    ],
+    [
+     120.9,
+     156.5
+    ],
+    [
+     120.9,
+     151.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E357",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     156.5
+    ],
+    [
+     132.4,
+     161.2
+    ],
+    [
+     120.9,
+     161.2
+    ],
+    [
+     120.9,
+     156.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E358",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     161.2
+    ],
+    [
+     132.4,
+     165.9
+    ],
+    [
+     120.9,
+     165.9
+    ],
+    [
+     120.9,
+     161.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E359",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     165.9
+    ],
+    [
+     132.4,
+     170.6
+    ],
+    [
+     120.9,
+     170.6
+    ],
+    [
+     120.9,
+     165.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E360",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     170.6
+    ],
+    [
+     132.4,
+     175.3
+    ],
+    [
+     120.9,
+     175.3
+    ],
+    [
+     120.9,
+     170.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E361",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     175.3
+    ],
+    [
+     132.4,
+     179.9
+    ],
+    [
+     120.9,
+     179.9
+    ],
+    [
+     120.9,
+     175.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E362",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     179.9
+    ],
+    [
+     132.4,
+     185.8
+    ],
+    [
+     120.9,
+     185.8
+    ],
+    [
+     120.9,
+     180.1
+    ],
+    [
+     120.9,
+     179.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E363",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     112.2,
+     177.1
+    ],
+    [
+     107.5,
+     177.1
+    ],
+    [
+     107.5,
+     165.5
+    ],
+    [
+     112.2,
+     165.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E364",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     107.5,
+     177.1
+    ],
+    [
+     102.8,
+     177.1
+    ],
+    [
+     102.8,
+     165.6
+    ],
+    [
+     106.4,
+     165.6
+    ],
+    [
+     106.4,
+     165.5
+    ],
+    [
+     107.5,
+     165.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E365",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     102.8,
+     177.1
+    ],
+    [
+     98.1,
+     177.1
+    ],
+    [
+     98.1,
+     165.6
+    ],
+    [
+     102.8,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E366",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     98.1,
+     177.1
+    ],
+    [
+     93.4,
+     177.1
+    ],
+    [
+     93.4,
+     165.6
+    ],
+    [
+     98.1,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E367",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     93.4,
+     177.1
+    ],
+    [
+     88.7,
+     177.1
+    ],
+    [
+     88.7,
+     165.6
+    ],
+    [
+     93.4,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E368",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     88.7,
+     177.1
+    ],
+    [
+     81.4,
+     177.1
+    ],
+    [
+     81.4,
+     165.6
+    ],
+    [
+     88.7,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E369",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     73.4,
+     177.1
+    ],
+    [
+     68.7,
+     177.1
+    ],
+    [
+     68.7,
+     165.6
+    ],
+    [
+     73.4,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E370",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     68.7,
+     177.1
+    ],
+    [
+     64.0,
+     177.1
+    ],
+    [
+     64.0,
+     165.6
+    ],
+    [
+     68.7,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E371",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     64.0,
+     177.1
+    ],
+    [
+     59.3,
+     177.1
+    ],
+    [
+     59.3,
+     165.6
+    ],
+    [
+     64.0,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E372",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     59.3,
+     177.1
+    ],
+    [
+     54.7,
+     177.1
+    ],
+    [
+     54.7,
+     165.6
+    ],
+    [
+     59.3,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E373",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     54.7,
+     177.1
+    ],
+    [
+     50.0,
+     177.1
+    ],
+    [
+     50.0,
+     165.6
+    ],
+    [
+     54.7,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E374",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     50.0,
+     177.1
+    ],
+    [
+     45.3,
+     177.1
+    ],
+    [
+     45.3,
+     165.6
+    ],
+    [
+     50.0,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E375",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     45.3,
+     177.1
+    ],
+    [
+     40.6,
+     177.1
+    ],
+    [
+     40.6,
+     165.6
+    ],
+    [
+     45.3,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E376",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     40.6,
+     177.1
+    ],
+    [
+     35.9,
+     177.1
+    ],
+    [
+     35.9,
+     165.6
+    ],
+    [
+     40.6,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E377",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     35.9,
+     177.1
+    ],
+    [
+     31.2,
+     177.1
+    ],
+    [
+     31.2,
+     165.6
+    ],
+    [
+     35.9,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E378",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     31.2,
+     177.1
+    ],
+    [
+     26.5,
+     177.1
+    ],
+    [
+     26.5,
+     165.6
+    ],
+    [
+     31.2,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E379",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     26.5,
+     177.1
+    ],
+    [
+     21.8,
+     177.1
+    ],
+    [
+     21.8,
+     168.2
+    ],
+    [
+     26.1,
+     168.2
+    ],
+    [
+     26.1,
+     165.6
+    ],
+    [
+     26.5,
+     165.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E380",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     21.8,
+     168.2
+    ],
+    [
+     21.8,
+     170.0
+    ],
+    [
+     21.8,
+     177.1
+    ],
+    [
+     14.5,
+     177.1
+    ],
+    [
+     14.5,
+     168.2
+    ],
+    [
+     20.2,
+     168.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E381",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     168.2
+    ],
+    [
+     14.5,
+     163.5
+    ],
+    [
+     26.0,
+     163.5
+    ],
+    [
+     26.0,
+     165.6
+    ],
+    [
+     26.1,
+     165.6
+    ],
+    [
+     26.1,
+     168.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E382",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     155.1
+    ],
+    [
+     14.5,
+     150.4
+    ],
+    [
+     26.0,
+     150.4
+    ],
+    [
+     26.0,
+     155.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E383",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     150.4
+    ],
+    [
+     14.5,
+     145.7
+    ],
+    [
+     26.0,
+     145.7
+    ],
+    [
+     26.0,
+     150.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E384",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     145.7
+    ],
+    [
+     14.5,
+     141.0
+    ],
+    [
+     26.0,
+     141.0
+    ],
+    [
+     26.0,
+     145.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E385",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     141.0
+    ],
+    [
+     14.5,
+     136.3
+    ],
+    [
+     26.0,
+     136.3
+    ],
+    [
+     26.0,
+     141.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E386",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     136.3
+    ],
+    [
+     14.5,
+     131.6
+    ],
+    [
+     26.0,
+     131.6
+    ],
+    [
+     26.0,
+     136.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E387",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     131.6
+    ],
+    [
+     14.5,
+     126.9
+    ],
+    [
+     26.0,
+     126.9
+    ],
+    [
+     26.0,
+     131.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E388",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     126.9
+    ],
+    [
+     14.5,
+     122.2
+    ],
+    [
+     26.0,
+     122.2
+    ],
+    [
+     26.0,
+     126.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E389",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     122.2
+    ],
+    [
+     14.5,
+     117.5
+    ],
+    [
+     26.0,
+     117.5
+    ],
+    [
+     26.0,
+     122.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E390",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     117.5
+    ],
+    [
+     14.5,
+     112.8
+    ],
+    [
+     26.0,
+     112.8
+    ],
+    [
+     26.0,
+     117.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E391",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     112.8
+    ],
+    [
+     14.5,
+     108.2
+    ],
+    [
+     26.0,
+     108.2
+    ],
+    [
+     26.0,
+     112.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E392",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     108.2
+    ],
+    [
+     14.5,
+     103.5
+    ],
+    [
+     26.0,
+     103.5
+    ],
+    [
+     26.0,
+     108.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E393",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     103.5
+    ],
+    [
+     14.5,
+     98.8
+    ],
+    [
+     26.0,
+     98.8
+    ],
+    [
+     26.0,
+     103.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E394",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     98.8
+    ],
+    [
+     14.5,
+     94.1
+    ],
+    [
+     26.0,
+     94.1
+    ],
+    [
+     26.0,
+     98.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E395",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     85.7
+    ],
+    [
+     14.5,
+     81.0
+    ],
+    [
+     26.0,
+     81.0
+    ],
+    [
+     26.0,
+     85.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E396",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     81.0
+    ],
+    [
+     14.5,
+     76.3
+    ],
+    [
+     26.0,
+     76.3
+    ],
+    [
+     26.0,
+     81.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E397",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     76.3
+    ],
+    [
+     14.5,
+     71.6
+    ],
+    [
+     26.0,
+     71.6
+    ],
+    [
+     26.0,
+     76.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E398",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     71.6
+    ],
+    [
+     14.5,
+     66.9
+    ],
+    [
+     26.0,
+     66.9
+    ],
+    [
+     26.0,
+     71.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E399",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     66.9
+    ],
+    [
+     14.5,
+     62.2
+    ],
+    [
+     26.0,
+     62.2
+    ],
+    [
+     26.0,
+     66.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E400",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     62.2
+    ],
+    [
+     14.5,
+     57.5
+    ],
+    [
+     26.0,
+     57.5
+    ],
+    [
+     26.0,
+     62.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E401",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     57.5
+    ],
+    [
+     14.5,
+     52.8
+    ],
+    [
+     26.0,
+     52.8
+    ],
+    [
+     26.0,
+     57.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E402",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     52.8
+    ],
+    [
+     14.5,
+     48.1
+    ],
+    [
+     26.0,
+     48.1
+    ],
+    [
+     26.0,
+     52.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E403",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     48.1
+    ],
+    [
+     14.5,
+     43.4
+    ],
+    [
+     26.0,
+     43.4
+    ],
+    [
+     26.0,
+     48.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E404",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     43.4
+    ],
+    [
+     14.5,
+     38.7
+    ],
+    [
+     26.0,
+     38.7
+    ],
+    [
+     26.0,
+     43.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E405",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     38.7
+    ],
+    [
+     14.5,
+     34.0
+    ],
+    [
+     26.0,
+     34.0
+    ],
+    [
+     26.0,
+     38.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E406",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     34.0
+    ],
+    [
+     14.5,
+     29.3
+    ],
+    [
+     26.0,
+     29.3
+    ],
+    [
+     26.0,
+     34.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E407",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.5,
+     29.3
+    ],
+    [
+     14.5,
+     24.6
+    ],
+    [
+     20.2,
+     24.6
+    ],
+    [
+     20.2,
+     26.1
+    ],
+    [
+     24.2,
+     26.1
+    ],
+    [
+     24.2,
+     24.6
+    ],
+    [
+     26.1,
+     24.6
+    ],
+    [
+     26.1,
+     26.0
+    ],
+    [
+     26.0,
+     26.0
+    ],
+    [
+     26.0,
+     29.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E408",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     28.9,
+     14.5
+    ],
+    [
+     28.9,
+     26.0
+    ],
+    [
+     26.1,
+     26.0
+    ],
+    [
+     26.1,
+     24.6
+    ],
+    [
+     24.2,
+     24.6
+    ],
+    [
+     24.2,
+     24.2
+    ],
+    [
+     26.1,
+     24.2
+    ],
+    [
+     26.1,
+     20.2
+    ],
+    [
+     24.2,
+     20.2
+    ],
+    [
+     24.2,
+     14.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E409",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     28.9,
+     14.5
+    ],
+    [
+     33.6,
+     14.5
+    ],
+    [
+     33.6,
+     26.0
+    ],
+    [
+     28.9,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E410",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     33.6,
+     14.5
+    ],
+    [
+     38.3,
+     14.5
+    ],
+    [
+     38.3,
+     26.0
+    ],
+    [
+     33.6,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E411",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     38.3,
+     14.5
+    ],
+    [
+     43.0,
+     14.5
+    ],
+    [
+     43.0,
+     26.0
+    ],
+    [
+     38.3,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E412",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     43.0,
+     14.5
+    ],
+    [
+     47.7,
+     14.5
+    ],
+    [
+     47.7,
+     26.0
+    ],
+    [
+     43.0,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E413",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     47.7,
+     14.5
+    ],
+    [
+     52.4,
+     14.5
+    ],
+    [
+     52.4,
+     26.0
+    ],
+    [
+     47.7,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E414",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     52.4,
+     14.5
+    ],
+    [
+     57.1,
+     14.5
+    ],
+    [
+     57.1,
+     26.0
+    ],
+    [
+     52.4,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E415",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     57.1,
+     14.5
+    ],
+    [
+     61.8,
+     14.5
+    ],
+    [
+     61.8,
+     26.0
+    ],
+    [
+     57.1,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E416",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     61.8,
+     14.5
+    ],
+    [
+     66.5,
+     14.5
+    ],
+    [
+     66.5,
+     26.0
+    ],
+    [
+     61.8,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E417",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     66.5,
+     14.5
+    ],
+    [
+     71.2,
+     14.5
+    ],
+    [
+     71.2,
+     26.0
+    ],
+    [
+     66.5,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E418",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     71.2,
+     14.5
+    ],
+    [
+     75.9,
+     14.5
+    ],
+    [
+     75.9,
+     26.0
+    ],
+    [
+     71.2,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E419",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     75.9,
+     14.5
+    ],
+    [
+     80.6,
+     14.5
+    ],
+    [
+     80.6,
+     26.0
+    ],
+    [
+     75.9,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E420",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     80.6,
+     14.5
+    ],
+    [
+     85.3,
+     14.5
+    ],
+    [
+     85.3,
+     26.0
+    ],
+    [
+     80.6,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E421",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     93.7,
+     14.5
+    ],
+    [
+     98.4,
+     14.5
+    ],
+    [
+     98.4,
+     26.0
+    ],
+    [
+     93.7,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E422",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     98.4,
+     14.5
+    ],
+    [
+     103.1,
+     14.5
+    ],
+    [
+     103.1,
+     26.0
+    ],
+    [
+     98.4,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E423",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     103.1,
+     14.5
+    ],
+    [
+     107.8,
+     14.5
+    ],
+    [
+     107.8,
+     20.6
+    ],
+    [
+     106.4,
+     20.6
+    ],
+    [
+     106.4,
+     25.3
+    ],
+    [
+     106.4,
+     26.0
+    ],
+    [
+     103.1,
+     26.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E424",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     107.8,
+     20.6
+    ],
+    [
+     107.8,
+     20.2
+    ],
+    [
+     107.8,
+     14.5
+    ],
+    [
+     117.9,
+     14.5
+    ],
+    [
+     117.9,
+     20.6
+    ],
+    [
+     109.6,
+     20.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E425",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     20.6
+    ],
+    [
+     117.9,
+     25.3
+    ],
+    [
+     106.4,
+     25.3
+    ],
+    [
+     106.4,
+     20.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E426",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     25.3
+    ],
+    [
+     117.9,
+     30.0
+    ],
+    [
+     106.4,
+     30.0
+    ],
+    [
+     106.4,
+     26.0
+    ],
+    [
+     106.4,
+     25.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E427",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     30.0
+    ],
+    [
+     117.9,
+     34.6
+    ],
+    [
+     106.4,
+     34.6
+    ],
+    [
+     106.4,
+     30.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E428",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     34.6
+    ],
+    [
+     117.9,
+     39.3
+    ],
+    [
+     106.4,
+     39.3
+    ],
+    [
+     106.4,
+     34.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E429",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     39.3
+    ],
+    [
+     117.9,
+     44.0
+    ],
+    [
+     106.4,
+     44.0
+    ],
+    [
+     106.4,
+     39.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E430",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     44.0
+    ],
+    [
+     117.9,
+     48.7
+    ],
+    [
+     106.4,
+     48.7
+    ],
+    [
+     106.4,
+     44.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E431",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     48.7
+    ],
+    [
+     117.9,
+     53.4
+    ],
+    [
+     106.4,
+     53.4
+    ],
+    [
+     106.4,
+     48.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E432",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     53.4
+    ],
+    [
+     117.9,
+     58.1
+    ],
+    [
+     106.4,
+     58.1
+    ],
+    [
+     106.4,
+     53.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E433",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     58.1
+    ],
+    [
+     117.9,
+     62.8
+    ],
+    [
+     106.4,
+     62.8
+    ],
+    [
+     106.4,
+     58.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E434",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     71.2
+    ],
+    [
+     117.9,
+     75.9
+    ],
+    [
+     106.4,
+     75.9
+    ],
+    [
+     106.4,
+     71.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E435",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     75.9
+    ],
+    [
+     117.9,
+     80.6
+    ],
+    [
+     106.4,
+     80.6
+    ],
+    [
+     106.4,
+     75.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E436",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     80.6
+    ],
+    [
+     117.9,
+     85.3
+    ],
+    [
+     106.4,
+     85.3
+    ],
+    [
+     106.4,
+     80.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E437",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     85.3
+    ],
+    [
+     117.9,
+     90.0
+    ],
+    [
+     106.4,
+     90.0
+    ],
+    [
+     106.4,
+     85.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E438",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     90.0
+    ],
+    [
+     117.9,
+     94.7
+    ],
+    [
+     106.4,
+     94.7
+    ],
+    [
+     106.4,
+     90.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E439",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     94.7
+    ],
+    [
+     117.9,
+     99.4
+    ],
+    [
+     106.4,
+     99.4
+    ],
+    [
+     106.4,
+     94.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E440",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     99.4
+    ],
+    [
+     117.9,
+     104.1
+    ],
+    [
+     106.4,
+     104.1
+    ],
+    [
+     106.4,
+     99.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E441",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     104.1
+    ],
+    [
+     117.9,
+     108.8
+    ],
+    [
+     106.4,
+     108.8
+    ],
+    [
+     106.4,
+     104.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E442",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     108.8
+    ],
+    [
+     117.9,
+     113.5
+    ],
+    [
+     106.4,
+     113.5
+    ],
+    [
+     106.4,
+     108.8
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E443",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     113.5
+    ],
+    [
+     117.9,
+     118.2
+    ],
+    [
+     106.4,
+     118.2
+    ],
+    [
+     106.4,
+     113.5
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E444",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     118.2
+    ],
+    [
+     117.9,
+     122.9
+    ],
+    [
+     106.4,
+     122.9
+    ],
+    [
+     106.4,
+     118.2
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E445",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     122.9
+    ],
+    [
+     117.9,
+     127.6
+    ],
+    [
+     106.4,
+     127.6
+    ],
+    [
+     106.4,
+     122.9
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E446",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     127.6
+    ],
+    [
+     117.9,
+     132.3
+    ],
+    [
+     106.4,
+     132.3
+    ],
+    [
+     106.4,
+     127.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E447",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     140.6
+    ],
+    [
+     117.9,
+     145.3
+    ],
+    [
+     106.4,
+     145.3
+    ],
+    [
+     106.4,
+     140.6
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E448",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     145.3
+    ],
+    [
+     117.9,
+     150.0
+    ],
+    [
+     106.4,
+     150.0
+    ],
+    [
+     106.4,
+     145.3
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E449",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     150.0
+    ],
+    [
+     117.9,
+     154.7
+    ],
+    [
+     106.4,
+     154.7
+    ],
+    [
+     106.4,
+     150.0
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E450",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     154.7
+    ],
+    [
+     117.9,
+     159.4
+    ],
+    [
+     106.4,
+     159.4
+    ],
+    [
+     106.4,
+     154.7
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E451",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     159.4
+    ],
+    [
+     117.9,
+     164.1
+    ],
+    [
+     106.4,
+     164.1
+    ],
+    [
+     106.4,
+     159.4
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E452",
+   "type": "room",
+   "name": "Consulting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.9,
+     164.1
+    ],
+    [
+     117.9,
+     171.3
+    ],
+    [
+     112.2,
+     171.3
+    ],
+    [
+     112.2,
+     165.5
+    ],
+    [
+     107.5,
+     165.5
+    ],
+    [
+     106.4,
+     165.5
+    ],
+    [
+     106.4,
+     164.1
+    ]
+   ],
+   "about": "A doctor's room for appointments and check-ups.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

@@ -1,0 +1,1844 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-reactor-halls-P3-10",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  185.1,
+  140.7
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Hall floor",
+   "z_m": 0.0,
+   "height_m": 12.0,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Gallery floor",
+   "z_m": 12.0,
+   "height_m": 4.5,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Rack bay 1",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     23.1,
+     116.7
+    ],
+    [
+     0.0,
+     116.7
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     23.1,
+     0.02
+    ]
+   ],
+   "about": "A bay of racks to the roof.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Rack bay 2",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     46.2,
+     116.7
+    ],
+    [
+     23.1,
+     116.7
+    ],
+    [
+     23.1,
+     0.02
+    ],
+    [
+     46.2,
+     0.05
+    ]
+   ],
+   "about": "A bay of racks to the roof.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "room",
+   "name": "Rack bay 3",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     69.4,
+     116.7
+    ],
+    [
+     46.2,
+     116.7
+    ],
+    [
+     46.2,
+     0.05
+    ],
+    [
+     61.66,
+     0.07
+    ],
+    [
+     69.4,
+     0.1
+    ]
+   ],
+   "about": "A bay of racks to the roof.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "room",
+   "name": "Rack bay 4",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     69.4,
+     116.7
+    ],
+    [
+     69.4,
+     0.1
+    ],
+    [
+     92.5,
+     0.1
+    ],
+    [
+     92.5,
+     116.7
+    ]
+   ],
+   "about": "A bay of racks to the roof.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "room",
+   "name": "Rack bay 5",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     92.5,
+     116.7
+    ],
+    [
+     92.5,
+     0.1
+    ],
+    [
+     92.55,
+     0.1
+    ],
+    [
+     115.7,
+     0.13
+    ],
+    [
+     115.7,
+     116.7
+    ]
+   ],
+   "about": "A bay of racks to the roof.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "room",
+   "name": "Rack bay 6",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     138.8,
+     116.7
+    ],
+    [
+     115.7,
+     116.7
+    ],
+    [
+     115.7,
+     0.13
+    ],
+    [
+     138.8,
+     0.15
+    ]
+   ],
+   "about": "A bay of racks to the roof.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "room",
+   "name": "Rack bay 7",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     161.9,
+     116.7
+    ],
+    [
+     138.8,
+     116.7
+    ],
+    [
+     138.8,
+     0.15
+    ],
+    [
+     154.18,
+     0.17
+    ],
+    [
+     161.9,
+     0.2
+    ]
+   ],
+   "about": "A bay of racks to the roof.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "room",
+   "name": "Rack bay 8",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     161.9,
+     116.7
+    ],
+    [
+     161.9,
+     0.2
+    ],
+    [
+     185.1,
+     0.2
+    ],
+    [
+     185.1,
+     116.7
+    ]
+   ],
+   "about": "A bay of racks to the roof.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     25.4,
+     116.7
+    ],
+    [
+     33.4,
+     116.7
+    ],
+    [
+     33.4,
+     127.2
+    ],
+    [
+     25.4,
+     127.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     100.6,
+     116.7
+    ],
+    [
+     108.6,
+     116.7
+    ],
+    [
+     108.6,
+     127.2
+    ],
+    [
+     100.6,
+     127.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     174.6,
+     125.9
+    ],
+    [
+     174.6,
+     121.9
+    ],
+    [
+     175.9,
+     121.9
+    ],
+    [
+     175.9,
+     116.7
+    ],
+    [
+     185.1,
+     116.7
+    ],
+    [
+     185.1,
+     125.9
+    ],
+    [
+     179.9,
+     125.9
+    ],
+    [
+     179.9,
+     127.2
+    ],
+    [
+     175.9,
+     127.2
+    ],
+    [
+     175.9,
+     125.9
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     122.1,
+     140.7
+    ],
+    [
+     114.1,
+     140.7
+    ],
+    [
+     114.1,
+     130.2
+    ],
+    [
+     122.1,
+     130.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     46.9,
+     140.7
+    ],
+    [
+     38.9,
+     140.7
+    ],
+    [
+     38.9,
+     130.2
+    ],
+    [
+     46.9,
+     130.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     127.2
+    ],
+    [
+     174.6,
+     127.2
+    ],
+    [
+     174.6,
+     130.2
+    ],
+    [
+     10.5,
+     130.2
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "room",
+   "name": "Issue counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     135.5
+    ],
+    [
+     0.0,
+     129.7
+    ],
+    [
+     10.5,
+     129.7
+    ],
+    [
+     10.5,
+     130.2
+    ],
+    [
+     10.5,
+     135.5
+    ]
+   ],
+   "about": "Parts are signed out.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     129.7
+    ],
+    [
+     0.0,
+     123.1
+    ],
+    [
+     10.5,
+     123.1
+    ],
+    [
+     10.5,
+     127.2
+    ],
+    [
+     10.5,
+     129.7
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     123.1
+    ],
+    [
+     6.8,
+     123.1
+    ],
+    [
+     0.0,
+     123.1
+    ],
+    [
+     0.0,
+     116.7
+    ],
+    [
+     18.4,
+     116.7
+    ],
+    [
+     18.4,
+     127.2
+    ],
+    [
+     10.5,
+     127.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     18.4,
+     116.7
+    ],
+    [
+     25.4,
+     116.7
+    ],
+    [
+     25.4,
+     127.2
+    ],
+    [
+     18.4,
+     127.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     33.4,
+     116.7
+    ],
+    [
+     47.7,
+     116.7
+    ],
+    [
+     47.7,
+     127.2
+    ],
+    [
+     33.4,
+     127.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     47.7,
+     116.7
+    ],
+    [
+     62.0,
+     116.7
+    ],
+    [
+     62.0,
+     127.2
+    ],
+    [
+     47.7,
+     127.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     62.0,
+     116.7
+    ],
+    [
+     76.3,
+     116.7
+    ],
+    [
+     76.3,
+     127.2
+    ],
+    [
+     62.0,
+     127.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     76.3,
+     116.7
+    ],
+    [
+     90.6,
+     116.7
+    ],
+    [
+     90.6,
+     127.2
+    ],
+    [
+     76.3,
+     127.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     90.6,
+     116.7
+    ],
+    [
+     100.6,
+     116.7
+    ],
+    [
+     100.6,
+     127.2
+    ],
+    [
+     90.6,
+     127.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     108.6,
+     116.7
+    ],
+    [
+     122.9,
+     116.7
+    ],
+    [
+     122.9,
+     127.2
+    ],
+    [
+     108.6,
+     127.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.9,
+     116.7
+    ],
+    [
+     137.2,
+     116.7
+    ],
+    [
+     137.2,
+     127.2
+    ],
+    [
+     122.9,
+     127.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     137.2,
+     116.7
+    ],
+    [
+     151.5,
+     116.7
+    ],
+    [
+     151.5,
+     127.2
+    ],
+    [
+     137.2,
+     127.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     151.5,
+     116.7
+    ],
+    [
+     165.8,
+     116.7
+    ],
+    [
+     165.8,
+     127.2
+    ],
+    [
+     151.5,
+     127.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     165.8,
+     116.7
+    ],
+    [
+     175.9,
+     116.7
+    ],
+    [
+     175.9,
+     121.9
+    ],
+    [
+     174.6,
+     121.9
+    ],
+    [
+     174.6,
+     125.9
+    ],
+    [
+     175.9,
+     125.9
+    ],
+    [
+     175.9,
+     127.2
+    ],
+    [
+     174.6,
+     127.2
+    ],
+    [
+     165.8,
+     127.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     175.1,
+     130.2
+    ],
+    [
+     174.6,
+     130.2
+    ],
+    [
+     174.6,
+     127.2
+    ],
+    [
+     175.9,
+     127.2
+    ],
+    [
+     179.9,
+     127.2
+    ],
+    [
+     179.9,
+     125.9
+    ],
+    [
+     185.1,
+     125.9
+    ],
+    [
+     185.1,
+     140.7
+    ],
+    [
+     175.1,
+     140.7
+    ],
+    [
+     175.1,
+     135.5
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     175.1,
+     140.7
+    ],
+    [
+     160.8,
+     140.7
+    ],
+    [
+     160.8,
+     130.2
+    ],
+    [
+     174.6,
+     130.2
+    ],
+    [
+     175.1,
+     130.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     160.8,
+     140.7
+    ],
+    [
+     146.5,
+     140.7
+    ],
+    [
+     146.5,
+     130.2
+    ],
+    [
+     160.8,
+     130.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     146.5,
+     140.7
+    ],
+    [
+     132.2,
+     140.7
+    ],
+    [
+     132.2,
+     130.2
+    ],
+    [
+     146.5,
+     130.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.2,
+     140.7
+    ],
+    [
+     122.1,
+     140.7
+    ],
+    [
+     122.1,
+     130.2
+    ],
+    [
+     132.2,
+     130.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     114.1,
+     140.7
+    ],
+    [
+     99.8,
+     140.7
+    ],
+    [
+     99.8,
+     130.2
+    ],
+    [
+     114.1,
+     130.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     99.8,
+     140.7
+    ],
+    [
+     85.5,
+     140.7
+    ],
+    [
+     85.5,
+     130.2
+    ],
+    [
+     99.8,
+     130.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     85.5,
+     140.7
+    ],
+    [
+     71.2,
+     140.7
+    ],
+    [
+     71.2,
+     130.2
+    ],
+    [
+     85.5,
+     130.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     71.2,
+     140.7
+    ],
+    [
+     56.9,
+     140.7
+    ],
+    [
+     56.9,
+     130.2
+    ],
+    [
+     71.2,
+     130.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     56.9,
+     140.7
+    ],
+    [
+     46.9,
+     140.7
+    ],
+    [
+     46.9,
+     130.2
+    ],
+    [
+     56.9,
+     130.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     38.9,
+     140.7
+    ],
+    [
+     24.6,
+     140.7
+    ],
+    [
+     24.6,
+     130.2
+    ],
+    [
+     38.9,
+     130.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Small parts cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.6,
+     140.7
+    ],
+    [
+     5.2,
+     140.7
+    ],
+    [
+     5.2,
+     135.5
+    ],
+    [
+     10.5,
+     135.5
+    ],
+    [
+     10.5,
+     130.2
+    ],
+    [
+     24.6,
+     130.2
+    ]
+   ],
+   "about": "Small parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     10.5,
+     127.2
+    ],
+    [
+     174.6,
+     127.2
+    ],
+    [
+     174.6,
+     130.2
+    ],
+    [
+     10.5,
+     130.2
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     116.7
+    ],
+    [
+     8.9,
+     116.7
+    ],
+    [
+     8.9,
+     121.9
+    ],
+    [
+     8.9,
+     127.2
+    ],
+    [
+     10.5,
+     127.2
+    ],
+    [
+     10.5,
+     130.2
+    ],
+    [
+     5.2,
+     130.2
+    ],
+    [
+     5.2,
+     135.5
+    ],
+    [
+     0.0,
+     135.5
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     8.9,
+     116.7
+    ],
+    [
+     25.4,
+     116.7
+    ],
+    [
+     25.4,
+     127.2
+    ],
+    [
+     10.5,
+     127.2
+    ],
+    [
+     8.9,
+     127.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     33.4,
+     116.7
+    ],
+    [
+     50.5,
+     116.7
+    ],
+    [
+     50.5,
+     127.2
+    ],
+    [
+     33.4,
+     127.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     50.5,
+     116.7
+    ],
+    [
+     67.7,
+     116.7
+    ],
+    [
+     67.7,
+     127.2
+    ],
+    [
+     50.5,
+     127.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     67.7,
+     116.7
+    ],
+    [
+     84.8,
+     116.7
+    ],
+    [
+     84.8,
+     127.2
+    ],
+    [
+     67.7,
+     127.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     84.8,
+     116.7
+    ],
+    [
+     100.6,
+     116.7
+    ],
+    [
+     100.6,
+     127.2
+    ],
+    [
+     84.8,
+     127.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     108.6,
+     116.7
+    ],
+    [
+     125.8,
+     116.7
+    ],
+    [
+     125.8,
+     127.2
+    ],
+    [
+     108.6,
+     127.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     125.8,
+     116.7
+    ],
+    [
+     142.9,
+     116.7
+    ],
+    [
+     142.9,
+     127.2
+    ],
+    [
+     125.8,
+     127.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     142.9,
+     116.7
+    ],
+    [
+     160.1,
+     116.7
+    ],
+    [
+     160.1,
+     127.2
+    ],
+    [
+     142.9,
+     127.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     160.1,
+     116.7
+    ],
+    [
+     175.9,
+     116.7
+    ],
+    [
+     175.9,
+     121.9
+    ],
+    [
+     174.6,
+     121.9
+    ],
+    [
+     174.6,
+     125.9
+    ],
+    [
+     175.9,
+     125.9
+    ],
+    [
+     175.9,
+     127.2
+    ],
+    [
+     174.6,
+     127.2
+    ],
+    [
+     160.1,
+     127.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     172.2,
+     130.2
+    ],
+    [
+     174.6,
+     130.2
+    ],
+    [
+     174.6,
+     127.2
+    ],
+    [
+     175.9,
+     127.2
+    ],
+    [
+     179.9,
+     127.2
+    ],
+    [
+     179.9,
+     125.9
+    ],
+    [
+     185.1,
+     125.9
+    ],
+    [
+     185.1,
+     140.7
+    ],
+    [
+     172.2,
+     140.7
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     172.2,
+     140.7
+    ],
+    [
+     155.0,
+     140.7
+    ],
+    [
+     155.0,
+     130.2
+    ],
+    [
+     172.2,
+     130.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     155.0,
+     140.7
+    ],
+    [
+     137.9,
+     140.7
+    ],
+    [
+     137.9,
+     130.2
+    ],
+    [
+     155.0,
+     130.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     137.9,
+     140.7
+    ],
+    [
+     122.1,
+     140.7
+    ],
+    [
+     122.1,
+     130.2
+    ],
+    [
+     137.9,
+     130.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     114.1,
+     140.7
+    ],
+    [
+     97.0,
+     140.7
+    ],
+    [
+     97.0,
+     130.2
+    ],
+    [
+     114.1,
+     130.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     97.0,
+     140.7
+    ],
+    [
+     79.8,
+     140.7
+    ],
+    [
+     79.8,
+     130.2
+    ],
+    [
+     97.0,
+     130.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     79.8,
+     140.7
+    ],
+    [
+     62.6,
+     140.7
+    ],
+    [
+     62.6,
+     130.2
+    ],
+    [
+     79.8,
+     130.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     62.6,
+     140.7
+    ],
+    [
+     46.9,
+     140.7
+    ],
+    [
+     46.9,
+     130.2
+    ],
+    [
+     62.6,
+     130.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     38.9,
+     140.7
+    ],
+    [
+     21.7,
+     140.7
+    ],
+    [
+     21.7,
+     130.2
+    ],
+    [
+     38.9,
+     130.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Mezzanine store",
+   "level": "L2",
+   "outline_m": [
+    [
+     21.7,
+     140.7
+    ],
+    [
+     5.2,
+     140.7
+    ],
+    [
+     5.2,
+     130.2
+    ],
+    [
+     10.5,
+     130.2
+    ],
+    [
+     21.7,
+     130.2
+    ]
+   ],
+   "about": "Light parts.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

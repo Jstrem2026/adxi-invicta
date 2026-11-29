@@ -1,0 +1,131 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-systems-yards-P1-11",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  715.0,
+  475.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground",
+   "z_m": 0.0,
+   "height_m": 4.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Stacking area",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     475.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     476.7,
+     0.0
+    ],
+    [
+     476.7,
+     475.0
+    ]
+   ],
+   "about": "Open ground where crew pods and drone carriers are stacked in marked rows.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Yard marshal's hut",
+   "level": "L1",
+   "outline_m": [
+    [
+     71.4,
+     450.8
+    ],
+    [
+     71.4,
+     442.8
+    ],
+    [
+     83.4,
+     442.8
+    ],
+    [
+     83.4,
+     450.8
+    ]
+   ],
+   "about": "The yard foreman's hut.",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Crane lane",
+   "level": "L1",
+   "outline_m": [
+    [
+     476.7,
+     0.0
+    ],
+    [
+     595.8,
+     0.0
+    ],
+    [
+     595.8,
+     475.0
+    ],
+    [
+     476.7,
+     475.0
+    ]
+   ],
+   "about": "A lane for mobile cranes and heavy-lift drones.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Access lane",
+   "level": "L1",
+   "outline_m": [
+    [
+     595.8,
+     0.0
+    ],
+    [
+     715.0,
+     0.0
+    ],
+    [
+     715.0,
+     475.0
+    ],
+    [
+     595.8,
+     475.0
+    ]
+   ],
+   "about": "The lane in from the street.",
+   "outdoor": true,
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

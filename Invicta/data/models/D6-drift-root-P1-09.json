@@ -1,0 +1,1584 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-drift-root-P1-09",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  211.0,
+  45.1
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "LB1",
+   "name": "Level B1 · Service layer landing",
+   "z_m": -6.0,
+   "height_m": 6.0,
+   "status": "proposed"
+  },
+  {
+   "id": "L1",
+   "name": "Level 1 · Lift landing",
+   "z_m": 0.0,
+   "height_m": 9.0,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Winding room",
+   "z_m": 9.0,
+   "height_m": 6.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Shaft and lift landing",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     211.0,
+     0.0
+    ],
+    [
+     211.0,
+     31.1
+    ],
+    [
+     0.0,
+     31.1
+    ]
+   ],
+   "about": "The top of the shaft that drops 197 ft (60 m) to the service layer: goods lifts, a crew lift and a stair land here.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "fixture",
+   "name": "Goods lift cage",
+   "level": "L1",
+   "outline_m": [
+    [
+     31.6,
+     6.2
+    ],
+    [
+     94.9,
+     6.2
+    ],
+    [
+     94.9,
+     24.9
+    ],
+    [
+     31.6,
+     24.9
+    ]
+   ],
+   "about": "A lift big enough for a small truck, carrying deliveries and heavy plant up and down.",
+   "parent": "E001",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "fixture",
+   "name": "Crew lift and stair",
+   "level": "L1",
+   "outline_m": [
+    [
+     126.6,
+     9.3
+    ],
+    [
+     168.8,
+     9.3
+    ],
+    [
+     168.8,
+     21.8
+    ],
+    [
+     126.6,
+     21.8
+    ]
+   ],
+   "about": "The lift and stair maintenance crews use to go down to the service layer.",
+   "parent": "E001",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     183.3,
+     45.1
+    ],
+    [
+     175.3,
+     45.1
+    ],
+    [
+     175.3,
+     38.1
+    ],
+    [
+     183.3,
+     38.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     113.0,
+     45.1
+    ],
+    [
+     105.0,
+     45.1
+    ],
+    [
+     105.0,
+     38.1
+    ],
+    [
+     113.0,
+     38.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     42.7,
+     45.1
+    ],
+    [
+     34.7,
+     45.1
+    ],
+    [
+     34.7,
+     38.1
+    ],
+    [
+     42.7,
+     38.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     27.7,
+     31.1
+    ],
+    [
+     35.7,
+     31.1
+    ],
+    [
+     35.7,
+     38.1
+    ],
+    [
+     27.7,
+     38.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     98.0,
+     31.1
+    ],
+    [
+     106.0,
+     31.1
+    ],
+    [
+     106.0,
+     38.1
+    ],
+    [
+     98.0,
+     38.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     168.3,
+     31.1
+    ],
+    [
+     176.3,
+     31.1
+    ],
+    [
+     176.3,
+     38.1
+    ],
+    [
+     168.3,
+     38.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "room",
+   "name": "Lift control room",
+   "level": "L1",
+   "outline_m": [
+    [
+     207.4,
+     40.0
+    ],
+    [
+     205.7,
+     41.6
+    ],
+    [
+     204.0,
+     41.6
+    ],
+    [
+     204.0,
+     38.1
+    ],
+    [
+     204.0,
+     34.6
+    ],
+    [
+     211.0,
+     34.6
+    ],
+    [
+     211.0,
+     45.1
+    ],
+    [
+     207.4,
+     45.1
+    ]
+   ],
+   "about": "Operators run the goods lifts and watch the shaft cameras from here.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "room",
+   "name": "Loading bay",
+   "level": "L1",
+   "outline_m": [
+    [
+     207.4,
+     45.1
+    ],
+    [
+     183.3,
+     45.1
+    ],
+    [
+     183.3,
+     38.1
+    ],
+    [
+     204.0,
+     38.1
+    ],
+    [
+     204.0,
+     41.6
+    ],
+    [
+     205.7,
+     41.6
+    ],
+    [
+     207.4,
+     40.0
+    ]
+   ],
+   "about": "Trucks back in here to load and unload goods going to or from the service layer.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "room",
+   "name": "Crew check-in",
+   "level": "L1",
+   "outline_m": [
+    [
+     175.3,
+     45.1
+    ],
+    [
+     169.6,
+     45.1
+    ],
+    [
+     169.6,
+     38.1
+    ],
+    [
+     175.3,
+     38.1
+    ]
+   ],
+   "about": "Crews going down sign out, pick up radios and gas detectors and sign back in when they return.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "room",
+   "name": "Tool store",
+   "level": "L1",
+   "outline_m": [
+    [
+     169.6,
+     45.1
+    ],
+    [
+     158.2,
+     45.1
+    ],
+    [
+     158.2,
+     38.1
+    ],
+    [
+     169.6,
+     38.1
+    ]
+   ],
+   "about": "Tools, harnesses and lamps for work in the service layer.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "level": "L1",
+   "outline_m": [
+    [
+     158.2,
+     45.1
+    ],
+    [
+     148.2,
+     45.1
+    ],
+    [
+     148.2,
+     38.1
+    ],
+    [
+     158.2,
+     38.1
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "room",
+   "name": "Pod stop",
+   "level": "L1",
+   "outline_m": [
+    [
+     148.2,
+     45.1
+    ],
+    [
+     129.6,
+     45.1
+    ],
+    [
+     129.6,
+     38.1
+    ],
+    [
+     148.2,
+     38.1
+    ]
+   ],
+   "about": "A covered pod stop at the hall's kerb door, on the deck's pod network (canon errata D11), so crews ride straight to the Keelway and home.",
+   "status": "proposed",
+   "was": "Holding store",
+   "planner": "city review, 29 Nov 2026"
+  },
+  {
+   "id": "E016",
+   "type": "room",
+   "name": "Crew canteen",
+   "level": "L1",
+   "outline_m": [
+    [
+     129.6,
+     45.1
+    ],
+    [
+     113.0,
+     45.1
+    ],
+    [
+     113.0,
+     38.1
+    ],
+    [
+     129.6,
+     38.1
+    ]
+   ],
+   "about": "A canteen with hot food round the clock for the crews of this hall and its neighbours, stocked by hauler drones.",
+   "status": "proposed",
+   "was": "Holding store",
+   "planner": "city review, 29 Nov 2026"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "First-aid room",
+   "level": "L1",
+   "outline_m": [
+    [
+     105.0,
+     45.1
+    ],
+    [
+     86.5,
+     45.1
+    ],
+    [
+     86.5,
+     38.1
+    ],
+    [
+     105.0,
+     38.1
+    ]
+   ],
+   "about": "A couch, first-aid kit, defibrillator and an emergency call point that sends the nearest medical responder drone.",
+   "status": "proposed",
+   "was": "Holding store",
+   "planner": "city review, 29 Nov 2026"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Holding store",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.5,
+     45.1
+    ],
+    [
+     67.9,
+     45.1
+    ],
+    [
+     67.9,
+     38.1
+    ],
+    [
+     86.5,
+     38.1
+    ]
+   ],
+   "about": "Short-term storage for goods waiting for the lift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Holding store",
+   "level": "L1",
+   "outline_m": [
+    [
+     67.9,
+     45.1
+    ],
+    [
+     42.7,
+     45.1
+    ],
+    [
+     42.7,
+     38.1
+    ],
+    [
+     67.9,
+     38.1
+    ]
+   ],
+   "about": "Short-term storage for goods waiting for the lift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Holding store",
+   "level": "L1",
+   "outline_m": [
+    [
+     34.7,
+     45.1
+    ],
+    [
+     16.1,
+     45.1
+    ],
+    [
+     16.1,
+     38.1
+    ],
+    [
+     34.7,
+     38.1
+    ]
+   ],
+   "about": "Short-term storage for goods waiting for the lift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Holding store",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     35.7
+    ],
+    [
+     7.0,
+     35.7
+    ],
+    [
+     7.0,
+     38.1
+    ],
+    [
+     16.1,
+     38.1
+    ],
+    [
+     16.1,
+     45.1
+    ],
+    [
+     0.0,
+     45.1
+    ]
+   ],
+   "about": "Short-term storage for goods waiting for the lift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Holding store",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     35.7
+    ],
+    [
+     0.0,
+     31.1
+    ],
+    [
+     27.7,
+     31.1
+    ],
+    [
+     27.7,
+     38.1
+    ],
+    [
+     16.1,
+     38.1
+    ],
+    [
+     7.0,
+     38.1
+    ],
+    [
+     7.0,
+     35.7
+    ],
+    [
+     4.2,
+     35.7
+    ]
+   ],
+   "about": "Short-term storage for goods waiting for the lift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Holding store",
+   "level": "L1",
+   "outline_m": [
+    [
+     35.7,
+     31.1
+    ],
+    [
+     54.2,
+     31.1
+    ],
+    [
+     54.2,
+     38.1
+    ],
+    [
+     35.7,
+     38.1
+    ]
+   ],
+   "about": "Short-term storage for goods waiting for the lift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Holding store",
+   "level": "L1",
+   "outline_m": [
+    [
+     54.2,
+     31.1
+    ],
+    [
+     72.8,
+     31.1
+    ],
+    [
+     72.8,
+     38.1
+    ],
+    [
+     54.2,
+     38.1
+    ]
+   ],
+   "about": "Short-term storage for goods waiting for the lift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Holding store",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.8,
+     31.1
+    ],
+    [
+     98.0,
+     31.1
+    ],
+    [
+     98.0,
+     38.1
+    ],
+    [
+     72.8,
+     38.1
+    ]
+   ],
+   "about": "Short-term storage for goods waiting for the lift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Holding store",
+   "level": "L1",
+   "outline_m": [
+    [
+     106.0,
+     31.1
+    ],
+    [
+     124.5,
+     31.1
+    ],
+    [
+     124.5,
+     38.1
+    ],
+    [
+     106.0,
+     38.1
+    ]
+   ],
+   "about": "Short-term storage for goods waiting for the lift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Holding store",
+   "level": "L1",
+   "outline_m": [
+    [
+     124.5,
+     31.1
+    ],
+    [
+     143.1,
+     31.1
+    ],
+    [
+     143.1,
+     38.1
+    ],
+    [
+     124.5,
+     38.1
+    ]
+   ],
+   "about": "Short-term storage for goods waiting for the lift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Holding store",
+   "level": "L1",
+   "outline_m": [
+    [
+     143.1,
+     31.1
+    ],
+    [
+     168.3,
+     31.1
+    ],
+    [
+     168.3,
+     38.1
+    ],
+    [
+     143.1,
+     38.1
+    ]
+   ],
+   "about": "Short-term storage for goods waiting for the lift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Holding store",
+   "level": "L1",
+   "outline_m": [
+    [
+     176.3,
+     31.1
+    ],
+    [
+     194.9,
+     31.1
+    ],
+    [
+     194.9,
+     38.1
+    ],
+    [
+     176.3,
+     38.1
+    ]
+   ],
+   "about": "Short-term storage for goods waiting for the lift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Holding store",
+   "level": "L1",
+   "outline_m": [
+    [
+     194.9,
+     31.1
+    ],
+    [
+     207.5,
+     31.1
+    ],
+    [
+     207.5,
+     34.6
+    ],
+    [
+     204.0,
+     34.6
+    ],
+    [
+     204.0,
+     38.1
+    ],
+    [
+     194.9,
+     38.1
+    ]
+   ],
+   "about": "Short-term storage for goods waiting for the lift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Winding machinery",
+   "level": "L2",
+   "outline_m": [
+    [
+     211.0,
+     45.1
+    ],
+    [
+     193.1,
+     45.1
+    ],
+    [
+     193.1,
+     38.1
+    ],
+    [
+     197.3,
+     38.1
+    ],
+    [
+     204.0,
+     38.1
+    ],
+    [
+     207.5,
+     38.1
+    ],
+    [
+     207.5,
+     34.6
+    ],
+    [
+     211.0,
+     34.6
+    ]
+   ],
+   "about": "The motors, brakes and cables that drive the shaft lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Shaft ventilation fans",
+   "level": "L2",
+   "outline_m": [
+    [
+     193.1,
+     45.1
+    ],
+    [
+     183.3,
+     45.1
+    ],
+    [
+     183.3,
+     38.1
+    ],
+    [
+     193.1,
+     38.1
+    ]
+   ],
+   "about": "Fans that push fresh air down the shaft and the service tunnels.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     175.3,
+     45.1
+    ],
+    [
+     154.4,
+     45.1
+    ],
+    [
+     154.4,
+     38.1
+    ],
+    [
+     175.3,
+     38.1
+    ]
+   ],
+   "about": "Walkways around the lift machinery for inspection.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     154.4,
+     45.1
+    ],
+    [
+     133.4,
+     45.1
+    ],
+    [
+     133.4,
+     38.1
+    ],
+    [
+     154.4,
+     38.1
+    ]
+   ],
+   "about": "Walkways around the lift machinery for inspection.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     133.4,
+     45.1
+    ],
+    [
+     113.0,
+     45.1
+    ],
+    [
+     113.0,
+     38.1
+    ],
+    [
+     133.4,
+     38.1
+    ]
+   ],
+   "about": "Walkways around the lift machinery for inspection.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     105.0,
+     45.1
+    ],
+    [
+     84.0,
+     45.1
+    ],
+    [
+     84.0,
+     38.1
+    ],
+    [
+     105.0,
+     38.1
+    ]
+   ],
+   "about": "Walkways around the lift machinery for inspection.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     84.0,
+     45.1
+    ],
+    [
+     63.1,
+     45.1
+    ],
+    [
+     63.1,
+     38.1
+    ],
+    [
+     84.0,
+     38.1
+    ]
+   ],
+   "about": "Walkways around the lift machinery for inspection.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     63.1,
+     45.1
+    ],
+    [
+     42.7,
+     45.1
+    ],
+    [
+     42.7,
+     38.1
+    ],
+    [
+     63.1,
+     38.1
+    ]
+   ],
+   "about": "Walkways around the lift machinery for inspection.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     34.7,
+     45.1
+    ],
+    [
+     13.7,
+     45.1
+    ],
+    [
+     13.7,
+     38.1
+    ],
+    [
+     34.7,
+     38.1
+    ]
+   ],
+   "about": "Walkways around the lift machinery for inspection.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     31.1
+    ],
+    [
+     7.2,
+     31.1
+    ],
+    [
+     7.2,
+     38.1
+    ],
+    [
+     13.7,
+     38.1
+    ],
+    [
+     13.7,
+     45.1
+    ],
+    [
+     0.0,
+     45.1
+    ]
+   ],
+   "about": "Walkways around the lift machinery for inspection.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     7.2,
+     31.1
+    ],
+    [
+     27.7,
+     31.1
+    ],
+    [
+     27.7,
+     38.1
+    ],
+    [
+     7.2,
+     38.1
+    ]
+   ],
+   "about": "Walkways around the lift machinery for inspection.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     35.7,
+     31.1
+    ],
+    [
+     56.6,
+     31.1
+    ],
+    [
+     56.6,
+     38.1
+    ],
+    [
+     35.7,
+     38.1
+    ]
+   ],
+   "about": "Walkways around the lift machinery for inspection.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     56.6,
+     31.1
+    ],
+    [
+     77.6,
+     31.1
+    ],
+    [
+     77.6,
+     38.1
+    ],
+    [
+     56.6,
+     38.1
+    ]
+   ],
+   "about": "Walkways around the lift machinery for inspection.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     77.6,
+     31.1
+    ],
+    [
+     98.0,
+     31.1
+    ],
+    [
+     98.0,
+     38.1
+    ],
+    [
+     77.6,
+     38.1
+    ]
+   ],
+   "about": "Walkways around the lift machinery for inspection.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     106.0,
+     31.1
+    ],
+    [
+     127.0,
+     31.1
+    ],
+    [
+     127.0,
+     38.1
+    ],
+    [
+     106.0,
+     38.1
+    ]
+   ],
+   "about": "Walkways around the lift machinery for inspection.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     127.0,
+     31.1
+    ],
+    [
+     147.9,
+     31.1
+    ],
+    [
+     147.9,
+     38.1
+    ],
+    [
+     127.0,
+     38.1
+    ]
+   ],
+   "about": "Walkways around the lift machinery for inspection.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     147.9,
+     31.1
+    ],
+    [
+     168.3,
+     31.1
+    ],
+    [
+     168.3,
+     38.1
+    ],
+    [
+     147.9,
+     38.1
+    ]
+   ],
+   "about": "Walkways around the lift machinery for inspection.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     176.3,
+     31.1
+    ],
+    [
+     197.3,
+     31.1
+    ],
+    [
+     197.3,
+     38.1
+    ],
+    [
+     176.3,
+     38.1
+    ]
+   ],
+   "about": "Walkways around the lift machinery for inspection.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Machine gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     207.5,
+     31.1
+    ],
+    [
+     207.5,
+     38.1
+    ],
+    [
+     204.0,
+     38.1
+    ],
+    [
+     197.3,
+     38.1
+    ],
+    [
+     197.3,
+     31.1
+    ]
+   ],
+   "about": "Walkways around the lift machinery for inspection.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Service layer landing",
+   "level": "LB1",
+   "outline_m": [
+    [
+     105.0,
+     38.1
+    ],
+    [
+     105.0,
+     45.1
+    ],
+    [
+     42.7,
+     45.1
+    ],
+    [
+     42.7,
+     38.1
+    ],
+    [
+     35.7,
+     38.1
+    ],
+    [
+     35.7,
+     31.1
+    ],
+    [
+     27.7,
+     31.1
+    ],
+    [
+     27.7,
+     38.1
+    ],
+    [
+     34.7,
+     38.1
+    ],
+    [
+     34.7,
+     45.1
+    ],
+    [
+     0.0,
+     45.1
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     105.5,
+     0.0
+    ],
+    [
+     105.5,
+     31.1
+    ],
+    [
+     98.0,
+     31.1
+    ],
+    [
+     98.0,
+     38.1
+    ]
+   ],
+   "about": "The foot of the shaft in the service layer, where tunnels lead off to the precinct's pipes, cables and plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Tunnel portal",
+   "level": "LB1",
+   "outline_m": [
+    [
+     211.0,
+     0.0
+    ],
+    [
+     211.0,
+     45.1
+    ],
+    [
+     183.3,
+     45.1
+    ],
+    [
+     183.3,
+     38.1
+    ],
+    [
+     176.3,
+     38.1
+    ],
+    [
+     176.3,
+     31.1
+    ],
+    [
+     168.3,
+     31.1
+    ],
+    [
+     168.3,
+     38.1
+    ],
+    [
+     175.3,
+     38.1
+    ],
+    [
+     175.3,
+     45.1
+    ],
+    [
+     113.0,
+     45.1
+    ],
+    [
+     113.0,
+     38.1
+    ],
+    [
+     106.0,
+     38.1
+    ],
+    [
+     106.0,
+     31.1
+    ],
+    [
+     105.5,
+     31.1
+    ],
+    [
+     105.5,
+     0.0
+    ]
+   ],
+   "about": "Where the service tunnels meet the shaft.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-29"
+}

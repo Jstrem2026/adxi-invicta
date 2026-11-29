@@ -1,0 +1,2069 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-drift-root-P2-05",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  261.3,
+  97.8
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "LB1",
+   "name": "Level B1 · Pipe and cable basement",
+   "z_m": -5.0,
+   "height_m": 5.0,
+   "status": "proposed"
+  },
+  {
+   "id": "L1",
+   "name": "Level 1 · Plant floor",
+   "z_m": 0.0,
+   "height_m": 8.0,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Upper plant deck",
+   "z_m": 8.0,
+   "height_m": 6.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Transformer bay 1",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     21.8,
+     18.0
+    ],
+    [
+     21.8,
+     97.8
+    ],
+    [
+     0.0,
+     97.8
+    ],
+    [
+     0.0,
+     18.0
+    ]
+   ],
+   "about": "One transformer in a fire-walled bay, with its own oil catch pit and cooling fans.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Transformer bay 2",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     43.6,
+     18.0
+    ],
+    [
+     43.6,
+     97.8
+    ],
+    [
+     21.8,
+     97.8
+    ],
+    [
+     21.8,
+     18.0
+    ]
+   ],
+   "about": "One transformer in a fire-walled bay, with its own oil catch pit and cooling fans.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "room",
+   "name": "Transformer bay 3",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     65.3,
+     18.0
+    ],
+    [
+     65.3,
+     97.8
+    ],
+    [
+     43.6,
+     97.8
+    ],
+    [
+     43.6,
+     18.0
+    ]
+   ],
+   "about": "One transformer in a fire-walled bay, with its own oil catch pit and cooling fans.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "room",
+   "name": "Transformer bay 4",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     87.1,
+     18.0
+    ],
+    [
+     87.1,
+     97.8
+    ],
+    [
+     65.3,
+     97.8
+    ],
+    [
+     65.3,
+     18.0
+    ]
+   ],
+   "about": "One transformer in a fire-walled bay, with its own oil catch pit and cooling fans.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "room",
+   "name": "Chiller hall",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     174.2,
+     18.0
+    ],
+    [
+     174.2,
+     97.8
+    ],
+    [
+     87.1,
+     97.8
+    ],
+    [
+     87.1,
+     18.0
+    ]
+   ],
+   "about": "Chillers and pumps that make the cold water used to cool the air in every Drift Navigation building.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "room",
+   "name": "Air handling hall",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     174.2,
+     18.0
+    ],
+    [
+     261.3,
+     18.0
+    ],
+    [
+     261.3,
+     97.8
+    ],
+    [
+     174.2,
+     97.8
+    ]
+   ],
+   "about": "Big fans and filters that draw stale air from the precinct's ducts, clean it and send fresh air back.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     37.8,
+     0.0
+    ],
+    [
+     45.8,
+     0.0
+    ],
+    [
+     45.8,
+     9.0
+    ],
+    [
+     37.8,
+     9.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     112.5,
+     0.0
+    ],
+    [
+     120.5,
+     0.0
+    ],
+    [
+     120.5,
+     9.0
+    ],
+    [
+     112.5,
+     9.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     187.2,
+     0.0
+    ],
+    [
+     195.2,
+     0.0
+    ],
+    [
+     195.2,
+     9.0
+    ],
+    [
+     187.2,
+     9.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     252.8,
+     18.0
+    ],
+    [
+     252.8,
+     13.5
+    ],
+    [
+     252.3,
+     13.5
+    ],
+    [
+     252.3,
+     9.5
+    ],
+    [
+     252.8,
+     9.5
+    ],
+    [
+     252.8,
+     9.0
+    ],
+    [
+     256.8,
+     9.0
+    ],
+    [
+     256.8,
+     9.5
+    ],
+    [
+     261.3,
+     9.5
+    ],
+    [
+     261.3,
+     18.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     186.1,
+     18.0
+    ],
+    [
+     178.1,
+     18.0
+    ],
+    [
+     178.1,
+     9.0
+    ],
+    [
+     186.1,
+     9.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     111.5,
+     18.0
+    ],
+    [
+     103.5,
+     18.0
+    ],
+    [
+     103.5,
+     9.0
+    ],
+    [
+     111.5,
+     9.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     36.8,
+     18.0
+    ],
+    [
+     28.8,
+     18.0
+    ],
+    [
+     28.8,
+     9.0
+    ],
+    [
+     36.8,
+     9.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "room",
+   "name": "Control room",
+   "level": "L1",
+   "outline_m": [
+    [
+     4.5,
+     0.0
+    ],
+    [
+     17.8,
+     0.0
+    ],
+    [
+     17.8,
+     9.0
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     9.0,
+     4.5
+    ],
+    [
+     4.5,
+     4.5
+    ]
+   ],
+   "about": "Plant operators watch power, air and water for the whole precinct on screens here, round the clock.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "room",
+   "name": "Switch room",
+   "level": "L1",
+   "outline_m": [
+    [
+     17.8,
+     0.0
+    ],
+    [
+     37.8,
+     0.0
+    ],
+    [
+     37.8,
+     9.0
+    ],
+    [
+     17.8,
+     9.0
+    ]
+   ],
+   "about": "Rows of switchgear that route power to each street and building, and cut it off when there is a fault.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "room",
+   "name": "Battery room",
+   "level": "L1",
+   "outline_m": [
+    [
+     45.8,
+     0.0
+    ],
+    [
+     63.6,
+     0.0
+    ],
+    [
+     63.6,
+     9.0
+    ],
+    [
+     45.8,
+     9.0
+    ]
+   ],
+   "about": "Banks of batteries that keep the precinct's lights and controls on for hours if the power fails.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Water pump room",
+   "level": "L1",
+   "outline_m": [
+    [
+     63.6,
+     0.0
+    ],
+    [
+     85.9,
+     0.0
+    ],
+    [
+     85.9,
+     9.0
+    ],
+    [
+     63.6,
+     9.0
+    ]
+   ],
+   "about": "Pumps that keep the precinct's fresh water at pressure and push waste water down to the service layer.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Water treatment room",
+   "level": "L1",
+   "outline_m": [
+    [
+     85.9,
+     0.0
+    ],
+    [
+     103.7,
+     0.0
+    ],
+    [
+     103.7,
+     9.0
+    ],
+    [
+     85.9,
+     9.0
+    ]
+   ],
+   "about": "Filters and UV lamps that clean recycled water before it goes back into the pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     103.7,
+     0.0
+    ],
+    [
+     112.5,
+     0.0
+    ],
+    [
+     112.5,
+     9.0
+    ],
+    [
+     103.7,
+     9.0
+    ]
+   ],
+   "about": "Benches and tools where the plant crew repair pumps, valves and fans.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Locker room",
+   "level": "L1",
+   "outline_m": [
+    [
+     120.5,
+     0.0
+    ],
+    [
+     130.5,
+     0.0
+    ],
+    [
+     130.5,
+     9.0
+    ],
+    [
+     120.5,
+     9.0
+    ]
+   ],
+   "about": "Lockers and changing benches for staff arriving for their shift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "level": "L1",
+   "outline_m": [
+    [
+     130.5,
+     0.0
+    ],
+    [
+     138.3,
+     0.0
+    ],
+    [
+     138.3,
+     9.0
+    ],
+    [
+     130.5,
+     9.0
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Pod stop",
+   "level": "L1",
+   "outline_m": [
+    [
+     138.3,
+     0.0
+    ],
+    [
+     159.4,
+     0.0
+    ],
+    [
+     159.4,
+     9.0
+    ],
+    [
+     138.3,
+     9.0
+    ]
+   ],
+   "about": "A covered pod stop at the hall's kerb door, on the deck's pod network (canon errata D11), so crews ride straight to the Keelway and home.",
+   "status": "proposed",
+   "was": "Spares store",
+   "planner": "city review, 29 Nov 2026"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Crew canteen",
+   "level": "L1",
+   "outline_m": [
+    [
+     159.4,
+     0.0
+    ],
+    [
+     187.2,
+     0.0
+    ],
+    [
+     187.2,
+     9.0
+    ],
+    [
+     159.4,
+     9.0
+    ]
+   ],
+   "about": "A canteen with hot food round the clock for the crews of this hall and its neighbours, stocked by hauler drones.",
+   "status": "proposed",
+   "was": "Spares store",
+   "planner": "city review, 29 Nov 2026"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "First-aid room",
+   "level": "L1",
+   "outline_m": [
+    [
+     195.2,
+     0.0
+    ],
+    [
+     216.3,
+     0.0
+    ],
+    [
+     216.3,
+     9.0
+    ],
+    [
+     195.2,
+     9.0
+    ]
+   ],
+   "about": "A couch, first-aid kit, defibrillator and an emergency call point that sends the nearest medical responder drone.",
+   "status": "proposed",
+   "was": "Spares store",
+   "planner": "city review, 29 Nov 2026"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     216.3,
+     0.0
+    ],
+    [
+     237.4,
+     0.0
+    ],
+    [
+     237.4,
+     9.0
+    ],
+    [
+     216.3,
+     9.0
+    ]
+   ],
+   "about": "Racked spare pumps, valves, filters and fuses, so repairs never wait for parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     261.3,
+     0.0
+    ],
+    [
+     261.3,
+     9.5
+    ],
+    [
+     256.8,
+     9.5
+    ],
+    [
+     256.8,
+     9.0
+    ],
+    [
+     252.8,
+     9.0
+    ],
+    [
+     252.3,
+     9.0
+    ],
+    [
+     237.4,
+     9.0
+    ],
+    [
+     237.4,
+     0.0
+    ]
+   ],
+   "about": "Racked spare pumps, valves, filters and fuses, so repairs never wait for parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     252.8,
+     18.0
+    ],
+    [
+     231.7,
+     18.0
+    ],
+    [
+     231.7,
+     9.0
+    ],
+    [
+     252.3,
+     9.0
+    ],
+    [
+     252.8,
+     9.0
+    ],
+    [
+     252.8,
+     9.5
+    ],
+    [
+     252.3,
+     9.5
+    ],
+    [
+     252.3,
+     13.5
+    ],
+    [
+     252.8,
+     13.5
+    ]
+   ],
+   "about": "Racked spare pumps, valves, filters and fuses, so repairs never wait for parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     231.7,
+     18.0
+    ],
+    [
+     210.6,
+     18.0
+    ],
+    [
+     210.6,
+     9.0
+    ],
+    [
+     231.7,
+     9.0
+    ]
+   ],
+   "about": "Racked spare pumps, valves, filters and fuses, so repairs never wait for parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     210.6,
+     18.0
+    ],
+    [
+     186.1,
+     18.0
+    ],
+    [
+     186.1,
+     9.0
+    ],
+    [
+     210.6,
+     9.0
+    ]
+   ],
+   "about": "Racked spare pumps, valves, filters and fuses, so repairs never wait for parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     178.1,
+     18.0
+    ],
+    [
+     157.0,
+     18.0
+    ],
+    [
+     157.0,
+     9.0
+    ],
+    [
+     178.1,
+     9.0
+    ]
+   ],
+   "about": "Racked spare pumps, valves, filters and fuses, so repairs never wait for parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     157.0,
+     18.0
+    ],
+    [
+     135.9,
+     18.0
+    ],
+    [
+     135.9,
+     9.0
+    ],
+    [
+     157.0,
+     9.0
+    ]
+   ],
+   "about": "Racked spare pumps, valves, filters and fuses, so repairs never wait for parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     135.9,
+     18.0
+    ],
+    [
+     111.5,
+     18.0
+    ],
+    [
+     111.5,
+     9.0
+    ],
+    [
+     135.9,
+     9.0
+    ]
+   ],
+   "about": "Racked spare pumps, valves, filters and fuses, so repairs never wait for parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     103.5,
+     18.0
+    ],
+    [
+     82.4,
+     18.0
+    ],
+    [
+     82.4,
+     9.0
+    ],
+    [
+     103.5,
+     9.0
+    ]
+   ],
+   "about": "Racked spare pumps, valves, filters and fuses, so repairs never wait for parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     82.4,
+     18.0
+    ],
+    [
+     61.3,
+     18.0
+    ],
+    [
+     61.3,
+     9.0
+    ],
+    [
+     82.4,
+     9.0
+    ]
+   ],
+   "about": "Racked spare pumps, valves, filters and fuses, so repairs never wait for parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     61.3,
+     18.0
+    ],
+    [
+     36.8,
+     18.0
+    ],
+    [
+     36.8,
+     9.0
+    ],
+    [
+     61.3,
+     9.0
+    ]
+   ],
+   "about": "Racked spare pumps, valves, filters and fuses, so repairs never wait for parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     28.8,
+     18.0
+    ],
+    [
+     7.7,
+     18.0
+    ],
+    [
+     7.7,
+     13.5
+    ],
+    [
+     9.0,
+     13.5
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     28.8,
+     9.0
+    ]
+   ],
+   "about": "Racked spare pumps, valves, filters and fuses, so repairs never wait for parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Spares store",
+   "level": "L1",
+   "outline_m": [
+    [
+     9.0,
+     9.0
+    ],
+    [
+     9.0,
+     13.5
+    ],
+    [
+     7.7,
+     13.5
+    ],
+    [
+     7.7,
+     18.0
+    ],
+    [
+     0.0,
+     18.0
+    ],
+    [
+     0.0,
+     4.5
+    ],
+    [
+     9.0,
+     4.5
+    ]
+   ],
+   "about": "Racked spare pumps, valves, filters and fuses, so repairs never wait for parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Filter bank room",
+   "level": "L2",
+   "outline_m": [
+    [
+     22.3,
+     0.0
+    ],
+    [
+     22.3,
+     9.0
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     4.5,
+     9.0
+    ],
+    [
+     4.5,
+     0.0
+    ]
+   ],
+   "about": "Racks of air filters that catch dust, fibres and smells before the air goes back into the buildings.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Ductwork gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     22.3,
+     0.0
+    ],
+    [
+     37.8,
+     0.0
+    ],
+    [
+     37.8,
+     9.0
+    ],
+    [
+     22.3,
+     9.0
+    ]
+   ],
+   "about": "Where the main air ducts leave the plant and turn toward the streets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Crew rest room",
+   "level": "L2",
+   "outline_m": [
+    [
+     45.8,
+     0.0
+    ],
+    [
+     50.3,
+     0.0
+    ],
+    [
+     50.3,
+     9.0
+    ],
+    [
+     45.8,
+     9.0
+    ]
+   ],
+   "about": "A small room with a kettle and chairs for the plant crew on long shifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     50.3,
+     0.0
+    ],
+    [
+     76.7,
+     0.0
+    ],
+    [
+     76.7,
+     9.0
+    ],
+    [
+     50.3,
+     9.0
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     76.7,
+     0.0
+    ],
+    [
+     112.5,
+     0.0
+    ],
+    [
+     112.5,
+     9.0
+    ],
+    [
+     76.7,
+     9.0
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     120.5,
+     0.0
+    ],
+    [
+     146.9,
+     0.0
+    ],
+    [
+     146.9,
+     9.0
+    ],
+    [
+     120.5,
+     9.0
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     146.9,
+     0.0
+    ],
+    [
+     173.3,
+     0.0
+    ],
+    [
+     173.3,
+     9.0
+    ],
+    [
+     146.9,
+     9.0
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     173.3,
+     0.0
+    ],
+    [
+     187.2,
+     0.0
+    ],
+    [
+     187.2,
+     9.0
+    ],
+    [
+     173.3,
+     9.0
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     195.2,
+     0.0
+    ],
+    [
+     221.5,
+     0.0
+    ],
+    [
+     221.5,
+     9.0
+    ],
+    [
+     195.2,
+     9.0
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     221.5,
+     0.0
+    ],
+    [
+     247.9,
+     0.0
+    ],
+    [
+     247.9,
+     9.0
+    ],
+    [
+     221.5,
+     9.0
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     252.8,
+     9.0
+    ],
+    [
+     252.8,
+     9.5
+    ],
+    [
+     252.3,
+     9.5
+    ],
+    [
+     252.3,
+     9.0
+    ],
+    [
+     247.9,
+     9.0
+    ],
+    [
+     247.9,
+     0.0
+    ],
+    [
+     261.3,
+     0.0
+    ],
+    [
+     261.3,
+     9.5
+    ],
+    [
+     256.8,
+     9.5
+    ],
+    [
+     256.8,
+     9.0
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     252.8,
+     18.0
+    ],
+    [
+     226.4,
+     18.0
+    ],
+    [
+     226.4,
+     9.0
+    ],
+    [
+     247.9,
+     9.0
+    ],
+    [
+     252.3,
+     9.0
+    ],
+    [
+     252.3,
+     9.5
+    ],
+    [
+     252.3,
+     13.5
+    ],
+    [
+     252.8,
+     13.5
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     226.4,
+     18.0
+    ],
+    [
+     200.0,
+     18.0
+    ],
+    [
+     200.0,
+     9.0
+    ],
+    [
+     226.4,
+     9.0
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     200.0,
+     18.0
+    ],
+    [
+     186.1,
+     18.0
+    ],
+    [
+     186.1,
+     9.0
+    ],
+    [
+     200.0,
+     9.0
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     178.1,
+     18.0
+    ],
+    [
+     151.8,
+     18.0
+    ],
+    [
+     151.8,
+     9.0
+    ],
+    [
+     178.1,
+     9.0
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     151.8,
+     18.0
+    ],
+    [
+     125.4,
+     18.0
+    ],
+    [
+     125.4,
+     9.0
+    ],
+    [
+     151.8,
+     9.0
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     125.4,
+     18.0
+    ],
+    [
+     111.5,
+     18.0
+    ],
+    [
+     111.5,
+     9.0
+    ],
+    [
+     125.4,
+     9.0
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     103.5,
+     18.0
+    ],
+    [
+     77.1,
+     18.0
+    ],
+    [
+     77.1,
+     9.0
+    ],
+    [
+     103.5,
+     9.0
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     77.1,
+     18.0
+    ],
+    [
+     50.7,
+     18.0
+    ],
+    [
+     50.7,
+     9.0
+    ],
+    [
+     77.1,
+     9.0
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     50.7,
+     18.0
+    ],
+    [
+     36.8,
+     18.0
+    ],
+    [
+     36.8,
+     9.0
+    ],
+    [
+     50.7,
+     9.0
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Upper plant gallery",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     18.0
+    ],
+    [
+     0.0,
+     4.5
+    ],
+    [
+     4.5,
+     4.5
+    ],
+    [
+     4.5,
+     9.0
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     22.3,
+     9.0
+    ],
+    [
+     28.8,
+     9.0
+    ],
+    [
+     28.8,
+     18.0
+    ]
+   ],
+   "about": "Walkways and platforms for reaching the tops of the fans, chillers and pipes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "Cable vault",
+   "level": "LB1",
+   "outline_m": [
+    [
+     32.8,
+     97.8
+    ],
+    [
+     32.8,
+     18.0
+    ],
+    [
+     36.8,
+     18.0
+    ],
+    [
+     36.8,
+     9.0
+    ],
+    [
+     32.8,
+     9.0
+    ],
+    [
+     32.8,
+     0.0
+    ],
+    [
+     37.8,
+     0.0
+    ],
+    [
+     37.8,
+     9.0
+    ],
+    [
+     45.8,
+     9.0
+    ],
+    [
+     45.8,
+     0.0
+    ],
+    [
+     107.5,
+     0.0
+    ],
+    [
+     107.5,
+     9.0
+    ],
+    [
+     103.5,
+     9.0
+    ],
+    [
+     103.5,
+     18.0
+    ],
+    [
+     107.5,
+     18.0
+    ],
+    [
+     107.5,
+     97.8
+    ]
+   ],
+   "about": "Where the power cables come up from the service layer and are fanned out to the switchgear.",
+   "status": "proposed"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Pipe gallery",
+   "level": "LB1",
+   "outline_m": [
+    [
+     182.1,
+     97.8
+    ],
+    [
+     182.1,
+     18.0
+    ],
+    [
+     186.1,
+     18.0
+    ],
+    [
+     186.1,
+     9.0
+    ],
+    [
+     182.1,
+     9.0
+    ],
+    [
+     182.1,
+     0.0
+    ],
+    [
+     187.2,
+     0.0
+    ],
+    [
+     187.2,
+     9.0
+    ],
+    [
+     195.2,
+     9.0
+    ],
+    [
+     195.2,
+     0.0
+    ],
+    [
+     261.3,
+     0.0
+    ],
+    [
+     261.3,
+     9.5
+    ],
+    [
+     256.8,
+     9.5
+    ],
+    [
+     256.8,
+     9.0
+    ],
+    [
+     252.8,
+     9.0
+    ],
+    [
+     252.8,
+     9.5
+    ],
+    [
+     252.3,
+     9.5
+    ],
+    [
+     252.3,
+     13.5
+    ],
+    [
+     252.8,
+     13.5
+    ],
+    [
+     252.8,
+     18.0
+    ],
+    [
+     261.3,
+     18.0
+    ],
+    [
+     261.3,
+     97.8
+    ]
+   ],
+   "about": "The main water, cooling and drain pipes, with valves crew can reach from catwalks.",
+   "status": "proposed"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Cable vault",
+   "level": "LB1",
+   "outline_m": [
+    [
+     0.0,
+     97.8
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     32.8,
+     0.0
+    ],
+    [
+     32.8,
+     9.0
+    ],
+    [
+     28.8,
+     9.0
+    ],
+    [
+     28.8,
+     18.0
+    ],
+    [
+     32.8,
+     18.0
+    ],
+    [
+     32.8,
+     97.8
+    ]
+   ],
+   "about": "Where the power cables come up from the service layer and are fanned out to the switchgear.",
+   "status": "proposed",
+   "piece_of": "E059"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "Cable vault",
+   "level": "LB1",
+   "outline_m": [
+    [
+     107.5,
+     97.8
+    ],
+    [
+     107.5,
+     18.0
+    ],
+    [
+     111.5,
+     18.0
+    ],
+    [
+     111.5,
+     9.0
+    ],
+    [
+     107.5,
+     9.0
+    ],
+    [
+     107.5,
+     0.0
+    ],
+    [
+     112.5,
+     0.0
+    ],
+    [
+     112.5,
+     9.0
+    ],
+    [
+     120.5,
+     9.0
+    ],
+    [
+     120.5,
+     0.0
+    ],
+    [
+     130.6,
+     0.0
+    ],
+    [
+     130.6,
+     97.8
+    ]
+   ],
+   "about": "Where the power cables come up from the service layer and are fanned out to the switchgear.",
+   "status": "proposed",
+   "piece_of": "E059"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Pipe gallery",
+   "level": "LB1",
+   "outline_m": [
+    [
+     130.6,
+     97.8
+    ],
+    [
+     130.6,
+     0.0
+    ],
+    [
+     182.1,
+     0.0
+    ],
+    [
+     182.1,
+     9.0
+    ],
+    [
+     178.1,
+     9.0
+    ],
+    [
+     178.1,
+     18.0
+    ],
+    [
+     182.1,
+     18.0
+    ],
+    [
+     182.1,
+     97.8
+    ]
+   ],
+   "about": "The main water, cooling and drain pipes, with valves crew can reach from catwalks.",
+   "status": "proposed",
+   "piece_of": "E060"
+  }
+ ],
+ "updated": "2026-11-29"
+}

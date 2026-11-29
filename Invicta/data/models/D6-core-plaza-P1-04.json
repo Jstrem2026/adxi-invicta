@@ -1,0 +1,4705 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-core-plaza-P1-04",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  227.3,
+  114.3
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "LB1",
+   "name": "Level B1 · Vault",
+   "z_m": -4.5,
+   "height_m": 4.5,
+   "status": "proposed"
+  },
+  {
+   "id": "L1",
+   "name": "Level 1 · Public floor",
+   "z_m": 0.0,
+   "height_m": 6.0,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Archive floor 1",
+   "z_m": 6.0,
+   "height_m": 4.4,
+   "status": "proposed"
+  },
+  {
+   "id": "L3",
+   "name": "Level 3 · Archive floor 2",
+   "z_m": 10.4,
+   "height_m": 4.4,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Records hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.1,
+     35.7
+    ],
+    [
+     24.1,
+     35.68
+    ],
+    [
+     24.15,
+     35.67
+    ],
+    [
+     36.6,
+     33.2
+    ],
+    [
+     51.6,
+     30.2
+    ],
+    [
+     52.47,
+     30.02
+    ],
+    [
+     60.6,
+     28.4
+    ],
+    [
+     76.0,
+     26.5
+    ],
+    [
+     87.2,
+     25.1
+    ],
+    [
+     92.7,
+     24.9
+    ],
+    [
+     109.8,
+     24.2
+    ],
+    [
+     113.6,
+     24.0
+    ],
+    [
+     122.8,
+     24.4
+    ],
+    [
+     124.7,
+     24.47
+    ],
+    [
+     134.8,
+     24.9
+    ],
+    [
+     134.8,
+     90.3
+    ],
+    [
+     24.0,
+     90.3
+    ],
+    [
+     24.0,
+     46.7
+    ],
+    [
+     24.0,
+     35.7
+    ]
+   ],
+   "about": "The big public hall with numbered counters where residents apply for permits, citizenship papers and housing.",
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "zone",
+   "name": "Reading court",
+   "level": "L1",
+   "outline_m": [
+    [
+     134.8,
+     24.9
+    ],
+    [
+     140.0,
+     25.1
+    ],
+    [
+     166.6,
+     28.4
+    ],
+    [
+     203.3,
+     35.7
+    ],
+    [
+     203.3,
+     90.3
+    ],
+    [
+     134.8,
+     90.3
+    ]
+   ],
+   "about": "A quiet planted court where people wait and read.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.3,
+     14.7
+    ],
+    [
+     58.9,
+     18.0
+    ],
+    [
+     57.4,
+     18.3
+    ],
+    [
+     57.08,
+     18.36
+    ],
+    [
+     13.6,
+     27.08
+    ],
+    [
+     13.6,
+     25.8
+    ],
+    [
+     11.98,
+     25.8
+    ],
+    [
+     11.7,
+     24.4
+    ],
+    [
+     58.5,
+     15.1
+    ],
+    [
+     86.1,
+     11.7
+    ],
+    [
+     113.6,
+     10.5
+    ],
+    [
+     130.9,
+     11.2
+    ],
+    [
+     130.8,
+     14.2
+    ],
+    [
+     113.6,
+     13.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     213.8,
+     60.3
+    ],
+    [
+     213.8,
+     27.1
+    ],
+    [
+     203.99,
+     25.14
+    ],
+    [
+     204.0,
+     25.1
+    ],
+    [
+     200.05,
+     24.35
+    ],
+    [
+     168.3,
+     18.0
+    ],
+    [
+     140.9,
+     14.7
+    ],
+    [
+     130.8,
+     14.2
+    ],
+    [
+     130.9,
+     11.2
+    ],
+    [
+     141.1,
+     11.7
+    ],
+    [
+     168.7,
+     15.1
+    ],
+    [
+     216.8,
+     24.6
+    ],
+    [
+     216.8,
+     60.3
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     216.8,
+     103.8
+    ],
+    [
+     137.3,
+     103.8
+    ],
+    [
+     137.3,
+     100.8
+    ],
+    [
+     213.8,
+     100.8
+    ],
+    [
+     213.8,
+     60.3
+    ],
+    [
+     216.8,
+     60.3
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     137.3,
+     103.8
+    ],
+    [
+     17.3,
+     103.8
+    ],
+    [
+     17.3,
+     100.8
+    ],
+    [
+     137.3,
+     100.8
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     25.8
+    ],
+    [
+     13.6,
+     25.8
+    ],
+    [
+     13.6,
+     27.1
+    ],
+    [
+     13.5,
+     27.1
+    ],
+    [
+     13.5,
+     100.8
+    ],
+    [
+     17.3,
+     100.8
+    ],
+    [
+     17.3,
+     103.8
+    ],
+    [
+     10.5,
+     103.8
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     49.5,
+     19.9
+    ],
+    [
+     57.4,
+     18.3
+    ],
+    [
+     59.4,
+     28.6
+    ],
+    [
+     51.6,
+     30.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     123.2,
+     13.9
+    ],
+    [
+     131.2,
+     14.3
+    ],
+    [
+     130.8,
+     24.7
+    ],
+    [
+     122.8,
+     24.4
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     196.1,
+     23.6
+    ],
+    [
+     204.0,
+     25.1
+    ],
+    [
+     201.9,
+     35.4
+    ],
+    [
+     194.1,
+     33.9
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     205.6,
+     100.8
+    ],
+    [
+     205.6,
+     95.5
+    ],
+    [
+     203.3,
+     95.5
+    ],
+    [
+     203.3,
+     90.5
+    ],
+    [
+     205.6,
+     90.5
+    ],
+    [
+     205.6,
+     90.2
+    ],
+    [
+     208.6,
+     90.2
+    ],
+    [
+     208.6,
+     90.5
+    ],
+    [
+     213.8,
+     90.5
+    ],
+    [
+     213.8,
+     100.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     140.7,
+     100.8
+    ],
+    [
+     132.7,
+     100.8
+    ],
+    [
+     132.7,
+     90.3
+    ],
+    [
+     140.7,
+     90.3
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     67.9,
+     100.8
+    ],
+    [
+     59.9,
+     100.8
+    ],
+    [
+     59.9,
+     90.3
+    ],
+    [
+     67.9,
+     90.3
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "LB1",
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     71.8
+    ],
+    [
+     13.5,
+     63.8
+    ],
+    [
+     24.0,
+     63.8
+    ],
+    [
+     24.0,
+     71.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "room",
+   "name": "Ticket and queue area",
+   "level": "L1",
+   "outline_m": [
+    [
+     15.4,
+     12.9
+    ],
+    [
+     17.5,
+     23.2
+    ],
+    [
+     10.6,
+     24.58
+    ],
+    [
+     10.6,
+     20.3
+    ],
+    [
+     5.24,
+     20.3
+    ],
+    [
+     4.2,
+     15.2
+    ]
+   ],
+   "about": "Take a number here; screens show which counter to go to.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "room",
+   "name": "Permits desk",
+   "level": "L1",
+   "outline_m": [
+    [
+     15.4,
+     12.9
+    ],
+    [
+     21.0,
+     11.8
+    ],
+    [
+     23.1,
+     22.1
+    ],
+    [
+     17.5,
+     23.2
+    ]
+   ],
+   "about": "Building, trading and event permits are applied for and issued here.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Citizenship desk",
+   "level": "L1",
+   "outline_m": [
+    [
+     21.0,
+     11.8
+    ],
+    [
+     26.6,
+     10.7
+    ],
+    [
+     28.7,
+     21.0
+    ],
+    [
+     23.1,
+     22.1
+    ]
+   ],
+   "about": "Ship citizenship papers and ID cards are applied for and renewed here.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Housing desk",
+   "level": "L1",
+   "outline_m": [
+    [
+     26.6,
+     10.7
+    ],
+    [
+     32.2,
+     9.6
+    ],
+    [
+     34.3,
+     19.9
+    ],
+    [
+     28.7,
+     21.0
+    ]
+   ],
+   "about": "Residents apply for homes and transfers between districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Births, marriages and deaths office",
+   "level": "L1",
+   "outline_m": [
+    [
+     32.2,
+     9.6
+    ],
+    [
+     37.9,
+     8.5
+    ],
+    [
+     39.9,
+     18.8
+    ],
+    [
+     38.22,
+     19.13
+    ],
+    [
+     34.3,
+     19.9
+    ]
+   ],
+   "about": "Life events on the deck are registered here.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Private interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     37.9,
+     8.5
+    ],
+    [
+     41.5,
+     7.8
+    ],
+    [
+     43.5,
+     18.08
+    ],
+    [
+     39.9,
+     18.8
+    ]
+   ],
+   "about": "For confidential cases.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Private interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     45.1,
+     7.0
+    ],
+    [
+     47.1,
+     17.3
+    ],
+    [
+     44.35,
+     17.91
+    ],
+    [
+     43.5,
+     18.08
+    ],
+    [
+     41.5,
+     7.8
+    ]
+   ],
+   "about": "For confidential cases.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Private interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     45.1,
+     7.0
+    ],
+    [
+     48.7,
+     6.3
+    ],
+    [
+     50.7,
+     16.6
+    ],
+    [
+     47.1,
+     17.3
+    ]
+   ],
+   "about": "For confidential cases.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Private interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     48.7,
+     6.3
+    ],
+    [
+     52.3,
+     5.6
+    ],
+    [
+     54.3,
+     15.9
+    ],
+    [
+     50.7,
+     16.6
+    ]
+   ],
+   "about": "For confidential cases.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     56.8,
+     4.7
+    ],
+    [
+     58.3,
+     4.5
+    ],
+    [
+     59.6,
+     14.9
+    ],
+    [
+     58.5,
+     15.1
+    ],
+    [
+     54.3,
+     15.9
+    ],
+    [
+     52.3,
+     5.6
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     58.3,
+     4.5
+    ],
+    [
+     75.3,
+     2.4
+    ],
+    [
+     76.6,
+     12.8
+    ],
+    [
+     59.6,
+     14.9
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     85.2,
+     1.2
+    ],
+    [
+     92.8,
+     0.9
+    ],
+    [
+     93.2,
+     11.39
+    ],
+    [
+     86.1,
+     11.7
+    ],
+    [
+     76.6,
+     12.8
+    ],
+    [
+     75.3,
+     2.4
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     109.9,
+     0.2
+    ],
+    [
+     110.3,
+     10.6
+    ],
+    [
+     96.32,
+     11.25
+    ],
+    [
+     93.2,
+     11.39
+    ],
+    [
+     92.8,
+     0.9
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     113.6,
+     0.0
+    ],
+    [
+     127.5,
+     0.6
+    ],
+    [
+     127.0,
+     11.04
+    ],
+    [
+     113.6,
+     10.5
+    ],
+    [
+     110.3,
+     10.6
+    ],
+    [
+     109.9,
+     0.2
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.0,
+     1.6
+    ],
+    [
+     143.7,
+     12.0
+    ],
+    [
+     141.1,
+     11.7
+    ],
+    [
+     130.9,
+     11.2
+    ],
+    [
+     127.0,
+     11.04
+    ],
+    [
+     127.5,
+     0.6
+    ],
+    [
+     142.0,
+     1.2
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.0,
+     1.6
+    ],
+    [
+     162.0,
+     3.7
+    ],
+    [
+     160.7,
+     14.1
+    ],
+    [
+     143.7,
+     12.0
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     170.4,
+     4.7
+    ],
+    [
+     179.3,
+     6.5
+    ],
+    [
+     177.3,
+     16.8
+    ],
+    [
+     168.7,
+     15.1
+    ],
+    [
+     160.7,
+     14.1
+    ],
+    [
+     162.0,
+     3.7
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     196.1,
+     9.8
+    ],
+    [
+     194.1,
+     20.1
+    ],
+    [
+     178.65,
+     17.07
+    ],
+    [
+     177.3,
+     16.8
+    ],
+    [
+     179.3,
+     6.5
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     196.1,
+     9.8
+    ],
+    [
+     212.9,
+     13.1
+    ],
+    [
+     210.9,
+     23.4
+    ],
+    [
+     194.1,
+     20.1
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     227.3,
+     16.0
+    ],
+    [
+     227.3,
+     27.1
+    ],
+    [
+     216.8,
+     27.1
+    ],
+    [
+     216.8,
+     24.6
+    ],
+    [
+     210.9,
+     23.4
+    ],
+    [
+     212.9,
+     13.1
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     227.3,
+     27.1
+    ],
+    [
+     227.3,
+     44.3
+    ],
+    [
+     216.8,
+     44.3
+    ],
+    [
+     216.8,
+     27.1
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     227.3,
+     44.3
+    ],
+    [
+     227.3,
+     61.4
+    ],
+    [
+     216.8,
+     61.4
+    ],
+    [
+     216.8,
+     44.3
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     227.3,
+     61.4
+    ],
+    [
+     227.3,
+     78.5
+    ],
+    [
+     216.8,
+     78.5
+    ],
+    [
+     216.8,
+     61.4
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     227.3,
+     78.5
+    ],
+    [
+     227.3,
+     95.7
+    ],
+    [
+     216.8,
+     95.7
+    ],
+    [
+     216.8,
+     78.5
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     227.3,
+     95.7
+    ],
+    [
+     227.3,
+     114.3
+    ],
+    [
+     218.3,
+     114.3
+    ],
+    [
+     218.3,
+     109.0
+    ],
+    [
+     218.3,
+     103.8
+    ],
+    [
+     216.8,
+     103.8
+    ],
+    [
+     216.8,
+     95.7
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     218.3,
+     114.3
+    ],
+    [
+     201.1,
+     114.3
+    ],
+    [
+     201.1,
+     103.8
+    ],
+    [
+     216.8,
+     103.8
+    ],
+    [
+     218.3,
+     103.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     201.1,
+     114.3
+    ],
+    [
+     184.0,
+     114.3
+    ],
+    [
+     184.0,
+     103.8
+    ],
+    [
+     201.1,
+     103.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     184.0,
+     114.3
+    ],
+    [
+     166.8,
+     114.3
+    ],
+    [
+     166.8,
+     103.8
+    ],
+    [
+     184.0,
+     103.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     166.8,
+     114.3
+    ],
+    [
+     149.7,
+     114.3
+    ],
+    [
+     149.7,
+     103.8
+    ],
+    [
+     166.8,
+     103.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     149.7,
+     114.3
+    ],
+    [
+     132.6,
+     114.3
+    ],
+    [
+     132.6,
+     103.8
+    ],
+    [
+     149.7,
+     103.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.6,
+     114.3
+    ],
+    [
+     115.4,
+     114.3
+    ],
+    [
+     115.4,
+     103.8
+    ],
+    [
+     132.6,
+     103.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     115.4,
+     114.3
+    ],
+    [
+     98.3,
+     114.3
+    ],
+    [
+     98.3,
+     103.8
+    ],
+    [
+     115.4,
+     103.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     98.3,
+     114.3
+    ],
+    [
+     81.1,
+     114.3
+    ],
+    [
+     81.1,
+     103.8
+    ],
+    [
+     98.3,
+     103.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     81.1,
+     114.3
+    ],
+    [
+     64.0,
+     114.3
+    ],
+    [
+     64.0,
+     103.8
+    ],
+    [
+     81.1,
+     103.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     64.0,
+     114.3
+    ],
+    [
+     46.8,
+     114.3
+    ],
+    [
+     46.8,
+     103.8
+    ],
+    [
+     64.0,
+     103.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     46.8,
+     114.3
+    ],
+    [
+     29.7,
+     114.3
+    ],
+    [
+     29.7,
+     103.8
+    ],
+    [
+     46.8,
+     103.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     29.7,
+     114.3
+    ],
+    [
+     12.6,
+     114.3
+    ],
+    [
+     12.6,
+     103.8
+    ],
+    [
+     29.7,
+     103.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     114.3
+    ],
+    [
+     0.0,
+     99.2
+    ],
+    [
+     10.5,
+     99.2
+    ],
+    [
+     10.5,
+     103.8
+    ],
+    [
+     12.6,
+     103.8
+    ],
+    [
+     12.6,
+     114.3
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     99.2
+    ],
+    [
+     0.0,
+     82.1
+    ],
+    [
+     10.5,
+     82.1
+    ],
+    [
+     10.5,
+     99.2
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     82.1
+    ],
+    [
+     0.0,
+     64.9
+    ],
+    [
+     10.5,
+     64.9
+    ],
+    [
+     10.5,
+     82.1
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     64.9
+    ],
+    [
+     0.0,
+     47.8
+    ],
+    [
+     10.5,
+     47.8
+    ],
+    [
+     10.5,
+     64.9
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     47.8
+    ],
+    [
+     0.0,
+     30.6
+    ],
+    [
+     10.5,
+     30.6
+    ],
+    [
+     10.5,
+     47.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     30.6
+    ],
+    [
+     0.0,
+     20.3
+    ],
+    [
+     10.6,
+     20.3
+    ],
+    [
+     10.6,
+     24.6
+    ],
+    [
+     10.5,
+     24.6
+    ],
+    [
+     10.5,
+     30.6
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     34.5,
+     22.9
+    ],
+    [
+     36.6,
+     33.2
+    ],
+    [
+     24.1,
+     35.68
+    ],
+    [
+     24.1,
+     31.4
+    ],
+    [
+     18.75,
+     31.4
+    ],
+    [
+     17.71,
+     26.26
+    ],
+    [
+     31.7,
+     23.45
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     34.5,
+     22.9
+    ],
+    [
+     49.5,
+     19.9
+    ],
+    [
+     51.6,
+     30.2
+    ],
+    [
+     36.6,
+     33.2
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     58.9,
+     18.0
+    ],
+    [
+     74.8,
+     16.1
+    ],
+    [
+     76.0,
+     26.5
+    ],
+    [
+     60.6,
+     28.4
+    ],
+    [
+     59.4,
+     28.6
+    ],
+    [
+     57.4,
+     18.3
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     76.0,
+     26.5
+    ],
+    [
+     74.8,
+     16.1
+    ],
+    [
+     86.3,
+     14.7
+    ],
+    [
+     92.2,
+     14.44
+    ],
+    [
+     92.7,
+     24.9
+    ],
+    [
+     87.2,
+     25.1
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     109.8,
+     24.2
+    ],
+    [
+     92.7,
+     24.9
+    ],
+    [
+     92.2,
+     14.44
+    ],
+    [
+     104.68,
+     13.89
+    ],
+    [
+     109.4,
+     13.7
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     113.6,
+     13.5
+    ],
+    [
+     123.2,
+     13.9
+    ],
+    [
+     122.8,
+     24.4
+    ],
+    [
+     113.6,
+     24.0
+    ],
+    [
+     109.8,
+     24.2
+    ],
+    [
+     109.4,
+     13.7
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E064",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     130.8,
+     24.7
+    ],
+    [
+     131.2,
+     14.3
+    ],
+    [
+     140.9,
+     14.7
+    ],
+    [
+     148.7,
+     15.64
+    ],
+    [
+     147.4,
+     26.0
+    ],
+    [
+     140.0,
+     25.1
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E065",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     165.7,
+     17.7
+    ],
+    [
+     164.4,
+     28.1
+    ],
+    [
+     147.4,
+     26.0
+    ],
+    [
+     148.7,
+     15.64
+    ],
+    [
+     161.52,
+     17.18
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E066",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     168.3,
+     18.0
+    ],
+    [
+     182.9,
+     21.0
+    ],
+    [
+     180.9,
+     31.3
+    ],
+    [
+     166.6,
+     28.4
+    ],
+    [
+     164.4,
+     28.1
+    ],
+    [
+     165.7,
+     17.7
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E067",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     182.9,
+     21.0
+    ],
+    [
+     196.1,
+     23.6
+    ],
+    [
+     194.1,
+     33.9
+    ],
+    [
+     180.9,
+     31.3
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E068",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     203.3,
+     35.7
+    ],
+    [
+     201.9,
+     35.4
+    ],
+    [
+     203.99,
+     25.14
+    ],
+    [
+     213.8,
+     27.1
+    ],
+    [
+     213.8,
+     42.8
+    ],
+    [
+     203.3,
+     42.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E069",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     213.8,
+     42.8
+    ],
+    [
+     213.8,
+     60.0
+    ],
+    [
+     203.3,
+     60.0
+    ],
+    [
+     203.3,
+     42.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E070",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     213.8,
+     60.0
+    ],
+    [
+     213.8,
+     77.1
+    ],
+    [
+     203.3,
+     77.1
+    ],
+    [
+     203.3,
+     60.0
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E071",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     213.8,
+     77.1
+    ],
+    [
+     213.8,
+     90.5
+    ],
+    [
+     208.6,
+     90.5
+    ],
+    [
+     208.6,
+     90.2
+    ],
+    [
+     205.6,
+     90.2
+    ],
+    [
+     205.6,
+     90.5
+    ],
+    [
+     203.3,
+     90.5
+    ],
+    [
+     203.3,
+     90.3
+    ],
+    [
+     203.3,
+     77.1
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E072",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     188.4,
+     100.8
+    ],
+    [
+     188.4,
+     90.3
+    ],
+    [
+     203.3,
+     90.3
+    ],
+    [
+     203.3,
+     90.5
+    ],
+    [
+     203.3,
+     95.5
+    ],
+    [
+     205.6,
+     95.5
+    ],
+    [
+     205.6,
+     100.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E073",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     188.4,
+     100.8
+    ],
+    [
+     171.3,
+     100.8
+    ],
+    [
+     171.3,
+     90.3
+    ],
+    [
+     188.4,
+     90.3
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E074",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     171.3,
+     100.8
+    ],
+    [
+     154.2,
+     100.8
+    ],
+    [
+     154.2,
+     90.3
+    ],
+    [
+     171.3,
+     90.3
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E075",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     154.2,
+     100.8
+    ],
+    [
+     140.7,
+     100.8
+    ],
+    [
+     140.7,
+     90.3
+    ],
+    [
+     154.2,
+     90.3
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E076",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.7,
+     100.8
+    ],
+    [
+     115.6,
+     100.8
+    ],
+    [
+     115.6,
+     90.3
+    ],
+    [
+     132.7,
+     90.3
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E077",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     115.6,
+     100.8
+    ],
+    [
+     98.4,
+     100.8
+    ],
+    [
+     98.4,
+     90.3
+    ],
+    [
+     115.6,
+     90.3
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E078",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     98.4,
+     100.8
+    ],
+    [
+     81.3,
+     100.8
+    ],
+    [
+     81.3,
+     90.3
+    ],
+    [
+     98.4,
+     90.3
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E079",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     81.3,
+     100.8
+    ],
+    [
+     67.9,
+     100.8
+    ],
+    [
+     67.9,
+     90.3
+    ],
+    [
+     81.3,
+     90.3
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E080",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     59.9,
+     100.8
+    ],
+    [
+     42.7,
+     100.8
+    ],
+    [
+     42.7,
+     90.3
+    ],
+    [
+     59.9,
+     90.3
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E081",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     42.7,
+     100.8
+    ],
+    [
+     25.6,
+     100.8
+    ],
+    [
+     25.6,
+     90.3
+    ],
+    [
+     42.7,
+     90.3
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E082",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     100.8
+    ],
+    [
+     13.5,
+     85.2
+    ],
+    [
+     24.0,
+     85.2
+    ],
+    [
+     24.0,
+     90.3
+    ],
+    [
+     25.6,
+     90.3
+    ],
+    [
+     25.6,
+     100.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E083",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     85.2
+    ],
+    [
+     13.5,
+     71.8
+    ],
+    [
+     24.0,
+     71.8
+    ],
+    [
+     24.0,
+     85.2
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E084",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     63.8
+    ],
+    [
+     13.5,
+     46.7
+    ],
+    [
+     24.0,
+     46.7
+    ],
+    [
+     24.0,
+     63.8
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E085",
+   "type": "room",
+   "name": "Clerks' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     46.7
+    ],
+    [
+     13.5,
+     31.4
+    ],
+    [
+     24.1,
+     31.4
+    ],
+    [
+     24.1,
+     35.7
+    ],
+    [
+     24.0,
+     35.7
+    ],
+    [
+     24.0,
+     46.7
+    ]
+   ],
+   "about": "Clerks who check and process applications.",
+   "status": "proposed"
+  },
+  {
+   "id": "E086",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     86.3,
+     14.7
+    ],
+    [
+     58.9,
+     18.0
+    ],
+    [
+     57.4,
+     18.3
+    ],
+    [
+     57.08,
+     18.36
+    ],
+    [
+     13.6,
+     27.08
+    ],
+    [
+     13.6,
+     25.8
+    ],
+    [
+     11.98,
+     25.8
+    ],
+    [
+     11.7,
+     24.4
+    ],
+    [
+     58.5,
+     15.1
+    ],
+    [
+     86.1,
+     11.7
+    ],
+    [
+     113.6,
+     10.5
+    ],
+    [
+     130.9,
+     11.2
+    ],
+    [
+     130.8,
+     14.2
+    ],
+    [
+     113.6,
+     13.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E087",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     213.8,
+     60.3
+    ],
+    [
+     213.8,
+     27.1
+    ],
+    [
+     203.99,
+     25.14
+    ],
+    [
+     204.0,
+     25.1
+    ],
+    [
+     200.05,
+     24.35
+    ],
+    [
+     168.3,
+     18.0
+    ],
+    [
+     140.9,
+     14.7
+    ],
+    [
+     130.8,
+     14.2
+    ],
+    [
+     130.9,
+     11.2
+    ],
+    [
+     141.1,
+     11.7
+    ],
+    [
+     168.7,
+     15.1
+    ],
+    [
+     216.8,
+     24.6
+    ],
+    [
+     216.8,
+     60.3
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E088",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     216.8,
+     103.8
+    ],
+    [
+     137.3,
+     103.8
+    ],
+    [
+     137.3,
+     100.8
+    ],
+    [
+     213.8,
+     100.8
+    ],
+    [
+     213.8,
+     60.3
+    ],
+    [
+     216.8,
+     60.3
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E089",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     137.3,
+     103.8
+    ],
+    [
+     17.3,
+     103.8
+    ],
+    [
+     17.3,
+     100.8
+    ],
+    [
+     137.3,
+     100.8
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E090",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     10.5,
+     25.8
+    ],
+    [
+     13.6,
+     25.8
+    ],
+    [
+     13.6,
+     27.1
+    ],
+    [
+     13.5,
+     27.1
+    ],
+    [
+     13.5,
+     100.8
+    ],
+    [
+     17.3,
+     100.8
+    ],
+    [
+     17.3,
+     103.8
+    ],
+    [
+     10.5,
+     103.8
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E091",
+   "type": "room",
+   "name": "Search room",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     4.2,
+     15.2
+    ],
+    [
+     15.4,
+     12.9
+    ],
+    [
+     17.5,
+     23.2
+    ],
+    [
+     10.5,
+     24.6
+    ],
+    [
+     10.5,
+     24.7
+    ],
+    [
+     6.3,
+     25.5
+    ]
+   ],
+   "about": "The public can look up old records with help from an archivist.",
+   "status": "proposed"
+  },
+  {
+   "id": "E092",
+   "type": "room",
+   "name": "Scanning room",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     15.4,
+     12.9
+    ],
+    [
+     22.9,
+     11.4
+    ],
+    [
+     25.0,
+     21.7
+    ],
+    [
+     17.5,
+     23.2
+    ]
+   ],
+   "about": "Old paper records are scanned so they can be searched on screen.",
+   "status": "proposed"
+  },
+  {
+   "id": "E093",
+   "type": "room",
+   "name": "Archivists' office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     22.9,
+     11.4
+    ],
+    [
+     28.5,
+     10.3
+    ],
+    [
+     30.6,
+     20.6
+    ],
+    [
+     25.0,
+     21.7
+    ]
+   ],
+   "about": "Archivists who look after the deck's official records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E094",
+   "type": "room",
+   "name": "Tea point",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     28.5,
+     10.3
+    ],
+    [
+     32.1,
+     9.6
+    ],
+    [
+     34.2,
+     19.9
+    ],
+    [
+     30.6,
+     20.6
+    ]
+   ],
+   "about": "A small kitchen with a sink, fridge and drinks machine for staff on this floor.",
+   "status": "proposed"
+  },
+  {
+   "id": "E095",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     32.1,
+     9.6
+    ],
+    [
+     38.7,
+     8.3
+    ],
+    [
+     40.7,
+     18.6
+    ],
+    [
+     34.2,
+     19.9
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E096",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     56.8,
+     4.7
+    ],
+    [
+     72.9,
+     2.7
+    ],
+    [
+     74.1,
+     13.1
+    ],
+    [
+     58.5,
+     15.1
+    ],
+    [
+     40.7,
+     18.6
+    ],
+    [
+     38.7,
+     8.3
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E097",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     85.2,
+     1.2
+    ],
+    [
+     107.4,
+     0.3
+    ],
+    [
+     107.9,
+     10.75
+    ],
+    [
+     86.1,
+     11.7
+    ],
+    [
+     74.1,
+     13.1
+    ],
+    [
+     72.9,
+     2.7
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E098",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     142.6,
+     1.3
+    ],
+    [
+     141.3,
+     11.7
+    ],
+    [
+     141.1,
+     11.7
+    ],
+    [
+     130.9,
+     11.2
+    ],
+    [
+     113.6,
+     10.5
+    ],
+    [
+     107.9,
+     10.75
+    ],
+    [
+     107.4,
+     0.3
+    ],
+    [
+     113.6,
+     0.0
+    ],
+    [
+     142.0,
+     1.2
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E099",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     170.4,
+     4.7
+    ],
+    [
+     176.9,
+     6.0
+    ],
+    [
+     174.9,
+     16.3
+    ],
+    [
+     168.7,
+     15.1
+    ],
+    [
+     141.3,
+     11.7
+    ],
+    [
+     142.6,
+     1.3
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E100",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     176.9,
+     6.0
+    ],
+    [
+     210.5,
+     12.7
+    ],
+    [
+     208.51,
+     22.96
+    ],
+    [
+     187.81,
+     18.88
+    ],
+    [
+     174.9,
+     16.3
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E101",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     227.3,
+     16.0
+    ],
+    [
+     227.3,
+     41.8
+    ],
+    [
+     216.8,
+     41.8
+    ],
+    [
+     216.8,
+     24.6
+    ],
+    [
+     208.51,
+     22.96
+    ],
+    [
+     210.5,
+     12.7
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E102",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     227.3,
+     41.8
+    ],
+    [
+     227.3,
+     76.1
+    ],
+    [
+     216.8,
+     76.1
+    ],
+    [
+     216.8,
+     41.8
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E103",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     227.3,
+     76.1
+    ],
+    [
+     227.3,
+     114.3
+    ],
+    [
+     220.7,
+     114.3
+    ],
+    [
+     220.7,
+     107.7
+    ],
+    [
+     220.7,
+     103.8
+    ],
+    [
+     216.8,
+     103.8
+    ],
+    [
+     216.8,
+     76.1
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E104",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     220.7,
+     114.3
+    ],
+    [
+     186.4,
+     114.3
+    ],
+    [
+     186.4,
+     103.8
+    ],
+    [
+     216.8,
+     103.8
+    ],
+    [
+     220.7,
+     103.8
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E105",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     186.4,
+     114.3
+    ],
+    [
+     152.2,
+     114.3
+    ],
+    [
+     152.2,
+     103.8
+    ],
+    [
+     186.4,
+     103.8
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E106",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     152.2,
+     114.3
+    ],
+    [
+     117.9,
+     114.3
+    ],
+    [
+     117.9,
+     103.8
+    ],
+    [
+     152.2,
+     103.8
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E107",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     117.9,
+     114.3
+    ],
+    [
+     83.6,
+     114.3
+    ],
+    [
+     83.6,
+     103.8
+    ],
+    [
+     117.9,
+     103.8
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E108",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     83.6,
+     114.3
+    ],
+    [
+     49.3,
+     114.3
+    ],
+    [
+     49.3,
+     103.8
+    ],
+    [
+     83.6,
+     103.8
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E109",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     49.3,
+     114.3
+    ],
+    [
+     15.0,
+     114.3
+    ],
+    [
+     15.0,
+     103.8
+    ],
+    [
+     49.3,
+     103.8
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E110",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     114.3
+    ],
+    [
+     0.0,
+     84.5
+    ],
+    [
+     10.5,
+     84.5
+    ],
+    [
+     10.5,
+     103.8
+    ],
+    [
+     15.0,
+     103.8
+    ],
+    [
+     15.0,
+     114.3
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E111",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     84.5
+    ],
+    [
+     0.0,
+     50.2
+    ],
+    [
+     10.5,
+     50.2
+    ],
+    [
+     10.5,
+     84.5
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E112",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     50.2
+    ],
+    [
+     0.0,
+     20.3
+    ],
+    [
+     5.24,
+     20.3
+    ],
+    [
+     6.3,
+     25.5
+    ],
+    [
+     10.5,
+     24.7
+    ],
+    [
+     10.5,
+     50.2
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E113",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     49.5,
+     19.9
+    ],
+    [
+     51.6,
+     30.2
+    ],
+    [
+     24.1,
+     35.68
+    ],
+    [
+     24.1,
+     31.4
+    ],
+    [
+     18.75,
+     31.4
+    ],
+    [
+     17.71,
+     26.26
+    ],
+    [
+     41.37,
+     21.51
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E114",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     60.6,
+     28.4
+    ],
+    [
+     59.4,
+     28.6
+    ],
+    [
+     57.4,
+     18.3
+    ],
+    [
+     58.9,
+     18.0
+    ],
+    [
+     86.3,
+     14.7
+    ],
+    [
+     92.2,
+     14.44
+    ],
+    [
+     92.7,
+     24.9
+    ],
+    [
+     87.2,
+     25.1
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E115",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     113.6,
+     24.0
+    ],
+    [
+     92.7,
+     24.9
+    ],
+    [
+     92.2,
+     14.44
+    ],
+    [
+     113.6,
+     13.5
+    ],
+    [
+     123.2,
+     13.9
+    ],
+    [
+     122.8,
+     24.4
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E116",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     140.9,
+     14.7
+    ],
+    [
+     165.7,
+     17.7
+    ],
+    [
+     164.4,
+     28.1
+    ],
+    [
+     140.0,
+     25.1
+    ],
+    [
+     130.8,
+     24.7
+    ],
+    [
+     131.2,
+     14.3
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E117",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     168.3,
+     18.0
+    ],
+    [
+     196.1,
+     23.6
+    ],
+    [
+     194.1,
+     33.9
+    ],
+    [
+     166.6,
+     28.4
+    ],
+    [
+     164.4,
+     28.1
+    ],
+    [
+     165.7,
+     17.7
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E118",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     203.3,
+     35.7
+    ],
+    [
+     201.9,
+     35.4
+    ],
+    [
+     203.99,
+     25.14
+    ],
+    [
+     213.8,
+     27.1
+    ],
+    [
+     213.8,
+     60.0
+    ],
+    [
+     203.3,
+     60.0
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E119",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     213.8,
+     60.0
+    ],
+    [
+     213.8,
+     90.5
+    ],
+    [
+     208.6,
+     90.5
+    ],
+    [
+     208.6,
+     90.2
+    ],
+    [
+     205.6,
+     90.2
+    ],
+    [
+     205.6,
+     90.5
+    ],
+    [
+     203.3,
+     90.5
+    ],
+    [
+     203.3,
+     90.3
+    ],
+    [
+     203.3,
+     60.0
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E120",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     171.3,
+     100.8
+    ],
+    [
+     171.3,
+     90.3
+    ],
+    [
+     203.3,
+     90.3
+    ],
+    [
+     203.3,
+     90.5
+    ],
+    [
+     203.3,
+     95.5
+    ],
+    [
+     205.6,
+     95.5
+    ],
+    [
+     205.6,
+     100.8
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E121",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     171.3,
+     100.8
+    ],
+    [
+     140.7,
+     100.8
+    ],
+    [
+     140.7,
+     90.3
+    ],
+    [
+     171.3,
+     90.3
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E122",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     132.7,
+     100.8
+    ],
+    [
+     98.4,
+     100.8
+    ],
+    [
+     98.4,
+     90.3
+    ],
+    [
+     132.7,
+     90.3
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E123",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     98.4,
+     100.8
+    ],
+    [
+     67.9,
+     100.8
+    ],
+    [
+     67.9,
+     90.3
+    ],
+    [
+     98.4,
+     90.3
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E124",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     59.9,
+     100.8
+    ],
+    [
+     25.6,
+     100.8
+    ],
+    [
+     25.6,
+     90.3
+    ],
+    [
+     59.9,
+     90.3
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E125",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     100.8
+    ],
+    [
+     13.5,
+     71.8
+    ],
+    [
+     24.0,
+     71.8
+    ],
+    [
+     24.0,
+     90.3
+    ],
+    [
+     25.6,
+     90.3
+    ],
+    [
+     25.6,
+     100.8
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E126",
+   "type": "room",
+   "name": "Record stacks",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     63.8
+    ],
+    [
+     13.5,
+     31.4
+    ],
+    [
+     24.1,
+     31.4
+    ],
+    [
+     24.1,
+     35.7
+    ],
+    [
+     24.0,
+     35.7
+    ],
+    [
+     24.0,
+     63.8
+    ]
+   ],
+   "about": "Rolling shelves of current files and registers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E127",
+   "type": "room",
+   "name": "Records vault",
+   "level": "LB1",
+   "outline_m": [
+    [
+     113.6,
+     114.3
+    ],
+    [
+     63.9,
+     114.3
+    ],
+    [
+     63.9,
+     100.8
+    ],
+    [
+     67.9,
+     100.8
+    ],
+    [
+     67.9,
+     90.3
+    ],
+    [
+     63.9,
+     90.3
+    ],
+    [
+     63.9,
+     24.24
+    ],
+    [
+     113.6,
+     24.24
+    ]
+   ],
+   "about": "A fireproof, climate-controlled vault holding the original official records of Machina.",
+   "status": "proposed"
+  },
+  {
+   "id": "E128",
+   "type": "room",
+   "name": "Deep stacks",
+   "level": "LB1",
+   "outline_m": [
+    [
+     199.03,
+     19.32
+    ],
+    [
+     199.03,
+     24.16
+    ],
+    [
+     196.1,
+     23.6
+    ],
+    [
+     194.1,
+     33.9
+    ],
+    [
+     199.03,
+     34.85
+    ],
+    [
+     199.03,
+     95.55
+    ],
+    [
+     140.7,
+     95.55
+    ],
+    [
+     140.7,
+     90.3
+    ],
+    [
+     132.7,
+     90.3
+    ],
+    [
+     132.7,
+     95.55
+    ],
+    [
+     113.6,
+     95.55
+    ],
+    [
+     113.6,
+     19.32
+    ],
+    [
+     122.99,
+     19.32
+    ],
+    [
+     122.8,
+     24.4
+    ],
+    [
+     130.8,
+     24.7
+    ],
+    [
+     131.01,
+     19.32
+    ]
+   ],
+   "about": "Rolling shelves of old files kept for the long term.",
+   "status": "proposed"
+  },
+  {
+   "id": "E129",
+   "type": "room",
+   "name": "Records vault",
+   "level": "LB1",
+   "outline_m": [
+    [
+     63.9,
+     24.24
+    ],
+    [
+     63.9,
+     90.3
+    ],
+    [
+     59.9,
+     90.3
+    ],
+    [
+     59.9,
+     100.8
+    ],
+    [
+     63.9,
+     100.8
+    ],
+    [
+     63.9,
+     114.3
+    ],
+    [
+     18.75,
+     114.3
+    ],
+    [
+     18.75,
+     71.8
+    ],
+    [
+     24.0,
+     71.8
+    ],
+    [
+     24.0,
+     63.8
+    ],
+    [
+     18.75,
+     63.8
+    ],
+    [
+     18.75,
+     24.24
+    ],
+    [
+     50.38,
+     24.24
+    ],
+    [
+     51.6,
+     30.2
+    ],
+    [
+     59.4,
+     28.6
+    ],
+    [
+     58.55,
+     24.24
+    ]
+   ],
+   "about": "A fireproof, climate-controlled vault holding the original official records of Machina.",
+   "status": "proposed",
+   "piece_of": "E127"
+  },
+  {
+   "id": "E130",
+   "type": "room",
+   "name": "Records vault",
+   "level": "LB1",
+   "outline_m": [
+    [
+     113.6,
+     24.24
+    ],
+    [
+     58.55,
+     24.24
+    ],
+    [
+     57.4,
+     18.3
+    ],
+    [
+     49.5,
+     19.9
+    ],
+    [
+     50.38,
+     24.24
+    ],
+    [
+     0.0,
+     24.24
+    ],
+    [
+     0.0,
+     16.0
+    ],
+    [
+     56.8,
+     4.7
+    ],
+    [
+     85.2,
+     1.2
+    ],
+    [
+     113.6,
+     0.0
+    ]
+   ],
+   "about": "A fireproof, climate-controlled vault holding the original official records of Machina.",
+   "status": "proposed",
+   "piece_of": "E127"
+  },
+  {
+   "id": "E131",
+   "type": "room",
+   "name": "Records vault",
+   "level": "LB1",
+   "outline_m": [
+    [
+     18.75,
+     24.24
+    ],
+    [
+     18.75,
+     63.8
+    ],
+    [
+     13.5,
+     63.8
+    ],
+    [
+     13.5,
+     71.8
+    ],
+    [
+     18.75,
+     71.8
+    ],
+    [
+     18.75,
+     114.3
+    ],
+    [
+     0.0,
+     114.3
+    ],
+    [
+     0.0,
+     24.24
+    ]
+   ],
+   "about": "A fireproof, climate-controlled vault holding the original official records of Machina.",
+   "status": "proposed",
+   "piece_of": "E127"
+  },
+  {
+   "id": "E132",
+   "type": "room",
+   "name": "Deep stacks",
+   "level": "LB1",
+   "outline_m": [
+    [
+     227.3,
+     95.29
+    ],
+    [
+     213.8,
+     95.29
+    ],
+    [
+     213.8,
+     90.5
+    ],
+    [
+     208.6,
+     90.5
+    ],
+    [
+     208.6,
+     90.2
+    ],
+    [
+     205.6,
+     90.2
+    ],
+    [
+     205.6,
+     90.5
+    ],
+    [
+     203.3,
+     90.5
+    ],
+    [
+     203.3,
+     95.29
+    ],
+    [
+     199.03,
+     95.29
+    ],
+    [
+     199.03,
+     34.85
+    ],
+    [
+     201.9,
+     35.4
+    ],
+    [
+     204.0,
+     25.1
+    ],
+    [
+     199.03,
+     24.16
+    ],
+    [
+     199.03,
+     19.32
+    ],
+    [
+     227.3,
+     19.32
+    ]
+   ],
+   "about": "Rolling shelves of old files kept for the long term.",
+   "status": "proposed",
+   "piece_of": "E128"
+  },
+  {
+   "id": "E133",
+   "type": "room",
+   "name": "Deep stacks",
+   "level": "LB1",
+   "outline_m": [
+    [
+     113.6,
+     95.55
+    ],
+    [
+     132.7,
+     95.55
+    ],
+    [
+     132.7,
+     100.8
+    ],
+    [
+     140.7,
+     100.8
+    ],
+    [
+     140.7,
+     95.55
+    ],
+    [
+     199.03,
+     95.55
+    ],
+    [
+     199.03,
+     114.3
+    ],
+    [
+     113.6,
+     114.3
+    ]
+   ],
+   "about": "Rolling shelves of old files kept for the long term.",
+   "status": "proposed",
+   "piece_of": "E128"
+  },
+  {
+   "id": "E134",
+   "type": "room",
+   "name": "Deep stacks",
+   "level": "LB1",
+   "outline_m": [
+    [
+     227.3,
+     19.32
+    ],
+    [
+     131.01,
+     19.32
+    ],
+    [
+     131.2,
+     14.3
+    ],
+    [
+     123.2,
+     13.9
+    ],
+    [
+     122.99,
+     19.32
+    ],
+    [
+     113.6,
+     19.32
+    ],
+    [
+     113.6,
+     0.0
+    ],
+    [
+     142.0,
+     1.2
+    ],
+    [
+     170.4,
+     4.7
+    ],
+    [
+     227.3,
+     16.0
+    ]
+   ],
+   "about": "Rolling shelves of old files kept for the long term.",
+   "status": "proposed",
+   "piece_of": "E128"
+  },
+  {
+   "id": "E135",
+   "type": "room",
+   "name": "Deep stacks",
+   "level": "LB1",
+   "outline_m": [
+    [
+     227.3,
+     114.3
+    ],
+    [
+     199.03,
+     114.3
+    ],
+    [
+     199.03,
+     95.29
+    ],
+    [
+     203.3,
+     95.29
+    ],
+    [
+     203.3,
+     95.5
+    ],
+    [
+     205.6,
+     95.5
+    ],
+    [
+     205.6,
+     100.8
+    ],
+    [
+     213.8,
+     100.8
+    ],
+    [
+     213.8,
+     95.29
+    ],
+    [
+     227.3,
+     95.29
+    ]
+   ],
+   "about": "Rolling shelves of old files kept for the long term.",
+   "status": "proposed",
+   "piece_of": "E128"
+  }
+ ],
+ "updated": "2026-11-28"
+}

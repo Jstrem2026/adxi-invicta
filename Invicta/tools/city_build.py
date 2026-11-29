@@ -41,8 +41,8 @@ POST_M = (64, 40)
 DEPOT_M = (240, 120)
 
 
-def bridges():
-    p = os.path.join(APP, "data", "systems", "D5.json")
+def bridges(n=5):
+    p = os.path.join(APP, "data", "systems", "D%d.json" % n)
     return json.load(open(p, encoding="utf-8"))["walk"]["bridges"] if os.path.isfile(p) else []
 
 
@@ -73,7 +73,7 @@ def stops(B, rounds=3):
     placed = []
     stuck = set()
     for rnd in range(rounds):
-        rows, _ = C.workplaces(B.D, bridges())
+        rows, _ = C.workplaces(B.D, bridges(B.n))
         fails = [r for r in rows if r["missing"] and not r["inside_hazard"]]
         print("Round %d: %d workplaces miss a pod stop, food or first aid within %d m." % (rnd + 1, len(fails), S["work_m"]))
         if not fails:
@@ -361,7 +361,7 @@ def fixups(B):
     counter (its own use stays), and a spare duplicate room becomes a pod stop at the kerb."""
     import datetime
     import shutil
-    rows, _ = C.workplaces(B.D, bridges())
+    rows, _ = C.workplaces(B.D, bridges(B.n))
     fails = [r for r in rows if r["missing"] and not r["inside_hazard"]]
     print("%d workplaces still miss a need." % len(fails))
     changed = {}
