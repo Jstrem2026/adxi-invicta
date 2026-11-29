@@ -481,13 +481,26 @@ BLOCK_FILL = {
     ("strike-hangars", "P7"): ("Parts Shed", "Parts Shed"),
     ("strike-hangars", "P9"): ("Parts Shed", "Parts Shed"),
 }
+# Deck 6 (Jordan, 29 Nov 2026: fix every empty block). The Hex's leftover blocks between the cores become blast berms.
+BLOCK_FILL_D6 = {
+    ("air-plant", "P1"): ("Duct House", "Duct House"),
+    ("core-plaza", "P2"): ("Rim Garden", "Rim Garden"),
+    ("drift-root", "P3"): ("Works Shed", "Blast Berm"),
+    ("reactor-halls", "P2"): ("Blast Berm", "Blast Berm"),
+    ("reactor-halls", "P4"): ("Works Shed", "Blast Berm"),
+    ("reactor-halls", "P6"): ("Works Shed", "Pocket Park"),
+    ("systems-yards", "P1"): ("Pocket Park", "Pocket Park"),
+    ("systems-yards", "P2"): ("Works Shed", "Works Shed"),
+    ("systems-yards", "P4"): ("Parts Store", "Parts Store"),
+    ("waterworks", "P1"): ("Works Shed", "Works Shed"),
+}
 SLIVER_KM2 = 0.01
 
 
 def blocks(B):
     from shapely.geometry import MultiPolygon
     sets = B.model["precinct_sets"]
-    for (slug, pid), (big, small) in BLOCK_FILL.items():
+    for (slug, pid), (big, small) in {5: BLOCK_FILL, 6: BLOCK_FILL_D6}.get(B.n, {}).items():
         ps = sets.get("D%d-%s" % (B.n, slug))
         lp = next(q for q in ps["precincts"] if q["id"] == pid)
         p = next(q for q in B.files[slug]["data"]["precincts"] if q["id"] == pid)
@@ -496,6 +509,11 @@ def blocks(B):
                 continue
             pk = blk.get("part_km")
             shp = Polygon(pk[0] if isinstance(pk[0][0], list) else pk).buffer(0).intersection(B.D.outline)
+            for st in lp.get("streets") or p.get("streets") or []:  # some blocks run under a street (D6-F54-M under the Keelway)
+                r = st["rect_km"]
+                shp = shp.difference(Polygon([(r[0], r[2]), (r[1], r[2]), (r[1], r[3]), (r[0], r[3])]))
+            if isinstance(shp, MultiPolygon):
+                shp = max(shp.geoms, key=lambda g: g.area)
             if shp.is_empty:
                 continue
             fam = small if shp.area < SLIVER_KM2 else big

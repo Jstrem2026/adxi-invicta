@@ -1,0 +1,78 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-reactor-halls-P2-28",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  480.0,
+  480.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. Canon.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground",
+   "z_m": 0.0,
+   "height_m": 4.0,
+   "status": "canon"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Armoured berm",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     384.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     480.0,
+     0.0
+    ],
+    [
+     480.0,
+     384.0
+    ]
+   ],
+   "about": "An armoured berm that keeps a failure in one hall from reaching the next.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E002",
+   "type": "zone",
+   "name": "Patrol path",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     480.0
+    ],
+    [
+     0.0,
+     384.0
+    ],
+    [
+     480.0,
+     384.0
+    ],
+    [
+     480.0,
+     480.0
+    ]
+   ],
+   "about": "A path along the top for inspections.",
+   "outdoor": true,
+   "status": "canon"
+  }
+ ],
+ "updated": "2026-11-28"
+}

@@ -4,7 +4,7 @@ Deck 5 · Pilots' Quarter. Every building in the district, floor by floor, with 
 
 **213 buildings, 224,255 rooms.**
 
-This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
+This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
 ## P1 · Flight School
 
@@ -14,7 +14,7 @@ Flight school, training hangar, trainee halls
 
 **What it is for:** The heart of Aerion's flight school, with classrooms, lecture theatres and the school offices where trainee pilots learn the theory of flying.
 
-58 ft (17.6 m) tall, 4 above deck, 5,741,100 sq ft (533,370 m²) of rooms. Room plan proposed.
+58 ft (17.6 m) tall, 4 above deck, 5,741,100 sq ft (533,370 m²) of rooms. Room plan canon.
 
 **Look:** A broad teal-trimmed school with a tall glass entrance hall and the flight school's wings badge above its doors.
 
@@ -49,7 +49,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The hangar that houses the flight school's training craft, where trainees learn to inspect and prepare a craft before flying it.
 
-67 ft (20.5 m) tall, 2 above deck, 3,219,800 sq ft (299,130 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 3,219,800 sq ft (299,130 m²) of rooms. Room plan canon.
 
 **Look:** A large steel hangar with teal doors and a training craft's silhouette painted on its end wall.
 
@@ -108,7 +108,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The line where training craft are parked, fuelled and serviced between lessons, and where trainees start and finish their training flights.
 
-26 ft (8 m) tall, open apron; a line hut, 2,150 sq ft (200 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a line hut, 2,150 sq ft (200 m²) of rooms. Room plan canon.
 
 **Look:** Rows of small white-and-teal training craft on a floodlit apron, with fuel bowsers moving between them.
 
@@ -129,7 +129,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The school where trainees learn navigation and how to read the charts of the Drift Network.
 
-43 ft (13.2 m) tall, 3 above deck, 1,812,800 sq ft (168,420 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 1,812,800 sq ft (168,420 m²) of rooms. Room plan canon.
 
 **Look:** A teal-trimmed school with a white dome on its roof over the star dome.
 
@@ -161,7 +161,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The school for mechanics and armorers, who learn to maintain craft, engines and weapons.
 
-47 ft (14.4 m) tall, 3 above deck, 1,079,700 sq ft (100,310 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 1,079,700 sq ft (100,310 m²) of rooms. Room plan canon.
 
 **Look:** A teal-trimmed workshop block with big roller doors on the ground floor.
 
@@ -195,7 +195,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The school that trains pilots and crews to escape a damaged craft and survive in vacuum or after a crash.
 
-47 ft (14.2 m) tall, 2 above deck, 1,934,900 sq ft (179,760 m²) of rooms. Room plan proposed.
+47 ft (14.2 m) tall, 2 above deck, 1,934,900 sq ft (179,760 m²) of rooms. Room plan canon.
 
 **Look:** A tall dark drill hall with a red warning light over the vacuum chamber door.
 
@@ -231,7 +231,7 @@ Floor at 33 ft (10 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The flight school's parade ground, used for drill, parades and graduation ceremonies.
 
-52 ft (16 m) tall, open square. Room plan proposed.
+52 ft (16 m) tall, open square. Room plan canon.
 
 **Look:** A broad pale parade square with flags, a saluting dais and stands along one side.
 
@@ -249,7 +249,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Halls of residence in the Flight School where trainee pilots live during their course, close to the classrooms and hangars.
 
-46 ft (14.1 m) tall, 4 above deck, 920,300 sq ft (85,500 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 920,300 sq ft (85,500 m²) of rooms. Room plan canon.
 
 **Look:** A long teal-trimmed hall of residence with rows of small windows.
 
@@ -281,7 +281,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Halls of residence in the Flight School where trainee pilots live during their course, close to the classrooms and hangars.
 
-67 ft (20.5 m) tall, 6 above deck, 1,416,200 sq ft (131,560 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 6 above deck, 1,416,200 sq ft (131,560 m²) of rooms. Room plan canon.
 
 **Look:** A long teal-trimmed hall of residence with rows of small windows.
 
@@ -313,7 +313,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Halls of residence in the Flight School where trainee pilots live during their course, close to the classrooms and hangars.
 
-46 ft (14.1 m) tall, 4 above deck, 2,204,800 sq ft (204,840 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 2,204,800 sq ft (204,840 m²) of rooms. Room plan canon.
 
 **Look:** A residence block round a garden court, with bikes parked by the door.
 
@@ -345,7 +345,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Homes for the flight school's instructors and their families, beside the school.
 
-57 ft (17.3 m) tall, 5 above deck, 1,212,500 sq ft (112,640 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 1,212,500 sq ft (112,640 m²) of rooms. Room plan canon.
 
 **Look:** A calm apartment block with balconies overlooking the school.
 
@@ -386,7 +386,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** The school library, holding flight manuals and logbooks, with quiet rooms for study.
 
-30 ft (9.2 m) tall, 2 above deck, 399,900 sq ft (37,150 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 399,900 sq ft (37,150 m²) of rooms. Room plan canon.
 
 **Look:** A small teal-trimmed library with tall windows and reading lamps glowing inside.
 
@@ -416,7 +416,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The canteen where flight school staff and trainees eat.
 
-18 ft (5.4 m) tall, 1 above deck, 365,500 sq ft (33,960 m²) of rooms. Room plan proposed.
+18 ft (5.4 m) tall, 1 above deck, 365,500 sq ft (33,960 m²) of rooms. Room plan canon.
 
 **Look:** A long low canteen in orange-trimmed dark panels, with big windows onto a terrace of tables.
 
@@ -444,7 +444,7 @@ Floor at deck level; 18 ft (5.4 m) floor to floor.
 
 **What it is for:** The school's sports field and running track, used for fitness training and games.
 
-46 ft (14 m) tall, open field; a changing pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, open field; a changing pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A green pitch ringed by a red running track and floodlights.
 
@@ -464,7 +464,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The flight school clinic, giving trainees flight medicals and treating injuries from training.
 
-30 ft (9 m) tall, 2 above deck, 282,600 sq ft (26,260 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 282,600 sq ft (26,260 m²) of rooms. Room plan canon.
 
 **Look:** A white clinic with a red edge to its roof and a lit red cross over a glass entrance.
 
@@ -508,7 +508,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The utility plant for the flight school, supplying power, air and water.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 1,036,700 sq ft (96,320 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 1,036,700 sq ft (96,320 m²) of rooms. Room plan canon.
 
 **Look:** A plain louvred box in graphite panels, with yellow service doors and a steam-white plume from its cooling stacks.
 
@@ -570,7 +570,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The flight school's shaft down to the service layer, used for maintenance and deliveries.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 658,200 sq ft (61,150 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 658,200 sq ft (61,150 m²) of rooms. Room plan canon.
 
 **Look:** A square tower of ribbed grey panels with a big goods lift door on each side and pipe ducts climbing its walls.
 
@@ -612,7 +612,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A boarding house in the Flight School where young cadets live during their flight training, with their own rooms and common room.
 
-46 ft (14.1 m) tall, 4 above deck, 1,854,300 sq ft (172,270 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 1,854,300 sq ft (172,270 m²) of rooms. Room plan canon.
 
 **Look:** A cadet house with teal shutters and a lit common room on the ground floor.
 
@@ -651,7 +651,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** An open field in the Flight School used by trainees for drill, fitness and outdoor sports.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A training field of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -670,7 +670,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A boarding house in the Flight School where young cadets live during their flight training, with their own rooms and common room.
 
-46 ft (14.1 m) tall, 4 above deck, 1,450,600 sq ft (134,760 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 1,450,600 sq ft (134,760 m²) of rooms. Room plan canon.
 
 **Look:** A cadet house with teal shutters and a lit common room on the ground floor.
 
@@ -705,7 +705,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** An open field in the Flight School used by trainees for drill, fitness and outdoor sports.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A training field of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -725,7 +725,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A boarding house in the Flight School where young cadets live during their flight training, with their own rooms and common room.
 
-67 ft (20.5 m) tall, 6 above deck, 6,525,800 sq ft (606,270 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 6 above deck, 6,525,800 sq ft (606,270 m²) of rooms. Room plan canon.
 
 **Look:** A cadet house with teal shutters and a lit common room on the ground floor.
 
@@ -757,7 +757,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** An open field in the Flight School used by trainees for drill, fitness and outdoor sports.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A training field of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -776,7 +776,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A boarding house in the Flight School where young cadets live during their flight training, with their own rooms and common room.
 
-67 ft (20.5 m) tall, 6 above deck, 3,408,000 sq ft (316,610 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 6 above deck, 3,408,000 sq ft (316,610 m²) of rooms. Room plan canon.
 
 **Look:** A boarding house with a house crest over its door and a garden behind.
 
@@ -809,7 +809,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** An open field in the Flight School used by trainees for drill, fitness and outdoor sports.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A training field of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -829,7 +829,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A boarding house in the Flight School where young cadets live during their flight training, with their own rooms and common room.
 
-67 ft (20.5 m) tall, 6 above deck, 9,483,800 sq ft (881,070 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 6 above deck, 9,483,800 sq ft (881,070 m²) of rooms. Room plan canon.
 
 **Look:** A three-storey cadet house round a small courtyard.
 
@@ -863,7 +863,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** An open field in the Flight School used by trainees for drill, fitness and outdoor sports.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A training field of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -883,7 +883,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A boarding house in the Flight School where young cadets live during their flight training, with their own rooms and common room.
 
-67 ft (20.5 m) tall, 6 above deck, 1,793,400 sq ft (166,610 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 6 above deck, 1,793,400 sq ft (166,610 m²) of rooms. Room plan canon.
 
 **Look:** A cadet house with teal shutters and a lit common room on the ground floor.
 
@@ -920,7 +920,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** An open field in the Flight School used by trainees for drill, fitness and outdoor sports.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A training field of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -940,7 +940,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A boarding house in the Flight School where young cadets live during their flight training, with their own rooms and common room.
 
-67 ft (20.5 m) tall, 6 above deck, 9,513,400 sq ft (883,830 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 6 above deck, 9,513,400 sq ft (883,830 m²) of rooms. Room plan canon.
 
 **Look:** A cadet house with teal shutters and a lit common room on the ground floor.
 
@@ -973,7 +973,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** An open field in the Flight School used by trainees for drill, fitness and outdoor sports.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A training field of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -993,7 +993,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A boarding house in the Flight School where young cadets live during their flight training, with their own rooms and common room.
 
-46 ft (14.1 m) tall, 4 above deck, 6,254,000 sq ft (581,020 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 6,254,000 sq ft (581,020 m²) of rooms. Room plan canon.
 
 **Look:** A boarding house with a house crest over its door and a garden behind.
 
@@ -1025,7 +1025,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** An open field in the Flight School used by trainees for drill, fitness and outdoor sports.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A training field of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1045,7 +1045,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A boarding house in the Flight School where young cadets live during their flight training, with their own rooms and common room.
 
-46 ft (14.1 m) tall, 4 above deck, 5,486,100 sq ft (509,670 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 5,486,100 sq ft (509,670 m²) of rooms. Room plan canon.
 
 **Look:** A cadet house with teal shutters and a lit common room on the ground floor.
 
@@ -1077,7 +1077,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** An open field in the Flight School used by trainees for drill, fitness and outdoor sports.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A training field of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1096,7 +1096,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A boarding house in the Flight School where young cadets live during their flight training, with their own rooms and common room.
 
-57 ft (17.3 m) tall, 5 above deck, 4,906,900 sq ft (455,860 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 4,906,900 sq ft (455,860 m²) of rooms. Room plan canon.
 
 **Look:** A three-storey cadet house round a small courtyard.
 
@@ -1132,7 +1132,7 @@ Flight and bridge simulators, zero-g tank, centrifuge, public flight arcade
 
 **What it is for:** A hall of 48 full-motion cockpit simulators where pilots practise flying and emergencies safely before flying for real.
 
-74 ft (22.5 m) tall, 2 above deck, 2,820,300 sq ft (262,010 m²) of rooms. Room plan proposed.
+74 ft (22.5 m) tall, 2 above deck, 2,820,300 sq ft (262,010 m²) of rooms. Room plan canon.
 
 **Look:** A tall windowless hall with a row of glowing pod numbers along its side.
 
@@ -1180,7 +1180,7 @@ Floor at 59 ft (18 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A hall where whole squadrons fly linked missions together in simulators to train as a team.
 
-54 ft (16.5 m) tall, 2 above deck, 2,510,400 sq ft (233,220 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 2,510,400 sq ft (233,220 m²) of rooms. Room plan canon.
 
 **Look:** A long dark hall with squadron badges on its doors.
 
@@ -1225,7 +1225,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A full-size simulator of a cruiser bridge, used to train cruiser crews in command, helm and gunnery.
 
-40 ft (12.2 m) tall, 2 above deck, 1,442,400 sq ft (134,000 m²) of rooms. Room plan proposed.
+40 ft (12.2 m) tall, 2 above deck, 1,442,400 sq ft (134,000 m²) of rooms. Room plan canon.
 
 **Look:** A sober grey block with a curved glass front echoing a cruiser's bridge windows.
 
@@ -1259,7 +1259,7 @@ Floor at 26 ft (8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A sealed tank where pilots and crews practise moving and working in zero gravity.
 
-60 ft (18.2 m) tall, 2 above deck, 788,200 sq ft (73,230 m²) of rooms. Room plan proposed.
+60 ft (18.2 m) tall, 2 above deck, 788,200 sq ft (73,230 m²) of rooms. Room plan canon.
 
 **Look:** A tall blank-walled block with a blue glow from small windows into the tank.
 
@@ -1293,7 +1293,7 @@ Floor at 46 ft (14 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A centrifuge that spins pilots to build their tolerance to the high g-forces of combat flying.
 
-47 ft (14.2 m) tall, 2 above deck, 467,400 sq ft (43,420 m²) of rooms. Room plan proposed.
+47 ft (14.2 m) tall, 2 above deck, 467,400 sq ft (43,420 m²) of rooms. Room plan canon.
 
 **Look:** A round-roofed hall with a red light over its door when the centrifuge is spinning.
 
@@ -1327,7 +1327,7 @@ Floor at 33 ft (10 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The control centre that runs and records every simulator session, so instructors can review each flight.
 
-30 ft (9.2 m) tall, 2 above deck, 394,700 sq ft (36,670 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 394,700 sq ft (36,670 m²) of rooms. Room plan canon.
 
 **Look:** A small block with a wall of screens glowing through its front windows.
 
@@ -1359,7 +1359,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Workshops where simulators are repaired and new simulator cockpits are built.
 
-48 ft (14.5 m) tall, 2 above deck, 1,309,800 sq ft (121,690 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,309,800 sq ft (121,690 m²) of rooms. Room plan canon.
 
 **Look:** A grey workshop with a half-built cockpit visible through its open door.
 
@@ -1416,7 +1416,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A public arcade of flight simulators where anyone aboard can try flying a craft for fun.
 
-33 ft (10.2 m) tall, 2 above deck, 598,400 sq ft (55,590 m²) of rooms. Room plan proposed.
+33 ft (10.2 m) tall, 2 above deck, 598,400 sq ft (55,590 m²) of rooms. Room plan canon.
 
 **Look:** A bright, playful building with a lit craft model over its entrance and screens in every window.
 
@@ -1447,7 +1447,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Open lawns between the simulator halls where staff and trainees take breaks outdoors.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A lawn between the simulator halls of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1468,7 +1468,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The canteen and coffee shop for staff and trainees in the simulator halls.
 
-18 ft (5.4 m) tall, 1 above deck, 217,200 sq ft (20,180 m²) of rooms. Room plan proposed.
+18 ft (5.4 m) tall, 1 above deck, 217,200 sq ft (20,180 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey food hall with a glazed dining floor upstairs and kitchen doors and delivery bay at the back.
 
@@ -1496,7 +1496,7 @@ Floor at deck level; 18 ft (5.4 m) floor to floor.
 
 **What it is for:** The data centre whose computers run all the simulators in the precinct.
 
-34 ft (10.5 m) tall, 2 above deck, 787,900 sq ft (73,200 m²) of rooms. Room plan proposed.
+34 ft (10.5 m) tall, 2 above deck, 787,900 sq ft (73,200 m²) of rooms. Room plan canon.
 
 **Look:** A windowless block with cooling fans along its roof.
 
@@ -1552,7 +1552,7 @@ Floor at 20 ft (6 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The utility plant for the simulator halls, supplying power, air and water.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 1,745,200 sq ft (162,140 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 1,745,200 sq ft (162,140 m²) of rooms. Room plan canon.
 
 **Look:** A low ribbed shed with yellow-striped roller doors, a bank of grey transformers behind a mesh fence and pipe bridges running to the street.
 
@@ -1615,7 +1615,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The simulator halls' shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 445,900 sq ft (41,430 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 445,900 sq ft (41,430 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -1660,7 +1660,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An extra simulator building in the Simulator Halls, with more bays for training when the main halls are full.
 
-41 ft (12.5 m) tall, 2 above deck, 2,847,200 sq ft (264,510 m²) of rooms. Room plan proposed.
+41 ft (12.5 m) tall, 2 above deck, 2,847,200 sq ft (264,510 m²) of rooms. Room plan canon.
 
 **Look:** A long grey annex with pod numbers on its doors.
 
@@ -1722,7 +1722,7 @@ Floor at 26 ft (8 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open lawn in the Simulator Halls between the halls, where staff and trainees can sit outside.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A lawn between the halls of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1741,7 +1741,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An extra simulator building in the Simulator Halls, with more bays for training when the main halls are full.
 
-41 ft (12.5 m) tall, 2 above deck, 969,000 sq ft (90,020 m²) of rooms. Room plan proposed.
+41 ft (12.5 m) tall, 2 above deck, 969,000 sq ft (90,020 m²) of rooms. Room plan canon.
 
 **Look:** A plain teal-trimmed simulator shed.
 
@@ -1784,7 +1784,7 @@ Floor at 26 ft (8 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open lawn in the Simulator Halls between the halls, where staff and trainees can sit outside.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A lawn between the halls of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1803,7 +1803,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An extra simulator building in the Simulator Halls, with more bays for training when the main halls are full.
 
-41 ft (12.5 m) tall, 2 above deck, 2,647,000 sq ft (245,920 m²) of rooms. Room plan proposed.
+41 ft (12.5 m) tall, 2 above deck, 2,647,000 sq ft (245,920 m²) of rooms. Room plan canon.
 
 **Look:** A long grey annex with pod numbers on its doors.
 
@@ -1857,7 +1857,7 @@ Floor at 26 ft (8 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open lawn in the Simulator Halls between the halls, where staff and trainees can sit outside.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A lawn between the halls of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1875,7 +1875,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An extra simulator building in the Simulator Halls, with more bays for training when the main halls are full.
 
-41 ft (12.5 m) tall, 2 above deck, 2,035,800 sq ft (189,130 m²) of rooms. Room plan proposed.
+41 ft (12.5 m) tall, 2 above deck, 2,035,800 sq ft (189,130 m²) of rooms. Room plan canon.
 
 **Look:** A simulator annex with a glass lobby.
 
@@ -1930,7 +1930,7 @@ Floor at 26 ft (8 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open lawn in the Simulator Halls between the halls, where staff and trainees can sit outside.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A lawn between the halls of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1949,7 +1949,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An extra simulator building in the Simulator Halls, with more bays for training when the main halls are full.
 
-41 ft (12.5 m) tall, 2 above deck, 2,094,300 sq ft (194,560 m²) of rooms. Room plan proposed.
+41 ft (12.5 m) tall, 2 above deck, 2,094,300 sq ft (194,560 m²) of rooms. Room plan canon.
 
 **Look:** A long grey annex with pod numbers on its doors.
 
@@ -2004,7 +2004,7 @@ Floor at 26 ft (8 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open lawn in the Simulator Halls between the halls, where staff and trainees can sit outside.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A lawn between the halls of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -2023,7 +2023,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An extra simulator building in the Simulator Halls, with more bays for training when the main halls are full.
 
-41 ft (12.5 m) tall, 2 above deck, 2,884,200 sq ft (267,950 m²) of rooms. Room plan proposed.
+41 ft (12.5 m) tall, 2 above deck, 2,884,200 sq ft (267,950 m²) of rooms. Room plan canon.
 
 **Look:** A simulator annex with a glass lobby.
 
@@ -2082,7 +2082,7 @@ Floor at 26 ft (8 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open lawn in the Simulator Halls between the halls, where staff and trainees can sit outside.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A lawn between the halls of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -2100,7 +2100,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An extra simulator building in the Simulator Halls, with more bays for training when the main halls are full.
 
-41 ft (12.5 m) tall, 2 above deck, 3,248,900 sq ft (301,830 m²) of rooms. Room plan proposed.
+41 ft (12.5 m) tall, 2 above deck, 3,248,900 sq ft (301,830 m²) of rooms. Room plan canon.
 
 **Look:** A plain teal-trimmed simulator shed.
 
@@ -2159,7 +2159,7 @@ Floor at 26 ft (8 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open lawn in the Simulator Halls between the halls, where staff and trainees can sit outside.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A lawn between the halls of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -2178,7 +2178,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An extra simulator building in the Simulator Halls, with more bays for training when the main halls are full.
 
-41 ft (12.5 m) tall, 2 above deck, 2,280,900 sq ft (211,900 m²) of rooms. Room plan proposed.
+41 ft (12.5 m) tall, 2 above deck, 2,280,900 sq ft (211,900 m²) of rooms. Room plan canon.
 
 **Look:** A long grey annex with pod numbers on its doors.
 
@@ -2236,7 +2236,7 @@ Floor at 26 ft (8 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open lawn in the Simulator Halls between the halls, where staff and trainees can sit outside.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A lawn between the halls of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -2254,7 +2254,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An extra simulator building in the Simulator Halls, with more bays for training when the main halls are full.
 
-41 ft (12.5 m) tall, 2 above deck, 2,216,100 sq ft (205,880 m²) of rooms. Room plan proposed.
+41 ft (12.5 m) tall, 2 above deck, 2,216,100 sq ft (205,880 m²) of rooms. Room plan canon.
 
 **Look:** A long grey annex with pod numbers on its doors.
 
@@ -2309,7 +2309,7 @@ Floor at 26 ft (8 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open lawn in the Simulator Halls between the halls, where staff and trainees can sit outside.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A lawn between the halls of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -2328,7 +2328,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An extra simulator building in the Simulator Halls, with more bays for training when the main halls are full.
 
-41 ft (12.5 m) tall, 2 above deck, 5,171,700 sq ft (480,470 m²) of rooms. Room plan proposed.
+41 ft (12.5 m) tall, 2 above deck, 5,171,700 sq ft (480,470 m²) of rooms. Room plan canon.
 
 **Look:** A plain teal-trimmed simulator shed.
 
@@ -2387,7 +2387,7 @@ Floor at 26 ft (8 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open lawn in the Simulator Halls between the halls, where staff and trainees can sit outside.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A lawn between the halls of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -2406,7 +2406,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An extra simulator building in the Simulator Halls, with more bays for training when the main halls are full.
 
-41 ft (12.5 m) tall, 2 above deck, 1,443,300 sq ft (134,080 m²) of rooms. Room plan proposed.
+41 ft (12.5 m) tall, 2 above deck, 1,443,300 sq ft (134,080 m²) of rooms. Room plan canon.
 
 **Look:** A long grey annex with pod numbers on its doors.
 
@@ -2455,7 +2455,7 @@ Floor at 26 ft (8 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open lawn in the Simulator Halls between the halls, where staff and trainees can sit outside.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A lawn between the halls of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -2477,7 +2477,7 @@ Town centre: town hall, schools, hospital, market, park, museum
 
 **What it is for:** The town hall of the Pilots' Quarter, home to the local offices that look after its residents and services.
 
-46 ft (13.9 m) tall, 3 above deck, 1,040,800 sq ft (96,690 m²) of rooms. Room plan proposed.
+46 ft (13.9 m) tall, 3 above deck, 1,040,800 sq ft (96,690 m²) of rooms. Room plan canon.
 
 **Look:** A dignified civic building in pale stone with a clock over its door, facing Commons Square.
 
@@ -2509,7 +2509,7 @@ Floor at 18 ft (5.5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The Pilots' Quarter's main square, the meeting place at the heart of the town centre.
 
-46 ft (14 m) tall, open square; a kiosk, 1,720 sq ft (160 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, open square; a kiosk, 1,720 sq ft (160 m²) of rooms. Room plan canon.
 
 **Look:** A lively paved square with a fountain, café tables and a pilot statue in the middle.
 
@@ -2529,7 +2529,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The Quarter's covered market and food hall, where residents do their everyday shopping.
 
-34 ft (10.4 m) tall, 2 above deck, 2,632,200 sq ft (244,540 m²) of rooms. Room plan proposed.
+34 ft (10.4 m) tall, 2 above deck, 2,632,200 sq ft (244,540 m²) of rooms. Room plan canon.
 
 **Look:** A long glass-roofed market hall with striped awnings and the smell of bread at its doors.
 
@@ -2570,7 +2570,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.4 m) floor to floor.
 
 **What it is for:** A street of restaurants and cafés where residents eat out.
 
-30 ft (9 m) tall, 2 above deck, 750,200 sq ft (69,700 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 750,200 sq ft (69,700 m²) of rooms. Room plan canon.
 
 **Look:** A long, lively street front of restaurants with lanterns, awnings and terraces.
 
@@ -2605,7 +2605,7 @@ Floor at 16 ft (5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The primary school for the children of pilots and crews living in the Quarter.
 
-41 ft (12.5 m) tall, 3 above deck, 2,257,600 sq ft (209,740 m²) of rooms. Room plan proposed.
+41 ft (12.5 m) tall, 3 above deck, 2,257,600 sq ft (209,740 m²) of rooms. Room plan canon.
 
 **Look:** A cheerful teal-and-yellow school round a playground.
 
@@ -2639,7 +2639,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The secondary school for the older children of pilots and crews.
 
-54 ft (16.5 m) tall, 4 above deck, 1,726,000 sq ft (160,350 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 4 above deck, 1,726,000 sq ft (160,350 m²) of rooms. Room plan canon.
 
 **Look:** A larger teal-trimmed school with a sports hall and labs.
 
@@ -2676,7 +2676,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** Day care for young children whose parents are on shift.
 
-13 ft (4 m) tall, 1 above deck, 224,600 sq ft (20,870 m²) of rooms. Room plan proposed.
+13 ft (4 m) tall, 1 above deck, 224,600 sq ft (20,870 m²) of rooms. Room plan canon.
 
 **Look:** A low, bright nursery with a fenced garden and big round windows.
 
@@ -2697,7 +2697,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Aerion's main hospital, giving full hospital care to everyone on Deck 5.
 
-100 ft (30.5 m) tall, 7 above deck, 3,798,400 sq ft (352,880 m²) of rooms. Room plan proposed.
+100 ft (30.5 m) tall, 7 above deck, 3,798,400 sq ft (352,880 m²) of rooms. Room plan canon.
 
 **Look:** Aerion's main hospital: a large white building with a red-edged roof, a helipad marked on top and a lit emergency entrance.
 
@@ -2745,7 +2745,7 @@ Floor at 48 ft (14.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The Quarter's family health centre, with doctors, dentists and midwives.
 
-43 ft (13.2 m) tall, 3 above deck, 756,800 sq ft (70,310 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 756,800 sq ft (70,310 m²) of rooms. Room plan canon.
 
 **Look:** A white clinic with a red edge to its roof and a lit red cross over a glass entrance.
 
@@ -2791,7 +2791,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The Quarter's public library, with books, study rooms and a makers' space.
 
-30 ft (9.2 m) tall, 2 above deck, 497,900 sq ft (46,260 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 497,900 sq ft (46,260 m²) of rooms. Room plan canon.
 
 **Look:** A friendly library with big windows, a reading garden and a lit makers' space.
 
@@ -2823,7 +2823,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The museum of Aerion's flight history, showing craft and telling the stories of the strike wings.
 
-49 ft (15 m) tall, 2 above deck, 1,032,800 sq ft (95,950 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1,032,800 sq ft (95,950 m²) of rooms. Room plan canon.
 
 **Look:** A sweeping museum with a curved roof like a wing, glass ends showing craft hanging inside.
 
@@ -2857,7 +2857,7 @@ Floor at 33 ft (10 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** The Quarter's theatre and cinema.
 
-36 ft (11 m) tall, 2 above deck, 461,700 sq ft (42,890 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 461,700 sq ft (42,890 m²) of rooms. Room plan canon.
 
 **Look:** A warm-lit theatre with a marquee of bulbs over its doors.
 
@@ -2890,7 +2890,7 @@ Floor at 20 ft (6 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** The Quarter's main park, where residents walk, play and relax.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A the Quarter's main park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -2913,7 +2913,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The Quarter's sports centre, with a pool, courts and a gym.
 
-43 ft (13.2 m) tall, 2 above deck, 1,007,800 sq ft (93,630 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 2 above deck, 1,007,800 sq ft (93,630 m²) of rooms. Room plan canon.
 
 **Look:** A big sports centre with a glass wall onto the pool and a lit sports hall.
 
@@ -2953,7 +2953,7 @@ Floor at 30 ft (9 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A hotel for families visiting relatives who live in the Pilots' Quarter.
 
-83 ft (25.4 m) tall, 7 above deck, 2,328,100 sq ft (216,290 m²) of rooms. Room plan proposed.
+83 ft (25.4 m) tall, 7 above deck, 2,328,100 sq ft (216,290 m²) of rooms. Room plan canon.
 
 **Look:** A welcoming hotel with balconies and a lit name over its door.
 
@@ -2984,7 +2984,7 @@ Floor at 16 ft (5 m) above the deck; 11 ft (3.4 m) floor to floor.
 
 **What it is for:** The police station for the Pilots' Quarter.
 
-30 ft (9 m) tall, 2 above deck, 321,100 sq ft (29,830 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 321,100 sq ft (29,830 m²) of rooms. Room plan canon.
 
 **Look:** A tidy blue-trimmed police station with a lit blue lamp by the door.
 
@@ -3017,7 +3017,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The fire station for the Pilots' Quarter.
 
-51 ft (15.4 m) tall, 3 above deck, 432,800 sq ft (40,200 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 432,800 sq ft (40,200 m²) of rooms. Room plan canon.
 
 **Look:** A graphite station with tall red roller doors, a lit red stripe along the crew floor and a training tower behind.
 
@@ -3072,7 +3072,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The pod stop on the Keelway serving the Commons.
 
-16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 34,440 sq ft (3,200 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 34,440 sq ft (3,200 m²) of rooms. Room plan canon.
 
 **Look:** A long glass-roofed platform between two pod lanes, with blue edge lights and arrival boards.
 
@@ -3089,7 +3089,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** The utility plant for the Commons, supplying power, air and water.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 2,554,900 sq ft (237,360 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 2,554,900 sq ft (237,360 m²) of rooms. Room plan canon.
 
 **Look:** A windowless plant hall clad in dark corrugated metal, with a row of round air intakes along the top and a lit yellow plant number at each door.
 
@@ -3154,7 +3154,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The Commons' shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 637,100 sq ft (59,190 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 637,100 sq ft (59,190 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -3196,7 +3196,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A block in the Pilots' Commons with shops at street level and flats above, part of the Quarter's busy town centre.
 
-37 ft (11.4 m) tall, 3 above deck, 1,374,700 sq ft (127,710 m²) of rooms. Room plan proposed.
+37 ft (11.4 m) tall, 3 above deck, 1,374,700 sq ft (127,710 m²) of rooms. Room plan canon.
 
 **Look:** A corner block of cafés with planted balconies.
 
@@ -3233,7 +3233,7 @@ Floor at 16 ft (5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Pilots' Commons with seating and greenery, a quiet spot between the streets.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -3255,7 +3255,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A block in the Pilots' Commons with shops at street level and flats above, part of the Quarter's busy town centre.
 
-48 ft (14.6 m) tall, 4 above deck, 822,100 sq ft (76,370 m²) of rooms. Room plan proposed.
+48 ft (14.6 m) tall, 4 above deck, 822,100 sq ft (76,370 m²) of rooms. Room plan canon.
 
 **Look:** Shops with bright awnings and flats with balconies above.
 
@@ -3291,7 +3291,7 @@ Floor at 16 ft (5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Pilots' Commons with seating and greenery, a quiet spot between the streets.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -3312,7 +3312,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A block in the Pilots' Commons with shops at street level and flats above, part of the Quarter's busy town centre.
 
-58 ft (17.8 m) tall, 5 above deck, 1,054,000 sq ft (97,920 m²) of rooms. Room plan proposed.
+58 ft (17.8 m) tall, 5 above deck, 1,054,000 sq ft (97,920 m²) of rooms. Room plan canon.
 
 **Look:** A corner block of cafés with planted balconies.
 
@@ -3348,7 +3348,7 @@ Floor at 16 ft (5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Pilots' Commons with seating and greenery, a quiet spot between the streets.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -3370,7 +3370,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A block in the Pilots' Commons with shops at street level and flats above, part of the Quarter's busy town centre.
 
-48 ft (14.6 m) tall, 4 above deck, 7,072,900 sq ft (657,100 m²) of rooms. Room plan proposed.
+48 ft (14.6 m) tall, 4 above deck, 7,072,900 sq ft (657,100 m²) of rooms. Room plan canon.
 
 **Look:** Shops at street level, flats above with teal window frames.
 
@@ -3408,7 +3408,7 @@ Floor at 16 ft (5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Pilots' Commons with seating and greenery, a quiet spot between the streets.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -3429,7 +3429,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A block in the Pilots' Commons with shops at street level and flats above, part of the Quarter's busy town centre.
 
-48 ft (14.6 m) tall, 4 above deck, 1,879,600 sq ft (174,620 m²) of rooms. Room plan proposed.
+48 ft (14.6 m) tall, 4 above deck, 1,879,600 sq ft (174,620 m²) of rooms. Room plan canon.
 
 **Look:** Shops with bright awnings and flats with balconies above.
 
@@ -3466,7 +3466,7 @@ Floor at 16 ft (5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Pilots' Commons with seating and greenery, a quiet spot between the streets.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -3487,7 +3487,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A block in the Pilots' Commons with shops at street level and flats above, part of the Quarter's busy town centre.
 
-37 ft (11.4 m) tall, 3 above deck, 1,657,500 sq ft (153,980 m²) of rooms. Room plan proposed.
+37 ft (11.4 m) tall, 3 above deck, 1,657,500 sq ft (153,980 m²) of rooms. Room plan canon.
 
 **Look:** Shops at street level, flats above with teal window frames.
 
@@ -3524,7 +3524,7 @@ Floor at 16 ft (5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Pilots' Commons with seating and greenery, a quiet spot between the streets.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -3546,7 +3546,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A block in the Pilots' Commons with shops at street level and flats above, part of the Quarter's busy town centre.
 
-48 ft (14.6 m) tall, 4 above deck, 2,323,000 sq ft (215,810 m²) of rooms. Room plan proposed.
+48 ft (14.6 m) tall, 4 above deck, 2,323,000 sq ft (215,810 m²) of rooms. Room plan canon.
 
 **Look:** Shops at street level, flats above with teal window frames.
 
@@ -3581,7 +3581,7 @@ Floor at 16 ft (5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Pilots' Commons with seating and greenery, a quiet spot between the streets.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -3603,7 +3603,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A small park in the Pilots' Commons with seating and greenery, a quiet spot between the streets.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -3624,7 +3624,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A block in the Pilots' Commons with shops at street level and flats above, part of the Quarter's busy town centre.
 
-37 ft (11.4 m) tall, 3 above deck, 2,525,500 sq ft (234,630 m²) of rooms. Room plan proposed.
+37 ft (11.4 m) tall, 3 above deck, 2,525,500 sq ft (234,630 m²) of rooms. Room plan canon.
 
 **Look:** Shops with bright awnings and flats with balconies above.
 
@@ -3660,7 +3660,7 @@ Floor at 16 ft (5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Pilots' Commons with seating and greenery, a quiet spot between the streets.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -3681,7 +3681,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A block in the Pilots' Commons with shops at street level and flats above, part of the Quarter's busy town centre.
 
-58 ft (17.8 m) tall, 5 above deck, 9,650,100 sq ft (896,520 m²) of rooms. Room plan proposed.
+58 ft (17.8 m) tall, 5 above deck, 9,650,100 sq ft (896,520 m²) of rooms. Room plan canon.
 
 **Look:** Shops with bright awnings and flats with balconies above.
 
@@ -3716,7 +3716,7 @@ Floor at 16 ft (5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Pilots' Commons with seating and greenery, a quiet spot between the streets.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -3738,7 +3738,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A block in the Pilots' Commons with shops at street level and flats above, part of the Quarter's busy town centre.
 
-58 ft (17.8 m) tall, 5 above deck, 1,207,200 sq ft (112,160 m²) of rooms. Room plan proposed.
+58 ft (17.8 m) tall, 5 above deck, 1,207,200 sq ft (112,160 m²) of rooms. Room plan canon.
 
 **Look:** A corner block of cafés with planted balconies.
 
@@ -3774,7 +3774,7 @@ Floor at 16 ft (5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Pilots' Commons with seating and greenery, a quiet spot between the streets.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -3795,7 +3795,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A block in the Pilots' Commons with shops at street level and flats above, part of the Quarter's busy town centre.
 
-37 ft (11.4 m) tall, 3 above deck, 2,548,100 sq ft (236,730 m²) of rooms. Room plan proposed.
+37 ft (11.4 m) tall, 3 above deck, 2,548,100 sq ft (236,730 m²) of rooms. Room plan canon.
 
 **Look:** Shops at street level, flats above with teal window frames.
 
@@ -3918,7 +3918,7 @@ Homes: family apartments, towers, terraces, courtyard homes
 
 **What it is for:** An apartment tower in the Port Homes near the station, giving pilots and crews homes a short walk from the Keelway.
 
-172 ft (52.5 m) tall, 16 above deck, 2,739,800 sq ft (254,540 m²) of rooms. Room plan proposed.
+172 ft (52.5 m) tall, 16 above deck, 2,739,800 sq ft (254,540 m²) of rooms. Room plan canon.
 
 **Look:** A slim apartment tower with lit balconies, a short walk from the station.
 
@@ -3955,7 +3955,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** An apartment tower in the Port Homes near the station, giving pilots and crews homes a short walk from the Keelway.
 
-183 ft (55.7 m) tall, 17 above deck, 2,473,700 sq ft (229,820 m²) of rooms. Room plan proposed.
+183 ft (55.7 m) tall, 17 above deck, 2,473,700 sq ft (229,820 m²) of rooms. Room plan canon.
 
 **Look:** A slim apartment tower with lit balconies, a short walk from the station.
 
@@ -3988,7 +3988,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Family flats around a shared courtyard in the Port Homes, home to pilots' and crews' families.
 
-99 ft (30.1 m) tall, 9 above deck, 2,315,000 sq ft (215,070 m²) of rooms. Room plan proposed.
+99 ft (30.1 m) tall, 9 above deck, 2,315,000 sq ft (215,070 m²) of rooms. Room plan canon.
 
 **Look:** Family flats round a courtyard with a playground.
 
@@ -4025,7 +4025,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Family flats around a shared courtyard in the Port Homes, home to pilots' and crews' families.
 
-67 ft (20.5 m) tall, 6 above deck, 2,802,700 sq ft (260,380 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 6 above deck, 2,802,700 sq ft (260,380 m²) of rooms. Room plan canon.
 
 **Look:** Family flats round a courtyard with a playground.
 
@@ -4059,7 +4059,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Corner shops and a café serving the people who live in Port Homes.
 
-37 ft (11.4 m) tall, 3 above deck, 603,600 sq ft (56,080 m²) of rooms. Room plan proposed.
+37 ft (11.4 m) tall, 3 above deck, 603,600 sq ft (56,080 m²) of rooms. Room plan canon.
 
 **Look:** A small corner block of shops with flats above.
 
@@ -4090,7 +4090,7 @@ Floor at 16 ft (5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** The Port Homes park, with playgrounds and lawns for local families.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A Port Homes park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -4112,7 +4112,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Family flats around a shared courtyard in the Port Homes, home to pilots' and crews' families.
 
-88 ft (26.9 m) tall, 8 above deck, 2,553,200 sq ft (237,200 m²) of rooms. Room plan proposed.
+88 ft (26.9 m) tall, 8 above deck, 2,553,200 sq ft (237,200 m²) of rooms. Room plan canon.
 
 **Look:** A tan block of flats with deep balconies round a garden.
 
@@ -4149,7 +4149,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Two-storey homes built around a shared garden court in the Port Homes, for families who want a house rather than a flat.
 
-21 ft (6.4 m) tall, 2 above deck, 210,600 sq ft (19,560 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 210,600 sq ft (19,560 m²) of rooms. Room plan canon.
 
 **Look:** Two-storey homes in warm tan around a garden court.
 
@@ -4175,7 +4175,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** Two-storey homes built around a shared garden court in the Port Homes, for families who want a house rather than a flat.
 
-21 ft (6.4 m) tall, 2 above deck, 177,600 sq ft (16,500 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 177,600 sq ft (16,500 m²) of rooms. Room plan canon.
 
 **Look:** Two-storey homes in warm tan around a garden court.
 
@@ -4201,7 +4201,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** The primary school for children living in Port Homes.
 
-28 ft (8.5 m) tall, 2 above deck, 1,103,800 sq ft (102,540 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 1,103,800 sq ft (102,540 m²) of rooms. Room plan canon.
 
 **Look:** A low school with a colourful playground and a garden.
 
@@ -4235,7 +4235,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** Row houses in the Port Homes for crew families.
 
-21 ft (6.4 m) tall, 2 above deck, 141,400 sq ft (13,140 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 141,400 sq ft (13,140 m²) of rooms. Room plan canon.
 
 **Look:** A neat row of two-storey houses with front gardens.
 
@@ -4262,7 +4262,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** Row houses in the Port Homes for crew families.
 
-21 ft (6.4 m) tall, 2 above deck, 498,700 sq ft (46,330 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 498,700 sq ft (46,330 m²) of rooms. Room plan canon.
 
 **Look:** A neat row of two-storey houses with front gardens.
 
@@ -4287,7 +4287,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** Row houses in the Port Homes for crew families.
 
-21 ft (6.4 m) tall, 2 above deck, 174,200 sq ft (16,190 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 174,200 sq ft (16,190 m²) of rooms. Room plan canon.
 
 **Look:** Row houses with teal doors and window boxes.
 
@@ -4313,7 +4313,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** Homes for retired pilots, quieter villas at the edge of Port Homes.
 
-12 ft (3.6 m) tall, 1 above deck, 685,400 sq ft (63,670 m²) of rooms. Room plan proposed.
+12 ft (3.6 m) tall, 1 above deck, 685,400 sq ft (63,670 m²) of rooms. Room plan canon.
 
 **Look:** Quiet single-storey villas with gardens at the edge of Port Homes.
 
@@ -4330,7 +4330,7 @@ Floor at deck level; 12 ft (3.6 m) floor to floor.
 
 **What it is for:** The family doctor's clinic for Port Homes.
 
-30 ft (9 m) tall, 2 above deck, 244,600 sq ft (22,720 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 244,600 sq ft (22,720 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey white clinic around a small healing garden, with frosted glass and red signs.
 
@@ -4372,7 +4372,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The utility plant for Port Homes, supplying power, air and water.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 877,200 sq ft (81,500 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 877,200 sq ft (81,500 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey block of perforated metal screens, lit from inside at night so the pumps and pipes show through.
 
@@ -4432,7 +4432,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The Port Homes shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 426,700 sq ft (39,640 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 426,700 sq ft (39,640 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -4474,7 +4474,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A block of flats in the Port Homes for the families of pilots and crews.
 
-57 ft (17.3 m) tall, 5 above deck, 6,003,900 sq ft (557,780 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 6,003,900 sq ft (557,780 m²) of rooms. Room plan canon.
 
 **Look:** A block of flats with teal balconies round a garden.
 
@@ -4512,7 +4512,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Homes built around a shared garden in the Port Homes, where neighbours share a green court.
 
-21 ft (6.4 m) tall, 2 above deck, 145,300 sq ft (13,500 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 145,300 sq ft (13,500 m²) of rooms. Room plan canon.
 
 **Look:** A ring of homes round a court with a big tree.
 
@@ -4538,7 +4538,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A local park in the Port Homes with a playground and lawn for the families living nearby.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A neighbourhood park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -4559,7 +4559,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of terraced houses in the Port Homes for pilots' and crews' families.
 
-21 ft (6.4 m) tall, 2 above deck, 185,800 sq ft (17,260 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 185,800 sq ft (17,260 m²) of rooms. Room plan canon.
 
 **Look:** Terraced homes with bay windows.
 
@@ -4585,7 +4585,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A block of flats in the Port Homes for the families of pilots and crews.
 
-78 ft (23.7 m) tall, 7 above deck, 4,533,000 sq ft (421,130 m²) of rooms. Room plan proposed.
+78 ft (23.7 m) tall, 7 above deck, 4,533,000 sq ft (421,130 m²) of rooms. Room plan canon.
 
 **Look:** An apartment block with a roof garden.
 
@@ -4626,7 +4626,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Homes built around a shared garden in the Port Homes, where neighbours share a green court.
 
-31 ft (9.4 m) tall, 3 above deck, 3,414,400 sq ft (317,210 m²) of rooms. Room plan proposed.
+31 ft (9.4 m) tall, 3 above deck, 3,414,400 sq ft (317,210 m²) of rooms. Room plan canon.
 
 **Look:** Homes round a shared green court.
 
@@ -4651,7 +4651,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A local park in the Port Homes with a playground and lawn for the families living nearby.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A neighbourhood park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -4673,7 +4673,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of terraced houses in the Port Homes for pilots' and crews' families.
 
-21 ft (6.4 m) tall, 2 above deck, 253,500 sq ft (23,550 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 253,500 sq ft (23,550 m²) of rooms. Room plan canon.
 
 **Look:** A row of terraced houses with small front gardens.
 
@@ -4699,7 +4699,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A block of flats in the Port Homes for the families of pilots and crews.
 
-67 ft (20.5 m) tall, 6 above deck, 1,229,000 sq ft (114,180 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 6 above deck, 1,229,000 sq ft (114,180 m²) of rooms. Room plan canon.
 
 **Look:** A block of flats with teal balconies round a garden.
 
@@ -4734,7 +4734,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Homes built around a shared garden in the Port Homes, where neighbours share a green court.
 
-21 ft (6.4 m) tall, 2 above deck, 1,762,600 sq ft (163,750 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 1,762,600 sq ft (163,750 m²) of rooms. Room plan canon.
 
 **Look:** Homes round a shared green court.
 
@@ -4759,7 +4759,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A local park in the Port Homes with a playground and lawn for the families living nearby.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A neighbourhood park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -4780,7 +4780,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of terraced houses in the Port Homes for pilots' and crews' families.
 
-21 ft (6.4 m) tall, 2 above deck, 464,400 sq ft (43,150 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 464,400 sq ft (43,150 m²) of rooms. Room plan canon.
 
 **Look:** A row of terraced houses with small front gardens.
 
@@ -4806,7 +4806,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A block of flats in the Port Homes for the families of pilots and crews.
 
-57 ft (17.3 m) tall, 5 above deck, 9,980,000 sq ft (927,180 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 9,980,000 sq ft (927,180 m²) of rooms. Room plan canon.
 
 **Look:** An apartment block with a roof garden.
 
@@ -4844,7 +4844,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Homes built around a shared garden in the Port Homes, where neighbours share a green court.
 
-21 ft (6.4 m) tall, 2 above deck, 292,000 sq ft (27,130 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 292,000 sq ft (27,130 m²) of rooms. Room plan canon.
 
 **Look:** Low homes with balconies over a garden court.
 
@@ -4872,7 +4872,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A local park in the Port Homes with a playground and lawn for the families living nearby.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A neighbourhood park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -4893,7 +4893,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of terraced houses in the Port Homes for pilots' and crews' families.
 
-21 ft (6.4 m) tall, 2 above deck, 684,100 sq ft (63,550 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 684,100 sq ft (63,550 m²) of rooms. Room plan canon.
 
 **Look:** Terraced homes with bay windows.
 
@@ -4919,7 +4919,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A block of flats in the Port Homes for the families of pilots and crews.
 
-57 ft (17.3 m) tall, 5 above deck, 3,822,500 sq ft (355,120 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 3,822,500 sq ft (355,120 m²) of rooms. Room plan canon.
 
 **Look:** A block of flats with teal balconies round a garden.
 
@@ -4960,7 +4960,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Homes built around a shared garden in the Port Homes, where neighbours share a green court.
 
-21 ft (6.4 m) tall, 2 above deck, 810,000 sq ft (75,250 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 810,000 sq ft (75,250 m²) of rooms. Room plan canon.
 
 **Look:** A ring of homes round a court with a big tree.
 
@@ -4993,7 +4993,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A local park in the Port Homes with a playground and lawn for the families living nearby.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A neighbourhood park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -5014,7 +5014,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of terraced houses in the Port Homes for pilots' and crews' families.
 
-21 ft (6.4 m) tall, 2 above deck, 3,690,800 sq ft (342,890 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 3,690,800 sq ft (342,890 m²) of rooms. Room plan canon.
 
 **Look:** Terraced homes with bay windows.
 
@@ -5043,7 +5043,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A block of flats in the Port Homes for the families of pilots and crews.
 
-67 ft (20.5 m) tall, 6 above deck, 3,316,800 sq ft (308,140 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 6 above deck, 3,316,800 sq ft (308,140 m²) of rooms. Room plan canon.
 
 **Look:** An apartment block with a roof garden.
 
@@ -5078,7 +5078,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Homes built around a shared garden in the Port Homes, where neighbours share a green court.
 
-31 ft (9.4 m) tall, 3 above deck, 4,161,800 sq ft (386,650 m²) of rooms. Room plan proposed.
+31 ft (9.4 m) tall, 3 above deck, 4,161,800 sq ft (386,650 m²) of rooms. Room plan canon.
 
 **Look:** A ring of homes round a court with a big tree.
 
@@ -5132,7 +5132,7 @@ Pilots' Quarter Keelway station (F65), deck teleport hall, Keelway depot
 
 **What it is for:** Pilots' Quarter station, the last stop at the stern end of the Keelway, bringing residents to and from the rest of the deck.
 
-39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 692,200 sq ft (64,310 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 692,200 sq ft (64,310 m²) of rooms. Room plan canon.
 
 **Look:** A tall station hall of white steel arches and glass, with the line colours running along its eaves.
 
@@ -5153,7 +5153,7 @@ Floor at deck level; 39 ft (12 m) floor to floor.
 
 **What it is for:** The square in front of the station where residents meet and set off into the Quarter.
 
-46 ft (14 m) tall, open square; a kiosk, 1,720 sq ft (160 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, open square; a kiosk, 1,720 sq ft (160 m²) of rooms. Room plan canon.
 
 **Look:** A busy square with a departures board, a coffee kiosk and racks of bikes.
 
@@ -5173,7 +5173,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Teleport pads for people linking the Pilots' Quarter with every other deck of the ship: pilots, crews and their families step onto the pad room for their deck and arrive there at once.
 
-59 ft (18 m) tall, 2 above deck, 736,500 sq ft (68,420 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, 2 above deck, 736,500 sq ft (68,420 m²) of rooms. Room plan canon.
 
 **Look:** A tall concrete hall with a row of big lift doors, each with a lit car number above it.
 
@@ -5234,7 +5234,7 @@ Floor at 39 ft (12 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Everyday shops at the station, such as a grocery, for commuters on their way home.
 
-30 ft (9 m) tall, 2 above deck, 534,400 sq ft (49,650 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 534,400 sq ft (49,650 m²) of rooms. Room plan canon.
 
 **Look:** A long glass shopfront by the station, lit late into the evening.
 
@@ -5267,7 +5267,7 @@ Floor at 16 ft (5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The rank where pods and taxis wait to take people from the station to their homes.
 
-16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 151,100 sq ft (14,040 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 151,100 sq ft (14,040 m²) of rooms. Room plan canon.
 
 **Look:** A long glass-roofed platform between two pod lanes, with blue edge lights and arrival boards.
 
@@ -5284,7 +5284,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** The depot at the end of the line where Keelway trains are parked, cleaned and serviced overnight.
 
-54 ft (16.5 m) tall, 2 above deck, 1,913,800 sq ft (177,800 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,913,800 sq ft (177,800 m²) of rooms. Room plan canon.
 
 **Look:** A grey ribbed depot hall with clerestory windows and floodlit aprons.
 
@@ -5338,7 +5338,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A hostel with rooms for visitors to the Pilots' Quarter.
 
-36 ft (10.9 m) tall, 3 above deck, 547,400 sq ft (50,860 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 547,400 sq ft (50,860 m²) of rooms. Room plan canon.
 
 **Look:** A plain, friendly hostel with a lit sign.
 
@@ -5369,7 +5369,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** The utility plant for the station precinct, supplying power, air and water.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 707,000 sq ft (65,680 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 707,000 sq ft (65,680 m²) of rooms. Room plan canon.
 
 **Look:** A low ribbed shed with yellow-striped roller doors, a bank of grey transformers behind a mesh fence and pipe bridges running to the street.
 
@@ -5431,7 +5431,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A garden by the station in the Quarter Station, a green place to wait or meet.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden by the station of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -5453,7 +5453,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden by the station in the Quarter Station, a green place to wait or meet.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden by the station of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -5475,7 +5475,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden by the station in the Quarter Station, a green place to wait or meet.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden by the station of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -5497,7 +5497,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden by the station in the Quarter Station, a green place to wait or meet.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden by the station of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -5519,7 +5519,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden by the station in the Quarter Station, a green place to wait or meet.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden by the station of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -5784,7 +5784,7 @@ Homes: garden apartments, lofts, towers, family courts
 
 **What it is for:** An apartment tower in the Starboard Homes near the station, giving residents homes close to the Keelway.
 
-172 ft (52.5 m) tall, 16 above deck, 2,004,900 sq ft (186,260 m²) of rooms. Room plan proposed.
+172 ft (52.5 m) tall, 16 above deck, 2,004,900 sq ft (186,260 m²) of rooms. Room plan canon.
 
 **Look:** A slender tower with a lit crown, by the station.
 
@@ -5818,7 +5818,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** An apartment tower in the Starboard Homes near the station, giving residents homes close to the Keelway.
 
-183 ft (55.7 m) tall, 17 above deck, 2,227,800 sq ft (206,970 m²) of rooms. Room plan proposed.
+183 ft (55.7 m) tall, 17 above deck, 2,227,800 sq ft (206,970 m²) of rooms. Room plan canon.
 
 **Look:** A slender tower with a lit crown, by the station.
 
@@ -5852,7 +5852,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats with roof gardens in the Starboard Homes, for families who want outdoor space in an apartment.
 
-57 ft (17.3 m) tall, 5 above deck, 1,524,200 sq ft (141,600 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 1,524,200 sq ft (141,600 m²) of rooms. Room plan canon.
 
 **Look:** Flats with planted roof gardens and trailing green balconies.
 
@@ -5890,7 +5890,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Big open lofts for crews who want large, flexible living spaces, built in the style of the hangars.
 
-46 ft (14.1 m) tall, 4 above deck, 862,500 sq ft (80,130 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 862,500 sq ft (80,130 m²) of rooms. Room plan canon.
 
 **Look:** A former-hangar-style block with arched steel roofs and huge loft windows.
 
@@ -5922,7 +5922,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** The Starboard Homes food market where residents buy groceries.
 
-20 ft (6 m) tall, 1 above deck, 370,000 sq ft (34,370 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 370,000 sq ft (34,370 m²) of rooms. Room plan canon.
 
 **Look:** A food market with a sawtooth glass roof.
 
@@ -5946,7 +5946,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** The Starboard Homes green, with lawns and sports courts for residents.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A Starboard Homes green of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -5969,7 +5969,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Flats with roof gardens in the Starboard Homes, for families who want outdoor space in an apartment.
 
-57 ft (17.3 m) tall, 5 above deck, 1,136,900 sq ft (105,620 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 1,136,900 sq ft (105,620 m²) of rooms. Room plan canon.
 
 **Look:** Flats with planted roof gardens and trailing green balconies.
 
@@ -6007,7 +6007,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats with roof gardens in the Starboard Homes, for families who want outdoor space in an apartment.
 
-46 ft (14.1 m) tall, 4 above deck, 795,300 sq ft (73,880 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 795,300 sq ft (73,880 m²) of rooms. Room plan canon.
 
 **Look:** Flats with planted roof gardens and trailing green balconies.
 
@@ -6041,7 +6041,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Small flats for newly graduated pilots and crews starting out on their own.
 
-57 ft (17.3 m) tall, 5 above deck, 1,462,900 sq ft (135,910 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 1,462,900 sq ft (135,910 m²) of rooms. Room plan canon.
 
 **Look:** A compact block of small flats with bright doors.
 
@@ -6079,7 +6079,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Family homes around a shared court in the Starboard Homes, where children can play safely close to home.
 
-21 ft (6.4 m) tall, 2 above deck, 233,500 sq ft (21,700 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 233,500 sq ft (21,700 m²) of rooms. Room plan canon.
 
 **Look:** Family homes round a safe court where children play.
 
@@ -6105,7 +6105,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** Family homes around a shared court in the Starboard Homes, where children can play safely close to home.
 
-21 ft (6.4 m) tall, 2 above deck, 204,400 sq ft (18,990 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 204,400 sq ft (18,990 m²) of rooms. Room plan canon.
 
 **Look:** Family homes round a safe court where children play.
 
@@ -6131,7 +6131,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** The primary school for children living in Starboard Homes.
 
-28 ft (8.5 m) tall, 2 above deck, 1,143,100 sq ft (106,200 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 1,143,100 sq ft (106,200 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey school with big windows and a planted roof.
 
@@ -6165,7 +6165,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** Row houses in the Starboard Homes for pilots' and crews' families.
 
-21 ft (6.4 m) tall, 2 above deck, 141,400 sq ft (13,140 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 141,400 sq ft (13,140 m²) of rooms. Room plan canon.
 
 **Look:** Row houses with planted roofs.
 
@@ -6192,7 +6192,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** Row houses in the Starboard Homes for pilots' and crews' families.
 
-21 ft (6.4 m) tall, 2 above deck, 137,900 sq ft (12,820 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 137,900 sq ft (12,820 m²) of rooms. Room plan canon.
 
 **Look:** Row houses with planted roofs.
 
@@ -6218,7 +6218,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** The family doctor's clinic for Starboard Homes.
 
-30 ft (9 m) tall, 2 above deck, 255,000 sq ft (23,690 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 255,000 sq ft (23,690 m²) of rooms. Room plan canon.
 
 **Look:** A low white building with deep window reveals, a covered ambulance bay and a red stripe at the eaves.
 
@@ -6260,7 +6260,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The utility plant for Starboard Homes, supplying power, air and water.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 1,199,800 sq ft (111,470 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 1,199,800 sq ft (111,470 m²) of rooms. Room plan canon.
 
 **Look:** A windowless plant hall clad in dark corrugated metal, with a row of round air intakes along the top and a lit yellow plant number at each door.
 
@@ -6324,7 +6324,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The Starboard Homes shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 422,600 sq ft (39,260 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 422,600 sq ft (39,260 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -6366,7 +6366,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A block of flats in the Starboard Homes for the families of pilots and crews.
 
-57 ft (17.3 m) tall, 5 above deck, 2,644,900 sq ft (245,720 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 2,644,900 sq ft (245,720 m²) of rooms. Room plan canon.
 
 **Look:** A long block of flats in tan with balconies.
 
@@ -6400,7 +6400,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Homes built around a shared garden in the Starboard Homes, where neighbours share a green court.
 
-21 ft (6.4 m) tall, 2 above deck, 158,300 sq ft (14,710 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 158,300 sq ft (14,710 m²) of rooms. Room plan canon.
 
 **Look:** A ring of homes round a court with a big tree.
 
@@ -6426,7 +6426,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A local park in the Starboard Homes with a playground and lawn for the families living nearby.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A neighbourhood park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -6447,7 +6447,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of terraced houses in the Starboard Homes for pilots' and crews' families.
 
-21 ft (6.4 m) tall, 2 above deck, 173,200 sq ft (16,100 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 173,200 sq ft (16,100 m²) of rooms. Room plan canon.
 
 **Look:** Terraced homes with bay windows.
 
@@ -6473,7 +6473,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A block of flats in the Starboard Homes for the families of pilots and crews.
 
-67 ft (20.5 m) tall, 6 above deck, 1,424,400 sq ft (132,330 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 6 above deck, 1,424,400 sq ft (132,330 m²) of rooms. Room plan canon.
 
 **Look:** A long block of flats in tan with balconies.
 
@@ -6510,7 +6510,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Homes built around a shared garden in the Starboard Homes, where neighbours share a green court.
 
-31 ft (9.4 m) tall, 3 above deck, 368,100 sq ft (34,190 m²) of rooms. Room plan proposed.
+31 ft (9.4 m) tall, 3 above deck, 368,100 sq ft (34,190 m²) of rooms. Room plan canon.
 
 **Look:** A ring of homes round a court with a big tree.
 
@@ -6536,7 +6536,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A local park in the Starboard Homes with a playground and lawn for the families living nearby.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A neighbourhood park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -6557,7 +6557,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of terraced houses in the Starboard Homes for pilots' and crews' families.
 
-21 ft (6.4 m) tall, 2 above deck, 148,100 sq ft (13,760 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 148,100 sq ft (13,760 m²) of rooms. Room plan canon.
 
 **Look:** A row of terraced houses with small front gardens.
 
@@ -6584,7 +6584,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A block of flats in the Starboard Homes for the families of pilots and crews.
 
-67 ft (20.5 m) tall, 6 above deck, 3,927,700 sq ft (364,900 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 6 above deck, 3,927,700 sq ft (364,900 m²) of rooms. Room plan canon.
 
 **Look:** An apartment block with a roof garden.
 
@@ -6618,7 +6618,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Homes built around a shared garden in the Starboard Homes, where neighbours share a green court.
 
-31 ft (9.4 m) tall, 3 above deck, 4,018,000 sq ft (373,290 m²) of rooms. Room plan proposed.
+31 ft (9.4 m) tall, 3 above deck, 4,018,000 sq ft (373,290 m²) of rooms. Room plan canon.
 
 **Look:** A ring of homes round a court with a big tree.
 
@@ -6646,7 +6646,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A local park in the Starboard Homes with a playground and lawn for the families living nearby.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A neighbourhood park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -6667,7 +6667,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of terraced houses in the Starboard Homes for pilots' and crews' families.
 
-21 ft (6.4 m) tall, 2 above deck, 3,832,200 sq ft (356,020 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 3,832,200 sq ft (356,020 m²) of rooms. Room plan canon.
 
 **Look:** A row of terraced houses with small front gardens.
 
@@ -6694,7 +6694,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A block of flats in the Starboard Homes for the families of pilots and crews.
 
-78 ft (23.7 m) tall, 7 above deck, 10,061,400 sq ft (934,740 m²) of rooms. Room plan proposed.
+78 ft (23.7 m) tall, 7 above deck, 10,061,400 sq ft (934,740 m²) of rooms. Room plan canon.
 
 **Look:** A long block of flats in tan with balconies.
 
@@ -6734,7 +6734,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Homes built around a shared garden in the Starboard Homes, where neighbours share a green court.
 
-31 ft (9.4 m) tall, 3 above deck, 4,976,500 sq ft (462,330 m²) of rooms. Room plan proposed.
+31 ft (9.4 m) tall, 3 above deck, 4,976,500 sq ft (462,330 m²) of rooms. Room plan canon.
 
 **Look:** Low homes with balconies over a garden court.
 
@@ -6760,7 +6760,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A local park in the Starboard Homes with a playground and lawn for the families living nearby.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A neighbourhood park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -6782,7 +6782,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of terraced houses in the Starboard Homes for pilots' and crews' families.
 
-21 ft (6.4 m) tall, 2 above deck, 410,600 sq ft (38,150 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 410,600 sq ft (38,150 m²) of rooms. Room plan canon.
 
 **Look:** Terraced homes with bay windows.
 
@@ -6809,7 +6809,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A block of flats in the Starboard Homes for the families of pilots and crews.
 
-57 ft (17.3 m) tall, 5 above deck, 8,812,700 sq ft (818,720 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 8,812,700 sq ft (818,720 m²) of rooms. Room plan canon.
 
 **Look:** An apartment block with a roof garden.
 
@@ -6849,7 +6849,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Homes built around a shared garden in the Starboard Homes, where neighbours share a green court.
 
-31 ft (9.4 m) tall, 3 above deck, 5,496,900 sq ft (510,680 m²) of rooms. Room plan proposed.
+31 ft (9.4 m) tall, 3 above deck, 5,496,900 sq ft (510,680 m²) of rooms. Room plan canon.
 
 **Look:** Homes round a shared green court.
 
@@ -6875,7 +6875,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A local park in the Starboard Homes with a playground and lawn for the families living nearby.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A neighbourhood park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -6896,7 +6896,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of terraced houses in the Starboard Homes for pilots' and crews' families.
 
-21 ft (6.4 m) tall, 2 above deck, 1,243,900 sq ft (115,560 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 1,243,900 sq ft (115,560 m²) of rooms. Room plan canon.
 
 **Look:** Terraced homes with bay windows.
 

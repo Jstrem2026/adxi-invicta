@@ -2,9 +2,9 @@
 
 Deck 6 · Drift Root. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**88 buildings, 31,829 rooms.**
+**90 buildings, 31,829 rooms.**
 
-This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
+This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
 ## P1 · South Lock
 
@@ -14,7 +14,7 @@ Cross-line stop South Lock (canon, F52), entry checks, services and homes for dr
 
 **What it is for:** The cross-line stop South Lock (canon, F52), the way into the Drift Root.
 
-39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 864,200 sq ft (80,290 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 864,200 sq ft (80,290 m²) of rooms. Room plan canon.
 
 **Look:** A tall station hall of white steel arches and glass, with the line colours running along its eaves.
 
@@ -35,7 +35,7 @@ Floor at deck level; 39 ft (12 m) floor to floor.
 
 **What it is for:** Badge and clearance checks for everyone entering the Drift Root (canon Q156: high-level authorisation).
 
-37 ft (11.2 m) tall, 2 above deck, 357,200 sq ft (33,190 m²) of rooms. Room plan proposed.
+37 ft (11.2 m) tall, 2 above deck, 357,200 sq ft (33,190 m²) of rooms. Room plan canon.
 
 **Look:** A heavy grey lock building with yellow-and-black doors and a lit clearance board over the barriers.
 
@@ -70,7 +70,7 @@ Floor at 23 ft (7 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Safety officers who set the safety clearances for every jump (canon Q155).
 
-57 ft (17.4 m) tall, 4 above deck, 555,100 sq ft (51,570 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 555,100 sq ft (51,570 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -101,7 +101,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Fire and rescue for the Drift Root.
 
-51 ft (15.4 m) tall, 3 above deck, 241,700 sq ft (22,460 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 241,700 sq ft (22,460 m²) of rooms. Room plan canon.
 
 **Look:** A compact red-and-graphite station whose bay doors fold up like wings, with the crew floor glazed above.
 
@@ -156,7 +156,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Clinic for the drift crews.
 
-30 ft (9 m) tall, 2 above deck, 171,700 sq ft (15,950 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 171,700 sq ft (15,950 m²) of rooms. Room plan canon.
 
 **Look:** A white clinic with a red edge to its roof and a lit red cross over a glass entrance.
 
@@ -197,7 +197,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Apartment flats for drift engineers and navigators on watch.
 
-46 ft (14.1 m) tall, 4 above deck, 832,500 sq ft (77,340 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 832,500 sq ft (77,340 m²) of rooms. Room plan canon.
 
 **Look:** A crew lodge in steel grey with a lit canteen on the ground floor.
 
@@ -232,7 +232,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A grocer, café and everyday shops.
 
-30 ft (9.2 m) tall, 2 above deck, 199,300 sq ft (18,520 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 199,300 sq ft (18,520 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -275,7 +275,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The South Lock's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 586,300 sq ft (54,470 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 586,300 sq ft (54,470 m²) of rooms. Room plan canon.
 
 **Look:** A plain louvred box in graphite panels, with yellow service doors and a steam-white plume from its cooling stacks.
 
@@ -331,7 +331,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the South Lock: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 225,500 sq ft (20,950 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 225,500 sq ft (20,950 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -376,7 +376,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 491,300 sq ft (45,640 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 491,300 sq ft (45,640 m²) of rooms. Room plan canon.
 
 **Look:** A long block of crew flats over a lit arcade, the pipes of the nearest plant running past at roof level.
 
@@ -410,7 +410,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the South Lock: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -431,7 +431,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the South Lock, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 2,192,000 sq ft (203,640 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 2,192,000 sq ft (203,640 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -473,7 +473,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the South Lock for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 1,035,900 sq ft (96,230 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 1,035,900 sq ft (96,230 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -503,7 +503,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered workshop in the South Lock for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,635,900 sq ft (337,790 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,635,900 sq ft (337,790 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -558,7 +558,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
 
-36 ft (10.9 m) tall, 3 above deck, 1,546,500 sq ft (143,680 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 1,546,500 sq ft (143,680 m²) of rooms. Room plan canon.
 
 **Look:** A long block of crew flats over a lit arcade, the pipes of the nearest plant running past at roof level.
 
@@ -593,7 +593,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the South Lock: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -614,7 +614,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the South Lock, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 790,500 sq ft (73,440 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 790,500 sq ft (73,440 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -657,7 +657,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the South Lock for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 2,250,600 sq ft (209,090 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 2,250,600 sq ft (209,090 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -687,7 +687,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered workshop in the South Lock for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,065,200 sq ft (284,760 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,065,200 sq ft (284,760 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -742,7 +742,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 1,795,100 sq ft (166,770 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 1,795,100 sq ft (166,770 m²) of rooms. Room plan canon.
 
 **Look:** A long block of crew flats over a lit arcade, the pipes of the nearest plant running past at roof level.
 
@@ -776,7 +776,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the South Lock: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -798,7 +798,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the South Lock, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 1,088,600 sq ft (101,130 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 1,088,600 sq ft (101,130 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -841,7 +841,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the South Lock for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 376,400 sq ft (34,970 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 376,400 sq ft (34,970 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -872,7 +872,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered workshop in the South Lock for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 2,146,200 sq ft (199,390 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,146,200 sq ft (199,390 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -927,7 +927,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
 
-36 ft (10.9 m) tall, 3 above deck, 3,510,300 sq ft (326,120 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 3,510,300 sq ft (326,120 m²) of rooms. Room plan canon.
 
 **Look:** Flats in steel-grey and white with a blue light strip along each balcony.
 
@@ -961,7 +961,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the South Lock: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -982,7 +982,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the South Lock, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 3,387,100 sq ft (314,670 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 3,387,100 sq ft (314,670 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -1024,7 +1024,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the South Lock for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 2,590,600 sq ft (240,680 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 2,590,600 sq ft (240,680 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -1055,7 +1055,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered workshop in the South Lock for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 904,700 sq ft (84,050 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 904,700 sq ft (84,050 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -1110,7 +1110,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 2,322,600 sq ft (215,780 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 2,322,600 sq ft (215,780 m²) of rooms. Room plan canon.
 
 **Look:** Flats in steel-grey and white with a blue light strip along each balcony.
 
@@ -1144,7 +1144,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the South Lock: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1166,7 +1166,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the South Lock, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 1,667,400 sq ft (154,910 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 1,667,400 sq ft (154,910 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -1209,7 +1209,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the South Lock for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 1,951,700 sq ft (181,320 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 1,951,700 sq ft (181,320 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -1239,7 +1239,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered workshop in the South Lock for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 2,612,600 sq ft (242,720 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,612,600 sq ft (242,720 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -1294,7 +1294,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 4,929,800 sq ft (458,000 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 4,929,800 sq ft (458,000 m²) of rooms. Room plan canon.
 
 **Look:** Flats in steel-grey and white with a blue light strip along each balcony.
 
@@ -1327,7 +1327,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the South Lock, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 567,600 sq ft (52,730 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 567,600 sq ft (52,730 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -1370,7 +1370,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the South Lock for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 2,407,200 sq ft (223,630 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 2,407,200 sq ft (223,630 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -1400,7 +1400,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered workshop in the South Lock for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 2,946,400 sq ft (273,730 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,946,400 sq ft (273,730 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -1455,7 +1455,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Apartment flats in the South Lock for plant crews and their families, so night-shift workers live a short walk from their work.
 
-36 ft (10.9 m) tall, 3 above deck, 4,654,400 sq ft (432,410 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 4,654,400 sq ft (432,410 m²) of rooms. Room plan canon.
 
 **Look:** Flats in steel-grey and white with a blue light strip along each balcony.
 
@@ -1491,7 +1491,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of South Lock: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -1516,7 +1516,7 @@ Drift plotting, channel survey, navigation archives
 
 **What it is for:** Navigators plot each jump's channel within charted constraints (canon Q155), with the Bridge's Navigation level (Drift Engine plotting, canon).
 
-43 ft (13.2 m) tall, 3 above deck, 1,614,000 sq ft (149,950 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 1,614,000 sq ft (149,950 m²) of rooms. Room plan canon.
 
 **Look:** A dark plotting hall with a glowing star chart table at its centre.
 
@@ -1550,7 +1550,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Measures the channel ahead before and during a jump.
 
-43 ft (13.2 m) tall, 3 above deck, 402,800 sq ft (37,420 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 402,800 sq ft (37,420 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -1581,7 +1581,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Maps, logs and mission data made after the ship left the Void (canon Q157).
 
-30 ft (9 m) tall, 2 above deck, 238,000 sq ft (22,120 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 238,000 sq ft (22,120 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -1612,7 +1612,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Trains and certifies drift engineers and navigators.
 
-33 ft (10.2 m) tall, 2 above deck, 266,100 sq ft (24,720 m²) of rooms. Room plan proposed.
+33 ft (10.2 m) tall, 2 above deck, 266,100 sq ft (24,720 m²) of rooms. Room plan canon.
 
 **Look:** A training block with practice rigs behind big windows.
 
@@ -1647,7 +1647,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The Drift Navigation's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 583,900 sq ft (54,250 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 583,900 sq ft (54,250 m²) of rooms. Room plan canon.
 
 **Look:** A windowless plant hall clad in dark corrugated metal, with a row of round air intakes along the top and a lit yellow plant number at each door.
 
@@ -1706,7 +1706,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Drift Navigation: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 225,700 sq ft (20,960 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 225,700 sq ft (20,960 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -1748,7 +1748,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Offices in the Drift Navigation for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 493,700 sq ft (45,870 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 493,700 sq ft (45,870 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -1779,7 +1779,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the Drift Navigation where apprentices learn the plant around them.
 
-47 ft (14.4 m) tall, 3 above deck, 475,200 sq ft (44,150 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 475,200 sq ft (44,150 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -1812,7 +1812,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small park in the Drift Navigation: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1833,7 +1833,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Drift Navigation for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,856,400 sq ft (172,470 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,856,400 sq ft (172,470 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -1887,7 +1887,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Drift Navigation for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 9,974,700 sq ft (926,680 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 9,974,700 sq ft (926,680 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -1917,7 +1917,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the Drift Navigation where apprentices learn the plant around them.
 
-33 ft (10.2 m) tall, 2 above deck, 419,200 sq ft (38,950 m²) of rooms. Room plan proposed.
+33 ft (10.2 m) tall, 2 above deck, 419,200 sq ft (38,950 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -1950,7 +1950,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small park in the Drift Navigation: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1971,7 +1971,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Drift Navigation for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 4,889,300 sq ft (454,230 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 4,889,300 sq ft (454,230 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -2025,7 +2025,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Drift Navigation for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 1,695,700 sq ft (157,530 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 1,695,700 sq ft (157,530 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -2056,7 +2056,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the Drift Navigation where apprentices learn the plant around them.
 
-33 ft (10.2 m) tall, 2 above deck, 4,864,400 sq ft (451,920 m²) of rooms. Room plan proposed.
+33 ft (10.2 m) tall, 2 above deck, 4,864,400 sq ft (451,920 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -2088,7 +2088,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small park in the Drift Navigation: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -2109,7 +2109,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Drift Navigation for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 3,605,700 sq ft (334,980 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 3,605,700 sq ft (334,980 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -2163,7 +2163,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Drift Navigation for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 1,592,000 sq ft (147,900 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 1,592,000 sq ft (147,900 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -2194,7 +2194,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the Drift Navigation where apprentices learn the plant around them.
 
-47 ft (14.4 m) tall, 3 above deck, 2,226,700 sq ft (206,860 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 2,226,700 sq ft (206,860 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -2227,7 +2227,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small park in the Drift Navigation: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -2248,7 +2248,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Drift Navigation for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 6,762,500 sq ft (628,250 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 6,762,500 sq ft (628,250 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -2307,9 +2307,9 @@ The base of the Drift Engine (canon), its field coils and control
 
 ### P3-01 · Drift Engine Root Hall
 
-**What it is for:** Canon: the base of the Drift Engine, the stern core rooted in Deck 6 that folds a channel ahead of the hull. A jump takes about 30 minutes to spool. Hall size proposed.
+**What it is for:** Canon: the base of the Drift Engine, the stern core rooted in Deck 6 that folds a channel ahead of the hull. A jump takes about 30 minutes to spool. Hall size canon (Jordan, 29 Nov 2026).
 
-1,004 ft (306 m) tall, 2 above deck, 3,620,600 sq ft (336,360 m²) of rooms. Room plan proposed.
+1,004 ft (306 m) tall, 2 above deck, 3,620,600 sq ft (336,360 m²) of rooms. Room plan canon.
 
 **Look:** A cathedral-high hall where the root of the Drift Engine rises into the dark, a slow blue-gold shimmer along it.
 
@@ -2341,7 +2341,7 @@ Floor at 984 ft (300 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Drift engineers spool and run each jump from here, on the Bridge's order.
 
-30 ft (9 m) tall, 2 above deck, 308,800 sq ft (28,690 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 308,800 sq ft (28,690 m²) of rooms. Room plan canon.
 
 **Look:** A steel-grey control block with a band of lit screens behind its glass.
 
@@ -2376,7 +2376,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The coils that shape the drift channel, with their spares.
 
-146 ft (44.5 m) tall, 2 above deck, 878,300 sq ft (81,600 m²) of rooms. Room plan proposed.
+146 ft (44.5 m) tall, 2 above deck, 878,300 sq ft (81,600 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -2423,7 +2423,7 @@ Floor at 131 ft (40 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Repairs for Drift Engine parts.
 
-48 ft (14.5 m) tall, 2 above deck, 524,300 sq ft (48,710 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 524,300 sq ft (48,710 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -2478,7 +2478,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The Drift Engine Root's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 569,900 sq ft (52,950 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 569,900 sq ft (52,950 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey block of perforated metal screens, lit from inside at night so the pumps and pipes show through.
 
@@ -2534,7 +2534,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Drift Engine Root: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 226,400 sq ft (21,040 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 226,400 sq ft (21,040 m²) of rooms. Room plan canon.
 
 **Look:** A square tower of ribbed grey panels with a big goods lift door on each side and pipe ducts climbing its walls.
 
@@ -2579,7 +2579,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A blast berm in the Drift Engine Root: armoured berm round the root hall.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -2596,7 +2596,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Drift Engine Root for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 2,146,200 sq ft (199,390 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,146,200 sq ft (199,390 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -2651,7 +2651,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Drift Engine Root for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 267,000 sq ft (24,810 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 267,000 sq ft (24,810 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -2689,7 +2689,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Drift Engine Root: armoured berm round the root hall.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -2706,7 +2706,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Drift Engine Root for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 8,817,200 sq ft (819,140 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 8,817,200 sq ft (819,140 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -2764,7 +2764,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Drift Engine Root for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 818,200 sq ft (76,010 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 818,200 sq ft (76,010 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -2819,7 +2819,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Drift Engine Root: armoured berm round the root hall.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -2836,7 +2836,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Drift Engine Root for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 4,585,800 sq ft (426,030 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 4,585,800 sq ft (426,030 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -2894,7 +2894,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Drift Engine Root for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 4,186,100 sq ft (388,900 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 4,186,100 sq ft (388,900 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -2948,7 +2948,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Drift Engine Root: armoured berm round the root hall.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -2965,7 +2965,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Drift Engine Root for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 250,700 sq ft (23,290 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 250,700 sq ft (23,290 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -3013,7 +3013,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Drift Engine Root for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,568,300 sq ft (145,700 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,568,300 sq ft (145,700 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -3067,7 +3067,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Drift Engine Root: armoured berm round the root hall.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -3084,7 +3084,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Drift Engine Root for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 4,063,600 sq ft (377,520 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 4,063,600 sq ft (377,520 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -3139,7 +3139,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Drift Engine Root for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,138,000 sq ft (105,720 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,138,000 sq ft (105,720 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -3193,7 +3193,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Drift Engine Root: armoured berm round the root hall.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -3210,7 +3210,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Drift Engine Root for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 5,080,400 sq ft (471,980 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 5,080,400 sq ft (471,980 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -3265,7 +3265,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Drift Engine Root for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 3,025,600 sq ft (281,080 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 3,025,600 sq ft (281,080 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -3319,7 +3319,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Drift Engine Root: armoured berm round the root hall.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -3336,7 +3336,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Drift Engine Root for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 4,545,400 sq ft (422,280 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 4,545,400 sq ft (422,280 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -3386,3 +3386,37 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 | Work bay 13 | 1 | 306,200 sq ft (28,450 m²) | A bay with benches, a vice and a small crane. |
 | Work bay 14 | 1 | 306,200 sq ft (28,450 m²) | A bay with benches, a vice and a small crane. |
 | Mezzanine store | 76 | 1,710 sq ft (159 m²) each | Light parts. |
+
+### P3-27 · Blast Berm 8
+
+**What it is for:** A blast berm in the Drift Engine Root: armoured berm round the root hall.
+
+59 ft (18 m) tall, armoured berm. Room plan canon.
+
+**Look:** A long armoured berm with a lit path along its top.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Armoured berm (open air) | 1 | 55,910 sq ft (5,194 m²) | An armoured berm that keeps a failure in one hall from reaching the next. |
+| Patrol path (open air) | 1 | 13,980 sq ft (1,299 m²) | A path along the top for inspections. |
+
+### P3-28 · Blast Berm 9
+
+**What it is for:** A blast berm in the Drift Engine Root: armoured berm round the root hall.
+
+59 ft (18 m) tall, armoured berm. Room plan canon.
+
+**Look:** A long armoured berm with a lit path along its top.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Armoured berm (open air) | 1 | 58,670 sq ft (5,450 m²) | An armoured berm that keeps a failure in one hall from reaching the next. |
+| Patrol path (open air) | 1 | 14,660 sq ft (1,362 m²) | A path along the top for inspections. |

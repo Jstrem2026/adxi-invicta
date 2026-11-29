@@ -2,9 +2,9 @@
 
 Deck 6 · Reactor Halls. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**174 buildings, 55,752 rooms.**
+**185 buildings, 55,914 rooms.**
 
-This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
+This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
 ## P1 · North Lock
 
@@ -14,7 +14,7 @@ Cross-line stop North Lock (canon, F52), the reactor zone's port entrance: check
 
 **What it is for:** The cross-line stop North Lock (canon, F52), the port-side way into the reactor zone.
 
-39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 864,200 sq ft (80,290 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 864,200 sq ft (80,290 m²) of rooms. Room plan canon.
 
 **Look:** A gunmetal station shed with a long glazed roof over the platforms and a lit name band over the forecourt.
 
@@ -35,7 +35,7 @@ Floor at deck level; 39 ft (12 m) floor to floor.
 
 **What it is for:** Every worker entering the reactor zone passes here: badge and clearance checks, dosimeters issued, and the decontamination lock on the way out.
 
-37 ft (11.2 m) tall, 2 above deck, 395,700 sq ft (36,770 m²) of rooms. Room plan proposed.
+37 ft (11.2 m) tall, 2 above deck, 395,700 sq ft (36,770 m²) of rooms. Room plan canon.
 
 **Look:** A heavy grey lock building with yellow-and-black doors and a lit clearance board over the barriers.
 
@@ -70,7 +70,7 @@ Floor at 23 ft (7 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Safety officers who run the layered monitoring, containment and shutdown procedures (canon Q149).
 
-43 ft (13.2 m) tall, 3 above deck, 435,500 sq ft (40,460 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 435,500 sq ft (40,460 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -101,7 +101,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Trains and certifies reactor operators; only certified operators work the cores (canon workers).
 
-33 ft (10.2 m) tall, 2 above deck, 735,100 sq ft (68,290 m²) of rooms. Room plan proposed.
+33 ft (10.2 m) tall, 2 above deck, 735,100 sq ft (68,290 m²) of rooms. Room plan canon.
 
 **Look:** A training block with full-size control desk simulators.
 
@@ -135,7 +135,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Fire and rescue for the reactor zone, trained for radiation and coolant emergencies.
 
-51 ft (15.4 m) tall, 3 above deck, 245,300 sq ft (22,790 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 245,300 sq ft (22,790 m²) of rooms. Room plan canon.
 
 **Look:** A compact red-and-graphite station whose bay doors fold up like wings, with the crew floor glazed above.
 
@@ -190,7 +190,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Clinic with a radiation unit for the reactor zone.
 
-30 ft (9 m) tall, 2 above deck, 213,400 sq ft (19,830 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 213,400 sq ft (19,830 m²) of rooms. Room plan canon.
 
 **Look:** A white clinic with a red edge to its roof and a lit red cross over a glass entrance.
 
@@ -234,7 +234,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Reactor security: guards the locks and the Void Ore stores.
 
-28 ft (8.5 m) tall, 2 above deck, 154,700 sq ft (14,370 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 154,700 sq ft (14,370 m²) of rooms. Room plan canon.
 
 **Look:** A small post in dark blue panels with a lit blue lamp over the door.
 
@@ -267,7 +267,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The North Lock's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 557,300 sq ft (51,780 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 557,300 sq ft (51,780 m²) of rooms. Room plan canon.
 
 **Look:** A plain louvred box in graphite panels, with yellow service doors and a steam-white plume from its cooling stacks.
 
@@ -323,7 +323,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the North Lock: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 222,800 sq ft (20,700 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 222,800 sq ft (20,700 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -368,7 +368,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A lock yard in the North Lock: open yard for crew carts and drone carriers waiting at the lock.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew carts and drone carriers under floodlights.
 
@@ -387,7 +387,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the North Lock where apprentices learn the plant around them.
 
-33 ft (10.2 m) tall, 2 above deck, 685,000 sq ft (63,640 m²) of rooms. Room plan proposed.
+33 ft (10.2 m) tall, 2 above deck, 685,000 sq ft (63,640 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -420,7 +420,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 221,000 sq ft (20,540 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 221,000 sq ft (20,540 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -451,7 +451,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered store in the North Lock for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,253,800 sq ft (116,480 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,253,800 sq ft (116,480 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -505,7 +505,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A lock yard in the North Lock: open yard for crew carts and drone carriers waiting at the lock.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew carts and drone carriers under floodlights.
 
@@ -524,7 +524,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the North Lock where apprentices learn the plant around them.
 
-47 ft (14.4 m) tall, 3 above deck, 434,900 sq ft (40,400 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 434,900 sq ft (40,400 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -557,7 +557,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 2,970,200 sq ft (275,940 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 2,970,200 sq ft (275,940 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -590,7 +590,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered store in the North Lock for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 2,659,200 sq ft (247,040 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 2,659,200 sq ft (247,040 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -644,7 +644,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A lock yard in the North Lock: open yard for crew carts and drone carriers waiting at the lock.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew carts and drone carriers under floodlights.
 
@@ -663,7 +663,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the North Lock where apprentices learn the plant around them.
 
-47 ft (14.4 m) tall, 3 above deck, 597,800 sq ft (55,530 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 597,800 sq ft (55,530 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -696,7 +696,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 2,305,500 sq ft (214,190 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 2,305,500 sq ft (214,190 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -726,7 +726,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered store in the North Lock for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 560,200 sq ft (52,050 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 560,200 sq ft (52,050 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -780,7 +780,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A lock yard in the North Lock: open yard for crew carts and drone carriers waiting at the lock.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew carts and drone carriers under floodlights.
 
@@ -799,7 +799,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the North Lock where apprentices learn the plant around them.
 
-33 ft (10.2 m) tall, 2 above deck, 1,110,900 sq ft (103,210 m²) of rooms. Room plan proposed.
+33 ft (10.2 m) tall, 2 above deck, 1,110,900 sq ft (103,210 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -832,7 +832,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 4,251,100 sq ft (394,940 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 4,251,100 sq ft (394,940 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -862,7 +862,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered store in the North Lock for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 4,585,800 sq ft (426,030 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 4,585,800 sq ft (426,030 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -919,7 +919,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A lock yard in the North Lock: open yard for crew carts and drone carriers waiting at the lock.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew carts and drone carriers under floodlights.
 
@@ -938,7 +938,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the North Lock where apprentices learn the plant around them.
 
-47 ft (14.4 m) tall, 3 above deck, 2,086,100 sq ft (193,800 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 2,086,100 sq ft (193,800 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -971,7 +971,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 9,267,000 sq ft (860,930 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 9,267,000 sq ft (860,930 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -1001,7 +1001,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered store in the North Lock for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 2,335,600 sq ft (216,980 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 2,335,600 sq ft (216,980 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -1055,7 +1055,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A lock yard in the North Lock: open yard for crew carts and drone carriers waiting at the lock.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew carts and drone carriers under floodlights.
 
@@ -1074,7 +1074,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the North Lock where apprentices learn the plant around them.
 
-47 ft (14.4 m) tall, 3 above deck, 1,160,400 sq ft (107,800 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 1,160,400 sq ft (107,800 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -1107,7 +1107,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 493,200 sq ft (45,820 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 493,200 sq ft (45,820 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -1138,7 +1138,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered store in the North Lock for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 2,800,100 sq ft (260,140 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 2,800,100 sq ft (260,140 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -1192,7 +1192,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A lock yard in the North Lock: open yard for crew carts and drone carriers waiting at the lock.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew carts and drone carriers under floodlights.
 
@@ -1211,7 +1211,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the North Lock where apprentices learn the plant around them.
 
-33 ft (10.2 m) tall, 2 above deck, 4,215,300 sq ft (391,620 m²) of rooms. Room plan proposed.
+33 ft (10.2 m) tall, 2 above deck, 4,215,300 sq ft (391,620 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -1243,7 +1243,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the North Lock for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 7,075,700 sq ft (657,360 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 7,075,700 sq ft (657,360 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -1277,7 +1277,7 @@ The Hex (canon landmark) and the six fusion core halls round it (canon)
 
 **What it is for:** Canon landmark: the six-sided control hall at the centre of the Reactor Halls where all six cores can be seen at once. Reactor engineers run the whole Fusion Reactor from here; Tessera coordinates (canon Q148).
 
-79 ft (24 m) tall, 3 above deck, 1,367,800 sq ft (127,070 m²) of rooms. Room plan proposed.
+79 ft (24 m) tall, 3 above deck, 1,367,800 sq ft (127,070 m²) of rooms. Room plan canon.
 
 **Look:** A six-sided hall of dark steel and glass glowing electric blue from the six cores around it (bible look).
 
@@ -1312,7 +1312,7 @@ Floor at 39 ft (12 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Canon: one of the Fusion Reactor's six Sovereign-class cores (15 TW in all for battle and backup; any four can run the whole ship). A round containment hall round a glowing blue core sphere, its control window facing the Hex. Hall size an assumption.
 
-741 ft (226 m) tall, 2 above deck, 1,482,100 sq ft (137,690 m²) of rooms. Room plan proposed.
+741 ft (226 m) tall, 2 above deck, 1,482,100 sq ft (137,690 m²) of rooms. Room plan canon.
 
 **Look:** A round hall with a glowing blue sphere inside, seen through a tall window facing the Hex; steam vents at its crown.
 
@@ -1344,7 +1344,7 @@ Floor at 722 ft (220 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Canon: one of the Fusion Reactor's six Sovereign-class cores (15 TW in all for battle and backup; any four can run the whole ship). A round containment hall round a glowing blue core sphere, its control window facing the Hex. Hall size an assumption.
 
-741 ft (226 m) tall, 2 above deck, 1,482,100 sq ft (137,690 m²) of rooms. Room plan proposed.
+741 ft (226 m) tall, 2 above deck, 1,482,100 sq ft (137,690 m²) of rooms. Room plan canon.
 
 **Look:** A round hall with a glowing blue sphere inside, seen through a tall window facing the Hex; steam vents at its crown.
 
@@ -1376,7 +1376,7 @@ Floor at 722 ft (220 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Canon: one of the Fusion Reactor's six Sovereign-class cores (15 TW in all for battle and backup; any four can run the whole ship). A round containment hall round a glowing blue core sphere, its control window facing the Hex. Hall size an assumption.
 
-741 ft (226 m) tall, 2 above deck, 1,482,000 sq ft (137,680 m²) of rooms. Room plan proposed.
+741 ft (226 m) tall, 2 above deck, 1,482,000 sq ft (137,680 m²) of rooms. Room plan canon.
 
 **Look:** A round hall with a glowing blue sphere inside, seen through a tall window facing the Hex; steam vents at its crown.
 
@@ -1408,7 +1408,7 @@ Floor at 722 ft (220 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Canon: one of the Fusion Reactor's six Sovereign-class cores (15 TW in all for battle and backup; any four can run the whole ship). A round containment hall round a glowing blue core sphere, its control window facing the Hex. Hall size an assumption.
 
-741 ft (226 m) tall, 2 above deck, 1,482,000 sq ft (137,680 m²) of rooms. Room plan proposed.
+741 ft (226 m) tall, 2 above deck, 1,482,000 sq ft (137,680 m²) of rooms. Room plan canon.
 
 **Look:** A round hall with a glowing blue sphere inside, seen through a tall window facing the Hex; steam vents at its crown.
 
@@ -1440,7 +1440,7 @@ Floor at 722 ft (220 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Canon: one of the Fusion Reactor's six Sovereign-class cores (15 TW in all for battle and backup; any four can run the whole ship). A round containment hall round a glowing blue core sphere, its control window facing the Hex. Hall size an assumption.
 
-741 ft (226 m) tall, 2 above deck, 1,482,000 sq ft (137,680 m²) of rooms. Room plan proposed.
+741 ft (226 m) tall, 2 above deck, 1,482,000 sq ft (137,680 m²) of rooms. Room plan canon.
 
 **Look:** A round hall with a glowing blue sphere inside, seen through a tall window facing the Hex; steam vents at its crown.
 
@@ -1472,7 +1472,7 @@ Floor at 722 ft (220 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Canon: one of the Fusion Reactor's six Sovereign-class cores (15 TW in all for battle and backup; any four can run the whole ship). A round containment hall round a glowing blue core sphere, its control window facing the Hex. Hall size an assumption.
 
-741 ft (226 m) tall, 2 above deck, 1,482,100 sq ft (137,690 m²) of rooms. Room plan proposed.
+741 ft (226 m) tall, 2 above deck, 1,482,100 sq ft (137,690 m²) of rooms. Room plan canon.
 
 **Look:** A round hall with a glowing blue sphere inside, seen through a tall window facing the Hex; steam vents at its crown.
 
@@ -1504,7 +1504,7 @@ Floor at 722 ft (220 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the The Hex: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 203,100 sq ft (18,870 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 203,100 sq ft (18,870 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -1546,7 +1546,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -1567,7 +1567,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -1588,7 +1588,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -1609,7 +1609,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -1630,7 +1630,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -1651,7 +1651,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -1672,7 +1672,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -1693,7 +1693,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -1714,7 +1714,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -1735,7 +1735,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -1756,7 +1756,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -1777,7 +1777,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** An emergency post for The Hex: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
-36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan canon.
 
 **Look:** A compact red-trimmed post with two big appliance doors, a row of roof drone hatches and a lit red and white emergency band.
 
@@ -1815,7 +1815,7 @@ Floor at 23 ft (7 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** An emergency post for The Hex: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
-36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan canon.
 
 **Look:** A low graphite post with red doors, a white-and-red medical stripe and drone hatches glowing along its roof.
 
@@ -1849,15 +1849,134 @@ Floor at 23 ft (7 m) above the deck; 13 ft (4 m) floor to floor.
 | Fitness room | 1 | 430 sq ft (40 m²) | Crews keep fit between calls. |
 | Office | 15 | 420 sq ft (39 m²) each | Rotas, reports and inspections. |
 
+### P2-22 · Blast Berm 10
+
+**What it is for:** A blast berm in the The Hex: armoured berm between the reactor halls.
+
+59 ft (18 m) tall, armoured berm. Room plan canon.
+
+**Look:** A long armoured berm with a lit path along its top.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Armoured berm (open air) | 1 | 4,050,700 sq ft (376,320 m²) | An armoured berm that keeps a failure in one hall from reaching the next. |
+| Patrol path (open air) | 1 | 1,012,700 sq ft (94,080 m²) | A path along the top for inspections. |
+
+### P2-23 · Blast Berm 11
+
+**What it is for:** A blast berm in the The Hex: armoured berm between the reactor halls.
+
+59 ft (18 m) tall, armoured berm. Room plan canon.
+
+**Look:** A long armoured berm with a lit path along its top.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Armoured berm (open air) | 1 | 1,984,000 sq ft (184,320 m²) | An armoured berm that keeps a failure in one hall from reaching the next. |
+| Patrol path (open air) | 1 | 496,000 sq ft (46,080 m²) | A path along the top for inspections. |
+
+### P2-24 · Blast Berm 12
+
+**What it is for:** A blast berm in the The Hex: armoured berm between the reactor halls.
+
+59 ft (18 m) tall, armoured berm. Room plan canon.
+
+**Look:** A long armoured berm with a lit path along its top.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Armoured berm (open air) | 1 | 3,844,000 sq ft (357,120 m²) | An armoured berm that keeps a failure in one hall from reaching the next. |
+| Patrol path (open air) | 1 | 961,000 sq ft (89,280 m²) | A path along the top for inspections. |
+
+### P2-25 · Blast Berm 13
+
+**What it is for:** A blast berm in the The Hex: armoured berm between the reactor halls.
+
+59 ft (18 m) tall, armoured berm. Room plan canon.
+
+**Look:** A long armoured berm with a lit path along its top.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Armoured berm (open air) | 1 | 3,628,700 sq ft (337,120 m²) | An armoured berm that keeps a failure in one hall from reaching the next. |
+| Patrol path (open air) | 1 | 907,200 sq ft (84,280 m²) | A path along the top for inspections. |
+
+### P2-26 · Blast Berm 14
+
+**What it is for:** A blast berm in the The Hex: armoured berm between the reactor halls.
+
+59 ft (18 m) tall, armoured berm. Room plan canon.
+
+**Look:** A long armoured berm with a lit path along its top.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Armoured berm (open air) | 1 | 1,940,900 sq ft (180,320 m²) | An armoured berm that keeps a failure in one hall from reaching the next. |
+| Patrol path (open air) | 1 | 485,200 sq ft (45,080 m²) | A path along the top for inspections. |
+
+### P2-27 · Blast Berm 15
+
+**What it is for:** A blast berm in the The Hex: armoured berm between the reactor halls.
+
+59 ft (18 m) tall, armoured berm. Room plan canon.
+
+**Look:** A long armoured berm with a lit path along its top.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Armoured berm (open air) | 1 | 3,628,700 sq ft (337,120 m²) | An armoured berm that keeps a failure in one hall from reaching the next. |
+| Patrol path (open air) | 1 | 907,200 sq ft (84,280 m²) | A path along the top for inspections. |
+
+### P2-28 · Blast Berm 16
+
+**What it is for:** A blast berm in the The Hex: armoured berm between the reactor halls.
+
+59 ft (18 m) tall, armoured berm. Room plan canon.
+
+**Look:** A long armoured berm with a lit path along its top.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Armoured berm (open air) | 1 | 1,984,000 sq ft (184,320 m²) | An armoured berm that keeps a failure in one hall from reaching the next. |
+| Patrol path (open air) | 1 | 496,000 sq ft (46,080 m²) | A path along the top for inspections. |
+
 ## P3 · Void Reactor
 
 The Void Reactor (canon), Void Ore fuel, time travel and inter-dimensional travel (canon D15)
 
 ### P3-01 · Void Reactor Hall
 
-**What it is for:** Canon: the Void Reactor. It runs on refined Void Ore (a spoonful powers a deck for a year) and carries everyday life for the whole ship, about 150 GW. Hall size proposed.
+**What it is for:** Canon: the Void Reactor. It runs on refined Void Ore (a spoonful powers a deck for a year) and carries everyday life for the whole ship, about 150 GW. Hall size canon (Jordan, 29 Nov 2026).
 
-545 ft (166 m) tall, 2 above deck, 3,335,400 sq ft (309,870 m²) of rooms. Room plan proposed.
+545 ft (166 m) tall, 2 above deck, 3,335,400 sq ft (309,870 m²) of rooms. Room plan canon.
 
 **Look:** A huge dark hall with a quiet violet-blue glow at its heart.
 
@@ -1889,7 +2008,7 @@ Floor at 525 ft (160 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The guarded vault for the refined Void Ore that fuels the reactor, delivered from Ferrum.
 
-20 ft (6 m) tall, 1 above deck, 161,100 sq ft (14,960 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 161,100 sq ft (14,960 m²) of rooms. Room plan canon.
 
 **Look:** A windowless armoured block with one heavy door.
 
@@ -1912,7 +2031,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** Operators running the Void Reactor.
 
-43 ft (13.2 m) tall, 3 above deck, 329,100 sq ft (30,570 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 329,100 sq ft (30,570 m²) of rooms. Room plan canon.
 
 **Look:** A steel-grey control block with a band of lit screens behind its glass.
 
@@ -1949,7 +2068,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Where Void Ore fuel is loaded into the reactor by remote handlers.
 
-146 ft (44.5 m) tall, 2 above deck, 517,000 sq ft (48,030 m²) of rooms. Room plan proposed.
+146 ft (44.5 m) tall, 2 above deck, 517,000 sq ft (48,030 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -1990,9 +2109,9 @@ Floor at 131 ft (40 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 ### P3-05 · Temporal Engine Hall
 
-**What it is for:** The ship's time travel system. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. It sits beside the Void Reactor, which feeds it. How it works is not designed yet; hall name, size and place are proposed.
+**What it is for:** The ship's time travel system. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. It sits beside the Void Reactor, which feeds it. How it works is not designed yet; hall name, size and place are canon (Jordan, 29 Nov 2026).
 
-413 ft (126 m) tall, 2 above deck, 1,151,400 sq ft (106,970 m²) of rooms. Room plan proposed.
+413 ft (126 m) tall, 2 above deck, 1,151,400 sq ft (106,970 m²) of rooms. Room plan canon.
 
 **Look:** A tall sealed hall, its machine hidden behind shielding walls; a faint shimmer at the watch gallery glass.
 
@@ -2022,9 +2141,9 @@ Floor at 394 ft (120 m) above the deck; 20 ft (6 m) floor to floor.
 
 ### P3-06 · Dimensional Gate Hall
 
-**What it is for:** The ship's inter-dimensional travel system, the way between dimensions. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. How it works is not designed yet; hall name, size and place are proposed.
+**What it is for:** The ship's inter-dimensional travel system, the way between dimensions. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. How it works is not designed yet; hall name, size and place are canon (Jordan, 29 Nov 2026).
 
-413 ft (126 m) tall, 2 above deck, 2,132,300 sq ft (198,090 m²) of rooms. Room plan proposed.
+413 ft (126 m) tall, 2 above deck, 2,132,300 sq ft (198,090 m²) of rooms. Room plan canon.
 
 **Look:** A tall sealed hall with a dark ring-shaped machine at its centre under blue field light.
 
@@ -2056,7 +2175,7 @@ Floor at 394 ft (120 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The Void Reactor's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 638,400 sq ft (59,310 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 638,400 sq ft (59,310 m²) of rooms. Room plan canon.
 
 **Look:** A windowless plant hall clad in dark corrugated metal, with a row of round air intakes along the top and a lit yellow plant number at each door.
 
@@ -2117,7 +2236,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Void Reactor: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 221,800 sq ft (20,600 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 221,800 sq ft (20,600 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -2159,7 +2278,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A blast berm in the Void Reactor: armoured berm between the reactor halls.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -2176,7 +2295,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Void Reactor for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 307,500 sq ft (28,570 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 307,500 sq ft (28,570 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -2218,7 +2337,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Void Reactor: armoured berm between the reactor halls.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -2235,7 +2354,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Void Reactor for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 8,430,700 sq ft (783,230 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 8,430,700 sq ft (783,230 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -2292,7 +2411,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Void Reactor: armoured berm between the reactor halls.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -2309,7 +2428,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Void Reactor for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 372,500 sq ft (34,600 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 372,500 sq ft (34,600 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -2357,7 +2476,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Void Reactor: armoured berm between the reactor halls.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -2374,7 +2493,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Void Reactor for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 8,430,700 sq ft (783,230 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 8,430,700 sq ft (783,230 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -2431,7 +2550,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Void Reactor: armoured berm between the reactor halls.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -2448,7 +2567,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Void Reactor for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 2,441,400 sq ft (226,810 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 2,441,400 sq ft (226,810 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -2505,7 +2624,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Void Reactor: armoured berm between the reactor halls.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -2522,7 +2641,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Void Reactor for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,586,800 sq ft (147,420 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,586,800 sq ft (147,420 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -2576,7 +2695,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Void Reactor: armoured berm between the reactor halls.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -2593,7 +2712,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Void Reactor for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 6,099,200 sq ft (566,640 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 6,099,200 sq ft (566,640 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -2649,9 +2768,9 @@ The Dark Matter Drive (canon), engine feeds, teleporting and terraforming (canon
 
 ### P4-01 · Dark Matter Drive Hall
 
-**What it is for:** Canon: the Dark Matter Propulsion Drive. It drives the five main engines at the stern and can feed the ship's grid (canon: the three systems are interchangeable). Hall size proposed.
+**What it is for:** Canon: the Dark Matter Propulsion Drive. It drives the five main engines at the stern and can feed the ship's grid (canon: the three systems are interchangeable). Hall size canon (Jordan, 29 Nov 2026).
 
-676 ft (206 m) tall, 2 above deck, 3,788,000 sq ft (351,910 m²) of rooms. Room plan proposed.
+676 ft (206 m) tall, 2 above deck, 3,788,000 sq ft (351,910 m²) of rooms. Room plan canon.
 
 **Look:** A towering hall with a dark core ringed by blue field coils, its feed ducts leading aft.
 
@@ -2683,7 +2802,7 @@ Floor at 656 ft (200 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Engineers running the drive and talking to the Bridge's helm.
 
-30 ft (9 m) tall, 2 above deck, 223,500 sq ft (20,770 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 223,500 sq ft (20,770 m²) of rooms. Room plan canon.
 
 **Look:** A steel-grey control block with a band of lit screens behind its glass.
 
@@ -2718,7 +2837,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Where the drive's output is split to the five main engines (3 large, 2 small, canon).
 
-146 ft (44.5 m) tall, 2 above deck, 1,057,500 sq ft (98,250 m²) of rooms. Room plan proposed.
+146 ft (44.5 m) tall, 2 above deck, 1,057,500 sq ft (98,250 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -2755,7 +2874,7 @@ Floor at 131 ft (40 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Repairs for drive parts that can be brought out of the hall.
 
-48 ft (14.5 m) tall, 2 above deck, 569,500 sq ft (52,910 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 569,500 sq ft (52,910 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -2808,9 +2927,9 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 ### P4-05 · Teleport Core Hall
 
-**What it is for:** The heart of the ship's teleporting: the core that powers and keeps in step the teleport pads across the ship. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. How it works is not designed yet; hall name, size and place are proposed.
+**What it is for:** The heart of the ship's teleporting: the core that powers and keeps in step the teleport pads across the ship. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. How it works is not designed yet; hall name, size and place are canon (Jordan, 29 Nov 2026).
 
-282 ft (86 m) tall, 2 above deck, 1,782,200 sq ft (165,570 m²) of rooms. Room plan proposed.
+282 ft (86 m) tall, 2 above deck, 1,782,200 sq ft (165,570 m²) of rooms. Room plan canon.
 
 **Look:** A high hall of pale blue light where field columns rise to the ceiling.
 
@@ -2843,9 +2962,9 @@ Floor at 262 ft (80 m) above the deck; 20 ft (6 m) floor to floor.
 
 ### P4-06 · Terraforming Engine Hall
 
-**What it is for:** The ship's planet terraforming system, used to make a planet fit to live on. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. How it works is not designed yet; hall name, size and place are proposed.
+**What it is for:** The ship's planet terraforming system, used to make a planet fit to live on. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. How it works is not designed yet; hall name, size and place are canon (Jordan, 29 Nov 2026).
 
-413 ft (126 m) tall, 2 above deck, 1,771,800 sq ft (164,610 m²) of rooms. Room plan proposed.
+413 ft (126 m) tall, 2 above deck, 1,771,800 sq ft (164,610 m²) of rooms. Room plan canon.
 
 **Look:** A huge hall with sealed tanks and field emitters, lit green and white.
 
@@ -2880,7 +2999,7 @@ Floor at 394 ft (120 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The Drive Halls's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 612,400 sq ft (56,890 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 612,400 sq ft (56,890 m²) of rooms. Room plan canon.
 
 **Look:** A low ribbed shed with yellow-striped roller doors, a bank of grey transformers behind a mesh fence and pipe bridges running to the street.
 
@@ -2947,7 +3066,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Drive Halls: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 228,000 sq ft (21,180 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 228,000 sq ft (21,180 m²) of rooms. Room plan canon.
 
 **Look:** A square tower of ribbed grey panels with a big goods lift door on each side and pipe ducts climbing its walls.
 
@@ -2992,7 +3111,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A blast berm in the Drive Halls: armoured berm between the drive halls.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -3009,7 +3128,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 487,300 sq ft (45,270 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 487,300 sq ft (45,270 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -3062,7 +3181,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Drive Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 4,889,300 sq ft (454,230 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 4,889,300 sq ft (454,230 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -3116,7 +3235,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Drive Halls: armoured berm between the drive halls.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -3133,7 +3252,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 596,900 sq ft (55,450 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 596,900 sq ft (55,450 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -3188,7 +3307,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Drive Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 772,800 sq ft (71,790 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 772,800 sq ft (71,790 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -3242,7 +3361,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Drive Halls: armoured berm between the drive halls.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -3259,7 +3378,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 2,146,200 sq ft (199,390 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,146,200 sq ft (199,390 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -3314,7 +3433,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Drive Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 4,244,300 sq ft (394,310 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 4,244,300 sq ft (394,310 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -3368,7 +3487,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Drive Halls: armoured berm between the drive halls.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -3385,7 +3504,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 2,692,100 sq ft (250,100 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,692,100 sq ft (250,100 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -3440,7 +3559,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Drive Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,321,600 sq ft (122,780 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,321,600 sq ft (122,780 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -3494,7 +3613,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Drive Halls: armoured berm between the drive halls.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -3511,7 +3630,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 4,830,100 sq ft (448,730 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 4,830,100 sq ft (448,730 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -3566,7 +3685,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Drive Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 3,723,000 sq ft (345,880 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 3,723,000 sq ft (345,880 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -3620,7 +3739,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Drive Halls: armoured berm between the drive halls.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -3637,7 +3756,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 5,657,600 sq ft (525,610 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 5,657,600 sq ft (525,610 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -3692,7 +3811,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Drive Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 768,300 sq ft (71,370 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 768,300 sq ft (71,370 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -3746,7 +3865,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A blast berm in the Drive Halls: armoured berm between the drive halls.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -3759,6 +3878,40 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 | Armoured berm (open air) | 1 | 3,553,700 sq ft (330,150 m²) | An armoured berm that keeps a failure in one hall from reaching the next. |
 | Patrol path (open air) | 1 | 888,100 sq ft (82,500 m²) | A path along the top for inspections. |
 
+### P4-28 · Blast Berm 17
+
+**What it is for:** A blast berm in the Drive Halls: armoured berm between the reactor halls.
+
+59 ft (18 m) tall, armoured berm. Room plan canon.
+
+**Look:** A long armoured berm with a lit path along its top.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Armoured berm (open air) | 1 | 55,910 sq ft (5,194 m²) | An armoured berm that keeps a failure in one hall from reaching the next. |
+| Patrol path (open air) | 1 | 13,980 sq ft (1,299 m²) | A path along the top for inspections. |
+
+### P4-29 · Blast Berm 18
+
+**What it is for:** A blast berm in the Drive Halls: armoured berm between the reactor halls.
+
+59 ft (18 m) tall, armoured berm. Room plan canon.
+
+**Look:** A long armoured berm with a lit path along its top.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Armoured berm (open air) | 1 | 58,650 sq ft (5,449 m²) | An armoured berm that keeps a failure in one hall from reaching the next. |
+| Patrol path (open air) | 1 | 14,670 sq ft (1,363 m²) | A path along the top for inspections. |
+
 ## P5 · Reactor Station
 
 Keelway stop Reactor Halls (canon, F65), the stern lock, coolant plant
@@ -3767,7 +3920,7 @@ Keelway stop Reactor Halls (canon, F65), the stern lock, coolant plant
 
 **What it is for:** The Keelway's last stop, Reactor Halls (canon, F65), the stern way into the reactor zone.
 
-39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 469,700 sq ft (43,640 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 469,700 sq ft (43,640 m²) of rooms. Room plan canon.
 
 **Look:** A tall station hall of white steel arches and glass, with the line colours running along its eaves.
 
@@ -3788,7 +3941,7 @@ Floor at deck level; 39 ft (12 m) floor to floor.
 
 **What it is for:** The stern way into the reactor zone: badge and clearance checks, dosimeters, decontamination.
 
-37 ft (11.2 m) tall, 2 above deck, 345,100 sq ft (32,060 m²) of rooms. Room plan proposed.
+37 ft (11.2 m) tall, 2 above deck, 345,100 sq ft (32,060 m²) of rooms. Room plan canon.
 
 **Look:** A heavy grey lock building with yellow-and-black doors and a lit clearance board over the barriers.
 
@@ -3823,7 +3976,7 @@ Floor at 23 ft (7 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Pumps and heat exchangers that carry the cores' heat to the Twin Vent Pods' radiators (canon) and, in battle, to the keel water tanks.
 
-146 ft (44.5 m) tall, 2 above deck, 1,210,800 sq ft (112,490 m²) of rooms. Room plan proposed.
+146 ft (44.5 m) tall, 2 above deck, 1,210,800 sq ft (112,490 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -3877,7 +4030,7 @@ Floor at 131 ft (40 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Fire and rescue post at the stern end of the reactor zone.
 
-36 ft (11 m) tall, 2 above deck, 254,700 sq ft (23,660 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 254,700 sq ft (23,660 m²) of rooms. Room plan canon.
 
 **Look:** A low graphite post with red doors, a white-and-red medical stripe and drone hatches glowing along its roof.
 
@@ -3915,7 +4068,7 @@ Floor at 23 ft (7 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The Reactor Station's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 562,000 sq ft (52,210 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 562,000 sq ft (52,210 m²) of rooms. Room plan canon.
 
 **Look:** A low ribbed shed with yellow-striped roller doors, a bank of grey transformers behind a mesh fence and pipe bridges running to the street.
 
@@ -3971,7 +4124,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Reactor Station: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 211,500 sq ft (19,650 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 211,500 sq ft (19,650 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -4013,7 +4166,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A blast berm in the Reactor Station: armoured berm between the stern lock and the plant.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -4030,7 +4183,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Reactor Station for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 6,811,800 sq ft (632,830 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 6,811,800 sq ft (632,830 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -4084,7 +4237,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reactor Station for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 7,740,600 sq ft (719,130 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 7,740,600 sq ft (719,130 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -4139,7 +4292,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Reactor Station for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 450,500 sq ft (41,850 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 450,500 sq ft (41,850 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -4173,7 +4326,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A blast berm in the Reactor Station: armoured berm between the stern lock and the plant.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -4190,7 +4343,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Reactor Station for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 4,585,800 sq ft (426,030 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 4,585,800 sq ft (426,030 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -4244,7 +4397,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reactor Station for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 1,653,000 sq ft (153,570 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,653,000 sq ft (153,570 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -4299,7 +4452,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Reactor Station for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 1,916,300 sq ft (178,030 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 1,916,300 sq ft (178,030 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -4330,7 +4483,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A blast berm in the Reactor Station: armoured berm between the stern lock and the plant.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -4347,7 +4500,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Reactor Station for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,216,100 sq ft (112,980 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,216,100 sq ft (112,980 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -4401,7 +4554,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reactor Station for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 6,597,800 sq ft (612,960 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 6,597,800 sq ft (612,960 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -4456,7 +4609,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Reactor Station for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 1,235,800 sq ft (114,810 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 1,235,800 sq ft (114,810 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -4487,7 +4640,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A blast berm in the Reactor Station: armoured berm between the stern lock and the plant.
 
-59 ft (18 m) tall, armoured berm. Room plan proposed.
+59 ft (18 m) tall, armoured berm. Room plan canon.
 
 **Look:** A long armoured berm with a lit path along its top.
 
@@ -4504,7 +4657,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Reactor Station for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 5,670,900 sq ft (526,850 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 5,670,900 sq ft (526,850 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -4558,7 +4711,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reactor Station for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 928,100 sq ft (86,220 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 928,100 sq ft (86,220 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -4613,7 +4766,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Reactor Station: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -4634,7 +4787,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Reactor Station: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -4655,7 +4808,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** An emergency post for Reactor Station: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
-36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan canon.
 
 **Look:** A compact red-trimmed post with two big appliance doors, a row of roof drone hatches and a lit red and white emergency band.
 
@@ -4697,7 +4850,7 @@ Workshops, stores, labs and lodges for the reactor crews, beside the Core Plaza
 
 **What it is for:** Machine shops for reactor parts that can be worked on outside the halls.
 
-48 ft (14.5 m) tall, 2 above deck, 972,700 sq ft (90,370 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 972,700 sq ft (90,370 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -4752,7 +4905,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Spare parts for the cores, the Void Reactor and the Drive.
 
-113 ft (34.5 m) tall, 2 above deck, 1,099,900 sq ft (102,180 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 1,099,900 sq ft (102,180 m²) of rooms. Room plan canon.
 
 **Look:** A huge windowless store with numbered doors and drones moving along its roof rails.
 
@@ -4810,7 +4963,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Engineers who study the cores' behaviour; what Void Ore is remains unknown (canon Q154).
 
-30 ft (9 m) tall, 2 above deck, 376,700 sq ft (34,990 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 376,700 sq ft (34,990 m²) of rooms. Room plan canon.
 
 **Look:** A clean white lab block with fume stacks on the roof.
 
@@ -4843,7 +4996,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Apartment flats for operators who work the long shifts.
 
-36 ft (10.9 m) tall, 3 above deck, 1,121,100 sq ft (104,150 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 1,121,100 sq ft (104,150 m²) of rooms. Room plan canon.
 
 **Look:** A crew lodge in steel grey with a lit canteen on the ground floor.
 
@@ -4877,7 +5030,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Canteen for the reactor crews.
 
-31 ft (9.6 m) tall, 2 above deck, 346,000 sq ft (32,140 m²) of rooms. Room plan proposed.
+31 ft (9.6 m) tall, 2 above deck, 346,000 sq ft (32,140 m²) of rooms. Room plan canon.
 
 **Look:** A long low canteen in orange-trimmed dark panels, with big windows onto a terrace of tables.
 
@@ -4916,7 +5069,7 @@ Floor at 18 ft (5.4 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The Reactor Services's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 549,600 sq ft (51,060 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 549,600 sq ft (51,060 m²) of rooms. Room plan canon.
 
 **Look:** A windowless plant hall clad in dark corrugated metal, with a row of round air intakes along the top and a lit yellow plant number at each door.
 
@@ -4974,7 +5127,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Reactor Services: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 203,100 sq ft (18,870 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 203,100 sq ft (18,870 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -5016,7 +5169,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Apartment flats in the Reactor Services for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 1,008,400 sq ft (93,680 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 1,008,400 sq ft (93,680 m²) of rooms. Room plan canon.
 
 **Look:** A long block of crew flats over a lit arcade, the pipes of the nearest plant running past at roof level.
 
@@ -5049,7 +5202,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reactor Services for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 725,500 sq ft (67,400 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 725,500 sq ft (67,400 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -5104,7 +5257,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Reactor Services, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 4,641,900 sq ft (431,240 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 4,641,900 sq ft (431,240 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -5146,7 +5299,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Reactor Services for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 310,800 sq ft (28,880 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 310,800 sq ft (28,880 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -5177,7 +5330,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small park in the Reactor Services: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -5198,7 +5351,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Reactor Services for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 432,400 sq ft (40,170 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 432,400 sq ft (40,170 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -5248,7 +5401,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Apartment flats in the Reactor Services for plant crews and their families, so night-shift workers live a short walk from their work.
 
-36 ft (10.9 m) tall, 3 above deck, 6,973,800 sq ft (647,890 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 6,973,800 sq ft (647,890 m²) of rooms. Room plan canon.
 
 **Look:** Flats in steel-grey and white with a blue light strip along each balcony.
 
@@ -5281,7 +5434,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reactor Services for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 2,036,200 sq ft (189,170 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,036,200 sq ft (189,170 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -5336,7 +5489,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Reactor Services, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 485,200 sq ft (45,070 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 485,200 sq ft (45,070 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -5378,7 +5531,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Reactor Services for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 2,369,600 sq ft (220,140 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 2,369,600 sq ft (220,140 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -5409,7 +5562,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small park in the Reactor Services: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -5431,7 +5584,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Reactor Services for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 3,369,500 sq ft (313,040 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 3,369,500 sq ft (313,040 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -5485,7 +5638,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Apartment flats in the Reactor Services for plant crews and their families, so night-shift workers live a short walk from their work.
 
-36 ft (10.9 m) tall, 3 above deck, 730,800 sq ft (67,900 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 730,800 sq ft (67,900 m²) of rooms. Room plan canon.
 
 **Look:** Flats in steel-grey and white with a blue light strip along each balcony.
 
@@ -5524,7 +5677,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reactor Services for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 1,177,900 sq ft (109,430 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,177,900 sq ft (109,430 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -5579,7 +5732,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Reactor Services: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -5600,7 +5753,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Reactor Services: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -5617,6 +5770,116 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 | Pod lane (open air) | 1 | 4,960 sq ft (461 m²) | The lane where pods pull in, stop at the platform and pull away. |
 | Stop forecourt (open air) | 1 | 4,960 sq ft (461 m²) | Paved ground where workers walk in from the streets and building doors around. |
 
+### P6-24 · Works Shed 10
+
+**What it is for:** A covered workshop in the Reactor Services for smaller jobs that don't need a full hall.
+
+48 ft (14.5 m) tall, 2 above deck, 618,200 sq ft (57,430 m²) of rooms. Room plan canon.
+
+**Look:** A grey works shed with a yellow dock edge.
+
+#### Level 1 · Hall floor
+
+Floor at deck level; 33 ft (10 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Work bay 1 | 1 | 37,560 sq ft (3,490 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 2 | 1 | 37,520 sq ft (3,485 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 3 | 1 | 37,560 sq ft (3,489 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 4 | 1 | 37,580 sq ft (3,491 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 5 | 1 | 37,460 sq ft (3,480 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 6 | 1 | 37,590 sq ft (3,492 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 7 | 1 | 37,590 sq ft (3,492 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 8 | 1 | 37,490 sq ft (3,483 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 9 | 1 | 37,520 sq ft (3,486 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 10 | 1 | 37,580 sq ft (3,491 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 11 | 1 | 37,600 sq ft (3,493 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 12 | 1 | 37,630 sq ft (3,496 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 13 | 1 | 37,550 sq ft (3,489 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 14 | 1 | 37,460 sq ft (3,481 m²) | A bay with benches, a vice and a small crane. |
+| Tool crib | 1 | 660 sq ft (61 m²) | Tools signed out to fitters. |
+| Locker room | 1 | 960 sq ft (89 m²) | Lockers and changing benches for staff arriving for their shift. |
+| Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
+| Bench room | 27 | 1,620 sq ft (151 m²) each | Benches. |
+
+#### Level 2 · Gallery floor
+
+Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Work bay 1 | 1 | 37,560 sq ft (3,490 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 2 | 1 | 37,520 sq ft (3,485 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 3 | 1 | 37,560 sq ft (3,489 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 4 | 1 | 37,580 sq ft (3,491 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 5 | 1 | 37,460 sq ft (3,480 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 6 | 1 | 37,590 sq ft (3,492 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 7 | 1 | 37,590 sq ft (3,492 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 8 | 1 | 37,490 sq ft (3,483 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 9 | 1 | 37,520 sq ft (3,486 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 10 | 1 | 37,580 sq ft (3,491 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 11 | 1 | 37,600 sq ft (3,493 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 12 | 1 | 37,630 sq ft (3,496 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 13 | 1 | 37,550 sq ft (3,489 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 14 | 1 | 37,460 sq ft (3,481 m²) | A bay with benches, a vice and a small crane. |
+| Mezzanine store | 22 | 2,100 sq ft (195 m²) each | Light parts. |
+
+### P6-25 · Works Shed 11
+
+**What it is for:** A covered workshop in the Reactor Services for smaller jobs that don't need a full hall.
+
+48 ft (14.5 m) tall, 2 above deck, 1,907,500 sq ft (177,210 m²) of rooms. Room plan canon.
+
+**Look:** A plain steel shed with roller doors.
+
+#### Level 1 · Hall floor
+
+Floor at deck level; 33 ft (10 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Work bay 1 | 1 | 126,400 sq ft (11,740 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 2 | 1 | 126,300 sq ft (11,730 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 3 | 1 | 126,300 sq ft (11,740 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 4 | 1 | 126,200 sq ft (11,720 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 5 | 1 | 126,300 sq ft (11,740 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 6 | 1 | 126,300 sq ft (11,730 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 7 | 1 | 126,400 sq ft (11,740 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 8 | 1 | 126,300 sq ft (11,730 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 9 | 1 | 126,300 sq ft (11,740 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 10 | 1 | 126,600 sq ft (11,760 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 11 | 1 | 126,300 sq ft (11,740 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 12 | 1 | 126,300 sq ft (11,730 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 13 | 1 | 126,200 sq ft (11,720 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 14 | 1 | 126,300 sq ft (11,740 m²) | A bay with benches, a vice and a small crane. |
+| Tool crib | 1 | 660 sq ft (61 m²) | Tools signed out to fitters. |
+| Locker room | 1 | 960 sq ft (89 m²) | Lockers and changing benches for staff arriving for their shift. |
+| Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
+| Bench room | 39 | 1,720 sq ft (160 m²) each | Benches. |
+
+#### Level 2 · Gallery floor
+
+Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Work bay 1 | 1 | 126,400 sq ft (11,740 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 2 | 1 | 126,300 sq ft (11,730 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 3 | 1 | 126,300 sq ft (11,740 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 4 | 1 | 126,200 sq ft (11,720 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 5 | 1 | 126,300 sq ft (11,740 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 6 | 1 | 126,300 sq ft (11,730 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 7 | 1 | 126,400 sq ft (11,740 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 8 | 1 | 126,300 sq ft (11,730 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 9 | 1 | 126,300 sq ft (11,740 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 10 | 1 | 126,600 sq ft (11,760 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 11 | 1 | 126,300 sq ft (11,740 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 12 | 1 | 126,300 sq ft (11,730 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 13 | 1 | 126,200 sq ft (11,720 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 14 | 1 | 126,300 sq ft (11,740 m²) | A bay with benches, a vice and a small crane. |
+| Mezzanine store | 40 | 1,740 sq ft (161 m²) each | Light parts. |
+
 ## P7 · Operators' Row
 
 Homes, shops and a clinic for the reactor zone's operators
@@ -5625,7 +5888,7 @@ Homes, shops and a clinic for the reactor zone's operators
 
 **What it is for:** A grocer, café and everyday shops.
 
-30 ft (9.2 m) tall, 2 above deck, 264,900 sq ft (24,610 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 264,900 sq ft (24,610 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -5668,7 +5931,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A neighbourhood clinic and pharmacy.
 
-30 ft (9 m) tall, 2 above deck, 201,500 sq ft (18,720 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 201,500 sq ft (18,720 m²) of rooms. Room plan canon.
 
 **Look:** A white clinic with a red edge to its roof and a lit red cross over a glass entrance.
 
@@ -5708,7 +5971,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Operators' Row: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 209,700 sq ft (19,480 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 209,700 sq ft (19,480 m²) of rooms. Room plan canon.
 
 **Look:** A square tower of ribbed grey panels with a big goods lift door on each side and pipe ducts climbing its walls.
 
@@ -5750,7 +6013,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An apartment block in the Operators' Row with one- to three-bedroom flats for engineers, plant operators and their families.
 
-46 ft (14.1 m) tall, 4 above deck, 5,892,900 sq ft (547,470 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 5,892,900 sq ft (547,470 m²) of rooms. Room plan canon.
 
 **Look:** A tall block of family flats with teal balconies and a lit lobby.
 
@@ -5784,7 +6047,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Offices in the Operators' Row for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 709,200 sq ft (65,890 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 709,200 sq ft (65,890 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -5815,7 +6078,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Family homes round a shared inner garden in the Operators' Row, quieter homes away from the plant halls.
 
-31 ft (9.4 m) tall, 3 above deck, 4,861,700 sq ft (451,670 m²) of rooms. Room plan proposed.
+31 ft (9.4 m) tall, 3 above deck, 4,861,700 sq ft (451,670 m²) of rooms. Room plan canon.
 
 **Look:** Homes round a shared garden court lit by grow-lamps.
 
@@ -5840,7 +6103,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A covered workshop in the Operators' Row for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 2,258,600 sq ft (209,830 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,258,600 sq ft (209,830 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -5895,7 +6158,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A small park in the Operators' Row: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -5917,7 +6180,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Operators' Row, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 1,393,000 sq ft (129,410 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 1,393,000 sq ft (129,410 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -5960,7 +6223,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** An apartment block in the Operators' Row with one- to three-bedroom flats for engineers, plant operators and their families.
 
-57 ft (17.3 m) tall, 5 above deck, 12,100,300 sq ft (1,124,160 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 12,100,300 sq ft (1,124,160 m²) of rooms. Room plan canon.
 
 **Look:** A tall block of family flats with teal balconies and a lit lobby.
 
@@ -5993,7 +6256,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Offices in the Operators' Row for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 1,027,500 sq ft (95,460 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 1,027,500 sq ft (95,460 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -6024,7 +6287,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Family homes round a shared inner garden in the Operators' Row, quieter homes away from the plant halls.
 
-21 ft (6.4 m) tall, 2 above deck, 2,955,600 sq ft (274,580 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 2,955,600 sq ft (274,580 m²) of rooms. Room plan canon.
 
 **Look:** Homes round a shared garden court lit by grow-lamps.
 
@@ -6049,7 +6312,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A covered workshop in the Operators' Row for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 229,700 sq ft (21,340 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 229,700 sq ft (21,340 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -6104,7 +6367,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A small park in the Operators' Row: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -6126,7 +6389,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Operators' Row, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 831,800 sq ft (77,280 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 831,800 sq ft (77,280 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -6169,7 +6432,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** An apartment block in the Operators' Row with one- to three-bedroom flats for engineers, plant operators and their families.
 
-57 ft (17.3 m) tall, 5 above deck, 11,399,000 sq ft (1,059,010 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 11,399,000 sq ft (1,059,010 m²) of rooms. Room plan canon.
 
 **Look:** A tall block of family flats with teal balconies and a lit lobby.
 
@@ -6203,7 +6466,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Offices in the Operators' Row for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 1,752,600 sq ft (162,820 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 1,752,600 sq ft (162,820 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -6234,7 +6497,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Family homes round a shared inner garden in the Operators' Row, quieter homes away from the plant halls.
 
-21 ft (6.4 m) tall, 2 above deck, 4,859,900 sq ft (451,500 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 4,859,900 sq ft (451,500 m²) of rooms. Room plan canon.
 
 **Look:** Homes round a shared garden court lit by grow-lamps.
 
@@ -6259,7 +6522,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A covered workshop in the Operators' Row for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 583,700 sq ft (54,230 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 583,700 sq ft (54,230 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -6310,7 +6573,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A small park in the Operators' Row: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -6332,7 +6595,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Operators' Row, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 580,000 sq ft (53,880 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 580,000 sq ft (53,880 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 

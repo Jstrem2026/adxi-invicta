@@ -2,9 +2,9 @@
 
 Deck 6 · Core Plaza. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**56 buildings, 5,649 rooms.**
+**58 buildings, 5,655 rooms.**
 
-This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
+This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
 ## P1 · Governor's Quarter
 
@@ -12,9 +12,9 @@ Governor's Hall (canon), City Council, Deck Chief Engineer, records
 
 ### P1-01 · Governor's Hall
 
-**What it is for:** Canon: the seat of Machina's government. Tessera, the city assistant, acts for the Governor until a real Governor is hired (errata A8, A9). The deck core that can run the city alone sits beneath it (canon). Footprint proposed.
+**What it is for:** Canon: the seat of Machina's government. Tessera, the city assistant, acts for the Governor until a real Governor is hired (errata A8, A9). The deck core that can run the city alone sits beneath it (canon). Footprint canon (Jordan, 29 Nov 2026).
 
-99 ft (30.1 m) tall, 6 above deck, 3,501,200 sq ft (325,270 m²) of rooms. Room plan proposed.
+99 ft (30.1 m) tall, 6 above deck, 3,501,200 sq ft (325,270 m²) of rooms. Room plan canon.
 
 **Look:** A formal block in pale stone and bronze with a tall colonnade facing the Core Plaza, the Machina crest over the doors, and a planted roof terrace behind a bronze balustrade.
 
@@ -86,7 +86,7 @@ Floor at 84 ft (25.7 m) above the deck; 14 ft (4.4 m) floor to floor.
 
 **What it is for:** Where Machina's five elected councillors (errata G1) meet in public to set the city's budget and laws.
 
-57 ft (17.4 m) tall, 3 above deck, 769,200 sq ft (71,460 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 3 above deck, 769,200 sq ft (71,460 m²) of rooms. Room plan canon.
 
 **Look:** A long, narrow hall with a curved copper roof over the chamber and tall slit windows of amber glass along the plaza side.
 
@@ -137,7 +137,7 @@ Floor at 43 ft (13 m) above the deck; 14 ft (4.4 m) floor to floor.
 
 **What it is for:** The office of the Deck Chief Engineer (canon post): the player Deck Chief who works beside Tessera.
 
-63 ft (19.2 m) tall, 4 above deck, 560,100 sq ft (52,030 m²) of rooms. Room plan proposed.
+63 ft (19.2 m) tall, 4 above deck, 560,100 sq ft (52,030 m²) of rooms. Room plan canon.
 
 **Look:** A narrow four-storey block in dark grey with a band of lit screens visible through the ground-floor glass.
 
@@ -191,7 +191,7 @@ Floor at 34 ft (10.4 m) above the deck; 14 ft (4.4 m) floor to floor.
 
 **What it is for:** Clerks: permits, citizenship and housing desks for Deck 6.
 
-49 ft (14.8 m) tall, 3 above deck, 1 below, 693,200 sq ft (64,400 m²) of rooms. Room plan proposed.
+49 ft (14.8 m) tall, 3 above deck, 1 below, 693,200 sq ft (64,400 m²) of rooms. Room plan canon.
 
 **Look:** A sober three-storey block in pale stone with a tall arched entrance and rows of narrow windows.
 
@@ -238,7 +238,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.4 m) floor to floor.
 
 **What it is for:** The plaza guards.
 
-28 ft (8.5 m) tall, 2 above deck, 300,900 sq ft (27,960 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 300,900 sq ft (27,960 m²) of rooms. Room plan canon.
 
 **Look:** A small post in dark blue panels with a lit blue lamp over the door.
 
@@ -270,7 +270,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A formal garden on the plaza rim.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A formal garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -291,7 +291,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Governor's Quarter: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 203,100 sq ft (18,870 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 203,100 sq ft (18,870 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -333,7 +333,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A garden on the Core Plaza ring in the Governor's Quarter, with seats under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A rim garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -354,7 +354,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pavilion in the Governor's Quarter with kiosks, a café counter and seating.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A plaza garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -376,7 +376,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden on the Core Plaza ring in the Governor's Quarter, with seats under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A rim garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -397,7 +397,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pavilion in the Governor's Quarter with kiosks, a café counter and seating.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A plaza garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -418,7 +418,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden on the Core Plaza ring in the Governor's Quarter, with seats under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A rim garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -439,7 +439,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pavilion in the Governor's Quarter with kiosks, a café counter and seating.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A plaza garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -461,7 +461,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Governor's Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -482,7 +482,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Governor's Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -507,7 +507,7 @@ Atrium Central station (canon), interchange, transit crews
 
 **What it is for:** Atrium Central (canon), the stop where the Keelway meets the cross-line, beside the Spine Atrium.
 
-39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 462,500 sq ft (42,970 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 462,500 sq ft (42,970 m²) of rooms. Room plan canon.
 
 **Look:** A gunmetal station shed with a long glazed roof over the platforms and a lit name band over the forecourt.
 
@@ -528,7 +528,7 @@ Floor at deck level; 39 ft (12 m) floor to floor.
 
 **What it is for:** A covered walk between the Keelway and cross-line platforms.
 
-20 ft (6 m) tall, 1 (covered walkway, 20 ft (6 m) clear), 322,900 sq ft (30,000 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 (covered walkway, 20 ft (6 m) clear), 322,900 sq ft (30,000 m²) of rooms. Room plan canon.
 
 **Look:** A glazed covered walkway with a moving walkway and white light lines.
 
@@ -544,7 +544,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** The square outside Atrium Central.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A station square of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -566,7 +566,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The base for Deck 6's transit crews.
 
-57 ft (17.4 m) tall, 4 above deck, 497,300 sq ft (46,200 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 497,300 sq ft (46,200 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -597,7 +597,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Maps, lost property and help for visitors to Machina.
 
-16 ft (5 m) tall, 1 above deck, 95,720 sq ft (8,893 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 above deck, 95,720 sq ft (8,893 m²) of rooms. Room plan canon.
 
 **Look:** A light steel pavilion with a glass roof lit from inside.
 
@@ -616,7 +616,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Station Quarter: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 208,800 sq ft (19,400 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 208,800 sq ft (19,400 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -658,7 +658,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A garden on the Core Plaza ring in the Station Quarter, with seats under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A rim garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -679,7 +679,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pavilion in the Station Quarter with kiosks, a café counter and seating.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A plaza garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -701,7 +701,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden on the Core Plaza ring in the Station Quarter, with seats under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A rim garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -722,7 +722,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pavilion in the Station Quarter with kiosks, a café counter and seating.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A plaza garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -744,7 +744,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden on the Core Plaza ring in the Station Quarter, with seats under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A rim garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -765,7 +765,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pavilion in the Station Quarter with kiosks, a café counter and seating.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A plaza garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -786,7 +786,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden on the Core Plaza ring in the Station Quarter, with seats under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A rim garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -808,7 +808,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Station Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -829,7 +829,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Station Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -846,15 +846,59 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 | Pod lane (open air) | 1 | 4,960 sq ft (461 m²) | The lane where pods pull in, stop at the platform and pull away. |
 | Stop forecourt (open air) | 1 | 4,960 sq ft (461 m²) | Paved ground where workers walk in from the streets and building doors around. |
 
+### P2-16 · Rim Garden 5
+
+**What it is for:** A garden on the Core Plaza ring in the Station Quarter, with seats under the work lights.
+
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
+
+**Look:** A rim garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Kiosk | 1 | 1,030 sq ft (96 m²) | Sells drinks, ice cream and snacks. |
+| Toilets | 1 | 1,030 sq ft (96 m²) | Public toilets for garden visitors. |
+| Gardeners' store | 1 | 1,030 sq ft (96 m²) | Tools and mowers for the garden crew. |
+| Lawn (open air) | 1 | 38,680 sq ft (3,593 m²) | Open grass for sitting, picnics and games. |
+| Overlook terrace (open air) | 1 | 12,860 sq ft (1,195 m²) | A terrace looking into the Spine Atrium. |
+| Paths and benches (open air) | 1 | 12,870 sq ft (1,195 m²) | Paved paths with benches and lamps that lead through the rim garden. |
+| Tree grove (open air) | 1 | 25,790 sq ft (2,396 m²) | Shady trees with benches underneath. |
+
+### P2-17 · Rim Garden 6
+
+**What it is for:** A garden on the Core Plaza ring in the Station Quarter, with seats under the work lights.
+
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
+
+**Look:** A rim garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Kiosk | 1 | 1,030 sq ft (96 m²) | Sells drinks, ice cream and snacks. |
+| Toilets | 1 | 1,030 sq ft (96 m²) | Public toilets for garden visitors. |
+| Gardeners' store | 1 | 1,030 sq ft (96 m²) | Tools and mowers for the garden crew. |
+| Lawn (open air) | 1 | 30,980 sq ft (2,878 m²) | Open grass for sitting, picnics and games. |
+| Overlook terrace (open air) | 1 | 10,290 sq ft (956 m²) | A terrace looking into the Spine Atrium. |
+| Tree grove (open air) | 1 | 20,600 sq ft (1,913 m²) | Shady trees with benches underneath. |
+| Paths and benches (open air) | 1 | 10,320 sq ft (958 m²) | Paved paths with benches and lamps that lead through the rim garden. |
+
 ## P3 · Guild Quarter
 
 The engineers' guild (canon), Machina Drone Depot (canon), certification
 
 ### P3-01 · Engineers' Guild
 
-**What it is for:** Canon: the guildhall of Machina's engineers, where engineers are admitted, graded and certified. Footprint proposed.
+**What it is for:** Canon: the guildhall of Machina's engineers, where engineers are admitted, graded and certified. Footprint canon (Jordan, 29 Nov 2026).
 
-99 ft (30.1 m) tall, 6 above deck, 2,122,000 sq ft (197,140 m²) of rooms. Room plan proposed.
+99 ft (30.1 m) tall, 6 above deck, 2,122,000 sq ft (197,140 m²) of rooms. Room plan canon.
 
 **Look:** A formal block in pale stone and bronze with a tall colonnade facing the Core Plaza, the Machina crest over the doors, and a planted roof terrace behind a bronze balustrade.
 
@@ -933,7 +977,7 @@ Floor at 84 ft (25.7 m) above the deck; 14 ft (4.4 m) floor to floor.
 
 **What it is for:** Canon (Sheet S6): the drone depot beside the plaza with its repair bay. Home base for Deck 6's drones (builders, cleaners, medical responders, fire and rescue, systems technicians, hull crawlers).
 
-62 ft (19 m) tall, 2 above deck, 1,207,200 sq ft (112,160 m²) of rooms. Room plan proposed.
+62 ft (19 m) tall, 2 above deck, 1,207,200 sq ft (112,160 m²) of rooms. Room plan canon.
 
 **Look:** A ribbed graphite drone hall with lit bay numbers and a constant traffic of drones lifting off its roof.
 
@@ -979,7 +1023,7 @@ Floor at 46 ft (14 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** Machina certifies the mechanical readiness of the ship's systems and weapons (canon Q109, Q161).
 
-47 ft (14.4 m) tall, 3 above deck, 701,400 sq ft (65,170 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 701,400 sq ft (65,170 m²) of rooms. Room plan canon.
 
 **Look:** A formal hall in grey stone with test rigs inside.
 
@@ -1013,7 +1057,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Every engineer's record and every certificate the guild has issued.
 
-49 ft (14.8 m) tall, 3 above deck, 1 below, 848,000 sq ft (78,780 m²) of rooms. Room plan proposed.
+49 ft (14.8 m) tall, 3 above deck, 1 below, 848,000 sq ft (78,780 m²) of rooms. Room plan canon.
 
 **Look:** A sober three-storey block in pale stone with a tall arched entrance and rows of narrow windows.
 
@@ -1060,7 +1104,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.4 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Guild Quarter: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 342,100 sq ft (31,780 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 342,100 sq ft (31,780 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -1102,7 +1146,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A garden on the Core Plaza ring in the Guild Quarter, with seats under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A rim garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1124,7 +1168,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pavilion in the Guild Quarter with kiosks, a café counter and seating.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A plaza garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1146,7 +1190,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden on the Core Plaza ring in the Guild Quarter, with seats under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A rim garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1168,7 +1212,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pavilion in the Guild Quarter with kiosks, a café counter and seating.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A plaza garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1189,7 +1233,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden on the Core Plaza ring in the Guild Quarter, with seats under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A rim garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1211,7 +1255,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pavilion in the Guild Quarter with kiosks, a café counter and seating.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A plaza garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1233,7 +1277,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Guild Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -1256,9 +1300,9 @@ Spine Bus control (canon), ring main feed, clinic, gardens
 
 ### P4-01 · Spine Bus Control
 
-**What it is for:** Canon: controls the Spine Bus, the three superconducting 1 MV DC lines (one in the keel, two in the Spine Atrium wall) that carry the ship's power; any one can carry the peacetime load. Footprint proposed.
+**What it is for:** Canon: controls the Spine Bus, the three superconducting 1 MV DC lines (one in the keel, two in the Spine Atrium wall) that carry the ship's power; any one can carry the peacetime load. Footprint canon (Jordan, 29 Nov 2026).
 
-43 ft (13.2 m) tall, 3 above deck, 1,641,600 sq ft (152,510 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 1,641,600 sq ft (152,510 m²) of rooms. Room plan canon.
 
 **Look:** A dark control block on the Atrium rim, lit electric blue.
 
@@ -1292,7 +1336,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Where Deck 6's 100 kV ring main is fed from the Spine Bus at the Atrium (canon).
 
-94 ft (28.5 m) tall, 2 above deck, 536,200 sq ft (49,810 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 536,200 sq ft (49,810 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -1327,7 +1371,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** First aid and a walk-in clinic for the plaza.
 
-30 ft (9 m) tall, 2 above deck, 190,000 sq ft (17,660 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 190,000 sq ft (17,660 m²) of rooms. Room plan canon.
 
 **Look:** A white clinic with a red edge to its roof and a lit red cross over a glass entrance.
 
@@ -1371,7 +1415,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Gardens on the rim of the Spine Atrium.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A rim garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1393,7 +1437,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Cafés facing the gardens.
 
-30 ft (9.2 m) tall, 2 above deck, 258,400 sq ft (24,000 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 258,400 sq ft (24,000 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -1436,7 +1480,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The Core Plaza's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 681,000 sq ft (63,270 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 681,000 sq ft (63,270 m²) of rooms. Room plan canon.
 
 **Look:** A plain louvred box in graphite panels, with yellow service doors and a steam-white plume from its cooling stacks.
 
@@ -1501,7 +1545,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Core Plaza: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 281,600 sq ft (26,160 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 281,600 sq ft (26,160 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -1543,7 +1587,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A garden on the Core Plaza ring in the Spine Bus Quarter, with seats under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A rim garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1564,7 +1608,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pavilion in the Spine Bus Quarter with kiosks, a café counter and seating.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A plaza garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1586,7 +1630,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden on the Core Plaza ring in the Spine Bus Quarter, with seats under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A rim garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1607,7 +1651,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pavilion in the Spine Bus Quarter with kiosks, a café counter and seating.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A plaza garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1629,7 +1673,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden on the Core Plaza ring in the Spine Bus Quarter, with seats under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A rim garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1650,7 +1694,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pavilion in the Spine Bus Quarter with kiosks, a café counter and seating.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A plaza garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1671,7 +1715,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden on the Core Plaza ring in the Spine Bus Quarter, with seats under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A rim garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 

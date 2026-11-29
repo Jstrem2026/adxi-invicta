@@ -1,10 +1,10 @@
-# Grid Control — Precinct Plans (⏳ proposed, 29 Nov 2026, awaiting Jordan)
+# Grid Control — Precinct Plans (✅ canon, approved by Jordan 29 Nov 2026)
 
 Laid out 29 Nov 2026 (Jordan: "Lets build deck 6") following the Deck 5 pattern. Grid Control is the port half of Deck 6's middle, F40 to F51, from the hull to the Keelway. Canon (Sheet S6): power distribution and the Aegis Lattice generators, 11.6 sq mi (30.0 km²), 15,000 people (grid controllers, shield technicians, electricians), centre address D6-F45-G. Canon systems: the Spine Bus (three 1 MV DC lines), one 100 kV ring main per city, a 10 kV substation per zone with 24 hours of batteries, 400 V in the buildings. Deck 6 draws 9.07 GW. Everything here is a proposal unless marked canon. Plans are true top views: **bow right, port up**.
 
 Layout rule: the Aegis Lattice generators sit along the hull, where the shield cells are fed; the ring main switchyards are forward; the Grid Control Centre faces the Core Plaza, beside the Spine Bus control (canon, in the plaza).
 
-Common sizes (proposed, as on Deck 5): main roads 131 ft (40 m), streets 98 ft (30 m), the Keelway corridor 197 ft (60 m). Every building is kept 98 ft (30 m) clear of the streets, so no block edge ever cuts a building. Buildings follow their blocks and take a shape that suits their use. Deck 6 has no sky ceiling (canon): its 1,247 ft (380 m) of height is lit by work light. No stairs between decks (canon): deck-to-deck travel is by the Spine Atrium's lifts and pads.
+Common sizes (canon, as on Deck 5): main roads 131 ft (40 m), streets 98 ft (30 m), the Keelway corridor 197 ft (60 m). Every building is kept 98 ft (30 m) clear of the streets, so no block edge ever cuts a building. Buildings follow their blocks and take a shape that suits their use. Deck 6 has no sky ceiling (canon): its 1,247 ft (380 m) of height is lit by work light. No stairs between decks (canon): deck-to-deck travel is by the Spine Atrium's lifts and pads.
 
 ## Layout
 
@@ -19,7 +19,7 @@ Total 11.58 sq mi (30.00 km²).
 
 ## P1 · Aegis Generator Halls — F40 to F45.5, lanes A–F
 
-9,466 × 6,909 ft (2.89 × 2.11 km), 2.35 sq mi (6.08 km²). The Aegis Lattice generators (canon), along the port hull, that feed the ship's hexagonal shield cells. Status: proposed.
+9,466 × 6,909 ft (2.89 × 2.11 km), 2.35 sq mi (6.08 km²). The Aegis Lattice generators (canon), along the port hull, that feed the ship's hexagonal shield cells. Status: canon.
 
 Streets: Lattice Road, 131 ft (40 m).
 
@@ -47,7 +47,7 @@ Streets: Lattice Road, 131 ft (40 m).
 
 ## P2 · Lattice Works — F45.5 to F51, lanes A–F
 
-9,051 × 6,909 ft (2.76 × 2.11 km), 2.24 sq mi (5.81 km²). Workshops and the test hall for the shield emitters, and the school for shield technicians. Status: proposed.
+9,051 × 6,909 ft (2.76 × 2.11 km), 2.24 sq mi (5.81 km²). Workshops and the test hall for the shield emitters, and the school for shield technicians. Status: canon.
 
 Streets: Lattice Road, 131 ft (40 m).
 
@@ -76,7 +76,7 @@ Streets: Lattice Road, 131 ft (40 m).
 
 ## P3 · Ring Main Switchyards — F40 to F45.5, lanes G–M
 
-9,466 × 11,483 ft (2.89 × 3.50 km), 3.90 sq mi (10.10 km²). The switchyards of Deck 6's 100 kV ring main (canon) and the workshops that keep it running. Status: proposed.
+9,466 × 11,483 ft (2.89 × 3.50 km), 3.90 sq mi (10.10 km²). The switchyards of Deck 6's 100 kV ring main (canon) and the workshops that keep it running. Status: canon.
 
 Streets: Keelway, 164 ft (50 m); Switchyard Road, 131 ft (40 m).
 
@@ -117,7 +117,7 @@ Streets: Keelway, 164 ft (50 m); Switchyard Road, 131 ft (40 m).
 
 ## P4 · Grid Control Centre — F45.5 to F51, lanes G–M
 
-9,051 × 11,483 ft (2.76 × 3.50 km), 3.10 sq mi (8.02 km²). The control centre for the ship's power, facing the Core Plaza, with services and homes for grid crews. Status: proposed.
+9,051 × 11,483 ft (2.76 × 3.50 km), 3.10 sq mi (8.02 km²). The control centre for the ship's power, facing the Core Plaza, with services and homes for grid crews. Status: canon.
 
 Streets: Keelway, 164 ft (50 m); Control Road, 131 ft (40 m).
 

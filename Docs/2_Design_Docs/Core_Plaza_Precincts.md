@@ -1,10 +1,10 @@
-# Core Plaza — Precinct Plans (⏳ proposed, 29 Nov 2026, awaiting Jordan)
+# Core Plaza — Precinct Plans (✅ canon, approved by Jordan 29 Nov 2026)
 
 Laid out 29 Nov 2026 (Jordan: "Lets build deck 6") following the Deck 5 pattern. The Core Plaza is Deck 6's central plaza, a circle 2.22 mi (3.57 km) across centred on F52 on the centreline, around the Spine Atrium shaft. Canon (Sheet S6): 3.9 sq mi (10.0 km²), the Governor's Hall, the engineers' guild and Spine Bus control, 10,000 people (engineers, grid controllers, clerks), centre address D6-F52-M; the deck core runs under Tessera's hall (canon), and the drone depot with its repair bay is beside the plaza (canon). The Keelway and the cross-line both stop at Atrium Central. The Spine Atrium itself is left alone (Jordan). Everything here is a proposal unless marked canon. Plans are true top views: **bow right, port up**.
 
 Layout rule: the Keelway and the cross-line cut the plaza ring into four quarters, as on Deck 5. The shaft is an opening and is not part of any precinct, so the four precincts add up to 3.09 sq mi (8.0 km²).
 
-Common sizes (proposed, as on Deck 5): main roads 131 ft (40 m), streets 98 ft (30 m), the Keelway corridor 197 ft (60 m). Every building is kept 98 ft (30 m) clear of the streets, so no block edge ever cuts a building. Buildings follow their blocks and take a shape that suits their use. Deck 6 has no sky ceiling (canon): its 1,247 ft (380 m) of height is lit by work light. No stairs between decks (canon): deck-to-deck travel is by the Spine Atrium's lifts and pads.
+Common sizes (canon, as on Deck 5): main roads 131 ft (40 m), streets 98 ft (30 m), the Keelway corridor 197 ft (60 m). Every building is kept 98 ft (30 m) clear of the streets, so no block edge ever cuts a building. Buildings follow their blocks and take a shape that suits their use. Deck 6 has no sky ceiling (canon): its 1,247 ft (380 m) of height is lit by work light. No stairs between decks (canon): deck-to-deck travel is by the Spine Atrium's lifts and pads.
 
 ## Layout
 
@@ -19,7 +19,7 @@ Total 3.09 sq mi (7.99 km²).
 
 ## P1 · Governor's Quarter — F48.4 to F52, lanes I–M
 
-5,856 × 5,856 ft (1.78 × 1.79 km), 0.77 sq mi (2.00 km²). The seat of Machina's government: the Governor's Hall (canon), where Tessera acts for the Governor until one is hired. Status: proposed.
+5,856 × 5,856 ft (1.78 × 1.79 km), 0.77 sq mi (2.00 km²). The seat of Machina's government: the Governor's Hall (canon), where Tessera acts for the Governor until one is hired. Status: canon.
 
 Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 
@@ -43,7 +43,7 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 
 ## P2 · Station Quarter — F48.4 to F52, lanes M–Q
 
-5,856 × 5,856 ft (1.79 × 1.79 km), 0.77 sq mi (2.00 km²). Atrium Central (canon), where the Keelway meets the cross-line. Status: proposed.
+5,856 × 5,856 ft (1.79 × 1.79 km), 0.77 sq mi (2.00 km²). Atrium Central (canon), where the Keelway meets the cross-line. Status: canon.
 
 Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 
@@ -64,10 +64,12 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Rim Garden 4 | 1,362 × 1,093 ft (415 × 333 m) | garden on the plaza ring · shape: rounded corners | D6F1P2B7A3 |
 | Station Quarter Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F1P2B3A3 |
 | Station Quarter Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F1P2B1A2 |
+| Rim Garden 5 | 305 × 561 ft (93 × 171 m) | **Proposed** by the systems build · garden on the plaza ring (fills empty D6-F48-O, Jordan, 29 Nov 2026) | D6F1P2B2A1 |
+| Rim Garden 6 | 515 × 305 ft (157 × 93 m) | **Proposed** by the systems build · garden on the plaza ring (fills empty D6-F51-M, Jordan, 29 Nov 2026) | D6F1P2B6A1 |
 
 ## P3 · Guild Quarter — F52 to F55.6, lanes I–M
 
-5,856 × 5,856 ft (1.79 × 1.79 km), 0.77 sq mi (2.00 km²). Home of the engineers' guild (canon), and the drone depot with its repair bay (canon) on the plaza rim. Status: proposed.
+5,856 × 5,856 ft (1.79 × 1.79 km), 0.77 sq mi (2.00 km²). Home of the engineers' guild (canon), and the drone depot with its repair bay (canon) on the plaza rim. Status: canon.
 
 Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 
@@ -88,7 +90,7 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 
 ## P4 · Spine Bus Quarter — F52 to F55.6, lanes M–Q
 
-5,856 × 5,856 ft (1.79 × 1.79 km), 0.77 sq mi (2.00 km²). Spine Bus control (canon): where Deck 6's ring main is fed from the Spine Bus at the Atrium. Status: proposed.
+5,856 × 5,856 ft (1.79 × 1.79 km), 0.77 sq mi (2.00 km²). Spine Bus control (canon): where Deck 6's ring main is fed from the Spine Bus at the Atrium. Status: canon.
 
 Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 
@@ -116,7 +118,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 
 ### P1 Governor's Quarter
 
-- **P1-01 Governor's Hall**: Canon: the seat of Machina's government. Tessera, the city assistant, acts for the Governor until a real Governor is hired (errata A8, A9). The deck core that can run the city alone sits beneath it (canon). Footprint proposed.
+- **P1-01 Governor's Hall**: Canon: the seat of Machina's government. Tessera, the city assistant, acts for the Governor until a real Governor is hired (errata A8, A9). The deck core that can run the city alone sits beneath it (canon). Footprint canon (Jordan, 29 Nov 2026).
 - **P1-02 Machina City Council Chamber**: Where Machina's five elected councillors (errata G1) meet in public to set the city's budget and laws.
 - **P1-03 Deck Chief Engineer's Office**: The office of the Deck Chief Engineer (canon post): the player Deck Chief who works beside Tessera.
 - **P1-04 Hall of Records**: Clerks: permits, citizenship and housing desks for Deck 6.
@@ -149,10 +151,12 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P2-13 Rim Garden 4**: A garden on the Core Plaza ring in the Station Quarter, with seats under the work lights.
 - **P2-14 Station Quarter Pod Stop 1**: A pod stop for the workplaces of Station Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 - **P2-15 Station Quarter Pod Stop 2**: A pod stop for the workplaces of Station Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-16 Rim Garden 5**: A garden on the Core Plaza ring in the Station Quarter, with seats under the work lights.
+- **P2-17 Rim Garden 6**: A garden on the Core Plaza ring in the Station Quarter, with seats under the work lights.
 
 ### P3 Guild Quarter
 
-- **P3-01 Engineers' Guild**: Canon: the guildhall of Machina's engineers, where engineers are admitted, graded and certified. Footprint proposed.
+- **P3-01 Engineers' Guild**: Canon: the guildhall of Machina's engineers, where engineers are admitted, graded and certified. Footprint canon (Jordan, 29 Nov 2026).
 - **P3-02 Machina Drone Depot**: Canon (Sheet S6): the drone depot beside the plaza with its repair bay. Home base for Deck 6's drones (builders, cleaners, medical responders, fire and rescue, systems technicians, hull crawlers).
 - **P3-03 Certification Hall**: Machina certifies the mechanical readiness of the ship's systems and weapons (canon Q109, Q161).
 - **P3-04 Guild Archive**: Every engineer's record and every certificate the guild has issued.
@@ -167,7 +171,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 
 ### P4 Spine Bus Quarter
 
-- **P4-01 Spine Bus Control**: Canon: controls the Spine Bus, the three superconducting 1 MV DC lines (one in the keel, two in the Spine Atrium wall) that carry the ship's power; any one can carry the peacetime load. Footprint proposed.
+- **P4-01 Spine Bus Control**: Canon: controls the Spine Bus, the three superconducting 1 MV DC lines (one in the keel, two in the Spine Atrium wall) that carry the ship's power; any one can carry the peacetime load. Footprint canon (Jordan, 29 Nov 2026).
 - **P4-02 Ring Main Feed Hall**: Where Deck 6's 100 kV ring main is fed from the Spine Bus at the Atrium (canon).
 - **P4-03 Plaza Clinic**: First aid and a walk-in clinic for the plaza.
 - **P4-04 Atrium Rim Gardens**: Gardens on the rim of the Spine Atrium.

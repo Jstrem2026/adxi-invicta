@@ -1,10 +1,10 @@
-# Engineers' Quarter — Precinct Plans (⏳ proposed, 29 Nov 2026, awaiting Jordan)
+# Engineers' Quarter — Precinct Plans (✅ canon, approved by Jordan 29 Nov 2026)
 
 Laid out 29 Nov 2026 (Jordan: "Lets build deck 6") following the Deck 5 pattern. The Engineers' Quarter is the starboard half of Deck 6's middle, F40 to F51, from the Keelway to the hull. Canon (Sheet S6): housing built among the pipe galleries, 11.6 sq mi (30.0 km²), 60,000 people (engineers' families, shopkeepers, home helpers), centre address D6-F45-S. The Keelway stop Waterworks (canon, F46) is on the Quarter's Keelway edge. Everything here is a proposal unless marked canon. Plans are true top views: **bow right, port up**.
 
 Layout rule: Machina's main homes, schools and family services sit here, next to the plants their families work in. Quarter Commons is the town centre, beside Waterworks station; homes fill the rest, many built along covered pipe galleries (canon) with the pipes overhead. There is no sky ceiling on Deck 6 (canon); streets are lit by work light.
 
-Common sizes (proposed, as on Deck 5): main roads 131 ft (40 m), streets 98 ft (30 m), the Keelway corridor 197 ft (60 m). Every building is kept 98 ft (30 m) clear of the streets, so no block edge ever cuts a building. Buildings follow their blocks and take a shape that suits their use. Deck 6 has no sky ceiling (canon): its 1,247 ft (380 m) of height is lit by work light. No stairs between decks (canon): deck-to-deck travel is by the Spine Atrium's lifts and pads.
+Common sizes (canon, as on Deck 5): main roads 131 ft (40 m), streets 98 ft (30 m), the Keelway corridor 197 ft (60 m). Every building is kept 98 ft (30 m) clear of the streets, so no block edge ever cuts a building. Buildings follow their blocks and take a shape that suits their use. Deck 6 has no sky ceiling (canon): its 1,247 ft (380 m) of height is lit by work light. No stairs between decks (canon): deck-to-deck travel is by the Spine Atrium's lifts and pads.
 
 ## Layout
 
@@ -19,7 +19,7 @@ Total 11.58 sq mi (30.00 km²).
 
 ## P1 · Quarter Commons — F40 to F45.5, lanes M–R
 
-9,466 × 8,202 ft (2.89 × 2.50 km), 2.79 sq mi (7.21 km²). The Quarter's town centre: market hall, schools, the Quarter clinic, the civic hall and the sports ground. Status: proposed.
+9,466 × 8,202 ft (2.89 × 2.50 km), 2.79 sq mi (7.21 km²). The Quarter's town centre: market hall, schools, the Quarter clinic, the civic hall and the sports ground. Status: canon.
 
 Streets: Keelway, 164 ft (50 m); Commons Road, 131 ft (40 m); F43 Street, 98 ft (30 m).
 
@@ -67,7 +67,7 @@ Streets: Keelway, 164 ft (50 m); Commons Road, 131 ft (40 m); F43 Street, 98 ft 
 
 ## P2 · Station Homes — F45.5 to F51, lanes M–R
 
-9,051 × 8,202 ft (2.76 × 2.50 km), 2.03 sq mi (5.26 km²). Homes round the Waterworks Keelway stop (canon, F46), the stop for the Quarter and Grid Control. Status: proposed.
+9,051 × 8,202 ft (2.76 × 2.50 km), 2.03 sq mi (5.26 km²). Homes round the Waterworks Keelway stop (canon, F46), the stop for the Quarter and Grid Control. Status: canon.
 
 Streets: Keelway, 164 ft (50 m); Station Road, 131 ft (40 m).
 
@@ -99,7 +99,7 @@ Streets: Keelway, 164 ft (50 m); Station Road, 131 ft (40 m).
 
 ## P3 · Gallery Homes — F40 to F45.5, lanes R–Y
 
-9,466 × 10,190 ft (2.89 × 3.11 km), 3.46 sq mi (8.96 km²). Homes built along covered pipe galleries (canon): rows of flats with the water, air and power lines running overhead. Status: proposed.
+9,466 × 10,190 ft (2.89 × 3.11 km), 3.46 sq mi (8.96 km²). Homes built along covered pipe galleries (canon): rows of flats with the water, air and power lines running overhead. Status: canon.
 
 Streets: Gallery Road, 131 ft (40 m); F43 Street, 98 ft (30 m).
 
@@ -134,7 +134,7 @@ Streets: Gallery Road, 131 ft (40 m); F43 Street, 98 ft (30 m).
 
 ## P4 · Hullside Homes — F45.5 to F51, lanes R–Y
 
-9,051 × 10,190 ft (2.76 × 3.11 km), 3.31 sq mi (8.57 km²). Homes along the starboard hull and the Core Plaza rim, with the Quarter Park. Status: proposed.
+9,051 × 10,190 ft (2.76 × 3.11 km), 3.31 sq mi (8.57 km²). Homes along the starboard hull and the Core Plaza rim, with the Quarter Park. Status: canon.
 
 Streets: Gallery Road, 131 ft (40 m).
 
@@ -182,7 +182,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P1-07 Quarter Police Station**: Police station for the Engineers' Quarter.
 - **P1-08 Quarter Sports Ground**: Pitches, a track and a sports hall for the Quarter.
 - **P1-09 Quarter Library**: A public library with study rooms and a makers' workshop.
-- **P1-10 Machina Hospital**: The deck's hospital: emergency department, wards, intensive care, maternity, and a burns, radiation and trauma unit for injuries from the plants and reactors. Specialist care stays on Halcyon (canon). Proposed, so Machina meets the city review's 2.4 beds per 1,000 people.
+- **P1-10 Machina Hospital**: The deck's hospital: emergency department, wards, intensive care, maternity, and a burns, radiation and trauma unit for injuries from the plants and reactors. Specialist care stays on Halcyon (canon). Added so Machina meets the city review's 2.4 beds per 1,000 people.
 - **P1-11 Commons Shops**: Shops and cafés along Commons Road, with flats above.
 - **P1-12 Quarter Commons Utility Plant**: The Quarter Commons's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 - **P1-13 Quarter Commons Service Shaft**: The way down to the 60 m service layer under the Quarter Commons: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.

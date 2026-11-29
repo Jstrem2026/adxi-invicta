@@ -4,7 +4,7 @@ Deck 6 · Grid Control. Every building in the district, floor by floor, with eve
 
 **109 buildings, 28,883 rooms.**
 
-This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
+This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
 ## P1 · Aegis Generator Halls
 
@@ -14,7 +14,7 @@ Aegis Lattice generators (canon) along the port hull
 
 **What it is for:** Canon: one of the Aegis Lattice generator halls. It powers the hexagonal shield cells (up to 3 TW in battle, bible) on this side of the ship.
 
-212 ft (64.5 m) tall, 2 above deck, 3,400,200 sq ft (315,890 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 3,400,200 sq ft (315,890 m²) of rooms. Room plan canon.
 
 **Look:** A towering steel hall with gold-lit generators in a row and hexagon-patterned walls.
 
@@ -68,7 +68,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Canon: the second Aegis Lattice generator hall, so the shield holds if one hall is lost.
 
-212 ft (64.5 m) tall, 2 above deck, 3,303,100 sq ft (306,870 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 3,303,100 sq ft (306,870 m²) of rooms. Room plan canon.
 
 **Look:** A towering steel hall with gold-lit generators in a row and hexagon-patterned walls.
 
@@ -122,7 +122,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Banks that store energy for the shield, so it can take a hit before the generators catch up.
 
-94 ft (28.5 m) tall, 2 above deck, 2,269,500 sq ft (210,840 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 2,269,500 sq ft (210,840 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -173,7 +173,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Shield technicians watch every cell of the Lattice; Bastion and the Bridge's Tactical level (Aegis Lattice control, canon) give the orders.
 
-30 ft (9 m) tall, 2 above deck, 339,600 sq ft (31,550 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 339,600 sq ft (31,550 m²) of rooms. Room plan canon.
 
 **Look:** A steel-grey control block with a band of lit screens behind its glass.
 
@@ -208,7 +208,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The Aegis Generator Halls's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 845,100 sq ft (78,520 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 845,100 sq ft (78,520 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey block of perforated metal screens, lit from inside at night so the pumps and pipes show through.
 
@@ -266,7 +266,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Aegis Generator Halls: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 347,000 sq ft (32,240 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 347,000 sq ft (32,240 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -308,7 +308,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An emitter yard in the Aegis Generator Halls: open yard of spare shield emitters waiting to be fitted.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare shield emitters under floodlights.
 
@@ -327,7 +327,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Battery banks in the Aegis Generator Halls that keep the shield generators' controls alive if the ring main drops.
 
-94 ft (28.5 m) tall, 2 above deck, 1,134,000 sq ft (105,350 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 1,134,000 sq ft (105,350 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -387,7 +387,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Aegis Generator Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 6,912,900 sq ft (642,230 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 6,912,900 sq ft (642,230 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -442,7 +442,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An emitter yard in the Aegis Generator Halls: open yard of spare shield emitters waiting to be fitted.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare shield emitters under floodlights.
 
@@ -461,7 +461,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Battery banks in the Aegis Generator Halls that keep the shield generators' controls alive if the ring main drops.
 
-94 ft (28.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -521,7 +521,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Aegis Generator Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 963,000 sq ft (89,470 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 963,000 sq ft (89,470 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -576,7 +576,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An emitter yard in the Aegis Generator Halls: open yard of spare shield emitters waiting to be fitted.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare shield emitters under floodlights.
 
@@ -595,7 +595,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Battery banks in the Aegis Generator Halls that keep the shield generators' controls alive if the ring main drops.
 
-94 ft (28.5 m) tall, 2 above deck, 1,037,500 sq ft (96,380 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 1,037,500 sq ft (96,380 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -652,7 +652,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Aegis Generator Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 1,360,900 sq ft (126,430 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,360,900 sq ft (126,430 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -707,7 +707,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An emitter yard in the Aegis Generator Halls: open yard of spare shield emitters waiting to be fitted.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare shield emitters under floodlights.
 
@@ -726,7 +726,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Battery banks in the Aegis Generator Halls that keep the shield generators' controls alive if the ring main drops.
 
-94 ft (28.5 m) tall, 2 above deck, 897,400 sq ft (83,370 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 897,400 sq ft (83,370 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -769,7 +769,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Aegis Generator Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 2,963,200 sq ft (275,290 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,963,200 sq ft (275,290 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -824,7 +824,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An emitter yard in the Aegis Generator Halls: open yard of spare shield emitters waiting to be fitted.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare shield emitters under floodlights.
 
@@ -847,7 +847,7 @@ Shield emitter workshops, test hall, shield technicians' school
 
 **What it is for:** Shield emitters from the hull are repaired and rebuilt here.
 
-48 ft (14.5 m) tall, 2 above deck, 2,296,000 sq ft (213,300 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,296,000 sq ft (213,300 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -904,7 +904,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A shielded hall where emitters are run at full power before they go back to the hull.
 
-94 ft (28.5 m) tall, 2 above deck, 841,700 sq ft (78,200 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 841,700 sq ft (78,200 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -961,7 +961,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Trains and certifies shield technicians.
 
-47 ft (14.4 m) tall, 3 above deck, 651,000 sq ft (60,480 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 651,000 sq ft (60,480 m²) of rooms. Room plan canon.
 
 **Look:** A training block with practice rigs behind big windows.
 
@@ -994,7 +994,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Spare emitters, capacitors and cable.
 
-113 ft (34.5 m) tall, 2 above deck, 858,900 sq ft (79,800 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 858,900 sq ft (79,800 m²) of rooms. Room plan canon.
 
 **Look:** A huge windowless store with numbered doors and drones moving along its roof rails.
 
@@ -1046,7 +1046,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Lattice Works: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 355,700 sq ft (33,040 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 355,700 sq ft (33,040 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -1088,7 +1088,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A covered workshop in the Lattice Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 5,074,400 sq ft (471,430 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 5,074,400 sq ft (471,430 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -1143,7 +1143,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Lattice Works for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,463,700 sq ft (135,980 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,463,700 sq ft (135,980 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -1197,7 +1197,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Lattice Works for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 1,092,900 sq ft (101,530 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 1,092,900 sq ft (101,530 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -1231,7 +1231,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered workshop in the Lattice Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 1,067,200 sq ft (99,150 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,067,200 sq ft (99,150 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -1286,7 +1286,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Lattice Works for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 3,127,800 sq ft (290,580 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 3,127,800 sq ft (290,580 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -1340,7 +1340,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Lattice Works for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 632,600 sq ft (58,780 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 632,600 sq ft (58,780 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -1371,7 +1371,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered workshop in the Lattice Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 9,442,500 sq ft (877,230 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 9,442,500 sq ft (877,230 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -1426,7 +1426,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Lattice Works for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,493,400 sq ft (138,740 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,493,400 sq ft (138,740 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -1483,7 +1483,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Lattice Works for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 601,400 sq ft (55,870 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 601,400 sq ft (55,870 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -1514,7 +1514,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered workshop in the Lattice Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 885,200 sq ft (82,240 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 885,200 sq ft (82,240 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -1572,7 +1572,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Lattice Works for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 3,431,600 sq ft (318,800 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 3,431,600 sq ft (318,800 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -1626,7 +1626,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Lattice Works for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 1,164,200 sq ft (108,160 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 1,164,200 sq ft (108,160 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -1657,7 +1657,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered workshop in the Lattice Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 2,521,700 sq ft (234,270 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,521,700 sq ft (234,270 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -1712,7 +1712,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Lattice Works for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 5,103,300 sq ft (474,120 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 5,103,300 sq ft (474,120 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -1766,7 +1766,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Lattice Works for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 1,885,500 sq ft (175,170 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 1,885,500 sq ft (175,170 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -1801,7 +1801,7 @@ Deck 6's 100 kV ring main switchyards, transformer halls, cable works
 
 **What it is for:** Switchgear for the forward half of Deck 6's ring main (100 kV, canon).
 
-74 ft (22.5 m) tall, 2 above deck, 3,679,600 sq ft (341,840 m²) of rooms. Room plan proposed.
+74 ft (22.5 m) tall, 2 above deck, 3,679,600 sq ft (341,840 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -1858,7 +1858,7 @@ Floor at 59 ft (18 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Switchgear for the aft half of the ring main, so either half can feed the whole loop.
 
-74 ft (22.5 m) tall, 2 above deck, 3,830,300 sq ft (355,840 m²) of rooms. Room plan proposed.
+74 ft (22.5 m) tall, 2 above deck, 3,830,300 sq ft (355,840 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -1915,7 +1915,7 @@ Floor at 59 ft (18 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Spare transformers and the bays where they are tested and swapped.
 
-74 ft (22.5 m) tall, 2 above deck, 1,259,500 sq ft (117,010 m²) of rooms. Room plan proposed.
+74 ft (22.5 m) tall, 2 above deck, 1,259,500 sq ft (117,010 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -1972,7 +1972,7 @@ Floor at 59 ft (18 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Makes up and repairs the big power cables run through the service layer.
 
-61 ft (18.5 m) tall, 2 above deck, 1,387,300 sq ft (128,890 m²) of rooms. Room plan proposed.
+61 ft (18.5 m) tall, 2 above deck, 1,387,300 sq ft (128,890 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -2024,7 +2024,7 @@ Floor at 46 ft (14 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Base for the electricians who look after the 64 zone substations (canon) and the deck's wiring.
 
-48 ft (14.5 m) tall, 2 above deck, 830,000 sq ft (77,110 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 830,000 sq ft (77,110 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -2079,7 +2079,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Canteen for the switchyard shifts.
 
-31 ft (9.6 m) tall, 2 above deck, 339,200 sq ft (31,510 m²) of rooms. Room plan proposed.
+31 ft (9.6 m) tall, 2 above deck, 339,200 sq ft (31,510 m²) of rooms. Room plan canon.
 
 **Look:** A long low canteen in orange-trimmed dark panels, with big windows onto a terrace of tables.
 
@@ -2121,7 +2121,7 @@ Floor at 18 ft (5.4 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The Ring Main Switchyards's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 715,000 sq ft (66,430 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 715,000 sq ft (66,430 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey block of perforated metal screens, lit from inside at night so the pumps and pipes show through.
 
@@ -2177,7 +2177,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Ring Main Switchyards: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 357,100 sq ft (33,180 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 357,100 sq ft (33,180 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -2219,7 +2219,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A switch yard in the Ring Main Switchyards: open yard of spare switchgear and cable drums.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare switchgear and cable drums under floodlights.
 
@@ -2238,7 +2238,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Battery banks in the Ring Main Switchyards that hold 24 hours of power for the zone substations (canon).
 
-94 ft (28.5 m) tall, 2 above deck, 2,805,900 sq ft (260,680 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 2,805,900 sq ft (260,680 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -2295,7 +2295,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Ring Main Switchyards for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 4,055,400 sq ft (376,760 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 4,055,400 sq ft (376,760 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -2353,7 +2353,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Ring Main Switchyards for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 1,733,000 sq ft (161,000 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 1,733,000 sq ft (161,000 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -2384,7 +2384,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A switch yard in the Ring Main Switchyards: open yard of spare switchgear and cable drums.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare switchgear and cable drums under floodlights.
 
@@ -2403,7 +2403,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Battery banks in the Ring Main Switchyards that hold 24 hours of power for the zone substations (canon).
 
-94 ft (28.5 m) tall, 2 above deck, 4,585,800 sq ft (426,030 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 4,585,800 sq ft (426,030 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -2460,7 +2460,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Ring Main Switchyards for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 6,609,400 sq ft (614,030 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 6,609,400 sq ft (614,030 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -2515,7 +2515,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Ring Main Switchyards for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 1,092,900 sq ft (101,530 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 1,092,900 sq ft (101,530 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -2546,7 +2546,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A switch yard in the Ring Main Switchyards: open yard of spare switchgear and cable drums.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare switchgear and cable drums under floodlights.
 
@@ -2565,7 +2565,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Battery banks in the Ring Main Switchyards that hold 24 hours of power for the zone substations (canon).
 
-94 ft (28.5 m) tall, 2 above deck, 2,146,200 sq ft (199,390 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 2,146,200 sq ft (199,390 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -2619,7 +2619,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Ring Main Switchyards for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,123,300 sq ft (290,170 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,123,300 sq ft (290,170 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -2674,7 +2674,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Ring Main Switchyards for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 601,500 sq ft (55,880 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 601,500 sq ft (55,880 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -2710,7 +2710,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A switch yard in the Ring Main Switchyards: open yard of spare switchgear and cable drums.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare switchgear and cable drums under floodlights.
 
@@ -2729,7 +2729,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Battery banks in the Ring Main Switchyards that hold 24 hours of power for the zone substations (canon).
 
-94 ft (28.5 m) tall, 2 above deck, 1,143,300 sq ft (106,210 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 1,143,300 sq ft (106,210 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -2786,7 +2786,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Ring Main Switchyards for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,366,200 sq ft (312,730 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,366,200 sq ft (312,730 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -2841,7 +2841,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Ring Main Switchyards for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 1,639,300 sq ft (152,300 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 1,639,300 sq ft (152,300 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -2872,7 +2872,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A switch yard in the Ring Main Switchyards: open yard of spare switchgear and cable drums.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare switchgear and cable drums under floodlights.
 
@@ -2891,7 +2891,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Battery banks in the Ring Main Switchyards that hold 24 hours of power for the zone substations (canon).
 
-94 ft (28.5 m) tall, 2 above deck, 281,800 sq ft (26,180 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 281,800 sq ft (26,180 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -2920,7 +2920,7 @@ Floor at deck level; 79 ft (24 m) floor to floor.
 
 **What it is for:** A covered workshop in the Ring Main Switchyards for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 5,386,800 sq ft (500,450 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 5,386,800 sq ft (500,450 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -2978,7 +2978,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Ring Main Switchyards for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 3,535,000 sq ft (328,410 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 3,535,000 sq ft (328,410 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -3008,7 +3008,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A switch yard in the Ring Main Switchyards: open yard of spare switchgear and cable drums.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare switchgear and cable drums under floodlights.
 
@@ -3027,7 +3027,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Battery banks in the Ring Main Switchyards that hold 24 hours of power for the zone substations (canon).
 
-94 ft (28.5 m) tall, 2 above deck, 2,152,600 sq ft (199,980 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 2,152,600 sq ft (199,980 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -3078,7 +3078,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Ring Main Switchyards for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 4,217,400 sq ft (391,810 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 4,217,400 sq ft (391,810 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -3133,7 +3133,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Ring Main Switchyards for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 2,323,400 sq ft (215,850 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 2,323,400 sq ft (215,850 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -3168,7 +3168,7 @@ Grid Control Centre, power planning, grid training, clinic, fire and police, hom
 
 **What it is for:** The control room that balances power across all eight decks: the Spine Bus, every ring main and the backup cores (canon). Power is never cut to essential life support (canon Q129).
 
-43 ft (13.2 m) tall, 3 above deck, 1,029,100 sq ft (95,610 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 1,029,100 sq ft (95,610 m²) of rooms. Room plan canon.
 
 **Look:** A tall control block with a glass control floor looking over the plant, lit electric blue at night.
 
@@ -3203,7 +3203,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Plans each deck's power budget (150 GW in peacetime, bible) and battle loads.
 
-43 ft (13.2 m) tall, 3 above deck, 743,800 sq ft (69,100 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 743,800 sq ft (69,100 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -3234,7 +3234,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Trains grid controllers and electricians.
 
-33 ft (10.2 m) tall, 2 above deck, 795,100 sq ft (73,870 m²) of rooms. Room plan proposed.
+33 ft (10.2 m) tall, 2 above deck, 795,100 sq ft (73,870 m²) of rooms. Room plan canon.
 
 **Look:** A training block with practice rigs behind big windows.
 
@@ -3266,7 +3266,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Clinic for the district's workers, with a burns room for electrical injuries.
 
-30 ft (9 m) tall, 2 above deck, 268,800 sq ft (24,980 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 268,800 sq ft (24,980 m²) of rooms. Room plan canon.
 
 **Look:** A white clinic with a red edge to its roof and a lit red cross over a glass entrance.
 
@@ -3307,7 +3307,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Fire and rescue for Grid Control, trained for electrical fires.
 
-51 ft (15.4 m) tall, 3 above deck, 247,500 sq ft (22,990 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 247,500 sq ft (22,990 m²) of rooms. Room plan canon.
 
 **Look:** A graphite station with tall red roller doors, a lit red stripe along the crew floor and a training tower behind.
 
@@ -3362,7 +3362,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Police post for Grid Control.
 
-28 ft (8.5 m) tall, 2 above deck, 180,400 sq ft (16,760 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 180,400 sq ft (16,760 m²) of rooms. Room plan canon.
 
 **Look:** A small post in dark blue panels with a lit blue lamp over the door.
 
@@ -3395,7 +3395,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** Apartment flats for grid controllers on shift work.
 
-46 ft (14.1 m) tall, 4 above deck, 830,900 sq ft (77,190 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 830,900 sq ft (77,190 m²) of rooms. Room plan canon.
 
 **Look:** A crew lodge in steel grey with a lit canteen on the ground floor.
 
@@ -3430,7 +3430,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A grocer, café and everyday shops for the district.
 
-30 ft (9.2 m) tall, 2 above deck, 263,200 sq ft (24,460 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 263,200 sq ft (24,460 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -3473,7 +3473,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The Grid Control Centre's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 870,000 sq ft (80,820 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 870,000 sq ft (80,820 m²) of rooms. Room plan canon.
 
 **Look:** A low ribbed shed with yellow-striped roller doors, a bank of grey transformers behind a mesh fence and pipe bridges running to the street.
 
@@ -3533,7 +3533,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Grid Control Centre: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 355,700 sq ft (33,040 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 355,700 sq ft (33,040 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -3575,7 +3575,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
 
-36 ft (10.9 m) tall, 3 above deck, 547,200 sq ft (50,840 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 547,200 sq ft (50,840 m²) of rooms. Room plan canon.
 
 **Look:** Flats in steel-grey and white with a blue light strip along each balcony.
 
@@ -3614,7 +3614,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -3636,7 +3636,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 265,000 sq ft (24,620 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 265,000 sq ft (24,620 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -3679,7 +3679,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Grid Control Centre for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 2,773,400 sq ft (257,660 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 2,773,400 sq ft (257,660 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -3710,7 +3710,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 969,100 sq ft (90,040 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 969,100 sq ft (90,040 m²) of rooms. Room plan canon.
 
 **Look:** A plain block of flats in grey panels with lit balconies, a short walk from the plant halls.
 
@@ -3744,7 +3744,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -3765,7 +3765,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 300,900 sq ft (27,960 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 300,900 sq ft (27,960 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -3808,7 +3808,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Grid Control Centre for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 897,500 sq ft (83,380 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 897,500 sq ft (83,380 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -3839,7 +3839,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 523,500 sq ft (48,640 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 523,500 sq ft (48,640 m²) of rooms. Room plan canon.
 
 **Look:** A plain block of flats in grey panels with lit balconies, a short walk from the plant halls.
 
@@ -3873,7 +3873,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -3894,7 +3894,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 4,596,700 sq ft (427,050 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 4,596,700 sq ft (427,050 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -3936,7 +3936,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Grid Control Centre for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 637,800 sq ft (59,250 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 637,800 sq ft (59,250 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -3967,7 +3967,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
 
-36 ft (10.9 m) tall, 3 above deck, 1,813,800 sq ft (168,510 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 1,813,800 sq ft (168,510 m²) of rooms. Room plan canon.
 
 **Look:** A long block of crew flats over a lit arcade, the pipes of the nearest plant running past at roof level.
 
@@ -4003,7 +4003,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -4025,7 +4025,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 420,300 sq ft (39,040 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 420,300 sq ft (39,040 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -4068,7 +4068,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Grid Control Centre for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 891,200 sq ft (82,800 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 891,200 sq ft (82,800 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -4098,7 +4098,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 2,549,000 sq ft (236,810 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 2,549,000 sq ft (236,810 m²) of rooms. Room plan canon.
 
 **Look:** Flats in steel-grey and white with a blue light strip along each balcony.
 
@@ -4135,7 +4135,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -4156,7 +4156,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 2,231,200 sq ft (207,280 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 2,231,200 sq ft (207,280 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -4198,7 +4198,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Grid Control Centre for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 4,585,400 sq ft (426,000 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 4,585,400 sq ft (426,000 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -4228,7 +4228,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 4,901,400 sq ft (455,360 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 4,901,400 sq ft (455,360 m²) of rooms. Room plan canon.
 
 **Look:** A plain block of flats in grey panels with lit balconies, a short walk from the plant halls.
 
@@ -4261,7 +4261,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -4282,7 +4282,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 1,039,700 sq ft (96,590 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 1,039,700 sq ft (96,590 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -4325,7 +4325,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Grid Control Centre for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 7,578,200 sq ft (704,040 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 7,578,200 sq ft (704,040 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -4355,7 +4355,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Apartment flats in the Grid Control Centre for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 1,640,500 sq ft (152,400 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 1,640,500 sq ft (152,400 m²) of rooms. Room plan canon.
 
 **Look:** A long block of crew flats over a lit arcade, the pipes of the nearest plant running past at roof level.
 
@@ -4388,7 +4388,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Grid Control Centre: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -4410,7 +4410,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Grid Control Centre, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 682,400 sq ft (63,400 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 682,400 sq ft (63,400 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -4453,7 +4453,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Grid Control Centre for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 262,400 sq ft (24,380 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 262,400 sq ft (24,380 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 

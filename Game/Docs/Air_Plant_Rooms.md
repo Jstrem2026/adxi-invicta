@@ -2,9 +2,9 @@
 
 Deck 6 · Air Plant. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**128 buildings, 38,893 rooms.**
+**129 buildings, 38,907 rooms.**
 
-This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
+This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
 ## P1 · Scrubber Halls
 
@@ -14,7 +14,7 @@ CO₂ scrubbing and filtering of the ship's air
 
 **What it is for:** Carbon dioxide is taken out of the returned air by regenerating scrubber beds.
 
-113 ft (34.5 m) tall, 2 above deck, 3,574,900 sq ft (332,120 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 3,574,900 sq ft (332,120 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -65,7 +65,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The second scrubber line, so one can be regenerated while the other runs.
 
-113 ft (34.5 m) tall, 2 above deck, 3,653,600 sq ft (339,430 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 3,653,600 sq ft (339,430 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -116,7 +116,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Banks of filters take dust, smoke and spores out of the air.
 
-94 ft (28.5 m) tall, 2 above deck, 1,707,900 sq ft (158,670 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 1,707,900 sq ft (158,670 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -173,7 +173,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Catalytic beds burn off trace gases that build up in a closed ship.
 
-94 ft (28.5 m) tall, 2 above deck, 1,383,700 sq ft (128,550 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 1,383,700 sq ft (128,550 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -210,7 +210,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Turns the captured carbon dioxide into carbon and oxygen for reuse.
 
-94 ft (28.5 m) tall, 2 above deck, 1,075,700 sq ft (99,940 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 1,075,700 sq ft (99,940 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -259,7 +259,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Operators running the scrubber lines.
 
-43 ft (13.2 m) tall, 3 above deck, 393,300 sq ft (36,540 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 393,300 sq ft (36,540 m²) of rooms. Room plan canon.
 
 **Look:** A steel-grey control block with a band of lit screens behind its glass.
 
@@ -294,7 +294,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The Scrubber Halls's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 915,600 sq ft (85,060 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 915,600 sq ft (85,060 m²) of rooms. Room plan canon.
 
 **Look:** A plain louvred box in graphite panels, with yellow service doors and a steam-white plume from its cooling stacks.
 
@@ -356,7 +356,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Scrubber Halls: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 436,800 sq ft (40,580 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 436,800 sq ft (40,580 m²) of rooms. Room plan canon.
 
 **Look:** A square tower of ribbed grey panels with a big goods lift door on each side and pipe ducts climbing its walls.
 
@@ -398,7 +398,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A filter yard in the Scrubber Halls: open yard where spent filter banks are stacked for cleaning.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spent filter banks under floodlights.
 
@@ -417,7 +417,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A duct junction house in the Scrubber Halls where the big air ducts meet and can be closed off.
 
-48 ft (14.5 m) tall, 2 above deck, 6,801,900 sq ft (631,910 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 6,801,900 sq ft (631,910 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -474,7 +474,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Scrubber Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 881,400 sq ft (81,880 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 881,400 sq ft (81,880 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -529,7 +529,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Scrubber Halls for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 214,900 sq ft (19,960 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 214,900 sq ft (19,960 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -560,7 +560,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A filter yard in the Scrubber Halls: open yard where spent filter banks are stacked for cleaning.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spent filter banks under floodlights.
 
@@ -579,7 +579,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A duct junction house in the Scrubber Halls where the big air ducts meet and can be closed off.
 
-48 ft (14.5 m) tall, 2 above deck, 722,000 sq ft (67,070 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 722,000 sq ft (67,070 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -633,7 +633,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Scrubber Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,161,000 sq ft (293,670 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,161,000 sq ft (293,670 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -688,7 +688,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Scrubber Halls for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 908,300 sq ft (84,390 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 908,300 sq ft (84,390 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -719,7 +719,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A filter yard in the Scrubber Halls: open yard where spent filter banks are stacked for cleaning.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spent filter banks under floodlights.
 
@@ -738,7 +738,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A duct junction house in the Scrubber Halls where the big air ducts meet and can be closed off.
 
-48 ft (14.5 m) tall, 2 above deck, 699,900 sq ft (65,020 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 699,900 sq ft (65,020 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -792,7 +792,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Scrubber Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -847,7 +847,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Scrubber Halls for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 705,700 sq ft (65,560 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 705,700 sq ft (65,560 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -878,7 +878,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A filter yard in the Scrubber Halls: open yard where spent filter banks are stacked for cleaning.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spent filter banks under floodlights.
 
@@ -897,7 +897,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A duct junction house in the Scrubber Halls where the big air ducts meet and can be closed off.
 
-48 ft (14.5 m) tall, 2 above deck, 4,735,800 sq ft (439,970 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 4,735,800 sq ft (439,970 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -951,7 +951,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Scrubber Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 4,050,600 sq ft (376,320 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 4,050,600 sq ft (376,320 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -1006,7 +1006,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A filter yard in the Scrubber Halls: open yard where spent filter banks are stacked for cleaning.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spent filter banks under floodlights.
 
@@ -1025,7 +1025,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A duct junction house in the Scrubber Halls where the big air ducts meet and can be closed off.
 
-48 ft (14.5 m) tall, 2 above deck, 5,618,100 sq ft (521,940 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 5,618,100 sq ft (521,940 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -1082,7 +1082,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Scrubber Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 5,510,800 sq ft (511,970 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 5,510,800 sq ft (511,970 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -1139,7 +1139,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Scrubber Halls for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 1,396,400 sq ft (129,730 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 1,396,400 sq ft (129,730 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -1170,7 +1170,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Scrubber Halls: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -1187,6 +1187,35 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 | Pod lane (open air) | 1 | 4,960 sq ft (461 m²) | The lane where pods pull in, stop at the platform and pull away. |
 | Stop forecourt (open air) | 1 | 4,960 sq ft (461 m²) | Paved ground where workers walk in from the streets and building doors around. |
 
+### P1-29 · Duct House 6
+
+**What it is for:** A duct junction house in the Scrubber Halls where the big air ducts meet and can be closed off.
+
+48 ft (14.5 m) tall, 2 above deck, 81,000 sq ft (7,525 m²) of rooms. Room plan canon.
+
+**Look:** A small plant house in grey with yellow doors.
+
+#### Level 1 to Level 2 · Hall floor (2 identical floors)
+
+Floor at deck level; 33 ft (10 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Plant bay 1 | 1 | 5,780 sq ft (537 m²) | A bay of pumps, valves or fans. |
+| Plant bay 2 | 1 | 5,790 sq ft (538 m²) | A bay of pumps, valves or fans. |
+| Plant bay 3 | 1 | 5,780 sq ft (537 m²) | A bay of pumps, valves or fans. |
+| Plant bay 4 | 1 | 5,780 sq ft (537 m²) | A bay of pumps, valves or fans. |
+| Plant bay 5 | 1 | 5,770 sq ft (536 m²) | A bay of pumps, valves or fans. |
+| Plant bay 6 | 1 | 5,790 sq ft (537 m²) | A bay of pumps, valves or fans. |
+| Plant bay 7 | 1 | 5,810 sq ft (539 m²) | A bay of pumps, valves or fans. |
+| Plant bay 8 | 1 | 5,760 sq ft (535 m²) | A bay of pumps, valves or fans. |
+| Plant bay 9 | 1 | 5,800 sq ft (539 m²) | A bay of pumps, valves or fans. |
+| Plant bay 10 | 1 | 5,790 sq ft (537 m²) | A bay of pumps, valves or fans. |
+| Plant bay 11 | 1 | 5,820 sq ft (541 m²) | A bay of pumps, valves or fans. |
+| Plant bay 12 | 1 | 5,770 sq ft (536 m²) | A bay of pumps, valves or fans. |
+| Plant bay 13 | 1 | 5,790 sq ft (538 m²) | A bay of pumps, valves or fans. |
+| Plant bay 14 | 1 | 5,780 sq ft (537 m²) | A bay of pumps, valves or fans. |
+
 ## P2 · Oxygen Works
 
 Oxygen make-up (bible: about 40% of the ship's oxygen), nitrogen balance, gas stores
@@ -1195,7 +1224,7 @@ Oxygen make-up (bible: about 40% of the ship's oxygen), nitrogen balance, gas st
 
 **What it is for:** Splits water into oxygen and hydrogen to top up the ship's oxygen.
 
-80 ft (24.5 m) tall, 2 above deck, 2,994,400 sq ft (278,190 m²) of rooms. Room plan proposed.
+80 ft (24.5 m) tall, 2 above deck, 2,994,400 sq ft (278,190 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -1244,7 +1273,7 @@ Floor at 66 ft (20 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The second electrolysis line.
 
-80 ft (24.5 m) tall, 2 above deck, 2,737,700 sq ft (254,340 m²) of rooms. Room plan proposed.
+80 ft (24.5 m) tall, 2 above deck, 2,737,700 sq ft (254,340 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -1301,7 +1330,7 @@ Floor at 66 ft (20 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Pressurised oxygen kept as a reserve for the whole ship.
 
-80 ft (24.5 m) tall, 2 above deck, 1,470,600 sq ft (136,620 m²) of rooms. Room plan proposed.
+80 ft (24.5 m) tall, 2 above deck, 1,470,600 sq ft (136,620 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -1358,7 +1387,7 @@ Floor at 66 ft (20 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Keeps the right mix of nitrogen in the air and stores the reserve.
 
-94 ft (28.5 m) tall, 2 above deck, 1,385,600 sq ft (128,720 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 1,385,600 sq ft (128,720 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -1407,7 +1436,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Collects the hydrogen from electrolysis and sends it to the reactors and Ferrum.
 
-94 ft (28.5 m) tall, 2 above deck, 1,082,000 sq ft (100,520 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 1,082,000 sq ft (100,520 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -1458,7 +1487,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Operators running oxygen make-up for all eight decks.
 
-30 ft (9 m) tall, 2 above deck, 274,800 sq ft (25,530 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 274,800 sq ft (25,530 m²) of rooms. Room plan canon.
 
 **Look:** A steel-grey control block with a band of lit screens behind its glass.
 
@@ -1493,7 +1522,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The Oxygen Works's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 985,000 sq ft (91,510 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 985,000 sq ft (91,510 m²) of rooms. Room plan canon.
 
 **Look:** A windowless plant hall clad in dark corrugated metal, with a row of round air intakes along the top and a lit yellow plant number at each door.
 
@@ -1557,7 +1586,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Oxygen Works: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 416,800 sq ft (38,720 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 416,800 sq ft (38,720 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -1599,7 +1628,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A gas yard in the Oxygen Works: open yard of spare gas tanks inside blast walls.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare gas tanks under floodlights.
 
@@ -1618,7 +1647,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Oxygen Works for bottled gases, inside blast walls.
 
-48 ft (14.5 m) tall, 2 above deck, 4,526,400 sq ft (420,520 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 4,526,400 sq ft (420,520 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -1675,7 +1704,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Oxygen Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 7,001,000 sq ft (650,410 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 7,001,000 sq ft (650,410 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -1730,7 +1759,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the Oxygen Works where apprentices learn the plant around them.
 
-47 ft (14.4 m) tall, 3 above deck, 2,569,000 sq ft (238,670 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 2,569,000 sq ft (238,670 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -1763,7 +1792,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A gas yard in the Oxygen Works: open yard of spare gas tanks inside blast walls.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare gas tanks under floodlights.
 
@@ -1782,7 +1811,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Oxygen Works for bottled gases, inside blast walls.
 
-48 ft (14.5 m) tall, 2 above deck, 3,254,800 sq ft (302,380 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,254,800 sq ft (302,380 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -1836,7 +1865,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Oxygen Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,707,300 sq ft (344,420 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,707,300 sq ft (344,420 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -1891,7 +1920,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the Oxygen Works where apprentices learn the plant around them.
 
-33 ft (10.2 m) tall, 2 above deck, 1,073,800 sq ft (99,760 m²) of rooms. Room plan proposed.
+33 ft (10.2 m) tall, 2 above deck, 1,073,800 sq ft (99,760 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -1924,7 +1953,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A gas yard in the Oxygen Works: open yard of spare gas tanks inside blast walls.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare gas tanks under floodlights.
 
@@ -1943,7 +1972,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Oxygen Works for bottled gases, inside blast walls.
 
-48 ft (14.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -1997,7 +2026,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Oxygen Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -2055,7 +2084,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the Oxygen Works where apprentices learn the plant around them.
 
-47 ft (14.4 m) tall, 3 above deck, 433,600 sq ft (40,280 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 433,600 sq ft (40,280 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -2088,7 +2117,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A gas yard in the Oxygen Works: open yard of spare gas tanks inside blast walls.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare gas tanks under floodlights.
 
@@ -2107,7 +2136,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Oxygen Works for bottled gases, inside blast walls.
 
-48 ft (14.5 m) tall, 2 above deck, 1,232,900 sq ft (114,540 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,232,900 sq ft (114,540 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -2161,7 +2190,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Oxygen Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 5,918,200 sq ft (549,820 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 5,918,200 sq ft (549,820 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -2216,7 +2245,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the Oxygen Works where apprentices learn the plant around them.
 
-47 ft (14.4 m) tall, 3 above deck, 1,984,600 sq ft (184,370 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 1,984,600 sq ft (184,370 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -2249,7 +2278,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A gas yard in the Oxygen Works: open yard of spare gas tanks inside blast walls.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare gas tanks under floodlights.
 
@@ -2268,7 +2297,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Oxygen Works for bottled gases, inside blast walls.
 
-48 ft (14.5 m) tall, 2 above deck, 3,208,600 sq ft (298,090 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,208,600 sq ft (298,090 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -2322,7 +2351,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Oxygen Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 5,255,100 sq ft (488,220 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 5,255,100 sq ft (488,220 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -2380,7 +2409,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the Oxygen Works where apprentices learn the plant around them.
 
-33 ft (10.2 m) tall, 2 above deck, 3,288,600 sq ft (305,520 m²) of rooms. Room plan proposed.
+33 ft (10.2 m) tall, 2 above deck, 3,288,600 sq ft (305,520 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -2412,7 +2441,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A gas yard in the Oxygen Works: open yard of spare gas tanks inside blast walls.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare gas tanks under floodlights.
 
@@ -2431,7 +2460,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Oxygen Works for bottled gases, inside blast walls.
 
-48 ft (14.5 m) tall, 2 above deck, 2,515,300 sq ft (233,680 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,515,300 sq ft (233,680 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -2485,7 +2514,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Oxygen Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 2,832,600 sq ft (263,150 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,832,600 sq ft (263,150 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -2543,7 +2572,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the Oxygen Works where apprentices learn the plant around them.
 
-47 ft (14.4 m) tall, 3 above deck, 1,930,900 sq ft (179,380 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 1,930,900 sq ft (179,380 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -2580,7 +2609,7 @@ Return air arrives from every deck; fan and duct halls
 
 **What it is for:** The return ducts from all eight decks end here; giant fans pull the stale air in.
 
-133 ft (40.5 m) tall, 2 above deck, 3,143,100 sq ft (292,000 m²) of rooms. Room plan proposed.
+133 ft (40.5 m) tall, 2 above deck, 3,143,100 sq ft (292,000 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -2625,7 +2654,7 @@ Floor at 118 ft (36 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The return fans and their spares.
 
-133 ft (40.5 m) tall, 2 above deck, 863,900 sq ft (80,260 m²) of rooms. Room plan proposed.
+133 ft (40.5 m) tall, 2 above deck, 863,900 sq ft (80,260 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -2682,7 +2711,7 @@ Floor at 118 ft (36 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Clears smoke out of a deck's air after a fire and keeps it away from the other decks (canon Q152).
 
-94 ft (28.5 m) tall, 2 above deck, 1,160,800 sq ft (107,840 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 1,160,800 sq ft (107,840 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -2729,7 +2758,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Operators watching air quality from every zone.
 
-30 ft (9 m) tall, 2 above deck, 275,300 sq ft (25,580 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 275,300 sq ft (25,580 m²) of rooms. Room plan canon.
 
 **Look:** A steel-grey control block with a band of lit screens behind its glass.
 
@@ -2764,7 +2793,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Air Intake Halls: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 421,900 sq ft (39,200 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 421,900 sq ft (39,200 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -2806,7 +2835,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A duct junction house in the Air Intake Halls where the big air ducts meet and can be closed off.
 
-48 ft (14.5 m) tall, 2 above deck, 5,410,900 sq ft (502,690 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 5,410,900 sq ft (502,690 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -2860,7 +2889,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A fan house in the Air Intake Halls with booster fans for the big ducts.
 
-48 ft (14.5 m) tall, 2 above deck, 2,650,900 sq ft (246,280 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,650,900 sq ft (246,280 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -2914,7 +2943,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Air Intake Halls for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 1,437,400 sq ft (133,540 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 1,437,400 sq ft (133,540 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -2945,7 +2974,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered workshop in the Air Intake Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 5,856,000 sq ft (544,040 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 5,856,000 sq ft (544,040 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -3000,7 +3029,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A duct junction house in the Air Intake Halls where the big air ducts meet and can be closed off.
 
-48 ft (14.5 m) tall, 2 above deck, 7,001,000 sq ft (650,410 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 7,001,000 sq ft (650,410 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -3059,7 +3088,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A fan house in the Air Intake Halls with booster fans for the big ducts.
 
-48 ft (14.5 m) tall, 2 above deck, 1,643,800 sq ft (152,710 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,643,800 sq ft (152,710 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -3116,7 +3145,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Air Intake Halls for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 532,400 sq ft (49,460 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 532,400 sq ft (49,460 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -3147,7 +3176,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered workshop in the Air Intake Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 2,711,600 sq ft (251,920 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,711,600 sq ft (251,920 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -3202,7 +3231,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A duct junction house in the Air Intake Halls where the big air ducts meet and can be closed off.
 
-48 ft (14.5 m) tall, 2 above deck, 1,319,400 sq ft (122,580 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,319,400 sq ft (122,580 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -3256,7 +3285,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A fan house in the Air Intake Halls with booster fans for the big ducts.
 
-48 ft (14.5 m) tall, 2 above deck, 188,600 sq ft (17,520 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 188,600 sq ft (17,520 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -3304,7 +3333,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Air Intake Halls for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 1,271,300 sq ft (118,110 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 1,271,300 sq ft (118,110 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -3335,7 +3364,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered workshop in the Air Intake Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 1,364,700 sq ft (126,790 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,364,700 sq ft (126,790 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -3393,7 +3422,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A duct junction house in the Air Intake Halls where the big air ducts meet and can be closed off.
 
-48 ft (14.5 m) tall, 2 above deck, 3,366,200 sq ft (312,730 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,366,200 sq ft (312,730 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -3447,7 +3476,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A fan house in the Air Intake Halls with booster fans for the big ducts.
 
-48 ft (14.5 m) tall, 2 above deck, 4,744,700 sq ft (440,800 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 4,744,700 sq ft (440,800 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -3501,7 +3530,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Air Intake Halls for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 2,476,800 sq ft (230,110 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 2,476,800 sq ft (230,110 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -3531,7 +3560,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered workshop in the Air Intake Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 2,393,900 sq ft (222,400 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,393,900 sq ft (222,400 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -3586,7 +3615,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A duct junction house in the Air Intake Halls where the big air ducts meet and can be closed off.
 
-48 ft (14.5 m) tall, 2 above deck, 1,222,200 sq ft (113,540 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,222,200 sq ft (113,540 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -3644,7 +3673,7 @@ Heating, cooling, humidity, and the supply fans to every deck
 
 **What it is for:** Chillers that cool the air, sending their heat to the radiators of the Twin Vent Pods (canon).
 
-94 ft (28.5 m) tall, 2 above deck, 2,259,800 sq ft (209,940 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 2,259,800 sq ft (209,940 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -3701,7 +3730,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Takes water out of the air (back to the Waterworks) or adds it where a deck is too dry.
 
-94 ft (28.5 m) tall, 2 above deck, 1,667,100 sq ft (154,880 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 1,667,100 sq ft (154,880 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -3752,7 +3781,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The supply fans that push fresh air to every deck up the Spine Atrium.
 
-133 ft (40.5 m) tall, 2 above deck, 2,372,500 sq ft (220,410 m²) of rooms. Room plan proposed.
+133 ft (40.5 m) tall, 2 above deck, 2,372,500 sq ft (220,410 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -3791,7 +3820,7 @@ Floor at 118 ft (36 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Climate technicians setting each deck's temperature and humidity (Verdance keeps its own weather).
 
-30 ft (9 m) tall, 2 above deck, 339,100 sq ft (31,510 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 339,100 sq ft (31,510 m²) of rooms. Room plan canon.
 
 **Look:** A steel-grey control block with a band of lit screens behind its glass.
 
@@ -3826,7 +3855,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Climate Control: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 421,900 sq ft (39,200 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 421,900 sq ft (39,200 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -3868,7 +3897,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A fan house in the Climate Control with booster fans for the big ducts.
 
-48 ft (14.5 m) tall, 2 above deck, 1,700,400 sq ft (157,970 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,700,400 sq ft (157,970 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -3922,7 +3951,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Climate Control for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,364,700 sq ft (126,790 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,364,700 sq ft (126,790 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -3976,7 +4005,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Climate Control for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,574,900 sq ft (332,120 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,574,900 sq ft (332,120 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -4034,7 +4063,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A fan house in the Climate Control with booster fans for the big ducts.
 
-48 ft (14.5 m) tall, 2 above deck, 2,869,000 sq ft (266,540 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,869,000 sq ft (266,540 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -4088,7 +4117,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Climate Control for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 7,001,000 sq ft (650,410 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 7,001,000 sq ft (650,410 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -4145,7 +4174,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Climate Control for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 1,643,800 sq ft (152,710 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,643,800 sq ft (152,710 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -4200,7 +4229,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A fan house in the Climate Control with booster fans for the big ducts.
 
-48 ft (14.5 m) tall, 2 above deck, 401,300 sq ft (37,280 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 401,300 sq ft (37,280 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -4257,7 +4286,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Climate Control for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 2,711,600 sq ft (251,920 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 2,711,600 sq ft (251,920 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -4311,7 +4340,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Climate Control for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 1,319,400 sq ft (122,580 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,319,400 sq ft (122,580 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -4366,7 +4395,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A fan house in the Climate Control with booster fans for the big ducts.
 
-48 ft (14.5 m) tall, 2 above deck, 188,600 sq ft (17,520 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 188,600 sq ft (17,520 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -4417,7 +4446,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Climate Control for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 2,804,500 sq ft (260,540 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 2,804,500 sq ft (260,540 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -4471,7 +4500,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Climate Control for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 1,364,700 sq ft (126,790 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,364,700 sq ft (126,790 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -4526,7 +4555,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A fan house in the Climate Control with booster fans for the big ducts.
 
-48 ft (14.5 m) tall, 2 above deck, 3,366,200 sq ft (312,730 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,366,200 sq ft (312,730 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -4580,7 +4609,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Climate Control for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,095,700 sq ft (101,790 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,095,700 sq ft (101,790 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -4634,7 +4663,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Climate Control for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,360,900 sq ft (312,240 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,360,900 sq ft (312,240 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -4689,7 +4718,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A fan house in the Climate Control with booster fans for the big ducts.
 
-48 ft (14.5 m) tall, 2 above deck, 2,181,500 sq ft (202,660 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,181,500 sq ft (202,660 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -4743,7 +4772,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Climate Control for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,222,200 sq ft (113,540 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,222,200 sq ft (113,540 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -4801,7 +4830,7 @@ Air Plant control centre, labs, training, clinic and homes for shift crews
 
 **What it is for:** The control room for the whole Air Plant, with each deck's environmental zones (canon Q152) on screen.
 
-43 ft (13.2 m) tall, 3 above deck, 981,100 sq ft (91,150 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 981,100 sq ft (91,150 m²) of rooms. Room plan canon.
 
 **Look:** A tall control block with a glass control floor looking over the plant, lit electric blue at night.
 
@@ -4836,7 +4865,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Air engineers test samples from every zone and study leaks and contamination.
 
-30 ft (9 m) tall, 2 above deck, 679,600 sq ft (63,140 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 679,600 sq ft (63,140 m²) of rooms. Room plan canon.
 
 **Look:** A clean white lab block with fume stacks on the roof.
 
@@ -4869,7 +4898,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Trains new plant operators and certifies air engineers.
 
-47 ft (14.4 m) tall, 3 above deck, 560,500 sq ft (52,070 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 560,500 sq ft (52,070 m²) of rooms. Room plan canon.
 
 **Look:** A training block with practice rigs behind big windows.
 
@@ -4902,7 +4931,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Clinic for the district's workers, with a breathing lab for gas exposure.
 
-30 ft (9 m) tall, 2 above deck, 275,100 sq ft (25,560 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 275,100 sq ft (25,560 m²) of rooms. Room plan canon.
 
 **Look:** A white clinic with a red edge to its roof and a lit red cross over a glass entrance.
 
@@ -4944,7 +4973,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Fire and rescue for the Air Plant, with breathing sets for every responder.
 
-51 ft (15.4 m) tall, 3 above deck, 293,400 sq ft (27,260 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 293,400 sq ft (27,260 m²) of rooms. Room plan canon.
 
 **Look:** An L of glass-fronted appliance bays and a crew wing in dark panels with red trim, around a drill yard.
 
@@ -4999,7 +5028,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Police post for the Air Plant.
 
-28 ft (8.5 m) tall, 2 above deck, 330,900 sq ft (30,740 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 330,900 sq ft (30,740 m²) of rooms. Room plan canon.
 
 **Look:** A small post in dark blue panels with a lit blue lamp over the door.
 
@@ -5032,7 +5061,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** Apartment flats for climate technicians on night shifts.
 
-36 ft (10.9 m) tall, 3 above deck, 1,007,100 sq ft (93,560 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 1,007,100 sq ft (93,560 m²) of rooms. Room plan canon.
 
 **Look:** A crew lodge in steel grey with a lit canteen on the ground floor.
 
@@ -5067,7 +5096,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A grocer, café and everyday shops for the district.
 
-30 ft (9.2 m) tall, 2 above deck, 325,900 sq ft (30,280 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 325,900 sq ft (30,280 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -5110,7 +5139,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The Air Plant Centre's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 1,170,300 sq ft (108,730 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 1,170,300 sq ft (108,730 m²) of rooms. Room plan canon.
 
 **Look:** A windowless plant hall clad in dark corrugated metal, with a row of round air intakes along the top and a lit yellow plant number at each door.
 
@@ -5174,7 +5203,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Air Plant Centre: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 417,100 sq ft (38,750 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 417,100 sq ft (38,750 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -5216,7 +5245,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Apartment flats in the Air Plant Centre for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 756,600 sq ft (70,290 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 756,600 sq ft (70,290 m²) of rooms. Room plan canon.
 
 **Look:** A long block of crew flats over a lit arcade, the pipes of the nearest plant running past at roof level.
 
@@ -5251,7 +5280,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Air Plant Centre, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 229,200 sq ft (21,290 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 229,200 sq ft (21,290 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -5294,7 +5323,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Air Plant Centre for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 888,700 sq ft (82,560 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 888,700 sq ft (82,560 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -5325,7 +5354,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small park in the Air Plant Centre: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -5347,7 +5376,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Apartment flats in the Air Plant Centre for plant crews and their families, so night-shift workers live a short walk from their work.
 
-36 ft (10.9 m) tall, 3 above deck, 427,100 sq ft (39,680 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 427,100 sq ft (39,680 m²) of rooms. Room plan canon.
 
 **Look:** Flats in steel-grey and white with a blue light strip along each balcony.
 
@@ -5381,7 +5410,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Air Plant Centre, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 780,900 sq ft (72,550 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 780,900 sq ft (72,550 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -5424,7 +5453,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Air Plant Centre for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 327,800 sq ft (30,450 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 327,800 sq ft (30,450 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -5455,7 +5484,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small park in the Air Plant Centre: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -5476,7 +5505,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Apartment flats in the Air Plant Centre for plant crews and their families, so night-shift workers live a short walk from their work.
 
-36 ft (10.9 m) tall, 3 above deck, 3,888,400 sq ft (361,240 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 3,888,400 sq ft (361,240 m²) of rooms. Room plan canon.
 
 **Look:** A long block of crew flats over a lit arcade, the pipes of the nearest plant running past at roof level.
 
@@ -5509,7 +5538,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Air Plant Centre, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 1,096,300 sq ft (101,850 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 1,096,300 sq ft (101,850 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -5552,7 +5581,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Air Plant Centre for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 1,318,900 sq ft (122,530 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 1,318,900 sq ft (122,530 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -5582,7 +5611,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small park in the Air Plant Centre: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -5603,7 +5632,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Apartment flats in the Air Plant Centre for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 3,022,900 sq ft (280,840 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 3,022,900 sq ft (280,840 m²) of rooms. Room plan canon.
 
 **Look:** Flats in steel-grey and white with a blue light strip along each balcony.
 
@@ -5636,7 +5665,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Air Plant Centre, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 953,000 sq ft (88,540 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 953,000 sq ft (88,540 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 

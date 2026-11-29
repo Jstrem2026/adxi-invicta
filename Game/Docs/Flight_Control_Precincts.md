@@ -108,10 +108,10 @@ Streets: Keelway, 328 ft (100 m); F57 Street, 98 ft (30 m).
 | Beacon Garden 5 | 1,014 × 2,100 ft (309 × 640 m) | **Canon** · garden by the Beacon · shape: rounded corners | D5F5P3B4A3 |
 | Beacon Garden 6 | 246 × 886 ft (75 × 270 m) | **Canon** · garden by the Beacon · shape: rounded corners | D5F5P3B5A3 |
 | Beacon Garden 7 | 1,493 × 1,480 ft (455 × 451 m) | **Canon** · garden by the Beacon · shape: rounded corners | D5F5P3B6A3 |
-| Beacon Service Shaft | 197 × 164 ft (60 × 50 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · service shaft and water risers (systems build) |  |
-| Beacon Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Beacon Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Beacon Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Beacon Service Shaft | 197 × 164 ft (60 × 50 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · service shaft and water risers (systems build) | D5F5P3B3A3 |
+| Beacon Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D5F5P3B3A4 |
+| Beacon Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D5F5P3B3A5 |
+| Beacon Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D5F5P3B5A4 |
 
 ## P4 · Dispatch — F55 to F58.6, lanes O–S
 

@@ -1,10 +1,10 @@
-# Systems Yards — Precinct Plans (⏳ proposed, 29 Nov 2026, awaiting Jordan)
+# Systems Yards — Precinct Plans (✅ canon, approved by Jordan 29 Nov 2026)
 
 Laid out 29 Nov 2026 (Jordan: "Lets build deck 6") following the Deck 5 pattern. Systems Yards is the bow district of Deck 6 (Machina), from the cut-back bow end (F14.5, errata C10) to F25, the full width of the deck. Canon (Sheet S6): gravity plate works, maintenance depots and spare systems, 20,000 people (technicians, fitters, depot workers, inspectors), centre address D6-F17-M, Keelway stop Systems Yards at F16 (moved from F5 when the deck was cut back, errata C10). Its outline is the locked canon district outline (Rev C). Everything here is a proposal unless marked canon. Plans are true top views: **bow right, port up**.
 
 Layout rule: crews arrive at the Yards Gate by the Keelway at the bow end; the gravity plate works (the heaviest work, making and testing the plates that sit in the 60 m service layer under every deck) are on the port side, the spare systems stores on the starboard side, and the maintenance depots that send crews ship-wide line the Keelway between them. Q128 (canon): Machina keeps strategic inventories of essential components.
 
-Common sizes (proposed, as on Deck 5): main roads 131 ft (40 m), streets 98 ft (30 m), the Keelway corridor 197 ft (60 m). Every building is kept 98 ft (30 m) clear of the streets, so no block edge ever cuts a building. Buildings follow their blocks and take a shape that suits their use. Deck 6 has no sky ceiling (canon): its 1,247 ft (380 m) of height is lit by work light. No stairs between decks (canon): deck-to-deck travel is by the Spine Atrium's lifts and pads.
+Common sizes (canon, as on Deck 5): main roads 131 ft (40 m), streets 98 ft (30 m), the Keelway corridor 197 ft (60 m). Every building is kept 98 ft (30 m) clear of the streets, so no block edge ever cuts a building. Buildings follow their blocks and take a shape that suits their use. Deck 6 has no sky ceiling (canon): its 1,247 ft (380 m) of height is lit by work light. No stairs between decks (canon): deck-to-deck travel is by the Spine Atrium's lifts and pads.
 
 ## Layout
 
@@ -19,7 +19,7 @@ Total 14.98 sq mi (38.79 km²).
 
 ## P1 · Yards Gate — F14.4 to F18, lanes G–S
 
-5,823 × 21,648 ft (1.78 × 6.60 km), 4.03 sq mi (10.44 km²). Where the yards' 20,000 workers arrive for their shifts, at the Systems Yards Keelway stop (canon, F16). Status: proposed.
+5,823 × 21,648 ft (1.78 × 6.60 km), 4.03 sq mi (10.44 km²). Where the yards' 20,000 workers arrive for their shifts, at the Systems Yards Keelway stop (canon, F16). Status: canon.
 
 Streets: Keelway, 197 ft (60 m); Gate Road, 98 ft (30 m); Depot Road, 98 ft (30 m).
 
@@ -67,10 +67,12 @@ Streets: Keelway, 197 ft (60 m); Gate Road, 98 ft (30 m); Depot Road, 98 ft (30 
 | Crew Flats 6 | 2,333 × 1,558 ft (711 × 475 m) | apartment flats for shift crews and their families · shape: courtyard | D6F2P1B21A3 |
 | Gate Yard 7 | 761 × 1,558 ft (232 × 475 m) | parking for crew pods and drone carriers | D6F2P1B24A3 |
 | Yards Gate Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F2P1B13A3 |
+| Pocket Park 8 | 991 × 400 ft (302 × 122 m) | **Proposed** by the systems build · small park (fills empty D6-F14-F, Jordan, 29 Nov 2026) | D6F2P1B1A1 |
+| Pocket Park 9 | 991 × 400 ft (302 × 122 m) | **Proposed** by the systems build · small park (fills empty D6-F14-S, Jordan, 29 Nov 2026) | D6F2P1B12A1 |
 
 ## P2 · Gravity Plate Works — F18 to F25, lanes D–K
 
-11,763 × 11,271 ft (3.59 × 3.44 km), 4.09 sq mi (10.59 km²). Where the gravity plates that hold every deck at 1 g (canon, in the 60 m service layer) are made, tested and rebuilt. Status: proposed.
+11,763 × 11,271 ft (3.59 × 3.44 km), 4.09 sq mi (10.59 km²). Where the gravity plates that hold every deck at 1 g (canon, in the 60 m service layer) are made, tested and rebuilt. Status: canon.
 
 Streets: Plate Road, 131 ft (40 m); F21 Street, 98 ft (30 m).
 
@@ -115,10 +117,11 @@ Streets: Plate Road, 131 ft (40 m); F21 Street, 98 ft (30 m).
 | Parts Store 7 | 974 × 1,444 ft (297 × 440 m) | covered store | D6F2P2B21A3 |
 | Engineers' Offices 7 | 1,444 × 1,578 ft (440 × 481 m) | offices for engineers and planners · shape: L-shape | D6F2P2B24A3 |
 | Plate Yard 8 | 1,722 × 1,539 ft (525 × 469 m) | open yard where plates are moved by heavy-lift drones between the halls | D6F2P2B27A3 |
+| Works Shed 12 | 997 × 404 ft (304 × 123 m) | **Proposed** by the systems build · covered workshop (fills empty D6-F19-D, Jordan, 29 Nov 2026) | D6F2P2B5A1 |
 
 ## P3 · Maintenance Depots — F18 to F25, lanes L–N
 
-11,763 × 6,562 ft (3.59 × 2.00 km), 2.77 sq mi (7.17 km²). The ship's maintenance depots, either side of the Keelway, so crews and drones can reach every deck by the Spine Atrium. Status: proposed.
+11,763 × 6,562 ft (3.59 × 2.00 km), 2.77 sq mi (7.17 km²). The ship's maintenance depots, either side of the Keelway, so crews and drones can reach every deck by the Spine Atrium. Status: canon.
 
 Streets: Keelway, 197 ft (60 m); F21 Street, 98 ft (30 m).
 
@@ -151,7 +154,7 @@ Streets: Keelway, 197 ft (60 m); F21 Street, 98 ft (30 m).
 
 ## P4 · Spare Systems Stores — F18 to F25, lanes N–V
 
-11,763 × 11,271 ft (3.59 × 3.44 km), 4.09 sq mi (10.59 km²). The ship's strategic stores (canon Q128): spare pumps, fans, transformers, gravity plates, controls and raw stock. Status: proposed.
+11,763 × 11,271 ft (3.59 × 3.44 km), 4.09 sq mi (10.59 km²). The ship's strategic stores (canon Q128): spare pumps, fans, transformers, gravity plates, controls and raw stock. Status: canon.
 
 Streets: Stores Road, 131 ft (40 m); F21 Street, 98 ft (30 m).
 
@@ -195,6 +198,7 @@ Streets: Stores Road, 131 ft (40 m); F21 Street, 98 ft (30 m).
 | Works Shed 9 | 1,444 × 1,673 ft (440 × 510 m) | covered workshop | D6F2P4B19A3 |
 | Stores Yard 10 | 1,444 × 1,243 ft (440 × 379 m) | open stacking yard for crated spares | D6F2P4B22A2 |
 | Parts Store 10 | 1,722 × 1,798 ft (525 × 548 m) | covered store | D6F2P4B25A3 |
+| Parts Store 11 | 997 × 404 ft (304 × 123 m) | **Proposed** by the systems build · covered store (fills empty D6-F19-U, Jordan, 29 Nov 2026) | D6F2P4B9A1 |
 
 <!-- purposes:start -->
 ## What each building is for
@@ -245,6 +249,8 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P1-40 Crew Flats 6**: Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
 - **P1-41 Gate Yard 7**: A gate yard in the Yards Gate: parking for crew pods and drone carriers.
 - **P1-42 Yards Gate Pod Stop 1**: A pod stop for the workplaces of Yards Gate: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-43 Pocket Park 8**: A small park in the Yards Gate: lawn, benches and a playground under the work lights.
+- **P1-44 Pocket Park 9**: A small park in the Yards Gate: lawn, benches and a playground under the work lights.
 
 ### P2 Gravity Plate Works
 
@@ -287,6 +293,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P2-37 Parts Store 7**: A covered store in the Gravity Plate Works for parts and tools in daily use.
 - **P2-38 Engineers' Offices 7**: Offices in the Gravity Plate Works for the engineers and planners who design changes and keep the records for the plants around them.
 - **P2-39 Plate Yard 8**: A plate yard in the Gravity Plate Works: open yard where plates are moved by heavy-lift drones between the halls.
+- **P2-40 Works Shed 12**: A covered workshop in the Gravity Plate Works for smaller jobs that don't need a full hall.
 
 ### P3 Maintenance Depots
 
@@ -355,5 +362,6 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P4-36 Works Shed 9**: A covered workshop in the Spare Systems Stores for smaller jobs that don't need a full hall.
 - **P4-37 Stores Yard 10**: A stores yard in the Spare Systems Stores: open stacking yard for crated spares.
 - **P4-38 Parts Store 10**: A covered store in the Spare Systems Stores for parts and tools in daily use.
+- **P4-39 Parts Store 11**: A covered store in the Spare Systems Stores for parts and tools in daily use.
 
 <!-- purposes:end -->
