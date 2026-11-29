@@ -753,9 +753,11 @@ def load_programs(district):
     return mod.PROGRAMS
 
 
-def find_program(progs, b):
+def find_program(progs, b, district=None):
     for key, prog in progs:
         if re.search(key, b["name"]):
+            if callable(prog) and getattr(prog, "by_district", False):
+                return prog(b["name"], district)   # sized for the building's district (e.g. Machina homes)
             return prog(b["name"]) if callable(prog) else prog   # a callable makes the program for this name
     return None
 
@@ -807,11 +809,11 @@ def main():
             uid = "%s-%s" % (did, b["id"])
             if a.only and b["id"] != a.only:
                 continue
-            if b["kind"] == "transport" and not find_program(progs, b):
+            if b["kind"] == "transport" and not find_program(progs, b, data.get("district")):
                 continue
             if os.path.isfile(model_path(uid)) and not (a.only or (a.redo and ours(uid))):
                 continue
-            prog = find_program(progs, b)
+            prog = find_program(progs, b, data.get("district"))
             if not prog:
                 missing.append("%s %s" % (b["id"], b["name"]))
                 continue

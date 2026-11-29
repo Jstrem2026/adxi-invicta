@@ -279,7 +279,11 @@ def capacity(D):
     tallest = sorted(D.buildings, key=lambda x: -(x["b"].get("height_m") or 0))[:5]
     na = tgt.get("arrivals") is False   # a deck with no arrivals hall (Deck 6): the arrivals checks do not apply
     checks = {
-        "residents": {"have": res, "want": want_res, "ok": res >= want_res},
+        # a deck whose target is a canon maximum (Deck 6: the Design Bible's full capacity) must fill to within the
+        # tolerance below it and never go over it
+        "residents": {"have": res, "want": want_res, "max": tgt.get("max_capacity"),
+                      "ok": (tgt["max_capacity"] * (1 - tgt.get("fill_tolerance", 0.03)) <= res <= tgt["max_capacity"])
+                      if tgt.get("max_capacity") else res >= want_res},
         "res_gfa": {"have_m2": res_gfa, "want_m2": want_gfa, "ok": res_gfa >= want_gfa,
                     "m2_per_resident": round(res_gfa / res, 1) if res else None},
         "arrivals_gfa": {"have_m2": round(proc + stay), "want_m2": [lo, hi], "ok": na or proc + stay >= lo, "na": na,

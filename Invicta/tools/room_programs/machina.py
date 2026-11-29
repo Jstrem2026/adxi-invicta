@@ -2,7 +2,7 @@
 
 Jordan, 29 Nov 2026: "Lets build deck 6", built the way Deck 5 was. Machina is the engineering city: power, water,
 air, gravity and the Drift Engine (canon Sheet S6). It has no sky ceiling: its 1,247 ft (380 m) of height is lit by
-white work light, with steam and blue reactor glow (bible look: steel grey and electric blue). All proposed. Reactor,
+white work light, with steam and blue reactor glow (bible look: steel grey and electric blue). Canon (Jordan, 29 Nov 2026). Reactor,
 core and drive heights are assumptions until Jordan sets them. Each district module imports PROGRAMS from here.
 """
 import copy
@@ -76,6 +76,32 @@ GARDEN_COURT = houses("Garden court home", (1, 2), ["Homes round a shared garden
                                                     "Low homes with balconies over a planted court."])
 LODGE = apartments("shift crews", extra0=[R("Night canteen", 120, "A canteen open through the night for crews coming off shift.")],
                    look=["A crew lodge in steel grey with a lit canteen on the ground floor."], floors=(2, 3))
+# ------------------------------------------------------------------ homes sized to the canon capacity
+# Jordan, 29 Nov 2026: "check documentation for max capacity". The Design Bible gives Machina room for 160,000 people at full
+# capacity (Sheet S6 design population; bible district table: Engineers' Quarter 60,000, Systems Yards 20,000, Waterworks
+# 20,000, Air Plant 15,000, Grid Control 15,000, Reactor Halls 15,000, Drift Root 5,000, Core Plaza 10,000). The first room
+# plans gave beds for 315,963, so homes in the over-full districts get bigger flats and fewer floors. Core Plaza has no homes
+# (its people live next door in the Engineers' Quarter) and the Air Plant keeps its flats, so the Quarter carries the balance.
+# district: (flat and home size multiplier, flat floors above the ground floor or None to keep the program's own)
+HOME_SIZE = {"Engineers' Quarter": (1.72, (1, 2)), "Reactor Halls": (2.3, 1), "Drift Root": (2.6, 1), "Systems Yards": (1.25, None)}
+
+
+def sized_home(base, keep_floors=False):
+    """A home program sized for the building's district (see HOME_SIZE)."""
+    def make(name, district=None):
+        m, fl = HOME_SIZE.get(district, (1.0, None))
+        if m == 1.0 and fl is None:
+            return base
+        p = copy.deepcopy(base)
+        p["rooms"] = [[(r[0], round(r[1] * m), r[2]) + tuple(r[3:]) if r[0].startswith("*") else r for r in lv] for lv in p["rooms"]]
+        if fl is not None and not keep_floors and len(p["floors"]) > 1:
+            f = list(p["floors"][1]); f[2] = fl; p["floors"] = [p["floors"][0], tuple(f)] + list(p["floors"][2:])
+        p["m2_per_person"] = round(p.get("m2_per_person", 35) * m)
+        return p
+    make.by_district = True
+    return make
+
+
 POCKET_PARK = park("small park", [("Playground", 1, "Swings, a slide and a climbing frame.")], style=2)
 BIG_PARK = park("the Quarter's main park", [("Lake", 2, "A lake fed from the Waterworks, with a path round it."),
                                            ("Playground", 1, "A big adventure playground."),
@@ -163,7 +189,7 @@ PROGRAMS_SY = [
           R("Kit issue counters", 200, "Crews collect overalls, helmets and tools."), WC, FIRST_AID, F("Crew muster point", 100, "A crew gathers before heading out.")],
          [R("Shift managers' room", 80, "Managers watch arrivals and call in reserves."), KITCHENETTE, WC, F("Briefing room", 60, "Shift briefings.")]],
         ["A wide steel-and-glass concourse with glowing work boards above rows of turnstiles."])),
-    (r"^Yards Shift Lodge$", LODGE),
+    (r"^Yards Shift Lodge$", sized_home(LODGE)),
     (r"^Yards Clinic$", _clinic("the Systems Yards", [R("Crush injury room", 40, "Treats injuries from heavy plates and machinery.")])),
     (r"^Yards Fire Station$", _fire("the Systems Yards", [R("Heavy rescue store", 80, "Lifting bags and cutters for people trapped under plates.")], ["Pump 1", "Pump 2", "Heavy Rescue"], 0)),
     (r"^Yards Police Post$", POLICE_POST),
@@ -193,7 +219,7 @@ PROGRAMS_SY = [
     (r"^Gravity Safety Office$", CONTROL("gravity across every deck", ["A steel-grey office with a live gravity map in its lobby window."])),
     (r"^Plate Yard", YARD("gravity plates waiting for transport")),
     (r"^Works Shed", WORKS_SHED), (r"^Parts Store", PARTS_STORE), (r"^Engineers' Offices 3$", dict(OFFICES, wing=24, room_depth=14.0, corridor=2.4)), (r"^Engineers' Offices", OFFICES),
-    (r"^Crew Flats", CREW_FLATS), (r"^Corner Shops", CORNER_SHOPS), (r"^Pocket Park", POCKET_PARK),
+    (r"^Crew Flats", sized_home(CREW_FLATS)), (r"^Corner Shops", CORNER_SHOPS), (r"^Pocket Park", POCKET_PARK),
     (r"^Ship Maintenance Depot$", plant("Depot hall", "The main depot that plans and sends maintenance crews and their vehicles to every deck.",
         "Crew bay", "A bay for one crew's vehicle and kit.", 20, 12.0,
         [R("Job board room", 200, "Boards showing every open maintenance job on the ship."), R("Dispatch desk", 80, "Sends crews out.")], [],
@@ -257,7 +283,7 @@ PROGRAMS_WA = [
     (r"^(Waterworks|Air Plant|Grid|North Lock|South Lock) Fire Station$", lambda name: _fire(name.replace(" Fire Station", ""),
         [R("Hazardous materials store", 60, "Kit for chemical, gas and electrical incidents.")], ["Pump 1", "Pump 2", "Hazmat"], len(name) % 4)),
     (r"Police Post$", POLICE_POST),
-    (r"^(Operators'|Climate Crews'|Grid Crews'|Reactor Crews'|Drift Crews') Lodge$", LODGE),
+    (r"^(Operators'|Climate Crews'|Grid Crews'|Reactor Crews'|Drift Crews') Lodge$", sized_home(LODGE)),
     (r"(Waterworks|Air Plant|Grid|Lock|Gallery|Hullside|Operators' Row) Shops$", SHOPS),
     (r"^Tank Yard", YARD("spare tanks and pipe stock")), (r"^Membrane Yard", YARD("membrane racks being cleaned")),
     (r"^Pump House", SMALL_UTIL("Pump hall", "Pumps that lift water between the treatment stages.")),
@@ -315,10 +341,10 @@ PROGRAMS_EQ = [
     (r"^Quarter Library$", QUARTER_LIBRARY),
     (r"^Commons Shops$", SHOPS),
     (r"^Quarter Nursery$", CHILDCARE),
-    (r"^Station Towers$", STATION_TOWERS),
+    (r"^Station Towers$", sized_home(STATION_TOWERS, keep_floors=True)),
     (r"^Station Square$", park("station square", [("Café terrace", 1, "Café tables outside the station.")])),
     (r"^Quarter Park$", BIG_PARK),
-    (r"^Apartment Block", APARTMENT_BLOCK), (r"^Gallery Flats", GALLERY_FLATS), (r"^Garden Court", GARDEN_COURT), (r"^Terrace Row", TERRACE_ROW),
+    (r"^Apartment Block", sized_home(APARTMENT_BLOCK)), (r"^Gallery Flats", sized_home(GALLERY_FLATS)), (r"^Garden Court", sized_home(GARDEN_COURT)), (r"^Terrace Row", sized_home(TERRACE_ROW)),
 ]
 
 # ------------------------------------------------------------------ Reactor Halls and Drift Root
