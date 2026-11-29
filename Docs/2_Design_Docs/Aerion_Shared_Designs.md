@@ -10,7 +10,7 @@ Made by `Invicta/tools/shared_designs.py` from the rules in `Invicta/data/shared
 | Using a shared design | 1,107, in 52 shared designs |
 | One-off designs (landmarks and special buildings) | 72 |
 | **Designs in all** | **124** |
-| Designs that still need a concept image | 41 (15 shared, 26 one-off) |
+| Designs that still need a concept image | 25 (15 shared, 10 one-off) |
 
 A design "has art" when any building that uses it has a concept image. The site then shows that image on every building with the same design.
 
@@ -87,22 +87,22 @@ Landmarks and special buildings keep a design of their own. Repeats with the sam
 | Cruiser Docks | Cruiser Gate 1 Berths | P1-01 | needs art |
 | Cruiser Docks | Cruiser Gate 2 Berths | P1-03 | needs art |
 | Cruiser Docks | Cruiser Gate 3 Berths | P1-05 | needs art |
-| Cruiser Docks | Fleet Training Hall | P5-09 | needs art |
-| Cruiser Docks | Freight Teleport Hall to Ferrum | P2-05 | needs art |
-| Cruiser Docks | Gangway Hall | P1-10 | needs art |
-| Cruiser Docks | Keelway Freight Siding | P4-01 | needs art |
-| Flight Control | Controllers' Training Centre | P4-05 | needs art |
-| Flight Control | Main Briefing Hall | P2-01 | needs art |
-| Flight Control | Pilot Boat Station | P1-03 | needs art |
-| Flight Control | Rescue Coordination Centre | P5-04 | needs art |
-| Flight Control | The Beacon | P3-01 | needs art |
-| Pilots' Quarter | Aerion Flight Museum | P3-11 | needs art |
-| Pilots' Quarter | Centrifuge Hall | P2-05 | needs art |
-| Pilots' Quarter | Childcare Centre | P3-07 | needs art |
-| Pilots' Quarter | Engineering School | P1-05 | needs art |
-| Pilots' Quarter | Flight School Main Hall | P1-01 | needs art |
-| Pilots' Quarter | Navigation School | P1-04 | needs art |
-| Pilots' Quarter | Pilots' Quarter Town Hall | P3-01 | needs art |
+| Cruiser Docks | Fleet Training Hall | P5-09 | ✅ |
+| Cruiser Docks | Freight Teleport Hall to Ferrum | P2-05 | ✅ |
+| Cruiser Docks | Gangway Hall | P1-10 | ✅ |
+| Cruiser Docks | Keelway Freight Siding | P4-01 | ✅ |
+| Flight Control | Controllers' Training Centre | P4-05 | ✅ |
+| Flight Control | Main Briefing Hall | P2-01 | ✅ |
+| Flight Control | Pilot Boat Station | P1-03 | ✅ |
+| Flight Control | Rescue Coordination Centre | P5-04 | ✅ |
+| Flight Control | The Beacon | P3-01 | ✅ |
+| Pilots' Quarter | Aerion Flight Museum | P3-11 | ✅ |
+| Pilots' Quarter | Centrifuge Hall | P2-05 | ✅ |
+| Pilots' Quarter | Childcare Centre | P3-07 | ✅ |
+| Pilots' Quarter | Engineering School | P1-05 | ✅ |
+| Pilots' Quarter | Flight School Main Hall | P1-01 | ✅ |
+| Pilots' Quarter | Navigation School | P1-04 | ✅ |
+| Pilots' Quarter | Pilots' Quarter Town Hall | P3-01 | ✅ |
 | Pilots' Quarter | Quarter Deck Teleport Hall | P5-03 | ✅ |
 | Pilots' Quarter | Quarter Hospital | P3-08 | ✅ |
 | Pilots' Quarter | Quarter Secondary School | P3-06 | ✅ |
