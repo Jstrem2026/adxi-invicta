@@ -177,3 +177,5 @@ where it would change how a precinct is cut into blocks, so existing block names
 - `tolerances`: how close numbers must be.
 - `acknowledged`: known issues. Any issue whose text contains `match` is shown greyed out
   as "known" with the `reason`. Add a date to the reason.
+
+`shared_design` (optional, on a building): the id of its shared design in `data/shared_designs.json`, written by `tools/shared_designs.py`. Buildings with the same shared design share one look and one concept image; each keeps its own footprint, storeys and room plan.

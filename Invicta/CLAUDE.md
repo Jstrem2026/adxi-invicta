@@ -133,6 +133,10 @@ to keep in sync and no build step.
   Drones tab and building pages show them. After changing drones.json or Deck 5 buildings, run `python tools/drones_doc.py`.
 - No support beams (Jordan, 29 Nov 2026, errata C12): void ore is indestructible, so there are no keel girders, sky columns or
   load checks; ring frames are only the walls between the sealable zones.
+- Shared designs (Jordan, 29 Nov 2026: "More buildings should share the same design"): `data/shared_designs.json` groups buildings
+  into standard designs (fire station, works shed, garden, apartment block ...); landmarks stay one-off. `python tools/shared_designs.py 5 --write`
+  tags each building with `shared_design` and writes `Game/Docs/Aerion_Shared_Designs.md`. Buildings keep their own footprint, storeys and
+  rooms; the site shows the shared design and reuses one concept image for every building with it. Re-run it after adding Deck 5 buildings.
 - Label everything. Anything without its own name gets a generic one: Street A, Warehouse 3,
   Berth 2. Real names always win.
 - Keep game data separate from website data.
