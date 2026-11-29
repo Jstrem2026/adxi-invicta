@@ -4,7 +4,7 @@ Deck 5 · Atrium Plaza. Every building in the district, floor by floor, with eve
 
 **61 buildings, 5,698 rooms.**
 
-This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
+This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
 ## P1 · Governor's Quarter
 
@@ -14,7 +14,7 @@ Governor's Hall (canon), City Council, Deck Chief, records
 
 **What it is for:** The seat of Aerion's government. Governor Vector works here with the Governor's staff and clerks, running the deck city and receiving visitors and petitions.
 
-99 ft (30.1 m) tall, 6 above deck, 3,427,800 sq ft (318,460 m²) of rooms. Room plan proposed.
+99 ft (30.1 m) tall, 6 above deck, 3,427,800 sq ft (318,460 m²) of rooms. Room plan canon.
 
 **Look:** A formal block in pale stone and bronze with a tall colonnade facing the Atrium Plaza, the Aerion crest over the doors, and a planted roof terrace behind a bronze balustrade.
 
@@ -88,7 +88,7 @@ Floor at 84 ft (25.7 m) above the deck; 14 ft (4.4 m) floor to floor.
 
 **What it is for:** Where Aerion's five elected councillors meet to debate and vote on the deck city's laws, budgets and plans, in sessions residents can attend.
 
-57 ft (17.4 m) tall, 3 above deck, 769,200 sq ft (71,460 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 3 above deck, 769,200 sq ft (71,460 m²) of rooms. Room plan canon.
 
 **Look:** A long, narrow hall with a curved copper roof over the chamber and tall slit windows of amber glass along the plaza side.
 
@@ -139,7 +139,7 @@ Floor at 43 ft (13 m) above the deck; 14 ft (4.4 m) floor to floor.
 
 **What it is for:** The office of the Deck Chief, who runs the deck's day-to-day operations, maintenance and crews on behalf of the Governor.
 
-63 ft (19.2 m) tall, 4 above deck, 591,300 sq ft (54,930 m²) of rooms. Room plan proposed.
+63 ft (19.2 m) tall, 4 above deck, 591,300 sq ft (54,930 m²) of rooms. Room plan canon.
 
 **Look:** A narrow four-storey block in dark grey with a band of lit screens visible through the ground-floor glass.
 
@@ -190,7 +190,7 @@ Floor at 34 ft (10.4 m) above the deck; 14 ft (4.4 m) floor to floor.
 
 **What it is for:** The deck's public records office. Clerks here handle permits, citizenship papers and housing applications, and keep the official records of Aerion.
 
-49 ft (14.8 m) tall, 3 above deck, 1 below, 744,400 sq ft (69,150 m²) of rooms. Room plan proposed.
+49 ft (14.8 m) tall, 3 above deck, 1 below, 744,400 sq ft (69,150 m²) of rooms. Room plan canon.
 
 **Look:** A sober three-storey block in pale stone with a tall arched entrance and rows of narrow windows.
 
@@ -237,7 +237,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.4 m) floor to floor.
 
 **What it is for:** The guard post for the Atrium Plaza. Guards based here protect the Governor's Hall and the council, and keep order in the busy plaza.
 
-28 ft (8.5 m) tall, 2 above deck, 295,100 sq ft (27,420 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 295,100 sq ft (27,420 m²) of rooms. Room plan canon.
 
 **Look:** A long, low guard post in dark blue panels with a lit blue band and a glass front counter facing the plaza.
 
@@ -273,7 +273,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A formal garden on the plaza rim beside the Governor's Hall, used for official receptions and open to the public as a quiet place to walk.
 
-46 ft (14 m) tall, open garden; one reception pavilion, 4,520 sq ft (420 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, open garden; one reception pavilion, 4,520 sq ft (420 m²) of rooms. Room plan canon.
 
 **Look:** A formal garden of clipped hedges, gravel walks and a long reflecting pool, lit by lanterns in the evening.
 
@@ -295,7 +295,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden on the ring around the Spine Atrium in the Governor's Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
 
-39 ft (12 m) tall, open garden; one kiosk, 2,150 sq ft (200 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open garden; one kiosk, 2,150 sq ft (200 m²) of rooms. Room plan canon.
 
 **Look:** A green on the plaza ring with a winding path, benches and views across the shaft.
 
@@ -317,7 +317,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A light pavilion with kiosks and seating in the Governor's Quarter, where people buy a drink or snack and rest while crossing the plaza.
 
-20 ft (6 m) tall, 1 above deck, 375,500 sq ft (34,880 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 375,500 sq ft (34,880 m²) of rooms. Room plan canon.
 
 **Look:** A light glass pavilion on thin white columns, its roof edge lit at night.
 
@@ -340,7 +340,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** A garden on the ring around the Spine Atrium in the Governor's Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
 
-39 ft (12 m) tall, open garden; one kiosk, 2,150 sq ft (200 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open garden; one kiosk, 2,150 sq ft (200 m²) of rooms. Room plan canon.
 
 **Look:** A garden of lawns and trees on the plaza ring, opening toward the Spine Atrium.
 
@@ -514,7 +514,7 @@ Atrium Central station (canon), interchange, transit crews
 
 **What it is for:** Atrium Central, the deck's main interchange where the Keelway and the cross-line meet at the rim of the Spine Atrium. Travellers change lines and reach the plaza from here.
 
-39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 462,500 sq ft (42,970 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 462,500 sq ft (42,970 m²) of rooms. Room plan canon.
 
 **Look:** A gunmetal station shed with a long glazed roof over the platforms and a lit name band over the forecourt.
 
@@ -535,7 +535,7 @@ Floor at deck level; 39 ft (12 m) floor to floor.
 
 **What it is for:** A covered walk linking the Keelway platforms and the cross-line platforms, so travellers can change lines at Atrium Central without going outside.
 
-20 ft (6 m) tall, 1 (covered walkway, 20 ft (6 m) clear), 322,900 sq ft (30,000 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 (covered walkway, 20 ft (6 m) clear), 322,900 sq ft (30,000 m²) of rooms. Room plan canon.
 
 **Look:** A glazed covered walkway with a moving walkway and white light lines.
 
@@ -551,7 +551,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** The square outside Atrium Central where travellers come out into the plaza, meet people and find their way.
 
-52 ft (16 m) tall, open square; one kiosk and the station clock, 2,110 sq ft (196 m²) of rooms. Room plan proposed.
+52 ft (16 m) tall, open square; one kiosk and the station clock, 2,110 sq ft (196 m²) of rooms. Room plan canon.
 
 **Look:** A broad paved square in front of Atrium Central with a tall clock tower, planted islands and lamp standards.
 
@@ -572,7 +572,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The base for the transit crews who run and maintain the Keelway and cross-line at Atrium Central: rest rooms, lockers and the duty office.
 
-44 ft (13.4 m) tall, 3 above deck, 661,700 sq ft (61,470 m²) of rooms. Room plan proposed.
+44 ft (13.4 m) tall, 3 above deck, 661,700 sq ft (61,470 m²) of rooms. Room plan canon.
 
 **Look:** A three-storey crew building in dark grey with Keelway blue trim and a lit departures board in the lobby.
 
@@ -609,7 +609,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** An information pavilion where travellers get maps, ask for directions and hand in or collect lost property.
 
-16 ft (5 m) tall, 1 above deck, 105,020 sq ft (9,757 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 above deck, 105,020 sq ft (9,757 m²) of rooms. Room plan canon.
 
 **Look:** A slim glass pavilion with a big lit 'i' over the counter and a map wall inside.
 
@@ -632,7 +632,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A garden on the ring around the Spine Atrium in the Station Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
 
-39 ft (12 m) tall, open garden; one kiosk, 2,150 sq ft (200 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open garden; one kiosk, 2,150 sq ft (200 m²) of rooms. Room plan canon.
 
 **Look:** A garden of flower beds and shade trees following the curve of the plaza ring.
 
@@ -655,7 +655,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A light pavilion with kiosks and seating in the Station Quarter, where people buy a drink or snack and rest while crossing the plaza.
 
-20 ft (6 m) tall, 1 above deck, 930,300 sq ft (86,430 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 930,300 sq ft (86,430 m²) of rooms. Room plan canon.
 
 **Look:** A light glass pavilion on thin white columns, its roof edge lit at night.
 
@@ -676,7 +676,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** A garden on the ring around the Spine Atrium in the Station Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
 
-39 ft (12 m) tall, open garden; one kiosk, 2,150 sq ft (200 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open garden; one kiosk, 2,150 sq ft (200 m²) of rooms. Room plan canon.
 
 **Look:** A green on the plaza ring with a winding path, benches and views across the shaft.
 
@@ -699,7 +699,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A light pavilion with kiosks and seating in the Station Quarter, where people buy a drink or snack and rest while crossing the plaza.
 
-20 ft (6 m) tall, 1 above deck, 1,925,700 sq ft (178,900 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 1,925,700 sq ft (178,900 m²) of rooms. Room plan canon.
 
 **Look:** A long open pavilion under a wavy canopy, with kiosk counters at each end.
 
@@ -915,7 +915,7 @@ The pilots' guild (canon), licensing, guild archive
 
 **What it is for:** The guildhall of Aerion's pilots, where the guild meets, represents pilots' interests and keeps pilots' standards.
 
-66 ft (20.2 m) tall, 4 above deck, 1,395,800 sq ft (129,670 m²) of rooms. Room plan proposed.
+66 ft (20.2 m) tall, 4 above deck, 1,395,800 sq ft (129,670 m²) of rooms. Room plan canon.
 
 **Look:** A tall narrow guildhall in bronze and dark stone with a winged emblem over the doors and long amber windows lighting the hall.
 
@@ -970,7 +970,7 @@ Floor at 37 ft (11.4 m) above the deck; 14 ft (4.4 m) floor to floor.
 
 **What it is for:** Where pilots take their flight licence tests and earn new ratings, in exam rooms and simulators run for the guild.
 
-38 ft (11.5 m) tall, 2 above deck, 460,400 sq ft (42,780 m²) of rooms. Room plan proposed.
+38 ft (11.5 m) tall, 2 above deck, 460,400 sq ft (42,780 m²) of rooms. Room plan canon.
 
 **Look:** A square two-storey block in teal-trimmed grey with a bank of frosted windows over the simulator floor.
 
@@ -1006,7 +1006,7 @@ Floor at 18 ft (5.5 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The guild's archive, holding every pilot's logbook, licence and rating history.
 
-43 ft (13 m) tall, 3 above deck, 1 below, 750,200 sq ft (69,690 m²) of rooms. Room plan proposed.
+43 ft (13 m) tall, 3 above deck, 1 below, 750,200 sq ft (69,690 m²) of rooms. Room plan canon.
 
 **Look:** A windowless bronze-panelled block with one tall glass slot lighting the reading room.
 
@@ -1046,7 +1046,7 @@ Floor at 16 ft (5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The guild's members' club, with dining rooms and lounges where pilots meet off duty.
 
-54 ft (16.6 m) tall, 4 above deck, 1,114,400 sq ft (103,530 m²) of rooms. Room plan proposed.
+54 ft (16.6 m) tall, 4 above deck, 1,114,400 sq ft (103,530 m²) of rooms. Room plan canon.
 
 **Look:** A warm club building in tan stone with deep bay windows, brass lamps and a terrace onto its garden.
 
@@ -1091,7 +1091,7 @@ Floor at 31 ft (9.4 m) above the deck; 12 ft (3.6 m) floor to floor.
 
 **What it is for:** The guild's open courtyard, used for gatherings, ceremonies and as a quiet place for members.
 
-39 ft (12 m) tall, open court. Room plan proposed.
+39 ft (12 m) tall, open court. Room plan canon.
 
 **Look:** A long paved court flanked by the guild buildings, with a memorial wall and a tall flagstaff.
 
@@ -1109,7 +1109,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden on the ring around the Spine Atrium in the Guild Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
 
-39 ft (12 m) tall, open garden; one kiosk, 2,150 sq ft (200 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open garden; one kiosk, 2,150 sq ft (200 m²) of rooms. Room plan canon.
 
 **Look:** A garden of lawns and trees on the plaza ring, opening toward the Spine Atrium.
 
@@ -1131,7 +1131,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A light pavilion with kiosks and seating in the Guild Quarter, where people buy a drink or snack and rest while crossing the plaza.
 
-20 ft (6 m) tall, 1 above deck, 4,471,300 sq ft (415,400 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 4,471,300 sq ft (415,400 m²) of rooms. Room plan canon.
 
 **Look:** A pavilion of curved glass and timber, with folding shutters on its kiosks.
 
@@ -1342,7 +1342,7 @@ Gardens and overlook on the rim of the Spine Atrium, cafés
 
 **What it is for:** The main gardens on the rim of the Spine Atrium, the deck's central green space where residents and visitors stroll, picnic and look down the shaft.
 
-59 ft (18 m) tall, open gardens; a café, bandstand and shelters, 8,570 sq ft (796 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, open gardens; a café, bandstand and shelters, 8,570 sq ft (796 m²) of rooms. Room plan canon.
 
 **Look:** The deck's green heart: lawns, a lake and tall trees around the Spine Atrium, under the daylight panels of the deck ceiling.
 
@@ -1369,7 +1369,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A viewing terrace that juts out over the Spine Atrium, giving the best view down the shaft through the decks.
 
-26 ft (8 m) tall, open terrace over the shaft, 650 sq ft (60 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open terrace over the shaft, 650 sq ft (60 m²) of rooms. Room plan canon.
 
 **Look:** A slim terrace jutting out over the shaft, edged with glass and lit from below.
 
@@ -1388,7 +1388,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of cafés facing the rim gardens, where people eat and drink with a view over the plaza.
 
-30 ft (9.2 m) tall, 2 above deck, 398,000 sq ft (36,970 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 398,000 sq ft (36,970 m²) of rooms. Room plan canon.
 
 **Look:** A row of café fronts under striped awnings, glass doors folded open onto terrace tables.
 
@@ -1422,7 +1422,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A first-aid clinic for the Atrium Plaza, treating visitors and workers taken ill or hurt in the plaza.
 
-30 ft (9 m) tall, 2 above deck, 191,400 sq ft (17,780 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 191,400 sq ft (17,780 m²) of rooms. Room plan canon.
 
 **Look:** A low white building with deep window reveals, a covered ambulance bay and a red stripe at the eaves.
 
@@ -1464,7 +1464,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The utility plant for the Atrium Plaza, supplying power, air and water to the plaza buildings.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 627,900 sq ft (58,340 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 627,900 sq ft (58,340 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey block of perforated metal screens, lit from inside at night so the pumps and pipes show through.
 
@@ -1527,7 +1527,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The Atrium Plaza's shaft down to the service layer, used by maintenance crews and for deliveries.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 282,100 sq ft (26,210 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 282,100 sq ft (26,210 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -1569,7 +1569,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A garden on the ring around the Spine Atrium in the Rim Gardens, where people crossing the plaza can sit among plants and look out over the shaft.
 
-39 ft (12 m) tall, open garden; one kiosk, 2,150 sq ft (200 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open garden; one kiosk, 2,150 sq ft (200 m²) of rooms. Room plan canon.
 
 **Look:** A garden of flower beds and shade trees following the curve of the plaza ring.
 
@@ -1591,7 +1591,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A light pavilion with kiosks and seating in the Rim Gardens, where people buy a drink or snack and rest while crossing the plaza.
 
-20 ft (6 m) tall, 1 above deck, 387,100 sq ft (35,960 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 387,100 sq ft (35,960 m²) of rooms. Room plan canon.
 
 **Look:** A long open pavilion under a wavy canopy, with kiosk counters at each end.
 
@@ -1614,7 +1614,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** A garden on the ring around the Spine Atrium in the Rim Gardens, where people crossing the plaza can sit among plants and look out over the shaft.
 
-39 ft (12 m) tall, open garden; one kiosk, 2,150 sq ft (200 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open garden; one kiosk, 2,150 sq ft (200 m²) of rooms. Room plan canon.
 
 **Look:** A garden of flower beds and shade trees following the curve of the plaza ring.
 
@@ -1636,7 +1636,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A light pavilion with kiosks and seating in the Rim Gardens, where people buy a drink or snack and rest while crossing the plaza.
 
-20 ft (6 m) tall, 1 above deck, 315,900 sq ft (29,350 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 315,900 sq ft (29,350 m²) of rooms. Room plan canon.
 
 **Look:** A long open pavilion under a wavy canopy, with kiosk counters at each end.
 

@@ -4,7 +4,7 @@ Deck 5 · Strike Hangars. Every building in the district, floor by floor, with e
 
 **388 buildings, 108,792 rooms.**
 
-This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
+This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
 ## P1 · Keelway Gate
 
@@ -14,7 +14,7 @@ Strike Hangars Keelway station (F3), crew check-in, lifts, clinic
 
 **What it is for:** The Strike Hangars stop on the Keelway at the bow end of the deck. Strike crews arrive and leave for every shift through its two platforms and crew turnstiles.
 
-39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 469,700 sq ft (43,640 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 469,700 sq ft (43,640 m²) of rooms. Room plan canon.
 
 **Look:** A tall station hall of white steel arches and glass, with the line colours running along its eaves.
 
@@ -35,7 +35,7 @@ Floor at deck level; 39 ft (12 m) floor to floor.
 
 **What it is for:** Where every strike crew member checks in for duty. Crews collect their kit here and read the alert boards before heading to the rack halls.
 
-51 ft (15.4 m) tall, 3 above deck, 1,299,800 sq ft (120,760 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 1,299,800 sq ft (120,760 m²) of rooms. Room plan canon.
 
 **Look:** A vast concourse with a glowing wall of alert boards, crowds streaming through rows of duty barriers.
 
@@ -70,7 +70,7 @@ Floor at 23 ft (7 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A hall of lifts carrying strike crews who live on other decks up and down to the Strike Hangars.
 
-48 ft (14.5 m) tall, 2 above deck, 2,225,200 sq ft (206,730 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,225,200 sq ft (206,730 m²) of rooms. Room plan canon.
 
 **Look:** A long hall of lit lift doors with the deck numbers glowing above each bank.
 
@@ -126,7 +126,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A lodge of bunks where crews rest between shifts without leaving the strike decks.
 
-46 ft (14.1 m) tall, 4 above deck, 1,234,700 sq ft (114,710 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 1,234,700 sq ft (114,710 m²) of rooms. Room plan canon.
 
 **Look:** A plain lodge with rows of small dark windows and a lit wake-up board in the lobby.
 
@@ -156,7 +156,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** The office that plans duty shifts for the Strike Hangars' 60,000 crew, so every hall and squadron is staffed around the clock.
 
-43 ft (13.2 m) tall, 3 above deck, 977,400 sq ft (90,810 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 977,400 sq ft (90,810 m²) of rooms. Room plan canon.
 
 **Look:** A purple-trimmed office block with a giant roster screen in its lobby.
 
@@ -188,7 +188,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A canteen serving hot food round the clock to crews coming on and off shift.
 
-31 ft (9.6 m) tall, 2 above deck, 668,300 sq ft (62,090 m²) of rooms. Room plan proposed.
+31 ft (9.6 m) tall, 2 above deck, 668,300 sq ft (62,090 m²) of rooms. Room plan canon.
 
 **Look:** A glass-fronted dining hall with a deep canopy, warm light spilling out and a lit menu wall inside.
 
@@ -228,7 +228,7 @@ Floor at 18 ft (5.4 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The clinic at the crew gate, giving first aid, flight medicine and fitness checks to strike crews.
 
-57 ft (17.4 m) tall, 4 above deck, 1,072,200 sq ft (99,620 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 1,072,200 sq ft (99,620 m²) of rooms. Room plan canon.
 
 **Look:** A low white building with deep window reveals, a covered ambulance bay and a red stripe at the eaves.
 
@@ -273,7 +273,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The fire and crash rescue station at the bow tip of the deck, covering the front of the Strike Hangars.
 
-51 ft (15.4 m) tall, 3 above deck, 943,400 sq ft (87,640 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 943,400 sq ft (87,640 m²) of rooms. Room plan canon.
 
 **Look:** A long low hall of red-framed glass bay doors under a dark crew block, with a slim drill tower lit red at the top.
 
@@ -328,7 +328,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The pod stop that takes crews from the Keelway gate to every rack hall.
 
-16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 61,570 sq ft (5,720 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 61,570 sq ft (5,720 m²) of rooms. Room plan canon.
 
 **Look:** A long glass-roofed platform between two pod lanes, with blue edge lights and arrival boards.
 
@@ -345,7 +345,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A small park at the very bow tip of the deck, a green spot for crews near the gate.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park at the bow tip of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -367,7 +367,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The utility plant for the Keelway Gate precinct, supplying power, air and water.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 1,387,200 sq ft (128,880 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 1,387,200 sq ft (128,880 m²) of rooms. Room plan canon.
 
 **Look:** A plain louvred box in graphite panels, with yellow service doors and a steam-white plume from its cooling stacks.
 
@@ -429,7 +429,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The Keelway Gate's shaft down to the service layer, used for maintenance and deliveries.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 684,900 sq ft (63,630 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 684,900 sq ft (63,630 m²) of rooms. Room plan canon.
 
 **Look:** A square tower of ribbed grey panels with a big goods lift door on each side and pipe ducts climbing its walls.
 
@@ -471,7 +471,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A small garden in the Keelway Gate where crews relax between shifts.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A crew garden of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -492,7 +492,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A yard in the Keelway Gate where crew pods and tugs are parked between trips.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of yellow tugs and white crew pods.
 
@@ -797,7 +797,7 @@ Magazines, armorers, weapons assembly, fuel, drone racks
 
 **What it is for:** The magazine that stores missiles for the strike wings, buried in blast berms so an accident cannot spread.
 
-33 ft (10 m) tall, 1 above deck, 1 below, 8,933,900 sq ft (829,990 m²) of rooms. Room plan proposed.
+33 ft (10 m) tall, 1 above deck, 1 below, 8,933,900 sq ft (829,990 m²) of rooms. Room plan canon.
 
 **Look:** A long, low concrete magazine half-buried in grassed berms, with red lights over its blast doors.
 
@@ -848,7 +848,7 @@ Floor at deck level; 33 ft (10 m) floor to floor.
 
 **What it is for:** The magazine for heavy torpedoes used by the heavy strike squadrons.
 
-39 ft (12 m) tall, 1 above deck, 1 below, 8,420,100 sq ft (782,260 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, 1 above deck, 1 below, 8,420,100 sq ft (782,260 m²) of rooms. Room plan canon.
 
 **Look:** A long, low concrete magazine half-buried in grassed berms, with red lights over its blast doors.
 
@@ -896,7 +896,7 @@ Floor at deck level; 39 ft (12 m) floor to floor.
 
 **What it is for:** The store for cannon shells, kept belted and boxed ready to load into craft.
 
-26 ft (8 m) tall, 1 above deck, 1 below, 2,855,800 sq ft (265,310 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, 1 above deck, 1 below, 2,855,800 sq ft (265,310 m²) of rooms. Room plan canon.
 
 **Look:** A long, low concrete magazine half-buried in grassed berms, with red lights over its blast doors.
 
@@ -944,7 +944,7 @@ Floor at deck level; 26 ft (8 m) floor to floor.
 
 **What it is for:** The store for flares, chaff and decoy drones that craft use to fool enemy weapons.
 
-26 ft (8 m) tall, 1 above deck, 1 below, 2,109,900 sq ft (196,010 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, 1 above deck, 1 below, 2,109,900 sq ft (196,010 m²) of rooms. Room plan canon.
 
 **Look:** A long, low concrete magazine half-buried in grassed berms, with red lights over its blast doors.
 
@@ -985,7 +985,7 @@ Floor at deck level; 26 ft (8 m) floor to floor.
 
 **What it is for:** The store for free-fall and guided bombs.
 
-33 ft (10 m) tall, 1 above deck, 1 below, 6,882,500 sq ft (639,410 m²) of rooms. Room plan proposed.
+33 ft (10 m) tall, 1 above deck, 1 below, 6,882,500 sq ft (639,410 m²) of rooms. Room plan canon.
 
 **Look:** A long, low concrete magazine half-buried in grassed berms, with red lights over its blast doors.
 
@@ -1033,7 +1033,7 @@ Floor at deck level; 33 ft (10 m) floor to floor.
 
 **What it is for:** The control office that tracks every round in the magazines and issues ordnance to the rack halls.
 
-30 ft (9 m) tall, 2 above deck, 370,200 sq ft (34,390 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 370,200 sq ft (34,390 m²) of rooms. Room plan canon.
 
 **Look:** A small hardened block with a wall of status screens glowing through narrow windows.
 
@@ -1065,7 +1065,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The workshop where armorers fit fuzes, mate warheads and test missiles before they go to the racks.
 
-54 ft (16.5 m) tall, 2 above deck, 3,906,200 sq ft (362,900 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 3,906,200 sq ft (362,900 m²) of rooms. Room plan canon.
 
 **Look:** A long blast-walled hall with red warning lights and earth berms along both sides.
 
@@ -1124,7 +1124,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The armorers' base, with workshops, tool cribs and a training bay.
 
-33 ft (10.2 m) tall, 2 above deck, 3,259,400 sq ft (302,810 m²) of rooms. Room plan proposed.
+33 ft (10.2 m) tall, 2 above deck, 3,259,400 sq ft (302,810 m²) of rooms. Room plan canon.
 
 **Look:** A sturdy workshop block with the armorers' crossed-shell badge over the door.
 
@@ -1157,7 +1157,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A sealed, baffled range where weapons are test-fired.
 
-52 ft (16 m) tall, open range; a control bunker, 2,150 sq ft (200 m²) of rooms. Room plan proposed.
+52 ft (16 m) tall, open range; a control bunker, 2,150 sq ft (200 m²) of rooms. Room plan canon.
 
 **Look:** A long sealed range lined with armoured baffles and a huge backstop berm.
 
@@ -1178,7 +1178,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pit where faulty or unsafe rounds are safely destroyed.
 
-33 ft (10 m) tall, open pit; a bunker, 1,720 sq ft (160 m²) of rooms. Room plan proposed.
+33 ft (10 m) tall, open pit; a bunker, 1,720 sq ft (160 m²) of rooms. Room plan canon.
 
 **Look:** A fenced pit ringed by earth berms, with a squat control bunker.
 
@@ -1197,7 +1197,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The depot for the munitions trains that carry ordnance from the magazines to the rack halls.
 
-54 ft (16.5 m) tall, 2 above deck, 1,731,300 sq ft (160,840 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,731,300 sq ft (160,840 m²) of rooms. Room plan canon.
 
 **Look:** A long steel shed with roller doors along one side and the depot's number in big yellow figures.
 
@@ -1251,7 +1251,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The depot for the hauler drones that carry rounds from the magazines to the racks.
 
-48 ft (14.5 m) tall, 2 above deck, 2,523,700 sq ft (234,460 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,523,700 sq ft (234,460 m²) of rooms. Room plan canon.
 
 **Look:** A long shed with rows of glowing charging pads and drones taking off from its roof.
 
@@ -1309,7 +1309,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Double-walled tanks holding fuel for the strike craft.
 
-98 ft (30 m) tall, open tank farm; a pump house, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+98 ft (30 m) tall, open tank farm; a pump house, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** Rows of white double-walled fuel tanks behind bund walls, lit orange.
 
@@ -1329,7 +1329,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A farm of charged power cells for the strike craft.
 
-46 ft (14 m) tall, open cell farm; a control room, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, open cell farm; a control room, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** Long rows of glowing cell racks under a lattice of cooling pipes.
 
@@ -1349,7 +1349,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The control room for the pumps and valves on the fuel lines to the rack halls.
 
-30 ft (9.2 m) tall, 2 above deck, 407,100 sq ft (37,820 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 407,100 sq ft (37,820 m²) of rooms. Room plan canon.
 
 **Look:** A yellow-trimmed control block with pipe racks running into it.
 
@@ -1379,7 +1379,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A planted blast buffer between the magazines and the Keelway, which also gives the precinct a green strip.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A planted blast buffer of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1398,7 +1398,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Rest rooms for armorers on shift, close to the magazines.
 
-46 ft (14.1 m) tall, 4 above deck, 3,729,000 sq ft (346,440 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 3,729,000 sq ft (346,440 m²) of rooms. Room plan canon.
 
 **Look:** A plain lodge with rows of small dark windows and a lit wake-up board in the lobby.
 
@@ -1435,7 +1435,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Ready racks holding intercept drones that can be launched quickly to defend the ship.
 
-113 ft (34.5 m) tall, 2 above deck, 4,585,800 sq ft (426,030 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 4,585,800 sq ft (426,030 m²) of rooms. Room plan canon.
 
 **Look:** A tall rack hall with tiers of drones glowing through its high windows.
 
@@ -1492,7 +1492,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Ready racks holding strike drones for attack missions.
 
-113 ft (34.5 m) tall, 2 above deck, 3,682,200 sq ft (342,080 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 3,682,200 sq ft (342,080 m²) of rooms. Room plan canon.
 
 **Look:** A tall rack hall with tiers of drones glowing through its high windows.
 
@@ -1552,7 +1552,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The fire station for the Ordnance Yards, with crews trained for fires and blasts.
 
-51 ft (15.4 m) tall, 3 above deck, 647,800 sq ft (60,180 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 647,800 sq ft (60,180 m²) of rooms. Room plan canon.
 
 **Look:** An L of glass-fronted appliance bays and a crew wing in dark panels with red trim, around a drill yard.
 
@@ -1610,7 +1610,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A clinic specialising in blast and burn injuries for the ordnance workers.
 
-30 ft (9 m) tall, 2 above deck, 317,700 sq ft (29,520 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 317,700 sq ft (29,520 m²) of rooms. Room plan canon.
 
 **Look:** A white clinic with a red edge to its roof and a lit red cross over a glass entrance.
 
@@ -1657,7 +1657,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The utility plant for the Ordnance Yards, supplying power, air and water.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 2,618,200 sq ft (243,240 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 2,618,200 sq ft (243,240 m²) of rooms. Room plan canon.
 
 **Look:** A low ribbed shed with yellow-striped roller doors, a bank of grey transformers behind a mesh fence and pipe bridges running to the street.
 
@@ -1722,7 +1722,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The Ordnance Yards' shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 1,100,300 sq ft (102,220 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 1,100,300 sq ft (102,220 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -1764,7 +1764,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
 
-52 ft (16 m) tall, earth berm. Room plan proposed.
+52 ft (16 m) tall, earth berm. Room plan canon.
 
 **Look:** A tall earth berm with armour plates on its face.
 
@@ -1782,7 +1782,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A spare magazine bunker set inside a blast berm in the Ordnance Yards, holding extra munitions.
 
-20 ft (6 m) tall, 1 above deck, 1 below, 1,862,200 sq ft (173,000 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 1 below, 1,862,200 sq ft (173,000 m²) of rooms. Room plan canon.
 
 **Look:** A grass-roofed bunker with a red light over its door.
 
@@ -1825,7 +1825,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
 
-52 ft (16 m) tall, earth berm. Room plan proposed.
+52 ft (16 m) tall, earth berm. Room plan canon.
 
 **Look:** A tall earth berm with armour plates on its face.
 
@@ -1843,7 +1843,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A spare magazine bunker set inside a blast berm in the Ordnance Yards, holding extra munitions.
 
-20 ft (6 m) tall, 1 above deck, 1 below, 13,064,200 sq ft (1,213,700 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 1 below, 13,064,200 sq ft (1,213,700 m²) of rooms. Room plan canon.
 
 **Look:** A grass-roofed bunker with a red light over its door.
 
@@ -1894,7 +1894,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
 
-52 ft (16 m) tall, earth berm. Room plan proposed.
+52 ft (16 m) tall, earth berm. Room plan canon.
 
 **Look:** A long grassed earth berm with an armoured core.
 
@@ -1912,7 +1912,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A spare magazine bunker set inside a blast berm in the Ordnance Yards, holding extra munitions.
 
-20 ft (6 m) tall, 1 above deck, 1 below, 1,851,200 sq ft (171,980 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 1 below, 1,851,200 sq ft (171,980 m²) of rooms. Room plan canon.
 
 **Look:** A grass-roofed bunker with a red light over its door.
 
@@ -1955,7 +1955,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
 
-52 ft (16 m) tall, earth berm. Room plan proposed.
+52 ft (16 m) tall, earth berm. Room plan canon.
 
 **Look:** A long grassed earth berm with an armoured core.
 
@@ -1973,7 +1973,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A spare magazine bunker set inside a blast berm in the Ordnance Yards, holding extra munitions.
 
-20 ft (6 m) tall, 1 above deck, 1 below, 8,285,000 sq ft (769,700 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 1 below, 8,285,000 sq ft (769,700 m²) of rooms. Room plan canon.
 
 **Look:** A small concrete bunker buried in an earth berm, with a single blast door.
 
@@ -2021,7 +2021,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
 
-52 ft (16 m) tall, earth berm. Room plan proposed.
+52 ft (16 m) tall, earth berm. Room plan canon.
 
 **Look:** A tall earth berm with armour plates on its face.
 
@@ -2039,7 +2039,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A spare magazine bunker set inside a blast berm in the Ordnance Yards, holding extra munitions.
 
-20 ft (6 m) tall, 1 above deck, 1 below, 4,578,200 sq ft (425,330 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 1 below, 4,578,200 sq ft (425,330 m²) of rooms. Room plan canon.
 
 **Look:** A small concrete bunker buried in an earth berm, with a single blast door.
 
@@ -2090,7 +2090,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
 
-52 ft (16 m) tall, earth berm. Room plan proposed.
+52 ft (16 m) tall, earth berm. Room plan canon.
 
 **Look:** A long grassed earth berm with an armoured core.
 
@@ -2108,7 +2108,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A spare magazine bunker set inside a blast berm in the Ordnance Yards, holding extra munitions.
 
-20 ft (6 m) tall, 1 above deck, 1 below, 1,476,000 sq ft (137,130 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 1 below, 1,476,000 sq ft (137,130 m²) of rooms. Room plan canon.
 
 **Look:** A grass-roofed bunker with a red light over its door.
 
@@ -2147,7 +2147,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
 
-52 ft (16 m) tall, earth berm. Room plan proposed.
+52 ft (16 m) tall, earth berm. Room plan canon.
 
 **Look:** A tall earth berm with armour plates on its face.
 
@@ -2165,7 +2165,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A spare magazine bunker set inside a blast berm in the Ordnance Yards, holding extra munitions.
 
-20 ft (6 m) tall, 1 above deck, 1 below, 8,420,100 sq ft (782,260 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 1 below, 8,420,100 sq ft (782,260 m²) of rooms. Room plan canon.
 
 **Look:** A small concrete bunker buried in an earth berm, with a single blast door.
 
@@ -2216,7 +2216,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
 
-52 ft (16 m) tall, earth berm. Room plan proposed.
+52 ft (16 m) tall, earth berm. Room plan canon.
 
 **Look:** A long grassed earth berm with an armoured core.
 
@@ -2234,7 +2234,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A spare magazine bunker set inside a blast berm in the Ordnance Yards, holding extra munitions.
 
-20 ft (6 m) tall, 1 above deck, 1 below, 967,400 sq ft (89,870 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 1 below, 967,400 sq ft (89,870 m²) of rooms. Room plan canon.
 
 **Look:** A grass-roofed bunker with a red light over its door.
 
@@ -2272,7 +2272,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
 
-52 ft (16 m) tall, earth berm. Room plan proposed.
+52 ft (16 m) tall, earth berm. Room plan canon.
 
 **Look:** A tall earth berm with armour plates on its face.
 
@@ -2290,7 +2290,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A spare magazine bunker set inside a blast berm in the Ordnance Yards, holding extra munitions.
 
-20 ft (6 m) tall, 1 above deck, 1 below, 10,099,500 sq ft (938,270 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 1 below, 10,099,500 sq ft (938,270 m²) of rooms. Room plan canon.
 
 **Look:** A small concrete bunker buried in an earth berm, with a single blast door.
 
@@ -2338,7 +2338,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
 
-52 ft (16 m) tall, earth berm. Room plan proposed.
+52 ft (16 m) tall, earth berm. Room plan canon.
 
 **Look:** A long grassed earth berm with an armoured core.
 
@@ -2356,7 +2356,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A spare magazine bunker set inside a blast berm in the Ordnance Yards, holding extra munitions.
 
-20 ft (6 m) tall, 1 above deck, 1 below, 5,382,900 sq ft (500,090 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 1 below, 5,382,900 sq ft (500,090 m²) of rooms. Room plan canon.
 
 **Look:** A small concrete bunker buried in an earth berm, with a single blast door.
 
@@ -2406,7 +2406,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
 
-52 ft (16 m) tall, earth berm. Room plan proposed.
+52 ft (16 m) tall, earth berm. Room plan canon.
 
 **Look:** A long grassed earth berm with an armoured core.
 
@@ -2424,7 +2424,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A spare magazine bunker set inside a blast berm in the Ordnance Yards, holding extra munitions.
 
-20 ft (6 m) tall, 1 above deck, 1 below, 3,277,800 sq ft (304,510 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 1 below, 3,277,800 sq ft (304,510 m²) of rooms. Room plan canon.
 
 **Look:** A small concrete bunker buried in an earth berm, with a single blast door.
 
@@ -2472,7 +2472,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
 
-52 ft (16 m) tall, earth berm. Room plan proposed.
+52 ft (16 m) tall, earth berm. Room plan canon.
 
 **Look:** A tall earth berm with armour plates on its face.
 
@@ -2490,7 +2490,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A spare magazine bunker set inside a blast berm in the Ordnance Yards, holding extra munitions.
 
-20 ft (6 m) tall, 1 above deck, 1 below, 7,943,800 sq ft (738,000 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 1 below, 7,943,800 sq ft (738,000 m²) of rooms. Room plan canon.
 
 **Look:** A small concrete bunker buried in an earth berm, with a single blast door.
 
@@ -2541,7 +2541,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
 
-52 ft (16 m) tall, earth berm. Room plan proposed.
+52 ft (16 m) tall, earth berm. Room plan canon.
 
 **Look:** A tall earth berm with armour plates on its face.
 
@@ -2559,7 +2559,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A spare magazine bunker set inside a blast berm in the Ordnance Yards, holding extra munitions.
 
-20 ft (6 m) tall, 1 above deck, 1 below, 11,044,500 sq ft (1,026,070 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 1 below, 11,044,500 sq ft (1,026,070 m²) of rooms. Room plan canon.
 
 **Look:** A small concrete bunker buried in an earth berm, with a single blast door.
 
@@ -2607,7 +2607,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
 
-52 ft (16 m) tall, earth berm. Room plan proposed.
+52 ft (16 m) tall, earth berm. Room plan canon.
 
 **Look:** A long grassed earth berm with an armoured core.
 
@@ -2625,7 +2625,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A spare magazine bunker set inside a blast berm in the Ordnance Yards, holding extra munitions.
 
-20 ft (6 m) tall, 1 above deck, 1 below, 10,533,300 sq ft (978,570 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 1 below, 10,533,300 sq ft (978,570 m²) of rooms. Room plan canon.
 
 **Look:** A grass-roofed bunker with a red light over its door.
 
@@ -2673,7 +2673,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
 
-52 ft (16 m) tall, earth berm. Room plan proposed.
+52 ft (16 m) tall, earth berm. Room plan canon.
 
 **Look:** A tall earth berm with armour plates on its face.
 
@@ -2691,7 +2691,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A spare magazine bunker set inside a blast berm in the Ordnance Yards, holding extra munitions.
 
-20 ft (6 m) tall, 1 above deck, 1 below, 6,491,900 sq ft (603,120 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 1 below, 6,491,900 sq ft (603,120 m²) of rooms. Room plan canon.
 
 **Look:** A small concrete bunker buried in an earth berm, with a single blast door.
 
@@ -2955,7 +2955,7 @@ Launch shafts 1–16 to the port Forward Grid, launch control, arming aprons
 
 **What it is for:** Launch shafts 1 to 4, which lift strike craft up to the port Forward Grid and launch them.
 
-13 ft (4 m) tall, four shaft heads. Room plan proposed.
+13 ft (4 m) tall, four shaft heads. Room plan canon.
 
 **Look:** Four huge rectangular shaft openings in a row, ringed with yellow-black stripes and lit from below.
 
@@ -2975,7 +2975,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Launch shafts 5 to 8, which lift strike craft up to the port Forward Grid and launch them.
 
-13 ft (4 m) tall, four shaft heads. Room plan proposed.
+13 ft (4 m) tall, four shaft heads. Room plan canon.
 
 **Look:** Four huge rectangular shaft openings in a row, ringed with yellow-black stripes and lit from below.
 
@@ -2995,7 +2995,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Launch shafts 9 to 12, which lift strike craft up to the port Forward Grid and launch them.
 
-13 ft (4 m) tall, four shaft heads. Room plan proposed.
+13 ft (4 m) tall, four shaft heads. Room plan canon.
 
 **Look:** Four huge rectangular shaft openings in a row, ringed with yellow-black stripes and lit from below.
 
@@ -3015,7 +3015,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Launch shafts 13 to 16, which lift strike craft up to the port Forward Grid and launch them.
 
-13 ft (4 m) tall, four shaft heads. Room plan proposed.
+13 ft (4 m) tall, four shaft heads. Room plan canon.
 
 **Look:** Four huge rectangular shaft openings in a row, ringed with yellow-black stripes and lit from below.
 
@@ -3035,7 +3035,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The control room for launch shafts 1 to 16, with windows over the shaft heads, where launch controllers send each craft up.
 
-36 ft (11 m) tall, 2 above deck, 385,800 sq ft (35,840 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 385,800 sq ft (35,840 m²) of rooms. Room plan canon.
 
 **Look:** A glass-fronted control block on stilts looking down over the shaft heads, its windows lit blue.
 
@@ -3067,7 +3067,7 @@ Floor at 16 ft (5 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The apron where craft line up in order for their launch shaft.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** A long apron of craft lined up nose to tail under floodlights.
 
@@ -3085,7 +3085,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The apron where armorers make last weapons checks on each craft before launch.
 
-26 ft (8 m) tall, open apron; armorers' shelter, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; armorers' shelter, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** An apron of marked arming bays with blast screens between them.
 
@@ -3104,7 +3104,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Ready rooms where crews on alert wait to be called to their craft.
 
-28 ft (8.5 m) tall, 2 above deck, 325,100 sq ft (30,200 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 325,100 sq ft (30,200 m²) of rooms. Room plan canon.
 
 **Look:** A low block with a red alert lamp over every door and slides down to the apron.
 
@@ -3134,7 +3134,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The workshop that repairs lift cradles and shaft doors for the port launch shafts.
 
-67 ft (20.5 m) tall, 2 above deck, 790,500 sq ft (73,440 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 790,500 sq ft (73,440 m²) of rooms. Room plan canon.
 
 **Look:** A tall yellow-striped workshop with a cradle on its floor.
 
@@ -3181,7 +3181,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The plant that powers the launch rails in the port shafts.
 
-54 ft (16.5 m) tall, 2 above deck, 1,776,300 sq ft (165,030 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,776,300 sq ft (165,030 m²) of rooms. Room plan canon.
 
 **Look:** A blank yellow-trimmed plant hall humming with power.
 
@@ -3237,7 +3237,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The fire and crash rescue station for the port launch wing.
 
-51 ft (15.4 m) tall, 3 above deck, 484,600 sq ft (45,020 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 484,600 sq ft (45,020 m²) of rooms. Room plan canon.
 
 **Look:** A graphite station with tall red roller doors, a lit red stripe along the crew floor and a training tower behind.
 
@@ -3294,7 +3294,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The port launch wing's shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 590,500 sq ft (54,860 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 590,500 sq ft (54,860 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -3339,7 +3339,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An open apron in the Port Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An apron of craft in neat lines under floodlights.
 
@@ -3359,7 +3359,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open apron in the Port Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An apron of craft in neat lines under floodlights.
 
@@ -3379,7 +3379,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open apron in the Port Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An apron of craft in neat lines under floodlights.
 
@@ -3399,7 +3399,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open apron in the Port Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a marked apron.
 
@@ -3419,7 +3419,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open apron in the Port Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An apron of craft in neat lines under floodlights.
 
@@ -3439,7 +3439,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open apron in the Port Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a marked apron.
 
@@ -3459,7 +3459,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open apron in the Port Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a marked apron.
 
@@ -3479,7 +3479,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open apron in the Port Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a marked apron.
 
@@ -3499,7 +3499,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open apron in the Port Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a marked apron.
 
@@ -3520,7 +3520,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open apron in the Port Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a marked apron.
 
@@ -4017,7 +4017,7 @@ Launch shafts 17–32 to the starboard Forward Grid, recovery apron, damage tria
 
 **What it is for:** Launch shafts 17 to 20, which lift strike craft up to the starboard Forward Grid and launch them.
 
-13 ft (4 m) tall, four shaft heads. Room plan proposed.
+13 ft (4 m) tall, four shaft heads. Room plan canon.
 
 **Look:** Four huge rectangular shaft openings in a row, ringed with yellow-black stripes and lit from below.
 
@@ -4037,7 +4037,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Launch shafts 21 to 24, which lift strike craft up to the starboard Forward Grid and launch them.
 
-13 ft (4 m) tall, four shaft heads. Room plan proposed.
+13 ft (4 m) tall, four shaft heads. Room plan canon.
 
 **Look:** Four huge rectangular shaft openings in a row, ringed with yellow-black stripes and lit from below.
 
@@ -4057,7 +4057,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Launch shafts 25 to 28, which lift strike craft up to the starboard Forward Grid and launch them.
 
-13 ft (4 m) tall, four shaft heads. Room plan proposed.
+13 ft (4 m) tall, four shaft heads. Room plan canon.
 
 **Look:** Four huge rectangular shaft openings in a row, ringed with yellow-black stripes and lit from below.
 
@@ -4077,7 +4077,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Launch shafts 29 to 32, which lift strike craft up to the starboard Forward Grid and launch them.
 
-13 ft (4 m) tall, four shaft heads. Room plan proposed.
+13 ft (4 m) tall, four shaft heads. Room plan canon.
 
 **Look:** Four huge rectangular shaft openings in a row, ringed with yellow-black stripes and lit from below.
 
@@ -4097,7 +4097,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The control room for launch shafts 17 to 32.
 
-36 ft (11 m) tall, 2 above deck, 419,900 sq ft (39,010 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 419,900 sq ft (39,010 m²) of rooms. Room plan canon.
 
 **Look:** A glass-fronted control block on stilts looking down over the shaft heads, its windows lit blue.
 
@@ -4129,7 +4129,7 @@ Floor at 16 ft (5 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The apron where returning craft drop out of the shafts after a mission.
 
-26 ft (8 m) tall, open apron; a control hut, 1,720 sq ft (160 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a control hut, 1,720 sq ft (160 m²) of rooms. Room plan canon.
 
 **Look:** A long floodlit apron with arrestor cables and crash barriers.
 
@@ -4149,7 +4149,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The apron for last weapons checks on starboard craft before launch.
 
-26 ft (8 m) tall, open apron; armorers' shelter, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; armorers' shelter, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** An apron of marked arming bays with blast screens between them.
 
@@ -4168,7 +4168,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The bay where craft that come back damaged get a first inspection to decide what repairs they need.
 
-61 ft (18.5 m) tall, 2 above deck, 1,055,000 sq ft (98,020 m²) of rooms. Room plan proposed.
+61 ft (18.5 m) tall, 2 above deck, 1,055,000 sq ft (98,020 m²) of rooms. Room plan canon.
 
 **Look:** A wide open-fronted bay with floodlit inspection stands.
 
@@ -4217,7 +4217,7 @@ Floor at 46 ft (14 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The workshop for shaft doors and seals on the starboard shafts.
 
-67 ft (20.5 m) tall, 2 above deck, 635,600 sq ft (59,050 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 635,600 sq ft (59,050 m²) of rooms. Room plan canon.
 
 **Look:** A tall yellow-striped workshop with a cradle on its floor.
 
@@ -4260,7 +4260,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Ready rooms where starboard crews on alert wait to be called.
 
-28 ft (8.5 m) tall, 2 above deck, 504,300 sq ft (46,850 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 504,300 sq ft (46,850 m²) of rooms. Room plan canon.
 
 **Look:** A low block with a red alert lamp over every door and slides down to the apron.
 
@@ -4290,7 +4290,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The plant that powers the launch rails in the starboard shafts.
 
-54 ft (16.5 m) tall, 2 above deck, 1,198,700 sq ft (111,360 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,198,700 sq ft (111,360 m²) of rooms. Room plan canon.
 
 **Look:** A blank yellow-trimmed plant hall humming with power.
 
@@ -4346,7 +4346,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The fire and crash rescue station for the starboard launch wing.
 
-51 ft (15.4 m) tall, 3 above deck, 376,700 sq ft (35,000 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 376,700 sq ft (35,000 m²) of rooms. Room plan canon.
 
 **Look:** A compact red-and-graphite station whose bay doors fold up like wings, with the crew floor glazed above.
 
@@ -4403,7 +4403,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The starboard launch wing's shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 560,300 sq ft (52,060 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 560,300 sq ft (52,060 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -4445,7 +4445,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An open apron in the Starboard Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An apron of craft in neat lines under floodlights.
 
@@ -4465,7 +4465,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open apron in the Starboard Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An apron of craft in neat lines under floodlights.
 
@@ -4486,7 +4486,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open apron in the Starboard Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a marked apron.
 
@@ -4507,7 +4507,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open apron in the Starboard Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a marked apron.
 
@@ -4527,7 +4527,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open apron in the Starboard Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An apron of craft in neat lines under floodlights.
 
@@ -4548,7 +4548,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open apron in the Starboard Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An apron of craft in neat lines under floodlights.
 
@@ -4569,7 +4569,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open apron in the Starboard Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a marked apron.
 
@@ -4589,7 +4589,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open apron in the Starboard Launch Wing where craft line up for the launch shafts.
 
-26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a marked apron.
 
@@ -5127,7 +5127,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** Home of 1st Wing, Squadron 1: a hangar hall in the Port Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 2,374,800 sq ft (220,630 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 2,374,800 sq ft (220,630 m²) of rooms. Room plan canon.
 
 **Look:** A towering steel hall with a wide door at floor level and rows of lit rack numbers up its side.
 
@@ -5189,7 +5189,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Home of 1st Wing, Squadron 2: a hangar hall in the Port Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 3,300,000 sq ft (306,580 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 3,300,000 sq ft (306,580 m²) of rooms. Room plan canon.
 
 **Look:** A towering steel hall with a wide door at floor level and rows of lit rack numbers up its side.
 
@@ -5254,7 +5254,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Home of 1st Wing, Squadron 3: a hangar hall in the Port Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 3,734,100 sq ft (346,910 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 3,734,100 sq ft (346,910 m²) of rooms. Room plan canon.
 
 **Look:** A colossal rack hall, its glass end wall showing tier upon tier of craft in their racks, lit by blue rack lights.
 
@@ -5316,7 +5316,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Ready rooms and briefing rooms for the 1st Strike Wing's crews.
 
-44 ft (13.4 m) tall, 3 above deck, 3,033,800 sq ft (281,850 m²) of rooms. Room plan proposed.
+44 ft (13.4 m) tall, 3 above deck, 3,033,800 sq ft (281,850 m²) of rooms. Room plan canon.
 
 **Look:** A long ready hall with the wing's badge over its doors and red alert lamps along its front.
 
@@ -5351,7 +5351,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Home of 1st Wing, Squadron 4: a hangar hall in the Port Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 3,485,900 sq ft (323,850 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 3,485,900 sq ft (323,850 m²) of rooms. Room plan canon.
 
 **Look:** A colossal rack hall, its glass end wall showing tier upon tier of craft in their racks, lit by blue rack lights.
 
@@ -5413,7 +5413,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Home of 1st Wing, Squadron 5: a hangar hall in the Port Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 7,548,000 sq ft (701,230 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 7,548,000 sq ft (701,230 m²) of rooms. Room plan canon.
 
 **Look:** A towering steel hall with a wide door at floor level and rows of lit rack numbers up its side.
 
@@ -5478,7 +5478,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Home of 1st Wing, Squadron 6: a hangar hall in the Port Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 2,332,100 sq ft (216,660 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 2,332,100 sq ft (216,660 m²) of rooms. Room plan canon.
 
 **Look:** A colossal rack hall, its glass end wall showing tier upon tier of craft in their racks, lit by blue rack lights.
 
@@ -5542,7 +5542,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The control room for the rack lifts that bring craft down to the floor in the port rack halls.
 
-33 ft (10 m) tall, 2 above deck, 396,600 sq ft (36,850 m²) of rooms. Room plan proposed.
+33 ft (10 m) tall, 2 above deck, 396,600 sq ft (36,850 m²) of rooms. Room plan canon.
 
 **Look:** A small control block with screens showing every rack.
 
@@ -5572,7 +5572,7 @@ Floor at 16 ft (5 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** The taxi apron where port craft move from the rack halls to the launch roads.
 
-26 ft (8 m) tall, open apron, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** A broad taxi apron with lit lane lines and craft moving in rows.
 
@@ -5591,7 +5591,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Home of 2nd Wing, Squadron 1: a hangar hall in the Port Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 3,745,600 sq ft (347,980 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 3,745,600 sq ft (347,980 m²) of rooms. Room plan canon.
 
 **Look:** A colossal rack hall, its glass end wall showing tier upon tier of craft in their racks, lit by blue rack lights.
 
@@ -5653,7 +5653,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Home of 2nd Wing, Squadron 2: a hangar hall in the Port Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 4,010,700 sq ft (372,600 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 4,010,700 sq ft (372,600 m²) of rooms. Room plan canon.
 
 **Look:** A colossal rack hall, its glass end wall showing tier upon tier of craft in their racks, lit by blue rack lights.
 
@@ -5715,7 +5715,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Home of 2nd Wing, Squadron 3: a hangar hall in the Port Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 4,864,900 sq ft (451,960 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 4,864,900 sq ft (451,960 m²) of rooms. Room plan canon.
 
 **Look:** A towering steel hall with a wide door at floor level and rows of lit rack numbers up its side.
 
@@ -5777,7 +5777,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Ready rooms and briefing rooms for the 2nd Strike Wing's crews.
 
-44 ft (13.4 m) tall, 3 above deck, 3,253,900 sq ft (302,300 m²) of rooms. Room plan proposed.
+44 ft (13.4 m) tall, 3 above deck, 3,253,900 sq ft (302,300 m²) of rooms. Room plan canon.
 
 **Look:** A long ready hall with the wing's badge over its doors and red alert lamps along its front.
 
@@ -5809,7 +5809,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Home of 2nd Wing, Squadron 4: a hangar hall in the Port Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 5,353,800 sq ft (497,380 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 5,353,800 sq ft (497,380 m²) of rooms. Room plan canon.
 
 **Look:** A colossal rack hall, its glass end wall showing tier upon tier of craft in their racks, lit by blue rack lights.
 
@@ -5874,7 +5874,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Home of 2nd Wing, Squadron 5: a hangar hall in the Port Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 6,548,600 sq ft (608,380 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 6,548,600 sq ft (608,380 m²) of rooms. Room plan canon.
 
 **Look:** A colossal rack hall, its glass end wall showing tier upon tier of craft in their racks, lit by blue rack lights.
 
@@ -5939,7 +5939,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Home of 2nd Wing, Squadron 6: a hangar hall in the Port Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 3,149,600 sq ft (292,610 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 3,149,600 sq ft (292,610 m²) of rooms. Room plan canon.
 
 **Look:** A colossal rack hall, its glass end wall showing tier upon tier of craft in their racks, lit by blue rack lights.
 
@@ -6004,7 +6004,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The canteen for the port rack hall crews.
 
-18 ft (5.4 m) tall, 1 above deck, 722,800 sq ft (67,160 m²) of rooms. Room plan proposed.
+18 ft (5.4 m) tall, 1 above deck, 722,800 sq ft (67,160 m²) of rooms. Room plan canon.
 
 **Look:** A glass-fronted dining hall with a deep canopy, warm light spilling out and a lit menu wall inside.
 
@@ -6032,7 +6032,7 @@ Floor at deck level; 18 ft (5.4 m) floor to floor.
 
 **What it is for:** The spare parts store for 1st and 2nd Wing craft.
 
-61 ft (18.5 m) tall, 2 above deck, 2,095,100 sq ft (194,640 m²) of rooms. Room plan proposed.
+61 ft (18.5 m) tall, 2 above deck, 2,095,100 sq ft (194,640 m²) of rooms. Room plan canon.
 
 **Look:** A long grey parts store with loading docks.
 
@@ -6089,7 +6089,7 @@ Floor at 46 ft (14 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Lockers and showers for the port rack crews.
 
-28 ft (8.5 m) tall, 2 above deck, 1,139,500 sq ft (105,860 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 1,139,500 sq ft (105,860 m²) of rooms. Room plan canon.
 
 **Look:** A plain locker block with steam from its laundry vents.
 
@@ -6118,7 +6118,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The fire and crash rescue station for the port rack halls.
 
-51 ft (15.4 m) tall, 3 above deck, 727,500 sq ft (67,580 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 727,500 sq ft (67,580 m²) of rooms. Room plan canon.
 
 **Look:** A long low hall of red-framed glass bay doors under a dark crew block, with a slim drill tower lit red at the top.
 
@@ -6175,7 +6175,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The pod stop on the Keelway serving the port rack halls.
 
-16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 47,360 sq ft (4,400 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 47,360 sq ft (4,400 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over a platform of pale paving, lit from below, with a lit stop name at each end.
 
@@ -6192,7 +6192,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** The utility plant for the port rack halls.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 3,006,100 sq ft (279,280 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 3,006,100 sq ft (279,280 m²) of rooms. Room plan canon.
 
 **Look:** A windowless plant hall clad in dark corrugated metal, with a row of round air intakes along the top and a lit yellow plant number at each door.
 
@@ -6257,7 +6257,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The port rack halls' shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 1,013,900 sq ft (94,200 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 1,013,900 sq ft (94,200 m²) of rooms. Room plan canon.
 
 **Look:** A square tower of ribbed grey panels with a big goods lift door on each side and pipe ducts climbing its walls.
 
@@ -6302,7 +6302,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Port Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Craft parked in neat rows with fuel carts between.
 
@@ -6323,7 +6323,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Port Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A broad apron of painted taxi lanes.
 
@@ -6342,7 +6342,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Port Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open hangar floor of parked craft under floodlights.
 
@@ -6363,7 +6363,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Port Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A taxi apron with lit lane lines.
 
@@ -6382,7 +6382,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Port Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a vast open floor.
 
@@ -6403,7 +6403,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Port Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A broad apron of painted taxi lanes.
 
@@ -6422,7 +6422,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Port Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Craft parked in neat rows with fuel carts between.
 
@@ -6443,7 +6443,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Port Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A broad apron of painted taxi lanes.
 
@@ -6462,7 +6462,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Port Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Craft parked in neat rows with fuel carts between.
 
@@ -6482,7 +6482,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Port Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A taxi apron with lit lane lines.
 
@@ -6501,7 +6501,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Port Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a vast open floor.
 
@@ -6522,7 +6522,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Port Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A broad apron of painted taxi lanes.
 
@@ -6541,7 +6541,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Port Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open hangar floor of parked craft under floodlights.
 
@@ -6561,7 +6561,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Port Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A taxi apron with lit lane lines.
 
@@ -6580,7 +6580,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Port Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open hangar floor of parked craft under floodlights.
 
@@ -6600,7 +6600,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Port Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A broad apron of painted taxi lanes.
 
@@ -6619,7 +6619,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Port Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a vast open floor.
 
@@ -6640,7 +6640,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Port Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A taxi apron with lit lane lines.
 
@@ -6659,7 +6659,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Port Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a vast open floor.
 
@@ -6679,7 +6679,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Port Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A broad apron of painted taxi lanes.
 
@@ -6698,7 +6698,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Port Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open hangar floor of parked craft under floodlights.
 
@@ -6719,7 +6719,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Port Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A broad apron of painted taxi lanes.
 
@@ -6738,7 +6738,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Port Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open hangar floor of parked craft under floodlights.
 
@@ -6758,7 +6758,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Port Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A taxi apron with lit lane lines.
 
@@ -6777,7 +6777,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Port Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open hangar floor of parked craft under floodlights.
 
@@ -6797,7 +6797,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Port Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A broad apron of painted taxi lanes.
 
@@ -6816,7 +6816,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Port Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open hangar floor of parked craft under floodlights.
 
@@ -6837,7 +6837,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Port Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A taxi apron with lit lane lines.
 
@@ -6944,7 +6944,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** Home of 3rd Wing, Squadron 1: a hangar hall in the Starboard Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 2,820,600 sq ft (262,040 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 2,820,600 sq ft (262,040 m²) of rooms. Room plan canon.
 
 **Look:** A colossal rack hall, its glass end wall showing tier upon tier of craft in their racks, lit by blue rack lights.
 
@@ -7006,7 +7006,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Home of 3rd Wing, Squadron 2: a hangar hall in the Starboard Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 2,493,200 sq ft (231,620 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 2,493,200 sq ft (231,620 m²) of rooms. Room plan canon.
 
 **Look:** A colossal rack hall, its glass end wall showing tier upon tier of craft in their racks, lit by blue rack lights.
 
@@ -7068,7 +7068,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Home of 3rd Wing, Squadron 3: a hangar hall in the Starboard Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 5,441,600 sq ft (505,540 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 5,441,600 sq ft (505,540 m²) of rooms. Room plan canon.
 
 **Look:** A colossal rack hall, its glass end wall showing tier upon tier of craft in their racks, lit by blue rack lights.
 
@@ -7133,7 +7133,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Ready rooms and briefing rooms for the 3rd Strike Wing's crews.
 
-44 ft (13.4 m) tall, 3 above deck, 1,126,600 sq ft (104,670 m²) of rooms. Room plan proposed.
+44 ft (13.4 m) tall, 3 above deck, 1,126,600 sq ft (104,670 m²) of rooms. Room plan canon.
 
 **Look:** A long ready hall with the wing's badge over its doors and red alert lamps along its front.
 
@@ -7166,7 +7166,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Home of 3rd Wing, Squadron 4: a hangar hall in the Starboard Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 4,638,800 sq ft (430,960 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 4,638,800 sq ft (430,960 m²) of rooms. Room plan canon.
 
 **Look:** A towering steel hall with a wide door at floor level and rows of lit rack numbers up its side.
 
@@ -7228,7 +7228,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Home of 3rd Wing, Squadron 5: a hangar hall in the Starboard Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 7,548,000 sq ft (701,230 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 7,548,000 sq ft (701,230 m²) of rooms. Room plan canon.
 
 **Look:** A colossal rack hall, its glass end wall showing tier upon tier of craft in their racks, lit by blue rack lights.
 
@@ -7290,7 +7290,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Home of 3rd Wing, Squadron 6: a hangar hall in the Starboard Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 2,020,300 sq ft (187,690 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 2,020,300 sq ft (187,690 m²) of rooms. Room plan canon.
 
 **Look:** A colossal rack hall, its glass end wall showing tier upon tier of craft in their racks, lit by blue rack lights.
 
@@ -7352,7 +7352,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The control room for the rack lifts in the starboard rack halls.
 
-33 ft (10 m) tall, 2 above deck, 422,600 sq ft (39,260 m²) of rooms. Room plan proposed.
+33 ft (10 m) tall, 2 above deck, 422,600 sq ft (39,260 m²) of rooms. Room plan canon.
 
 **Look:** A small control block with screens showing every rack.
 
@@ -7385,7 +7385,7 @@ Floor at 16 ft (5 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** The taxi apron where starboard craft move from the rack halls to the launch roads.
 
-26 ft (8 m) tall, open apron, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open apron, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** A broad taxi apron with lit lane lines and craft moving in rows.
 
@@ -7404,7 +7404,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Home of 4th Wing, Squadron 1: a hangar hall in the Starboard Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 2,510,800 sq ft (233,260 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 2,510,800 sq ft (233,260 m²) of rooms. Room plan canon.
 
 **Look:** A towering steel hall with a wide door at floor level and rows of lit rack numbers up its side.
 
@@ -7469,7 +7469,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Home of 4th Wing, Squadron 2: a hangar hall in the Starboard Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 4,010,700 sq ft (372,600 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 4,010,700 sq ft (372,600 m²) of rooms. Room plan canon.
 
 **Look:** A towering steel hall with a wide door at floor level and rows of lit rack numbers up its side.
 
@@ -7531,7 +7531,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Home of 4th Wing, Squadron 3: a hangar hall in the Starboard Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 4,638,800 sq ft (430,960 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 4,638,800 sq ft (430,960 m²) of rooms. Room plan canon.
 
 **Look:** A colossal rack hall, its glass end wall showing tier upon tier of craft in their racks, lit by blue rack lights.
 
@@ -7593,7 +7593,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Ready rooms and briefing rooms for the 4th Strike Wing's crews.
 
-44 ft (13.4 m) tall, 3 above deck, 2,934,400 sq ft (272,620 m²) of rooms. Room plan proposed.
+44 ft (13.4 m) tall, 3 above deck, 2,934,400 sq ft (272,620 m²) of rooms. Room plan canon.
 
 **Look:** A long ready hall with the wing's badge over its doors and red alert lamps along its front.
 
@@ -7628,7 +7628,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Home of 4th Wing, Squadron 4: a hangar hall in the Starboard Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 5,353,800 sq ft (497,380 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 5,353,800 sq ft (497,380 m²) of rooms. Room plan canon.
 
 **Look:** A towering steel hall with a wide door at floor level and rows of lit rack numbers up its side.
 
@@ -7693,7 +7693,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Home of 4th Wing, Squadron 5: a hangar hall in the Starboard Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 6,953,800 sq ft (646,030 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 6,953,800 sq ft (646,030 m²) of rooms. Room plan canon.
 
 **Look:** A colossal rack hall, its glass end wall showing tier upon tier of craft in their racks, lit by blue rack lights.
 
@@ -7755,7 +7755,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Home of 4th Wing, Squadron 6: a hangar hall in the Starboard Rack Halls where the squadron's strike craft are stored in tiered racks and brought down by lift for each sortie.
 
-212 ft (64.5 m) tall, 2 above deck, 3,149,600 sq ft (292,610 m²) of rooms. Room plan proposed.
+212 ft (64.5 m) tall, 2 above deck, 3,149,600 sq ft (292,610 m²) of rooms. Room plan canon.
 
 **Look:** A towering steel hall with a wide door at floor level and rows of lit rack numbers up its side.
 
@@ -7817,7 +7817,7 @@ Floor at 197 ft (60 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A wash hall where every craft is decontaminated after a sortie.
 
-61 ft (18.5 m) tall, 2 above deck, 1,918,000 sq ft (178,190 m²) of rooms. Room plan proposed.
+61 ft (18.5 m) tall, 2 above deck, 1,918,000 sq ft (178,190 m²) of rooms. Room plan canon.
 
 **Look:** A long steamy hall with spray arches over each bay.
 
@@ -7871,7 +7871,7 @@ Floor at 46 ft (14 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The canteen for the starboard rack hall crews.
 
-18 ft (5.4 m) tall, 1 above deck, 604,700 sq ft (56,180 m²) of rooms. Room plan proposed.
+18 ft (5.4 m) tall, 1 above deck, 604,700 sq ft (56,180 m²) of rooms. Room plan canon.
 
 **Look:** A glass-fronted dining hall with a deep canopy, warm light spilling out and a lit menu wall inside.
 
@@ -7899,7 +7899,7 @@ Floor at deck level; 18 ft (5.4 m) floor to floor.
 
 **What it is for:** The spare parts store for 3rd and 4th Wing craft.
 
-61 ft (18.5 m) tall, 2 above deck, 2,453,000 sq ft (227,890 m²) of rooms. Room plan proposed.
+61 ft (18.5 m) tall, 2 above deck, 2,453,000 sq ft (227,890 m²) of rooms. Room plan canon.
 
 **Look:** A long grey parts store with loading docks.
 
@@ -7956,7 +7956,7 @@ Floor at 46 ft (14 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Lockers and showers for the starboard rack crews.
 
-28 ft (8.5 m) tall, 2 above deck, 499,100 sq ft (46,370 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 499,100 sq ft (46,370 m²) of rooms. Room plan canon.
 
 **Look:** A plain locker block with steam from its laundry vents.
 
@@ -7986,7 +7986,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The fire and crash rescue station for the starboard rack halls.
 
-51 ft (15.4 m) tall, 3 above deck, 594,000 sq ft (55,190 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 594,000 sq ft (55,190 m²) of rooms. Room plan canon.
 
 **Look:** An L of glass-fronted appliance bays and a crew wing in dark panels with red trim, around a drill yard.
 
@@ -8046,7 +8046,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The pod stop on the Keelway serving the starboard rack halls.
 
-16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 51,670 sq ft (4,800 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 51,670 sq ft (4,800 m²) of rooms. Room plan canon.
 
 **Look:** A long glass-roofed platform between two pod lanes, with blue edge lights and arrival boards.
 
@@ -8063,7 +8063,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** The utility plant for the starboard rack halls.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 3,078,600 sq ft (286,020 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 3,078,600 sq ft (286,020 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey block of perforated metal screens, lit from inside at night so the pumps and pipes show through.
 
@@ -8128,7 +8128,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The starboard rack halls' shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 1,085,400 sq ft (100,840 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 1,085,400 sq ft (100,840 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -8173,7 +8173,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Starboard Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a vast open floor.
 
@@ -8194,7 +8194,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Starboard Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A taxi apron with lit lane lines.
 
@@ -8213,7 +8213,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Starboard Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Craft parked in neat rows with fuel carts between.
 
@@ -8234,7 +8234,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Starboard Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A broad apron of painted taxi lanes.
 
@@ -8253,7 +8253,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Starboard Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a vast open floor.
 
@@ -8273,7 +8273,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Starboard Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A taxi apron with lit lane lines.
 
@@ -8292,7 +8292,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Starboard Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a vast open floor.
 
@@ -8312,7 +8312,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Starboard Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A broad apron of painted taxi lanes.
 
@@ -8331,7 +8331,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Starboard Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a vast open floor.
 
@@ -8352,7 +8352,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Starboard Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A taxi apron with lit lane lines.
 
@@ -8371,7 +8371,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Starboard Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a vast open floor.
 
@@ -8392,7 +8392,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Starboard Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A broad apron of painted taxi lanes.
 
@@ -8411,7 +8411,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Starboard Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a vast open floor.
 
@@ -8431,7 +8431,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Starboard Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A broad apron of painted taxi lanes.
 
@@ -8450,7 +8450,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Starboard Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a vast open floor.
 
@@ -8471,7 +8471,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Starboard Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A broad apron of painted taxi lanes.
 
@@ -8490,7 +8490,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Starboard Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open hangar floor of parked craft under floodlights.
 
@@ -8511,7 +8511,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Starboard Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A taxi apron with lit lane lines.
 
@@ -8530,7 +8530,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Starboard Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a vast open floor.
 
@@ -8551,7 +8551,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Starboard Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A broad apron of painted taxi lanes.
 
@@ -8570,7 +8570,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Starboard Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open hangar floor of parked craft under floodlights.
 
@@ -8591,7 +8591,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Starboard Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A taxi apron with lit lane lines.
 
@@ -8610,7 +8610,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Starboard Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Craft parked in neat rows with fuel carts between.
 
@@ -8630,7 +8630,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Starboard Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A broad apron of painted taxi lanes.
 
@@ -8649,7 +8649,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Starboard Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Craft parked in neat rows with fuel carts between.
 
@@ -8669,7 +8669,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Starboard Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A taxi apron with lit lane lines.
 
@@ -8688,7 +8688,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Starboard Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a vast open floor.
 
@@ -8708,7 +8708,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Starboard Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A broad apron of painted taxi lanes.
 
@@ -8727,7 +8727,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Starboard Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a vast open floor.
 
@@ -8748,7 +8748,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apron in the Starboard Rack Halls where craft taxi between the halls and the launch roads.
 
-26 ft (8 m) tall, open apron. Room plan proposed.
+26 ft (8 m) tall, open apron. Room plan canon.
 
 **Look:** A broad apron of painted taxi lanes.
 
@@ -8767,7 +8767,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open hangar floor in the Starboard Rack Halls where craft are parked between sorties.
 
-26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open hangar floor, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of strike craft on a vast open floor.
 
@@ -8893,7 +8893,7 @@ Heavy repairs, engines, airframes, coatings, salvage
 
 **What it is for:** The hangar for full strip-downs, where up to six craft at a time are taken apart and rebuilt.
 
-113 ft (34.5 m) tall, 2 above deck, 6,897,000 sq ft (640,760 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 6,897,000 sq ft (640,760 m²) of rooms. Room plan canon.
 
 **Look:** A vast repair hangar with orange crane girders and craft on stands inside.
 
@@ -8955,7 +8955,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The shop where craft engines are overhauled and tested.
 
-67 ft (20.5 m) tall, 2 above deck, 2,654,500 sq ft (246,610 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 2,654,500 sq ft (246,610 m²) of rooms. Room plan canon.
 
 **Look:** A long engine shop with exhaust stacks on its roof.
 
@@ -9014,7 +9014,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A test stand behind blast fences where engines are run up after overhaul.
 
-52 ft (16 m) tall, open test stands; a bunker, 1,720 sq ft (160 m²) of rooms. Room plan proposed.
+52 ft (16 m) tall, open test stands; a bunker, 1,720 sq ft (160 m²) of rooms. Room plan canon.
 
 **Look:** Engine stands behind tall angled blast fences, lit by test lights.
 
@@ -9034,7 +9034,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The shop that repairs craft frames, skins and landing gear.
 
-80 ft (24.5 m) tall, 2 above deck, 3,071,600 sq ft (285,360 m²) of rooms. Room plan proposed.
+80 ft (24.5 m) tall, 2 above deck, 3,071,600 sq ft (285,360 m²) of rooms. Room plan canon.
 
 **Look:** A tall shop with craft frames on jigs visible inside.
 
@@ -9084,7 +9084,7 @@ Floor at 66 ft (20 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The lab that repairs and tests sensors, radios and flight computers.
 
-30 ft (9.2 m) tall, 2 above deck, 696,400 sq ft (64,700 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 696,400 sq ft (64,700 m²) of rooms. Room plan canon.
 
 **Look:** A clean white lab block with blue-lit windows.
 
@@ -9117,7 +9117,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The hall where craft get their armour and low-signature coatings.
 
-67 ft (20.5 m) tall, 2 above deck, 2,608,200 sq ft (242,310 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 2,608,200 sq ft (242,310 m²) of rooms. Room plan canon.
 
 **Look:** A long sealed hall with fume stacks along its roof.
 
@@ -9166,7 +9166,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The parts warehouse for the port repair yards.
 
-61 ft (18.5 m) tall, 2 above deck, 3,184,900 sq ft (295,880 m²) of rooms. Room plan proposed.
+61 ft (18.5 m) tall, 2 above deck, 3,184,900 sq ft (295,880 m²) of rooms. Room plan canon.
 
 **Look:** A long grey parts store with loading docks.
 
@@ -9226,7 +9226,7 @@ Floor at 46 ft (14 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The yard where wrecked craft are stripped for reusable parts.
 
-59 ft (18 m) tall, open yard; an office, 1,720 sq ft (160 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, open yard; an office, 1,720 sq ft (160 m²) of rooms. Room plan canon.
 
 **Look:** A yard of broken craft and sorted parts under floodlights, with a crane among them.
 
@@ -9247,7 +9247,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The mechanics' hall, with lockers, a canteen and rest rooms.
 
-30 ft (9.2 m) tall, 2 above deck, 1,449,100 sq ft (134,630 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 1,449,100 sq ft (134,630 m²) of rooms. Room plan canon.
 
 **Look:** A sturdy mechanics' hall with steam from its kitchen vents.
 
@@ -9277,7 +9277,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The fire station for the port repair yards.
 
-51 ft (15.4 m) tall, 3 above deck, 687,400 sq ft (63,860 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 687,400 sq ft (63,860 m²) of rooms. Room plan canon.
 
 **Look:** A graphite station with tall red roller doors, a lit red stripe along the crew floor and a training tower behind.
 
@@ -9334,7 +9334,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The utility plant for the port repair yards.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 1,964,700 sq ft (182,530 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 1,964,700 sq ft (182,530 m²) of rooms. Room plan canon.
 
 **Look:** A plain louvred box in graphite panels, with yellow service doors and a steam-white plume from its cooling stacks.
 
@@ -9398,7 +9398,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The port repair yards' shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 817,800 sq ft (75,980 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 817,800 sq ft (75,980 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -9440,7 +9440,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An outdoor repair yard in the Port Repair Yards with mobile cranes for work too big for the sheds.
 
-26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** A yard of work stands and parts crates.
 
@@ -9461,7 +9461,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Port Repair Yards for parts close to where the repairs happen.
 
-48 ft (14.5 m) tall, 2 above deck, 1,105,200 sq ft (102,680 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,105,200 sq ft (102,680 m²) of rooms. Room plan canon.
 
 **Look:** A shed with a yellow dock edge.
 
@@ -9518,7 +9518,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An outdoor repair yard in the Port Repair Yards with mobile cranes for work too big for the sheds.
 
-26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An outdoor yard with craft on stands and a mobile crane.
 
@@ -9538,7 +9538,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Port Repair Yards for parts close to where the repairs happen.
 
-48 ft (14.5 m) tall, 2 above deck, 4,195,000 sq ft (389,730 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 4,195,000 sq ft (389,730 m²) of rooms. Room plan canon.
 
 **Look:** A shed with a yellow dock edge.
 
@@ -9592,7 +9592,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An outdoor repair yard in the Port Repair Yards with mobile cranes for work too big for the sheds.
 
-26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An outdoor yard with craft on stands and a mobile crane.
 
@@ -9613,7 +9613,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Port Repair Yards for parts close to where the repairs happen.
 
-48 ft (14.5 m) tall, 2 above deck, 3,410,100 sq ft (316,810 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,410,100 sq ft (316,810 m²) of rooms. Room plan canon.
 
 **Look:** A shed with a yellow dock edge.
 
@@ -9667,7 +9667,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An outdoor repair yard in the Port Repair Yards with mobile cranes for work too big for the sheds.
 
-26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An outdoor yard with craft on stands and a mobile crane.
 
@@ -9688,7 +9688,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Port Repair Yards for parts close to where the repairs happen.
 
-48 ft (14.5 m) tall, 2 above deck, 4,805,800 sq ft (446,480 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 4,805,800 sq ft (446,480 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey shed.
 
@@ -9803,7 +9803,7 @@ Strike wing headquarters, operations, briefings, duty lodges, mess, medical
 
 **What it is for:** The headquarters of the strike wings, with Vector's flight operations desk and the senior commanders' offices.
 
-79 ft (24.2 m) tall, 5 above deck, 9,612,000 sq ft (892,980 m²) of rooms. Room plan proposed.
+79 ft (24.2 m) tall, 5 above deck, 9,612,000 sq ft (892,980 m²) of rooms. Room plan canon.
 
 **Look:** A grand headquarters in dark stone with the four wings' badges over its doors and a lit command floor on top.
 
@@ -9850,7 +9850,7 @@ Floor at 63 ft (19.2 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** The operations centre showing a live picture of every strike craft in flight.
 
-56 ft (17.2 m) tall, 3 above deck, 1,640,900 sq ft (152,440 m²) of rooms. Room plan proposed.
+56 ft (17.2 m) tall, 3 above deck, 1,640,900 sq ft (152,440 m²) of rooms. Room plan canon.
 
 **Look:** A hardened block with a single long band of blue light.
 
@@ -9894,7 +9894,7 @@ Floor at 43 ft (13 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The hall where crews get threat briefings before every sortie.
 
-33 ft (10.2 m) tall, 2 above deck, 1,008,300 sq ft (93,680 m²) of rooms. Room plan proposed.
+33 ft (10.2 m) tall, 2 above deck, 1,008,300 sq ft (93,680 m²) of rooms. Room plan canon.
 
 **Look:** A dark secure block with narrow windows and a guarded door.
 
@@ -9929,7 +9929,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The offices and wardroom of the 24 squadron leaders.
 
-44 ft (13.4 m) tall, 3 above deck, 2,957,700 sq ft (274,780 m²) of rooms. Room plan proposed.
+44 ft (13.4 m) tall, 3 above deck, 2,957,700 sq ft (274,780 m²) of rooms. Room plan canon.
 
 **Look:** A dignified hall with 24 squadron flags along its front.
 
@@ -9959,7 +9959,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Rooms where mission routes, targets and timings are planned.
 
-44 ft (13.4 m) tall, 3 above deck, 979,400 sq ft (90,980 m²) of rooms. Room plan proposed.
+44 ft (13.4 m) tall, 3 above deck, 979,400 sq ft (90,980 m²) of rooms. Room plan canon.
 
 **Look:** A secure office block with screened windows.
 
@@ -9989,7 +9989,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The hall where every flight is debriefed after landing.
 
-30 ft (9.2 m) tall, 2 above deck, 745,900 sq ft (69,300 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 745,900 sq ft (69,300 m²) of rooms. Room plan canon.
 
 **Look:** A low block with a lit arrival desk visible through its glass front.
 
@@ -10024,7 +10024,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The office forecasting space weather, debris and radiation for flight crews.
 
-30 ft (9 m) tall, 2 above deck, 310,200 sq ft (28,820 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 310,200 sq ft (28,820 m²) of rooms. Room plan canon.
 
 **Look:** A small office with a white radome on its roof.
 
@@ -10056,7 +10056,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The parade and gathering square at Wing Command.
 
-52 ft (16 m) tall, open square; a kiosk, 1,720 sq ft (160 m²) of rooms. Room plan proposed.
+52 ft (16 m) tall, open square; a kiosk, 1,720 sq ft (160 m²) of rooms. Room plan canon.
 
 **Look:** A huge parade square with the four wings' flags and a reviewing stand.
 
@@ -10076,7 +10076,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A lodge of bunks in the Wing Command for crews on 24-hour duty, so they can rest close to their craft.
 
-46 ft (14.1 m) tall, 4 above deck, 1,843,800 sq ft (171,300 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 1,843,800 sq ft (171,300 m²) of rooms. Room plan canon.
 
 **Look:** A long lodge with small dark windows.
 
@@ -10105,7 +10105,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A lodge of bunks in the Wing Command for crews on 24-hour duty, so they can rest close to their craft.
 
-57 ft (17.3 m) tall, 5 above deck, 2,069,000 sq ft (192,220 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 2,069,000 sq ft (192,220 m²) of rooms. Room plan canon.
 
 **Look:** A plain lodge with an alert lamp over the door.
 
@@ -10142,7 +10142,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** The mess hall serving meals to thousands of hangar crews each shift.
 
-31 ft (9.6 m) tall, 2 above deck, 1,864,300 sq ft (173,200 m²) of rooms. Room plan proposed.
+31 ft (9.6 m) tall, 2 above deck, 1,864,300 sq ft (173,200 m²) of rooms. Room plan canon.
 
 **Look:** A long low canteen in orange-trimmed dark panels, with big windows onto a terrace of tables.
 
@@ -10182,7 +10182,7 @@ Floor at 18 ft (5.4 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The strike decks' medical centre, with flight surgeons, crash trauma care and hospital beds.
 
-59 ft (18 m) tall, 4 above deck, 2,243,800 sq ft (208,460 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, 4 above deck, 2,243,800 sq ft (208,460 m²) of rooms. Room plan canon.
 
 **Look:** A white medical centre with a red-edged roof and a lit trauma entrance.
 
@@ -10225,7 +10225,7 @@ Floor at 33 ft (10 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A fitness hall with g-force training, a gym and a pool.
 
-43 ft (13.2 m) tall, 2 above deck, 915,000 sq ft (85,010 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 2 above deck, 915,000 sq ft (85,010 m²) of rooms. Room plan canon.
 
 **Look:** A big fitness hall with a glass wall onto its pool.
 
@@ -10257,7 +10257,7 @@ Floor at 30 ft (9 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A memorial garden for crews lost in action.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A memorial garden for crews lost in action of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -10280,7 +10280,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A shop for crews' daily needs.
 
-16 ft (5 m) tall, 1 above deck, 290,400 sq ft (26,980 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 above deck, 290,400 sq ft (26,980 m²) of rooms. Room plan canon.
 
 **Look:** A big plain shop with a lit sign.
 
@@ -10305,7 +10305,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** The store that issues flight suits, helmets and kit.
 
-30 ft (9.2 m) tall, 2 above deck, 482,600 sq ft (44,830 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 482,600 sq ft (44,830 m²) of rooms. Room plan canon.
 
 **Look:** A grey store with a long issue counter.
 
@@ -10333,7 +10333,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The police and security post for the strike decks.
 
-30 ft (9 m) tall, 2 above deck, 384,000 sq ft (35,680 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 384,000 sq ft (35,680 m²) of rooms. Room plan canon.
 
 **Look:** A blue-trimmed security post with a lit sign.
 
@@ -10369,7 +10369,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The fire station for Wing Command.
 
-51 ft (15.4 m) tall, 3 above deck, 655,100 sq ft (60,860 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 655,100 sq ft (60,860 m²) of rooms. Room plan canon.
 
 **Look:** A compact red-and-graphite station whose bay doors fold up like wings, with the crew floor glazed above.
 
@@ -10421,7 +10421,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The pod stop on the Keelway serving Wing Command.
 
-16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 68,670 sq ft (6,380 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 68,670 sq ft (6,380 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over a platform of pale paving, lit from below, with a lit stop name at each end.
 
@@ -10438,7 +10438,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** The utility plant for Wing Command.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 3,009,500 sq ft (279,590 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 3,009,500 sq ft (279,590 m²) of rooms. Room plan canon.
 
 **Look:** A low ribbed shed with yellow-striped roller doors, a bank of grey transformers behind a mesh fence and pipe bridges running to the street.
 
@@ -10502,7 +10502,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Wing Command's shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 1,149,100 sq ft (106,760 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 1,149,100 sq ft (106,760 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -10544,7 +10544,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A garden in the Wing Command between the command buildings, where staff take breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden between the command buildings of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -10565,7 +10565,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Wing Command for the strike wings' administrative staff.
 
-43 ft (13.2 m) tall, 3 above deck, 4,949,900 sq ft (459,860 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 4,949,900 sq ft (459,860 m²) of rooms. Room plan canon.
 
 **Look:** A slim office block with purple trim.
 
@@ -10595,7 +10595,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Wing Command between the command buildings, where staff take breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden between the command buildings of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -10617,7 +10617,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Wing Command for the strike wings' administrative staff.
 
-43 ft (13.2 m) tall, 3 above deck, 536,600 sq ft (49,850 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 536,600 sq ft (49,850 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in dark panels.
 
@@ -10648,7 +10648,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Wing Command between the command buildings, where staff take breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden between the command buildings of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -10670,7 +10670,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Wing Command for the strike wings' administrative staff.
 
-57 ft (17.4 m) tall, 4 above deck, 3,255,300 sq ft (302,430 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 3,255,300 sq ft (302,430 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in dark panels.
 
@@ -10701,7 +10701,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Wing Command between the command buildings, where staff take breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden between the command buildings of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -10722,7 +10722,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Wing Command for the strike wings' administrative staff.
 
-57 ft (17.4 m) tall, 4 above deck, 5,679,700 sq ft (527,660 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 5,679,700 sq ft (527,660 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glass stair tower.
 
@@ -10752,7 +10752,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Wing Command between the command buildings, where staff take breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden between the command buildings of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -10773,7 +10773,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Wing Command for the strike wings' administrative staff.
 
-57 ft (17.4 m) tall, 4 above deck, 1,197,800 sq ft (111,280 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 1,197,800 sq ft (111,280 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in dark panels.
 
@@ -10804,7 +10804,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Wing Command between the command buildings, where staff take breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden between the command buildings of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -10825,7 +10825,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Wing Command for the strike wings' administrative staff.
 
-57 ft (17.4 m) tall, 4 above deck, 9,294,200 sq ft (863,460 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 9,294,200 sq ft (863,460 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in dark panels.
 
@@ -10855,7 +10855,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Wing Command between the command buildings, where staff take breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden between the command buildings of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -10877,7 +10877,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Wing Command for the strike wings' administrative staff.
 
-43 ft (13.2 m) tall, 3 above deck, 2,571,900 sq ft (238,940 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 2,571,900 sq ft (238,940 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in dark panels.
 
@@ -10911,7 +10911,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Wing Command between the command buildings, where staff take breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden between the command buildings of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -10933,7 +10933,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Wing Command for the strike wings' administrative staff.
 
-57 ft (17.4 m) tall, 4 above deck, 3,717,800 sq ft (345,390 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 3,717,800 sq ft (345,390 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in dark panels.
 
@@ -10964,7 +10964,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Wing Command between the command buildings, where staff take breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden between the command buildings of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -10985,7 +10985,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Wing Command for the strike wings' administrative staff.
 
-43 ft (13.2 m) tall, 3 above deck, 727,000 sq ft (67,540 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 727,000 sq ft (67,540 m²) of rooms. Room plan canon.
 
 **Look:** A slim office block with purple trim.
 
@@ -11016,7 +11016,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Wing Command between the command buildings, where staff take breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden between the command buildings of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -11037,7 +11037,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Wing Command for the strike wings' administrative staff.
 
-57 ft (17.4 m) tall, 4 above deck, 7,213,000 sq ft (670,110 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 7,213,000 sq ft (670,110 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glass stair tower.
 
@@ -11067,7 +11067,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Wing Command between the command buildings, where staff take breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden between the command buildings of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -11089,7 +11089,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Wing Command for the strike wings' administrative staff.
 
-43 ft (13.2 m) tall, 3 above deck, 6,003,800 sq ft (557,780 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 6,003,800 sq ft (557,780 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in dark panels.
 
@@ -11119,7 +11119,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Wing Command between the command buildings, where staff take breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden between the command buildings of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -11141,7 +11141,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Wing Command for the strike wings' administrative staff.
 
-43 ft (13.2 m) tall, 3 above deck, 2,289,100 sq ft (212,660 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 2,289,100 sq ft (212,660 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glass stair tower.
 
@@ -11171,7 +11171,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Wing Command between the command buildings, where staff take breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden between the command buildings of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -11192,7 +11192,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Wing Command for the strike wings' administrative staff.
 
-57 ft (17.4 m) tall, 4 above deck, 9,201,800 sq ft (854,880 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 9,201,800 sq ft (854,880 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glass stair tower.
 
@@ -11222,7 +11222,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Wing Command between the command buildings, where staff take breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden between the command buildings of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -11243,7 +11243,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Wing Command for the strike wings' administrative staff.
 
-43 ft (13.2 m) tall, 3 above deck, 1,336,700 sq ft (124,180 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 1,336,700 sq ft (124,180 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glass stair tower.
 
@@ -11273,7 +11273,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Wing Command between the command buildings, where staff take breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden between the command buildings of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -11294,7 +11294,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Wing Command for the strike wings' administrative staff.
 
-43 ft (13.2 m) tall, 3 above deck, 4,960,400 sq ft (460,840 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 4,960,400 sq ft (460,840 m²) of rooms. Room plan canon.
 
 **Look:** A slim office block with purple trim.
 
@@ -11412,7 +11412,7 @@ Battle-damage rebuilds, weapons fit, shields, drone repairs
 
 **What it is for:** The hangar where craft with battle damage are rebuilt.
 
-113 ft (34.5 m) tall, 2 above deck, 6,897,000 sq ft (640,760 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 6,897,000 sq ft (640,760 m²) of rooms. Room plan canon.
 
 **Look:** A vast repair hangar with orange crane girders and craft on stands inside.
 
@@ -11475,7 +11475,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The shop where guns and weapon pylons are fitted and tested.
 
-67 ft (20.5 m) tall, 2 above deck, 2,654,500 sq ft (246,610 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 2,654,500 sq ft (246,610 m²) of rooms. Room plan canon.
 
 **Look:** A blast-walled hall with a test butt at one end.
 
@@ -11532,7 +11532,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A screened hall where craft shields are tuned.
 
-67 ft (20.5 m) tall, 2 above deck, 2,511,300 sq ft (233,300 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 2,511,300 sq ft (233,300 m²) of rooms. Room plan canon.
 
 **Look:** A smooth white hall with a faint blue glow.
 
@@ -11582,7 +11582,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The shop for canopies, ejection seats and cockpit fittings.
 
-33 ft (10.2 m) tall, 2 above deck, 467,000 sq ft (43,390 m²) of rooms. Room plan proposed.
+33 ft (10.2 m) tall, 2 above deck, 467,000 sq ft (43,390 m²) of rooms. Room plan canon.
 
 **Look:** A workshop with canopies gleaming on racks inside.
 
@@ -11617,7 +11617,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The shop where craft power cells are tested and recharged.
 
-48 ft (14.5 m) tall, 2 above deck, 1,840,600 sq ft (170,990 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,840,600 sq ft (170,990 m²) of rooms. Room plan canon.
 
 **Look:** A yellow-trimmed shed with cooling stacks.
 
@@ -11673,7 +11673,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The repair bay for strike and intercept drones.
 
-61 ft (18.5 m) tall, 2 above deck, 2,889,900 sq ft (268,480 m²) of rooms. Room plan proposed.
+61 ft (18.5 m) tall, 2 above deck, 2,889,900 sq ft (268,480 m²) of rooms. Room plan canon.
 
 **Look:** A hall with a netted test cage on its roof.
 
@@ -11730,7 +11730,7 @@ Floor at 46 ft (14 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The store of calibrated tools and gauges for the repair yards.
 
-30 ft (9.2 m) tall, 2 above deck, 519,000 sq ft (48,220 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 519,000 sq ft (48,220 m²) of rooms. Room plan canon.
 
 **Look:** A tidy store with a long issue counter behind glass.
 
@@ -11760,7 +11760,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The parts warehouse for the starboard repair yards.
 
-61 ft (18.5 m) tall, 2 above deck, 3,184,900 sq ft (295,880 m²) of rooms. Room plan proposed.
+61 ft (18.5 m) tall, 2 above deck, 3,184,900 sq ft (295,880 m²) of rooms. Room plan canon.
 
 **Look:** A long grey parts store with loading docks.
 
@@ -11820,7 +11820,7 @@ Floor at 46 ft (14 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The hall where craft get squadron markings and paint touch-ups.
 
-61 ft (18.5 m) tall, 2 above deck, 2,567,300 sq ft (238,510 m²) of rooms. Room plan proposed.
+61 ft (18.5 m) tall, 2 above deck, 2,567,300 sq ft (238,510 m²) of rooms. Room plan canon.
 
 **Look:** A paint hall with colourful squadron stripes on its doors.
 
@@ -11877,7 +11877,7 @@ Floor at 46 ft (14 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The fire station for the starboard repair yards.
 
-51 ft (15.4 m) tall, 3 above deck, 434,200 sq ft (40,340 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 434,200 sq ft (40,340 m²) of rooms. Room plan canon.
 
 **Look:** A long low hall of red-framed glass bay doors under a dark crew block, with a slim drill tower lit red at the top.
 
@@ -11934,7 +11934,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The utility plant for the starboard repair yards.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 2,078,600 sq ft (193,100 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 2,078,600 sq ft (193,100 m²) of rooms. Room plan canon.
 
 **Look:** A windowless plant hall clad in dark corrugated metal, with a row of round air intakes along the top and a lit yellow plant number at each door.
 
@@ -11998,7 +11998,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The starboard repair yards' shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 829,800 sq ft (77,090 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 829,800 sq ft (77,090 m²) of rooms. Room plan canon.
 
 **Look:** A square tower of ribbed grey panels with a big goods lift door on each side and pipe ducts climbing its walls.
 
@@ -12040,7 +12040,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An outdoor repair yard in the Starboard Repair Yards with mobile cranes for work too big for the sheds.
 
-26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An outdoor yard with craft on stands and a mobile crane.
 
@@ -12061,7 +12061,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Starboard Repair Yards for parts close to where the repairs happen.
 
-48 ft (14.5 m) tall, 2 above deck, 579,300 sq ft (53,820 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 579,300 sq ft (53,820 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey shed.
 
@@ -12109,7 +12109,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An outdoor repair yard in the Starboard Repair Yards with mobile cranes for work too big for the sheds.
 
-26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An outdoor yard with craft on stands and a mobile crane.
 
@@ -12130,7 +12130,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Starboard Repair Yards for parts close to where the repairs happen.
 
-48 ft (14.5 m) tall, 2 above deck, 496,200 sq ft (46,100 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 496,200 sq ft (46,100 m²) of rooms. Room plan canon.
 
 **Look:** A shed with a yellow dock edge.
 
@@ -12172,7 +12172,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An outdoor repair yard in the Starboard Repair Yards with mobile cranes for work too big for the sheds.
 
-26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An outdoor yard with craft on stands and a mobile crane.
 
@@ -12193,7 +12193,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Starboard Repair Yards for parts close to where the repairs happen.
 
-48 ft (14.5 m) tall, 2 above deck, 720,600 sq ft (66,950 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 720,600 sq ft (66,950 m²) of rooms. Room plan canon.
 
 **Look:** A steel shed with roller doors.
 
@@ -12250,7 +12250,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An outdoor repair yard in the Starboard Repair Yards with mobile cranes for work too big for the sheds.
 
-26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** A yard of work stands and parts crates.
 
@@ -12271,7 +12271,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Starboard Repair Yards for parts close to where the repairs happen.
 
-48 ft (14.5 m) tall, 2 above deck, 2,818,800 sq ft (261,870 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,818,800 sq ft (261,870 m²) of rooms. Room plan canon.
 
 **Look:** A shed with a yellow dock edge.
 
@@ -12325,7 +12325,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An outdoor repair yard in the Starboard Repair Yards with mobile cranes for work too big for the sheds.
 
-26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An outdoor yard with craft on stands and a mobile crane.
 
@@ -12346,7 +12346,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Starboard Repair Yards for parts close to where the repairs happen.
 
-48 ft (14.5 m) tall, 2 above deck, 2,892,700 sq ft (268,740 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,892,700 sq ft (268,740 m²) of rooms. Room plan canon.
 
 **Look:** A shed with a yellow dock edge.
 
@@ -12403,7 +12403,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An outdoor repair yard in the Starboard Repair Yards with mobile cranes for work too big for the sheds.
 
-26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An outdoor yard with craft on stands and a mobile crane.
 
@@ -12423,7 +12423,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Starboard Repair Yards for parts close to where the repairs happen.
 
-48 ft (14.5 m) tall, 2 above deck, 5,103,400 sq ft (474,120 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 5,103,400 sq ft (474,120 m²) of rooms. Room plan canon.
 
 **Look:** A shed with a yellow dock edge.
 

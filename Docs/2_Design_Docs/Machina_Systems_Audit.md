@@ -1,8 +1,8 @@
 # Deck 6 Machina: systems audit
 
-Made by `Invicta/tools/systems_layers.py` on 2026-11-29 from the deck's design data and the thresholds in `Invicta/data/standards.json` (`systems`). The four layers are in `Invicta/data/systems/D6.json` and show on the map with the **Systems** button. Everything the layers place (substation reach, bridges) is **proposed**: an engineering layer for Jordan to check, not canon. Hull, deck outline, districts and the Spine Atrium are untouched.
+Made by `Invicta/tools/systems_layers.py` on 2026-11-29 from the deck's design data and the thresholds in `Invicta/data/standards.json` (`systems`). The four layers are in `Invicta/data/systems/D6.json` and show on the map with the **Systems** button. Everything the layers place (substation reach, bridges) is **canon** (Jordan, 29 Nov 2026: "Make everything canon on deck 6 and deck 5"). Hull, deck outline, districts and the Spine Atrium are untouched.
 
-**Target (Assumption, 29 Nov 2026 (Deck 6 build, proposed until Jordan confirms)):** 160,000 residents plus about 10,000 daily transients, 170,000 at peak. Sheet S6 lists a design population of 160,000; both stay on record.
+**Target (Jordan, 29 Nov 2026 (canon with the Deck 6 plans)):** 160,000 residents plus about 10,000 daily transients, 170,000 at peak. Sheet S6 lists a design population of 160,000; both stay on record.
 
 ## Summary
 
@@ -31,18 +31,18 @@ Beds are counted room by room from the plans with the occupancy rules in `standa
 
 | Precinct | District | Residents | Visitor beds | Floor area |
 |---|---|---|---|---|
-| P1 Scrubber Halls | Air Plant | 0 | 0 | 51,826,198 sq ft (4,814,811 m²) |
+| P1 Scrubber Halls | Air Plant | 0 | 0 | 51,907,196 sq ft (4,822,336 m²) |
 | P2 Oxygen Works | Air Plant | 0 | 0 | 68,624,110 sq ft (6,375,388 m²) |
 | P3 Air Intake Halls | Air Plant | 0 | 0 | 51,456,812 sq ft (4,780,494 m²) |
 | P4 Climate Control | Air Plant | 0 | 0 | 45,230,902 sq ft (4,202,088 m²) |
 | P5 Air Plant Centre | Air Plant | 9,649 | 0 | 19,740,206 sq ft (1,833,925 m²) |
 | P1 Governor's Quarter | Core Plaza | 0 | 0 | 6,056,681 sq ft (562,684 m²) |
-| P2 Station Quarter | Core Plaza | 0 | 0 | 1,619,484 sq ft (150,455 m²) |
+| P2 Station Quarter | Core Plaza | 0 | 0 | 1,625,684 sq ft (151,031 m²) |
 | P3 Guild Quarter | Core Plaza | 0 | 0 | 5,242,294 sq ft (487,025 m²) |
 | P4 Spine Bus Quarter | Core Plaza | 0 | 0 | 3,613,574 sq ft (335,712 m²) |
 | P1 South Lock | Drift Root | 21,480 | 0 | 58,919,507 sq ft (5,473,801 m²) |
 | P2 Drift Navigation | Drift Root | 0 | 0 | 42,198,439 sq ft (3,920,363 m²) |
-| P3 Drift Engine Root | Drift Root | 0 | 0 | 64,368,436 sq ft (5,980,023 m²) |
+| P3 Drift Engine Root | Drift Root | 0 | 0 | 64,511,661 sq ft (5,993,329 m²) |
 | P1 Quarter Commons | Engineers' Quarter | 28,320 | 0 | 49,402,068 sq ft (4,589,602 m²) |
 | P2 Station Homes | Engineers' Quarter | 32,272 | 0 | 32,755,873 sq ft (3,043,120 m²) |
 | P3 Gallery Homes | Engineers' Quarter | 53,934 | 0 | 53,942,662 sq ft (5,011,437 m²) |
@@ -52,17 +52,17 @@ Beds are counted room by room from the plans with the occupancy rules in `standa
 | P3 Ring Main Switchyards | Grid Control | 0 | 0 | 63,203,361 sq ft (5,871,784 m²) |
 | P4 Grid Control Centre | Grid Control | 14,634 | 0 | 45,712,824 sq ft (4,246,860 m²) |
 | P1 North Lock | Reactor Halls | 0 | 0 | 54,899,854 sq ft (5,100,363 m²) |
-| P2 The Hex | Reactor Halls | 0 | 0 | 10,565,069 sq ft (981,527 m²) |
+| P2 The Hex | Reactor Halls | 0 | 0 | 36,891,443 sq ft (3,427,327 m²) |
 | P3 Void Reactor | Reactor Halls | 0 | 0 | 54,635,815 sq ft (5,075,833 m²) |
-| P4 Drive Halls | Reactor Halls | 0 | 0 | 69,516,815 sq ft (6,458,323 m²) |
+| P4 Drive Halls | Reactor Halls | 0 | 0 | 69,660,029 sq ft (6,471,628 m²) |
 | P5 Reactor Station | Reactor Halls | 0 | 0 | 48,978,368 sq ft (4,550,239 m²) |
-| P6 Reactor Services | Reactor Halls | 10,692 | 0 | 28,944,437 sq ft (2,689,026 m²) |
+| P6 Reactor Services | Reactor Halls | 10,692 | 0 | 31,470,102 sq ft (2,923,668 m²) |
 | P7 Operators' Row | Reactor Halls | 44,694 | 0 | 52,121,032 sq ft (4,842,202 m²) |
-| P1 Yards Gate | Systems Yards | 25,224 | 0 | 47,824,068 sq ft (4,443,001 m²) |
-| P2 Gravity Plate Works | Systems Yards | 0 | 0 | 68,403,934 sq ft (6,354,933 m²) |
+| P1 Yards Gate | Systems Yards | 25,224 | 0 | 47,830,268 sq ft (4,443,577 m²) |
+| P2 Gravity Plate Works | Systems Yards | 0 | 0 | 68,644,001 sq ft (6,377,236 m²) |
 | P3 Maintenance Depots | Systems Yards | 0 | 0 | 45,037,862 sq ft (4,184,154 m²) |
-| P4 Spare Systems Stores | Systems Yards | 0 | 0 | 66,494,459 sq ft (6,177,537 m²) |
-| P1 Intake Works | Waterworks | 0 | 0 | 53,906,506 sq ft (5,008,078 m²) |
+| P4 Spare Systems Stores | Systems Yards | 0 | 0 | 66,737,142 sq ft (6,200,083 m²) |
+| P1 Intake Works | Waterworks | 0 | 0 | 53,987,505 sq ft (5,015,603 m²) |
 | P2 Reclamation Halls | Waterworks | 0 | 0 | 71,626,154 sq ft (6,654,287 m²) |
 | P3 Purification Halls | Waterworks | 0 | 0 | 73,968,596 sq ft (6,871,907 m²) |
 | P4 Reservoir Halls | Waterworks | 0 | 0 | 60,026,102 sq ft (5,576,607 m²) |
@@ -82,7 +82,7 @@ The Invicta is built of void ore, which needs no support beams (Jordan, 29 Nov 2
 
 | System | Sized for 170,000 at peak | Rule |
 |---|---|---|
-| Air | 3,825 m³/s (3,400 to 4,250; 42 to 53 cfm a person) plus hangar exhaust | Hangars and port yards at negative pressure, homes and civic blocks at positive; 48 street crossings get air curtains |
+| Air | 3,825 m³/s (3,400 to 4,250; 42 to 53 cfm a person) plus hangar exhaust | Hangars and port yards at negative pressure, homes and civic blocks at positive; 45 street crossings get air curtains |
 | Water | 25,500 m³ a day (40 US gal a person) plus 15,000 m³ washdown | Potable and recycled greywater loops; blackwater down the service shafts to Deck 6 Machina Waterworks and Deck 8 treatment, down the service shafts |
 | Power | 450 to 600 MW for people and hangars | Ring bus, N+1 substations every 0.9 to 1.2 mi (1.5 to 2 km); 52 critical buildings on two feeds |
 | Data | civic fibre in every street main, mesh per sector | Flight and military net air-gapped in its own duct bank (1 buildings) |

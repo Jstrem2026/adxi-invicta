@@ -4,7 +4,7 @@ Deck 5 · Cruiser Docks. Every building in the district, floor by floor, with ev
 
 **212 buildings, 57,800 rooms.**
 
-This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
+This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
 ## P1 · Cruiser Gates
 
@@ -14,7 +14,7 @@ The three Cruiser Gates and six cruiser berths, supply quays
 
 **What it is for:** Two berths behind Cruiser Gate 1 where escort cruisers dock nose first to load stores, take on crew and get repairs.
 
-13 ft (4 m) tall, two open berths; cabins and gangway towers, 8,180 sq ft (760 m²) of rooms. Room plan proposed.
+13 ft (4 m) tall, two open berths; cabins and gangway towers, 8,180 sq ft (760 m²) of rooms. Room plan canon.
 
 **Look:** A pair of vast floodlit berths with striped edges and rows of mooring arms, the gate's huge doors at one end.
 
@@ -36,7 +36,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Two berths behind Cruiser Gate 2 where escort cruisers dock to load stores, take on crew and get repairs.
 
-13 ft (4 m) tall, two open berths; cabins and gangway towers, 8,180 sq ft (760 m²) of rooms. Room plan proposed.
+13 ft (4 m) tall, two open berths; cabins and gangway towers, 8,180 sq ft (760 m²) of rooms. Room plan canon.
 
 **Look:** A pair of vast floodlit berths with striped edges and rows of mooring arms, the gate's huge doors at one end.
 
@@ -58,7 +58,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Two berths behind Cruiser Gate 3 where escort cruisers dock to load stores, take on crew and get repairs.
 
-13 ft (4 m) tall, two open berths; cabins and gangway towers, 8,180 sq ft (760 m²) of rooms. Room plan proposed.
+13 ft (4 m) tall, two open berths; cabins and gangway towers, 8,180 sq ft (760 m²) of rooms. Room plan canon.
 
 **Look:** Two cavernous open berths, each long enough for a 2 km cruiser, lined with yellow mooring arms and floodlit gangway towers, opening onto the dark gate in the hull.
 
@@ -80,7 +80,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A quay where cranes load stores into the cruisers at Gates 1 and 2.
 
-112 ft (34 m) tall, open quay; crane rails and a small control room, 1,940 sq ft (180 m²) of rooms. Room plan proposed.
+112 ft (34 m) tall, open quay; crane rails and a small control room, 1,940 sq ft (180 m²) of rooms. Room plan canon.
 
 **Look:** A long floodlit quay of yellow gantry cranes on rails, with pallets and containers lined up underneath.
 
@@ -101,7 +101,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A quay where cranes load stores into the cruisers at Gates 2 and 3.
 
-112 ft (34 m) tall, open quay; crane rails and a small control room, 1,940 sq ft (180 m²) of rooms. Room plan proposed.
+112 ft (34 m) tall, open quay; crane rails and a small control room, 1,940 sq ft (180 m²) of rooms. Room plan canon.
 
 **Look:** A long floodlit quay of yellow gantry cranes on rails, with pallets and containers lined up underneath.
 
@@ -122,7 +122,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The control room that opens the three hull gates and manages cruiser traffic to and from the fleet.
 
-53 ft (16.2 m) tall, 3 above deck, 858,900 sq ft (79,800 m²) of rooms. Room plan proposed.
+53 ft (16.2 m) tall, 3 above deck, 858,900 sq ft (79,800 m²) of rooms. Room plan canon.
 
 **Look:** A long low control block with a band of blue-lit windows looking out over the three berths.
 
@@ -174,7 +174,7 @@ Floor at 39 ft (12 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The hall where cruiser crews board and leave their ships.
 
-39 ft (12 m) tall, 2 above deck, 844,100 sq ft (78,420 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, 2 above deck, 844,100 sq ft (78,420 m²) of rooms. Room plan canon.
 
 **Look:** A long glass hall with a sweeping roof and covered bridges reaching out to the berths.
 
@@ -212,7 +212,7 @@ Floor at 23 ft (7 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** The office of the fleet inspectors who sign cruisers in and out of the berths.
 
-43 ft (13.2 m) tall, 3 above deck, 700,600 sq ft (65,090 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 700,600 sq ft (65,090 m²) of rooms. Room plan canon.
 
 **Look:** A plain purple-trimmed office facing the berths, with an inspection gallery along its front.
 
@@ -251,7 +251,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A canteen for cruiser crews coming ashore.
 
-18 ft (5.4 m) tall, 1 above deck, 282,800 sq ft (26,270 m²) of rooms. Room plan proposed.
+18 ft (5.4 m) tall, 1 above deck, 282,800 sq ft (26,270 m²) of rooms. Room plan canon.
 
 **Look:** A long low canteen in orange-trimmed dark panels, with big windows onto a terrace of tables.
 
@@ -280,7 +280,7 @@ Floor at deck level; 18 ft (5.4 m) floor to floor.
 
 **What it is for:** The fire and rescue station for the cruiser berths.
 
-51 ft (15.4 m) tall, 3 above deck, 658,500 sq ft (61,170 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 658,500 sq ft (61,170 m²) of rooms. Room plan canon.
 
 **Look:** A compact red-and-graphite station whose bay doors fold up like wings, with the crew floor glazed above.
 
@@ -338,7 +338,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The pod stop linking the quays to the Keelway.
 
-16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 47,360 sq ft (4,400 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 47,360 sq ft (4,400 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over a platform of pale paving, lit from below, with a lit stop name at each end.
 
@@ -355,7 +355,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** The plant supplying shore power, water and air to docked cruisers.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 1,983,600 sq ft (184,280 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 1,983,600 sq ft (184,280 m²) of rooms. Room plan canon.
 
 **Look:** A windowless plant hall clad in dark corrugated metal, with a row of round air intakes along the top and a lit yellow plant number at each door.
 
@@ -424,7 +424,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The Cruiser Gates' shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 868,100 sq ft (80,650 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 868,100 sq ft (80,650 m²) of rooms. Room plan canon.
 
 **Look:** A square tower of ribbed grey panels with a big goods lift door on each side and pipe ducts climbing its walls.
 
@@ -469,7 +469,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
 
-59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A floodlit yard of pallets and crates in neat rows, crossed by haul lanes.
 
@@ -492,7 +492,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
 
-59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** An open quay yard of stacked containers in rust red and grey, with a mobile crane among them.
 
@@ -514,7 +514,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
 
-59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A yard of container stacks and parts crates, with yellow cranes and blue floodlights.
 
@@ -536,7 +536,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
 
-59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A floodlit yard of pallets and crates in neat rows, crossed by haul lanes.
 
@@ -557,7 +557,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
 
-59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** An open quay yard of stacked containers in rust red and grey, with a mobile crane among them.
 
@@ -578,7 +578,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
 
-59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A yard of container stacks and parts crates, with yellow cranes and blue floodlights.
 
@@ -601,7 +601,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
 
-59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** An open quay yard of stacked containers in rust red and grey, with a mobile crane among them.
 
@@ -622,7 +622,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
 
-59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** An open quay yard of stacked containers in rust red and grey, with a mobile crane among them.
 
@@ -644,7 +644,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
 
-59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A floodlit yard of pallets and crates in neat rows, crossed by haul lanes.
 
@@ -666,7 +666,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
 
-59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A yard of container stacks and parts crates, with yellow cranes and blue floodlights.
 
@@ -689,7 +689,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
 
-59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** An open quay yard of stacked containers in rust red and grey, with a mobile crane among them.
 
@@ -711,7 +711,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
 
-59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** An open quay yard of stacked containers in rust red and grey, with a mobile crane among them.
 
@@ -732,7 +732,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
 
-59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A yard of container stacks and parts crates, with yellow cranes and blue floodlights.
 
@@ -755,7 +755,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
 
-59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** An open quay yard of stacked containers in rust red and grey, with a mobile crane among them.
 
@@ -776,7 +776,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
 
-59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A yard of container stacks and parts crates, with yellow cranes and blue floodlights.
 
@@ -987,7 +987,7 @@ Cruiser fuel, munitions, stores and repair parts (with Ferrum)
 
 **What it is for:** The magazine holding shells and missiles for the six escort cruisers.
 
-33 ft (10 m) tall, 1 above deck, 1 below, 8,611,300 sq ft (800,020 m²) of rooms. Room plan proposed.
+33 ft (10 m) tall, 1 above deck, 1 below, 8,611,300 sq ft (800,020 m²) of rooms. Room plan canon.
 
 **Look:** A low, heavy block of earth-covered concrete with blast-vent panels along the roof and red warning lights at every door.
 
@@ -1034,7 +1034,7 @@ Floor at deck level; 33 ft (10 m) floor to floor.
 
 **What it is for:** The fuel farm for the cruisers, piping fuel to the berths.
 
-98 ft (30 m) tall, open tank farm; a pump house, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+98 ft (30 m) tall, open tank farm; a pump house, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** Rows of tall white fuel tanks behind bund walls, laced with silver pipe racks and lit by orange floodlights.
 
@@ -1055,7 +1055,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The warehouse for food, water and supplies for cruiser crews.
 
-74 ft (22.5 m) tall, 2 above deck, 3,656,500 sq ft (339,700 m²) of rooms. Room plan proposed.
+74 ft (22.5 m) tall, 2 above deck, 3,656,500 sq ft (339,700 m²) of rooms. Room plan canon.
 
 **Look:** A huge grey warehouse with a row of loading docks down one side and the fleet's badge on its end wall.
 
@@ -1116,7 +1116,7 @@ Floor at 59 ft (18 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The depot for cruiser repair parts made in the Ferrum foundries on Deck 8.
 
-80 ft (24.5 m) tall, 2 above deck, 3,114,200 sq ft (289,320 m²) of rooms. Room plan proposed.
+80 ft (24.5 m) tall, 2 above deck, 3,114,200 sq ft (289,320 m²) of rooms. Room plan canon.
 
 **Look:** A grey parts depot with heavy roller doors facing the freight teleport hall.
 
@@ -1176,7 +1176,7 @@ Floor at 66 ft (20 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Large cargo-only teleport pads that send cruiser parts, engines and stores straight between the Cruiser Docks and Ferrum on Deck 8. No people travel by them.
 
-62 ft (19 m) tall, 2 above deck, 898,400 sq ft (83,460 m²) of rooms. Room plan proposed.
+62 ft (19 m) tall, 2 above deck, 898,400 sq ft (83,460 m²) of rooms. Room plan canon.
 
 **Look:** A tall concrete hall with a row of big lift doors, each with a lit car number above it.
 
@@ -1228,7 +1228,7 @@ Floor at 46 ft (14 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** The office that keeps track of stock and plans how each cruiser is loaded.
 
-30 ft (9 m) tall, 2 above deck, 402,300 sq ft (37,380 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 402,300 sq ft (37,380 m²) of rooms. Room plan canon.
 
 **Look:** A narrow office block with a long strip window and the stock wall glowing inside.
 
@@ -1263,7 +1263,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The loaders' hall, with lockers and a canteen.
 
-30 ft (9.2 m) tall, 2 above deck, 532,600 sq ft (49,480 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 532,600 sq ft (49,480 m²) of rooms. Room plan canon.
 
 **Look:** A plain two-storey hall with steamy kitchen vents and a lit shift board by the door.
 
@@ -1297,7 +1297,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The fire station for the fleet stores.
 
-51 ft (15.4 m) tall, 3 above deck, 335,700 sq ft (31,190 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 335,700 sq ft (31,190 m²) of rooms. Room plan canon.
 
 **Look:** A long low hall of red-framed glass bay doors under a dark crew block, with a slim drill tower lit red at the top.
 
@@ -1353,7 +1353,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The utility plant for the fleet stores.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 1,716,800 sq ft (159,500 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 1,716,800 sq ft (159,500 m²) of rooms. Room plan canon.
 
 **Look:** A plain louvred box in graphite panels, with yellow service doors and a steam-white plume from its cooling stacks.
 
@@ -1416,7 +1416,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The fleet stores' shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 560,300 sq ft (52,060 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 560,300 sq ft (52,060 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -1458,7 +1458,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A covered store in the Fleet Stores for fleet supplies waiting to be loaded.
 
-54 ft (16.5 m) tall, 2 above deck, 2,536,900 sq ft (235,690 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 2,536,900 sq ft (235,690 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey shed with blue roller doors.
 
@@ -1516,7 +1516,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open yard in the Fleet Stores where fleet stores are stacked.
 
-46 ft (14 m) tall, open yard; a small yard office, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, open yard; a small yard office, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of pallets and containers in neat rows.
 
@@ -1537,7 +1537,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Fleet Stores for fleet supplies waiting to be loaded.
 
-54 ft (16.5 m) tall, 2 above deck, 3,097,900 sq ft (287,810 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 3,097,900 sq ft (287,810 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey shed with blue roller doors.
 
@@ -1595,7 +1595,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open yard in the Fleet Stores where fleet stores are stacked.
 
-46 ft (14 m) tall, open yard; a small yard office, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, open yard; a small yard office, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of pallets and containers in neat rows.
 
@@ -1615,7 +1615,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Fleet Stores for fleet supplies waiting to be loaded.
 
-54 ft (16.5 m) tall, 2 above deck, 307,700 sq ft (28,590 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 307,700 sq ft (28,590 m²) of rooms. Room plan canon.
 
 **Look:** A ribbed metal shed with a yellow-striped dock edge.
 
@@ -1655,7 +1655,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open yard in the Fleet Stores where fleet stores are stacked.
 
-46 ft (14 m) tall, open yard; a small yard office, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, open yard; a small yard office, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** A yard of stacked water containers and crates under floodlights.
 
@@ -1676,7 +1676,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Fleet Stores for fleet supplies waiting to be loaded.
 
-54 ft (16.5 m) tall, 2 above deck, 336,300 sq ft (31,240 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 336,300 sq ft (31,240 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey shed with blue roller doors.
 
@@ -1718,7 +1718,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open yard in the Fleet Stores where fleet stores are stacked.
 
-46 ft (14 m) tall, open yard; a small yard office, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, open yard; a small yard office, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of pallets and containers in neat rows.
 
@@ -1739,7 +1739,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Fleet Stores for fleet supplies waiting to be loaded.
 
-54 ft (16.5 m) tall, 2 above deck, 1,545,400 sq ft (143,580 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,545,400 sq ft (143,580 m²) of rooms. Room plan canon.
 
 **Look:** A long steel shed with translucent roof panels.
 
@@ -1793,7 +1793,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open yard in the Fleet Stores where fleet stores are stacked.
 
-46 ft (14 m) tall, open yard; a small yard office, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, open yard; a small yard office, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** A yard of stacked water containers and crates under floodlights.
 
@@ -1813,7 +1813,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Fleet Stores for fleet supplies waiting to be loaded.
 
-54 ft (16.5 m) tall, 2 above deck, 1,842,300 sq ft (171,160 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,842,300 sq ft (171,160 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey shed with blue roller doors.
 
@@ -1867,7 +1867,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open yard in the Fleet Stores where fleet stores are stacked.
 
-46 ft (14 m) tall, open yard; a small yard office, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, open yard; a small yard office, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** A yard of stacked water containers and crates under floodlights.
 
@@ -1888,7 +1888,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Fleet Stores for fleet supplies waiting to be loaded.
 
-54 ft (16.5 m) tall, 2 above deck, 2,089,300 sq ft (194,110 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 2,089,300 sq ft (194,110 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey shed with blue roller doors.
 
@@ -2050,7 +2050,7 @@ Module repairs, turrets, engines, armour plate; cross-line Dockside stop
 
 **What it is for:** The Dockside stop on the cross-line, bringing workers to the cruiser repair yards.
 
-39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 606,000 sq ft (56,300 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 606,000 sq ft (56,300 m²) of rooms. Room plan canon.
 
 **Look:** A tall station hall of white steel arches and glass, with the line colours running along its eaves.
 
@@ -2071,7 +2071,7 @@ Floor at deck level; 39 ft (12 m) floor to floor.
 
 **What it is for:** The hall where engines, turrets and shield modules lifted out of the cruisers are repaired.
 
-146 ft (44.5 m) tall, 2 above deck, 4,241,400 sq ft (394,040 m²) of rooms. Room plan proposed.
+146 ft (44.5 m) tall, 2 above deck, 4,241,400 sq ft (394,040 m²) of rooms. Room plan canon.
 
 **Look:** A huge steel-grey hall with orange crane girders and the glow of welding inside.
 
@@ -2124,7 +2124,7 @@ Floor at 131 ft (40 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The shop where cruiser turrets are rebuilt and test-fired.
 
-113 ft (34.5 m) tall, 2 above deck, 1,791,700 sq ft (166,460 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 1,791,700 sq ft (166,460 m²) of rooms. Room plan canon.
 
 **Look:** A tall dark shop with a blast-proof test range wall at one end and a red firing light over its door.
 
@@ -2184,7 +2184,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The shop that repairs cruiser engine modules.
 
-113 ft (34.5 m) tall, 2 above deck, 2,978,100 sq ft (276,670 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 2,978,100 sq ft (276,670 m²) of rooms. Room plan canon.
 
 **Look:** A long steel shop with exhaust stacks over its test cell and heavy doors on the haul road.
 
@@ -2231,7 +2231,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The store for the armour plates used to repair cruiser hulls.
 
-74 ft (22.5 m) tall, 2 above deck, 2,939,300 sq ft (273,070 m²) of rooms. Room plan proposed.
+74 ft (22.5 m) tall, 2 above deck, 2,939,300 sq ft (273,070 m²) of rooms. Room plan canon.
 
 **Look:** A heavy steel store with magnetic crane rails and a dark, plated façade.
 
@@ -2289,7 +2289,7 @@ Floor at 59 ft (18 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The lab where cruiser shield emitters are tuned and tested.
 
-34 ft (10.5 m) tall, 2 above deck, 1,290,100 sq ft (119,860 m²) of rooms. Room plan proposed.
+34 ft (10.5 m) tall, 2 above deck, 1,290,100 sq ft (119,860 m²) of rooms. Room plan canon.
 
 **Look:** A smooth white lab block with a faint blue glow from the test chamber's high windows.
 
@@ -2325,7 +2325,7 @@ Floor at 20 ft (6 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The depot for the heavy carriers that move modules between the berths and the repair yards.
 
-74 ft (22.5 m) tall, 2 above deck, 1,420,200 sq ft (131,940 m²) of rooms. Room plan proposed.
+74 ft (22.5 m) tall, 2 above deck, 1,420,200 sq ft (131,940 m²) of rooms. Room plan canon.
 
 **Look:** A grey ribbed depot hall with clerestory windows and floodlit aprons.
 
@@ -2379,7 +2379,7 @@ Floor at 59 ft (18 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The depot for the yards' mobile cranes.
 
-87 ft (26.5 m) tall, 2 above deck, 1,191,000 sq ft (110,640 m²) of rooms. Room plan proposed.
+87 ft (26.5 m) tall, 2 above deck, 1,191,000 sq ft (110,640 m²) of rooms. Room plan canon.
 
 **Look:** A tall shed with yellow crane booms poking out of its open doors.
 
@@ -2438,7 +2438,7 @@ Floor at 72 ft (22 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices and test labs for the dock inspectors.
 
-30 ft (9 m) tall, 2 above deck, 455,600 sq ft (42,330 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 455,600 sq ft (42,330 m²) of rooms. Room plan canon.
 
 **Look:** A grey office and lab block with test-rig yards behind it.
 
@@ -2475,7 +2475,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A green space beside the Dockside station.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A park beside Dockside station of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -2497,7 +2497,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The fire station for the cruiser repair yards.
 
-51 ft (15.4 m) tall, 3 above deck, 545,800 sq ft (50,700 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 545,800 sq ft (50,700 m²) of rooms. Room plan canon.
 
 **Look:** An L of glass-fronted appliance bays and a crew wing in dark panels with red trim, around a drill yard.
 
@@ -2552,7 +2552,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The utility plant for the cruiser repair yards.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 1,894,200 sq ft (175,970 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 1,894,200 sq ft (175,970 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey block of perforated metal screens, lit from inside at night so the pumps and pipes show through.
 
@@ -2617,7 +2617,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The cruiser repair yards' shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 701,600 sq ft (65,180 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 701,600 sq ft (65,180 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -2659,7 +2659,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An open yard in the Cruiser Repair Yards where cruiser modules wait for repair.
 
-66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A yard of tarpaulin-covered modules in rows, with a heavy transporter among them.
 
@@ -2681,7 +2681,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Cruiser Repair Yards for cruiser repair work.
 
-67 ft (20.5 m) tall, 2 above deck, 3,599,300 sq ft (334,380 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 3,599,300 sq ft (334,380 m²) of rooms. Room plan canon.
 
 **Look:** A grey workshop with tall doors and welding glow in its windows.
 
@@ -2740,7 +2740,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open yard in the Cruiser Repair Yards where cruiser modules wait for repair.
 
-66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of huge engine and turret modules on cradles, under floodlights.
 
@@ -2763,7 +2763,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Cruiser Repair Yards for cruiser repair work.
 
-67 ft (20.5 m) tall, 2 above deck, 3,927,800 sq ft (364,900 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 3,927,800 sq ft (364,900 m²) of rooms. Room plan canon.
 
 **Look:** A ribbed metal shed with a row of roof vents and a lit bay number on each door.
 
@@ -2822,7 +2822,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open yard in the Cruiser Repair Yards where cruiser modules wait for repair.
 
-66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of huge engine and turret modules on cradles, under floodlights.
 
@@ -2845,7 +2845,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Cruiser Repair Yards for cruiser repair work.
 
-67 ft (20.5 m) tall, 2 above deck, 3,318,300 sq ft (308,280 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 3,318,300 sq ft (308,280 m²) of rooms. Room plan canon.
 
 **Look:** A ribbed metal shed with a row of roof vents and a lit bay number on each door.
 
@@ -2904,7 +2904,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open yard in the Cruiser Repair Yards where cruiser modules wait for repair.
 
-66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A yard of tarpaulin-covered modules in rows, with a heavy transporter among them.
 
@@ -2927,7 +2927,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Cruiser Repair Yards for cruiser repair work.
 
-67 ft (20.5 m) tall, 2 above deck, 3,748,800 sq ft (348,280 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 3,748,800 sq ft (348,280 m²) of rooms. Room plan canon.
 
 **Look:** A long steel shed with a sawtooth roof and orange crane rails inside.
 
@@ -2989,7 +2989,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open yard in the Cruiser Repair Yards where cruiser modules wait for repair.
 
-66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A yard of tarpaulin-covered modules in rows, with a heavy transporter among them.
 
@@ -3012,7 +3012,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Cruiser Repair Yards for cruiser repair work.
 
-67 ft (20.5 m) tall, 2 above deck, 2,675,900 sq ft (248,600 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 2,675,900 sq ft (248,600 m²) of rooms. Room plan canon.
 
 **Look:** A grey workshop with tall doors and welding glow in its windows.
 
@@ -3071,7 +3071,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open yard in the Cruiser Repair Yards where cruiser modules wait for repair.
 
-66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of huge engine and turret modules on cradles, under floodlights.
 
@@ -3094,7 +3094,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Cruiser Repair Yards for cruiser repair work.
 
-67 ft (20.5 m) tall, 2 above deck, 4,479,700 sq ft (416,180 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 4,479,700 sq ft (416,180 m²) of rooms. Room plan canon.
 
 **Look:** A ribbed metal shed with a row of roof vents and a lit bay number on each door.
 
@@ -3156,7 +3156,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open yard in the Cruiser Repair Yards where cruiser modules wait for repair.
 
-66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of huge engine and turret modules on cradles, under floodlights.
 
@@ -3178,7 +3178,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Cruiser Repair Yards for cruiser repair work.
 
-67 ft (20.5 m) tall, 2 above deck, 407,700 sq ft (37,880 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 407,700 sq ft (37,880 m²) of rooms. Room plan canon.
 
 **Look:** A grey workshop with tall doors and welding glow in its windows.
 
@@ -3231,7 +3231,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open yard in the Cruiser Repair Yards where cruiser modules wait for repair.
 
-66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of huge engine and turret modules on cradles, under floodlights.
 
@@ -3254,7 +3254,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Cruiser Repair Yards for cruiser repair work.
 
-67 ft (20.5 m) tall, 2 above deck, 4,336,600 sq ft (402,880 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 4,336,600 sq ft (402,880 m²) of rooms. Room plan canon.
 
 **Look:** A ribbed metal shed with a row of roof vents and a lit bay number on each door.
 
@@ -3313,7 +3313,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open yard in the Cruiser Repair Yards where cruiser modules wait for repair.
 
-66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of huge engine and turret modules on cradles, under floodlights.
 
@@ -3335,7 +3335,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Cruiser Repair Yards for cruiser repair work.
 
-67 ft (20.5 m) tall, 2 above deck, 3,557,700 sq ft (330,520 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 3,557,700 sq ft (330,520 m²) of rooms. Room plan canon.
 
 **Look:** A grey workshop with tall doors and welding glow in its windows.
 
@@ -3394,7 +3394,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** An open yard in the Cruiser Repair Yards where cruiser modules wait for repair.
 
-66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+66 ft (20 m) tall, open yard; a small yard office, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of huge engine and turret modules on cradles, under floodlights.
 
@@ -3583,7 +3583,7 @@ Cargo for the fleet: freight siding, container yard, bonded and cold stores
 
 **What it is for:** A yard where containers of cruiser stores are stacked while in transit.
 
-79 ft (24 m) tall, open container yard; a control room, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+79 ft (24 m) tall, open container yard; a control room, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A sea of stacked containers in red, blue and grey, crossed by straddle carriers under tall floodlight masts.
 
@@ -3604,7 +3604,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A warehouse for goods waiting for inspection before they go to the fleet.
 
-54 ft (16.5 m) tall, 2 above deck, 2,783,200 sq ft (258,560 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 2,783,200 sq ft (258,560 m²) of rooms. Room plan canon.
 
 **Look:** A grey warehouse with caged bays and a guarded gate.
 
@@ -3666,7 +3666,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A refrigerated store for food for the cruiser crews.
 
-61 ft (18.5 m) tall, 2 above deck, 2,200,500 sq ft (204,440 m²) of rooms. Room plan proposed.
+61 ft (18.5 m) tall, 2 above deck, 2,200,500 sq ft (204,440 m²) of rooms. Room plan canon.
 
 **Look:** A windowless white insulated box with frost-rimmed loading doors.
 
@@ -3724,7 +3724,7 @@ Floor at 46 ft (14 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The depot for loader vehicles and hauler drones.
 
-48 ft (14.5 m) tall, 2 above deck, 2,689,800 sq ft (249,890 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,689,800 sq ft (249,890 m²) of rooms. Room plan canon.
 
 **Look:** A long shed with rows of charging lights and drones parked on its roof.
 
@@ -3783,7 +3783,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The shed where inspectors check every load going to the fleet.
 
-61 ft (18.5 m) tall, 2 above deck, 3,673,700 sq ft (341,300 m²) of rooms. Room plan proposed.
+61 ft (18.5 m) tall, 2 above deck, 3,673,700 sq ft (341,300 m²) of rooms. Room plan canon.
 
 **Look:** A long shed with scanner arches over each lane and red-and-green signals.
 
@@ -3842,7 +3842,7 @@ Floor at 46 ft (14 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The office handling freight bookings and paperwork.
 
-43 ft (13.2 m) tall, 3 above deck, 453,400 sq ft (42,130 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 453,400 sq ft (42,130 m²) of rooms. Room plan canon.
 
 **Look:** A small office block with a lit freight board in its window.
 
@@ -3876,7 +3876,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A separate shed where fuel cells and chemicals are kept apart from other cargo.
 
-48 ft (14.5 m) tall, 2 above deck, 1,214,000 sq ft (112,780 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,214,000 sq ft (112,780 m²) of rooms. Room plan canon.
 
 **Look:** A low shed set apart behind a blast wall, painted with hazard diamonds.
 
@@ -3933,7 +3933,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Tanks storing water and air to resupply the cruisers.
 
-112 ft (34 m) tall, open tank farm; a pump house, 2,150 sq ft (200 m²) of rooms. Room plan proposed.
+112 ft (34 m) tall, open tank farm; a pump house, 2,150 sq ft (200 m²) of rooms. Room plan canon.
 
 **Look:** Rows of white water tanks and squat blue air spheres linked by pipe racks.
 
@@ -3953,7 +3953,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The fire station for Dock Freight.
 
-51 ft (15.4 m) tall, 3 above deck, 407,600 sq ft (37,870 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 407,600 sq ft (37,870 m²) of rooms. Room plan canon.
 
 **Look:** A graphite station with tall red roller doors, a lit red stripe along the crew floor and a training tower behind.
 
@@ -4008,7 +4008,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The utility plant for Dock Freight.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 1,749,800 sq ft (162,560 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 1,749,800 sq ft (162,560 m²) of rooms. Room plan canon.
 
 **Look:** A low ribbed shed with yellow-striped roller doors, a bank of grey transformers behind a mesh fence and pipe bridges running to the street.
 
@@ -4073,7 +4073,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Dock Freight's shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 747,000 sq ft (69,400 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 747,000 sq ft (69,400 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -4115,7 +4115,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Stacked containers in transit in the Dock Freight.
 
-72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of blue and white containers with a straddle carrier between them.
 
@@ -4135,7 +4135,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered freight store in the Dock Freight.
 
-54 ft (16.5 m) tall, 2 above deck, 4,420,000 sq ft (410,640 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 4,420,000 sq ft (410,640 m²) of rooms. Room plan canon.
 
 **Look:** A ribbed shed with a yellow dock edge and floodlights.
 
@@ -4193,7 +4193,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Stacked containers in transit in the Dock Freight.
 
-72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of blue and white containers with a straddle carrier between them.
 
@@ -4213,7 +4213,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered freight store in the Dock Freight.
 
-54 ft (16.5 m) tall, 2 above deck, 5,909,200 sq ft (548,980 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 5,909,200 sq ft (548,980 m²) of rooms. Room plan canon.
 
 **Look:** A steel shed with translucent roof strips and blue doors.
 
@@ -4271,7 +4271,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Stacked containers in transit in the Dock Freight.
 
-72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of blue and white containers with a straddle carrier between them.
 
@@ -4291,7 +4291,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered freight store in the Dock Freight.
 
-54 ft (16.5 m) tall, 2 above deck, 747,200 sq ft (69,420 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 747,200 sq ft (69,420 m²) of rooms. Room plan canon.
 
 **Look:** A long grey freight shed with numbered loading doors.
 
@@ -4342,7 +4342,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Stacked containers in transit in the Dock Freight.
 
-72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** A yard of containers stacked four high, lit orange.
 
@@ -4362,7 +4362,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered freight store in the Dock Freight.
 
-54 ft (16.5 m) tall, 2 above deck, 7,797,500 sq ft (724,410 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 7,797,500 sq ft (724,410 m²) of rooms. Room plan canon.
 
 **Look:** A steel shed with translucent roof strips and blue doors.
 
@@ -4420,7 +4420,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Stacked containers in transit in the Dock Freight.
 
-72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Stacked containers in red and grey under floodlights.
 
@@ -4440,7 +4440,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered freight store in the Dock Freight.
 
-54 ft (16.5 m) tall, 2 above deck, 4,585,800 sq ft (426,030 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 4,585,800 sq ft (426,030 m²) of rooms. Room plan canon.
 
 **Look:** A steel shed with translucent roof strips and blue doors.
 
@@ -4501,7 +4501,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Stacked containers in transit in the Dock Freight.
 
-72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of blue and white containers with a straddle carrier between them.
 
@@ -4521,7 +4521,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered freight store in the Dock Freight.
 
-54 ft (16.5 m) tall, 2 above deck, 7,924,700 sq ft (736,230 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 7,924,700 sq ft (736,230 m²) of rooms. Room plan canon.
 
 **Look:** A ribbed shed with a yellow dock edge and floodlights.
 
@@ -4579,7 +4579,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Stacked containers in transit in the Dock Freight.
 
-72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of blue and white containers with a straddle carrier between them.
 
@@ -4599,7 +4599,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered freight store in the Dock Freight.
 
-54 ft (16.5 m) tall, 2 above deck, 9,644,800 sq ft (896,030 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 9,644,800 sq ft (896,030 m²) of rooms. Room plan canon.
 
 **Look:** A steel shed with translucent roof strips and blue doors.
 
@@ -4657,7 +4657,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Stacked containers in transit in the Dock Freight.
 
-72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of blue and white containers with a straddle carrier between them.
 
@@ -4677,7 +4677,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered freight store in the Dock Freight.
 
-54 ft (16.5 m) tall, 2 above deck, 708,300 sq ft (65,800 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 708,300 sq ft (65,800 m²) of rooms. Room plan canon.
 
 **Look:** A ribbed shed with a yellow dock edge and floodlights.
 
@@ -4731,7 +4731,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Stacked containers in transit in the Dock Freight.
 
-72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** A yard of containers stacked four high, lit orange.
 
@@ -4751,7 +4751,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered freight store in the Dock Freight.
 
-54 ft (16.5 m) tall, 2 above deck, 3,607,200 sq ft (335,120 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 3,607,200 sq ft (335,120 m²) of rooms. Room plan canon.
 
 **Look:** A ribbed shed with a yellow dock edge and floodlights.
 
@@ -4809,7 +4809,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Stacked containers in transit in the Dock Freight.
 
-72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Rows of blue and white containers with a straddle carrier between them.
 
@@ -4829,7 +4829,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered freight store in the Dock Freight.
 
-54 ft (16.5 m) tall, 2 above deck, 4,205,700 sq ft (390,720 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 4,205,700 sq ft (390,720 m²) of rooms. Room plan canon.
 
 **Look:** A ribbed shed with a yellow dock edge and floodlights.
 
@@ -4890,7 +4890,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Stacked containers in transit in the Dock Freight.
 
-72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+72 ft (22 m) tall, open container yard; a control room, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** Stacked containers in red and grey under floodlights.
 
@@ -5118,7 +5118,7 @@ Fleet Admiral's office, captains' and crews' halls, clinic, Keelway Port entranc
 
 **What it is for:** The headquarters of the escort fleet and the office of the Fleet Admiral.
 
-79 ft (24.2 m) tall, 5 above deck, 5,575,600 sq ft (517,990 m²) of rooms. Room plan proposed.
+79 ft (24.2 m) tall, 5 above deck, 5,575,600 sq ft (517,990 m²) of rooms. Room plan canon.
 
 **Look:** A grand, symmetrical headquarters in pale stone with tall windows, the fleet's flags on its roof and a lit crest over the doors.
 
@@ -5186,7 +5186,7 @@ Floor at 63 ft (19.2 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** The shore offices of the six cruiser captains.
 
-30 ft (9 m) tall, 2 above deck, 492,700 sq ft (45,780 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 492,700 sq ft (45,780 m²) of rooms. Room plan canon.
 
 **Look:** A dignified two-storey hall in dark stone with six bay windows, one per cruiser.
 
@@ -5218,7 +5218,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The centre that keeps secure communication links with the cruisers.
 
-41 ft (12.5 m) tall, 2 above deck, 706,500 sq ft (65,640 m²) of rooms. Room plan proposed.
+41 ft (12.5 m) tall, 2 above deck, 706,500 sq ft (65,640 m²) of rooms. Room plan canon.
 
 **Look:** A windowless dark block bristling with dishes and masts, guarded at a single door.
 
@@ -5281,7 +5281,7 @@ Floor at 26 ft (8 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The starboard entrance to Keelway Port station.
 
-39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 417,700 sq ft (38,810 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 417,700 sq ft (38,810 m²) of rooms. Room plan canon.
 
 **Look:** A gunmetal station shed with a long glazed roof over the platforms and a lit name band over the forecourt.
 
@@ -5302,7 +5302,7 @@ Floor at deck level; 39 ft (12 m) floor to floor.
 
 **What it is for:** The square in front of the Fleet Admiral's Office.
 
-52 ft (16 m) tall, open square; a café kiosk, 1,720 sq ft (160 m²) of rooms. Room plan proposed.
+52 ft (16 m) tall, open square; a café kiosk, 1,720 sq ft (160 m²) of rooms. Room plan canon.
 
 **Look:** A broad stone parade square with a row of fleet flags, a memorial garden and an avenue of trees.
 
@@ -5323,7 +5323,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Shore rooms, lockers and a canteen for cruiser crews on leave.
 
-44 ft (13.4 m) tall, 3 above deck, 1,784,800 sq ft (165,820 m²) of rooms. Room plan proposed.
+44 ft (13.4 m) tall, 3 above deck, 1,784,800 sq ft (165,820 m²) of rooms. Room plan canon.
 
 **Look:** A big, friendly block with the six cruisers' badges along its front and a lit canteen on the ground floor.
 
@@ -5360,7 +5360,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The dockworkers' union hall, with lockers and a canteen.
 
-30 ft (9.2 m) tall, 2 above deck, 749,300 sq ft (69,620 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 749,300 sq ft (69,620 m²) of rooms. Room plan canon.
 
 **Look:** A sturdy brick-red hall with the union's banner over the door.
 
@@ -5395,7 +5395,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A lodge with beds for crews between cruisers.
 
-72 ft (22 m) tall, 6 above deck, 8,209,500 sq ft (762,690 m²) of rooms. Room plan proposed.
+72 ft (22 m) tall, 6 above deck, 8,209,500 sq ft (762,690 m²) of rooms. Room plan canon.
 
 **Look:** A tall, plain lodge with rows of small cabin windows and a lit 'Crew Transit' sign.
 
@@ -5432,7 +5432,7 @@ Floor at 16 ft (5 m) above the deck; 11 ft (3.4 m) floor to floor.
 
 **What it is for:** A hall for damage-control and boarding drills.
 
-53 ft (16.2 m) tall, 2 above deck, 2,023,000 sq ft (187,940 m²) of rooms. Room plan proposed.
+53 ft (16.2 m) tall, 2 above deck, 2,023,000 sq ft (187,940 m²) of rooms. Room plan canon.
 
 **Look:** A tall dark training hall with smoke vents on its roof and a red light over the drill rig doors.
 
@@ -5476,7 +5476,7 @@ Floor at 39 ft (12 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The clinic for cruiser crews, with doctors and dentists.
 
-57 ft (17.4 m) tall, 4 above deck, 1,359,300 sq ft (126,280 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 1,359,300 sq ft (126,280 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey white clinic around a small healing garden, with frosted glass and red signs.
 
@@ -5522,7 +5522,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A canteen serving meals to the dock workforce.
 
-31 ft (9.6 m) tall, 2 above deck, 737,300 sq ft (68,500 m²) of rooms. Room plan proposed.
+31 ft (9.6 m) tall, 2 above deck, 737,300 sq ft (68,500 m²) of rooms. Room plan canon.
 
 **Look:** A glass-fronted dining hall with a deep canopy, warm light spilling out and a lit menu wall inside.
 
@@ -5563,7 +5563,7 @@ Floor at 18 ft (5.4 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The utility plant for the Fleet Quarter.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 1,487,500 sq ft (138,190 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 1,487,500 sq ft (138,190 m²) of rooms. Room plan canon.
 
 **Look:** A windowless plant hall clad in dark corrugated metal, with a row of round air intakes along the top and a lit yellow plant number at each door.
 
@@ -5625,7 +5625,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The Fleet Quarter's shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 661,100 sq ft (61,420 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 661,100 sq ft (61,420 m²) of rooms. Room plan canon.
 
 **Look:** A square tower of ribbed grey panels with a big goods lift door on each side and pipe ducts climbing its walls.
 
@@ -5670,7 +5670,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Offices in the Fleet Quarter for the fleet's shore staff.
 
-57 ft (17.4 m) tall, 4 above deck, 802,900 sq ft (74,590 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 802,900 sq ft (74,590 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glass stair tower and the fleet's flag on the roof.
 
@@ -5703,7 +5703,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Fleet Quarter for crews ashore.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden for crews ashore of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -5726,7 +5726,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Fleet Quarter for the fleet's shore staff.
 
-30 ft (9 m) tall, 2 above deck, 1,298,600 sq ft (120,640 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 1,298,600 sq ft (120,640 m²) of rooms. Room plan canon.
 
 **Look:** A slim office block with navy-blue window frames.
 
@@ -5758,7 +5758,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Fleet Quarter for crews ashore.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden for crews ashore of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -5781,7 +5781,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Fleet Quarter for the fleet's shore staff.
 
-57 ft (17.4 m) tall, 4 above deck, 1,783,800 sq ft (165,720 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 1,783,800 sq ft (165,720 m²) of rooms. Room plan canon.
 
 **Look:** A slim office block with navy-blue window frames.
 
@@ -5813,7 +5813,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Fleet Quarter for crews ashore.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden for crews ashore of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -5836,7 +5836,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Fleet Quarter for the fleet's shore staff.
 
-30 ft (9 m) tall, 2 above deck, 273,700 sq ft (25,430 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 273,700 sq ft (25,430 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in grey stone with the fleet crest over the door.
 
@@ -5869,7 +5869,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Fleet Quarter for crews ashore.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden for crews ashore of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -5892,7 +5892,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Fleet Quarter for the fleet's shore staff.
 
-43 ft (13.2 m) tall, 3 above deck, 3,838,200 sq ft (356,580 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 3,838,200 sq ft (356,580 m²) of rooms. Room plan canon.
 
 **Look:** A slim office block with navy-blue window frames.
 
@@ -5924,7 +5924,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Fleet Quarter for crews ashore.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden for crews ashore of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -5946,7 +5946,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden in the Fleet Quarter for crews ashore.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden for crews ashore of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -5968,7 +5968,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Fleet Quarter for the fleet's shore staff.
 
-57 ft (17.4 m) tall, 4 above deck, 5,496,000 sq ft (510,600 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 5,496,000 sq ft (510,600 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in grey stone with the fleet crest over the door.
 
@@ -6000,7 +6000,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Fleet Quarter for crews ashore.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden for crews ashore of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -6022,7 +6022,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Fleet Quarter for the fleet's shore staff.
 
-43 ft (13.2 m) tall, 3 above deck, 782,400 sq ft (72,690 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 782,400 sq ft (72,690 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glass stair tower and the fleet's flag on the roof.
 
@@ -6055,7 +6055,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Fleet Quarter for crews ashore.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden for crews ashore of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -6078,7 +6078,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Fleet Quarter for the fleet's shore staff.
 
-57 ft (17.4 m) tall, 4 above deck, 971,800 sq ft (90,290 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 971,800 sq ft (90,290 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glass stair tower and the fleet's flag on the roof.
 
@@ -6111,7 +6111,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Fleet Quarter for crews ashore.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden for crews ashore of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -6133,7 +6133,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices in the Fleet Quarter for the fleet's shore staff.
 
-43 ft (13.2 m) tall, 3 above deck, 7,241,400 sq ft (672,750 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 7,241,400 sq ft (672,750 m²) of rooms. Room plan canon.
 
 **Look:** A slim office block with navy-blue window frames.
 
@@ -6165,7 +6165,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden in the Fleet Quarter for crews ashore.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden for crews ashore of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -6254,7 +6254,7 @@ Shops, inn, offices and gardens for the dock workforce; cross-line
 
 **What it is for:** A market with shops and food for dock workers.
 
-34 ft (10.4 m) tall, 2 above deck, 1,039,400 sq ft (96,560 m²) of rooms. Room plan proposed.
+34 ft (10.4 m) tall, 2 above deck, 1,039,400 sq ft (96,560 m²) of rooms. Room plan canon.
 
 **Look:** A long, busy market hall with a glazed barrel roof, striped awnings and strings of lights.
 
@@ -6300,7 +6300,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.4 m) floor to floor.
 
 **What it is for:** An inn with rooms for visiting ship crews.
 
-61 ft (18.6 m) tall, 5 above deck, 4,458,700 sq ft (414,230 m²) of rooms. Room plan proposed.
+61 ft (18.6 m) tall, 5 above deck, 4,458,700 sq ft (414,230 m²) of rooms. Room plan canon.
 
 **Look:** A rambling inn with warm lit windows, a swinging sign of a ship and lanterns round its courtyard.
 
@@ -6332,7 +6332,7 @@ Floor at 16 ft (5 m) above the deck; 11 ft (3.4 m) floor to floor.
 
 **What it is for:** Offices for shipping agents and brokers.
 
-30 ft (9 m) tall, 2 above deck, 494,700 sq ft (45,960 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 494,700 sq ft (45,960 m²) of rooms. Room plan canon.
 
 **Look:** A busy office block with brass plates for dozens of firms by its door.
 
@@ -6368,7 +6368,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden walk beside the Atrium Plaza.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden walk beside the Atrium Plaza of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -6390,7 +6390,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A hostel with cheap beds for dockworkers on double shifts.
 
-36 ft (10.9 m) tall, 3 above deck, 558,500 sq ft (51,880 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 558,500 sq ft (51,880 m²) of rooms. Room plan canon.
 
 **Look:** A plain block with small windows and a lit 'Beds' sign.
 
@@ -6420,7 +6420,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** The police post for the docks.
 
-30 ft (9 m) tall, 2 above deck, 296,300 sq ft (27,530 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 296,300 sq ft (27,530 m²) of rooms. Room plan canon.
 
 **Look:** A blue-trimmed police post with a lit sign and a vehicle yard behind.
 
@@ -6456,7 +6456,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A walk-in clinic for dock workers.
 
-30 ft (9 m) tall, 2 above deck, 377,400 sq ft (35,060 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 377,400 sq ft (35,060 m²) of rooms. Room plan canon.
 
 **Look:** A low white building with deep window reveals, a covered ambulance bay and a red stripe at the eaves.
 
@@ -6499,7 +6499,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The pod stop serving Dockside and the plaza.
 
-16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 45,210 sq ft (4,200 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 45,210 sq ft (4,200 m²) of rooms. Room plan canon.
 
 **Look:** A long glass-roofed platform between two pod lanes, with blue edge lights and arrival boards.
 
@@ -6516,7 +6516,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** The utility plant for Dockside.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 1,437,400 sq ft (133,540 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 1,437,400 sq ft (133,540 m²) of rooms. Room plan canon.
 
 **Look:** A plain louvred box in graphite panels, with yellow service doors and a steam-white plume from its cooling stacks.
 
@@ -6580,7 +6580,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Dockside's shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 522,000 sq ft (48,500 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 522,000 sq ft (48,500 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -6622,7 +6622,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Shops and cafés in the Dockside for dock workers and visiting crews.
 
-30 ft (9 m) tall, 2 above deck, 350,200 sq ft (32,530 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 350,200 sq ft (32,530 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey block of cafés and bars, lit late into the night.
 
@@ -6660,7 +6660,7 @@ Floor at 16 ft (5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A small park in the Dockside.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small dockside park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -6683,7 +6683,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Shops and cafés in the Dockside for dock workers and visiting crews.
 
-30 ft (9 m) tall, 2 above deck, 341,400 sq ft (31,720 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 341,400 sq ft (31,720 m²) of rooms. Room plan canon.
 
 **Look:** A row of small shops with bright signs and awnings.
 
@@ -6724,7 +6724,7 @@ Floor at 16 ft (5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A small park in the Dockside.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small dockside park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -6746,7 +6746,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Shops and cafés in the Dockside for dock workers and visiting crews.
 
-30 ft (9 m) tall, 2 above deck, 236,600 sq ft (21,980 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 236,600 sq ft (21,980 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey block of cafés and bars, lit late into the night.
 
@@ -6782,7 +6782,7 @@ Floor at 16 ft (5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A small park in the Dockside.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small dockside park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -6805,7 +6805,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Shops and cafés in the Dockside for dock workers and visiting crews.
 
-30 ft (9 m) tall, 2 above deck, 244,800 sq ft (22,750 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 244,800 sq ft (22,750 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey block of cafés and bars, lit late into the night.
 
@@ -6841,7 +6841,7 @@ Floor at 16 ft (5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A small park in the Dockside.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small dockside park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -6863,7 +6863,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Shops and cafés in the Dockside for dock workers and visiting crews.
 
-30 ft (9 m) tall, 2 above deck, 275,300 sq ft (25,580 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 275,300 sq ft (25,580 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey block of cafés and bars, lit late into the night.
 
@@ -6899,7 +6899,7 @@ Floor at 16 ft (5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A small park in the Dockside.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small dockside park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -6921,7 +6921,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Shops and cafés in the Dockside for dock workers and visiting crews.
 
-30 ft (9 m) tall, 2 above deck, 888,500 sq ft (82,550 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 888,500 sq ft (82,550 m²) of rooms. Room plan canon.
 
 **Look:** A row of small shops with bright signs and awnings.
 
@@ -6957,7 +6957,7 @@ Floor at 16 ft (5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A small park in the Dockside.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small dockside park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -6979,7 +6979,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Shops and cafés in the Dockside for dock workers and visiting crews.
 
-30 ft (9 m) tall, 2 above deck, 893,200 sq ft (82,980 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 893,200 sq ft (82,980 m²) of rooms. Room plan canon.
 
 **Look:** A row of small shops with bright signs and awnings.
 
@@ -7016,7 +7016,7 @@ Floor at 16 ft (5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A small park in the Dockside.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small dockside park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -7038,7 +7038,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Shops and cafés in the Dockside for dock workers and visiting crews.
 
-30 ft (9 m) tall, 2 above deck, 554,600 sq ft (51,520 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 554,600 sq ft (51,520 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey block of cafés and bars, lit late into the night.
 
@@ -7074,7 +7074,7 @@ Floor at 16 ft (5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A small park in the Dockside.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small dockside park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -7097,7 +7097,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Shops and cafés in the Dockside for dock workers and visiting crews.
 
-30 ft (9 m) tall, 2 above deck, 558,000 sq ft (51,840 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 558,000 sq ft (51,840 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey block of cafés and bars, lit late into the night.
 
@@ -7133,7 +7133,7 @@ Floor at 16 ft (5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A small park in the Dockside.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small dockside park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 

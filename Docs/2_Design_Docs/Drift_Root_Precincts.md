@@ -1,10 +1,10 @@
-# Drift Root — Precinct Plans (⏳ proposed, 29 Nov 2026, awaiting Jordan)
+# Drift Root — Precinct Plans (✅ canon, approved by Jordan 29 Nov 2026)
 
 Laid out 29 Nov 2026 (Jordan: "Lets build deck 6") following the Deck 5 pattern. The Drift Root is the stern of Deck 6 (Machina) on the starboard side, F51 to the stern wall, from 1.28 mi (2.06 km) starboard of the Keelway to the hull. Canon (Sheet S6 and the bible): the base of the Drift Engine (stern core, rooted in Deck 6), 9.7 sq mi (25.0 km²), 5,000 people (drift engineers, navigators, safety officers), centre address D6-F63-V, cross-line stop South Lock at F52. The Drift Engine folds a channel ahead of the hull; a jump takes about 30 minutes to spool. Everything here is a proposal unless marked canon. Plans are true top views: **bow right, port up**.
 
 Layout rule: the Drift Engine's root hall sits at the stern end; the navigators' plotting rooms are midway; South Lock, the way in, is at the bow end on the cross-line. Sizes are assumptions until Jordan sets them.
 
-Common sizes (proposed, as on Deck 5): main roads 131 ft (40 m), streets 98 ft (30 m), the Keelway corridor 197 ft (60 m). Every building is kept 98 ft (30 m) clear of the streets, so no block edge ever cuts a building. Buildings follow their blocks and take a shape that suits their use. Deck 6 has no sky ceiling (canon): its 1,247 ft (380 m) of height is lit by work light. No stairs between decks (canon): deck-to-deck travel is by the Spine Atrium's lifts and pads.
+Common sizes (canon, as on Deck 5): main roads 131 ft (40 m), streets 98 ft (30 m), the Keelway corridor 197 ft (60 m). Every building is kept 98 ft (30 m) clear of the streets, so no block edge ever cuts a building. Buildings follow their blocks and take a shape that suits their use. Deck 6 has no sky ceiling (canon): its 1,247 ft (380 m) of height is lit by work light. No stairs between decks (canon): deck-to-deck travel is by the Spine Atrium's lifts and pads.
 
 ## Layout
 
@@ -18,7 +18,7 @@ Total 9.66 sq mi (25.01 km²).
 
 ## P1 · South Lock — F51 to F57, lanes Q–Y
 
-9,814 × 11,628 ft (2.99 × 3.54 km), 4.09 sq mi (10.60 km²). The Drift Root's way in, at the cross-line stop South Lock (canon, F52). Status: proposed.
+9,814 × 11,628 ft (2.99 × 3.54 km), 4.09 sq mi (10.60 km²). The Drift Root's way in, at the cross-line stop South Lock (canon, F52). Status: canon.
 
 Streets: Cross-line, 131 ft (40 m); Lock Road, 131 ft (40 m).
 
@@ -67,7 +67,7 @@ Streets: Cross-line, 131 ft (40 m); Lock Road, 131 ft (40 m).
 
 ## P2 · Drift Navigation — F57 to F61, lanes Q–Y
 
-6,562 × 11,628 ft (2.00 × 3.54 km), 2.72 sq mi (7.06 km²). Where drift navigators plot each jump with the Bridge's Navigation level (canon) and keep the new star charts. Status: proposed.
+6,562 × 11,628 ft (2.00 × 3.54 km), 2.72 sq mi (7.06 km²). Where drift navigators plot each jump with the Bridge's Navigation level (canon) and keep the new star charts. Status: canon.
 
 Streets: Plotting Road, 131 ft (40 m).
 
@@ -98,7 +98,7 @@ Streets: Plotting Road, 131 ft (40 m).
 
 ## P3 · Drift Engine Root — F61 to F66, lanes Q–Y
 
-8,849 × 11,310 ft (2.70 × 3.45 km), 2.84 sq mi (7.35 km²). The base of the Drift Engine (canon), the stern core rooted in Deck 6. Status: proposed.
+8,849 × 11,310 ft (2.70 × 3.45 km), 2.84 sq mi (7.35 km²). The base of the Drift Engine (canon), the stern core rooted in Deck 6. Status: canon.
 
 Streets: Root Road, 131 ft (40 m).
 
@@ -130,6 +130,8 @@ Streets: Root Road, 131 ft (40 m).
 | Parts Store 6 | 2,769 × 1,726 ft (844 × 526 m) | covered store | D6F8P3B10A2 |
 | Blast Berm 7 | 1,444 × 1,020 ft (440 × 311 m) | armoured berm round the root hall | D6F8P3B13A3 |
 | Works Shed 7 | 2,090 × 2,129 ft (637 × 649 m) | covered workshop | D6F8P3B16A3 |
+| Blast Berm 8 | 413 × 331 ft (126 × 101 m) | **Proposed** by the systems build · armoured berm round the root hall (fills empty D6-F64-W, Jordan, 29 Nov 2026) | D6F8P3B15A1 |
+| Blast Berm 9 | 348 × 423 ft (106 × 129 m) | **Proposed** by the systems build · armoured berm round the root hall (fills empty D6-F65-V, Jordan, 29 Nov 2026) | D6F8P3B19A1 |
 
 <!-- purposes:start -->
 ## What each building is for
@@ -206,7 +208,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 
 ### P3 Drift Engine Root
 
-- **P3-01 Drift Engine Root Hall**: Canon: the base of the Drift Engine, the stern core rooted in Deck 6 that folds a channel ahead of the hull. A jump takes about 30 minutes to spool. Hall size proposed.
+- **P3-01 Drift Engine Root Hall**: Canon: the base of the Drift Engine, the stern core rooted in Deck 6 that folds a channel ahead of the hull. A jump takes about 30 minutes to spool. Hall size canon (Jordan, 29 Nov 2026).
 - **P3-02 Drift Control Room**: Drift engineers spool and run each jump from here, on the Bridge's order.
 - **P3-03 Field Coil Hall**: The coils that shape the drift channel, with their spares.
 - **P3-04 Drift Engine Workshops**: Repairs for Drift Engine parts.
@@ -232,5 +234,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P3-24 Parts Store 6**: A covered store in the Drift Engine Root for parts and tools in daily use.
 - **P3-25 Blast Berm 7**: A blast berm in the Drift Engine Root: armoured berm round the root hall.
 - **P3-26 Works Shed 7**: A covered workshop in the Drift Engine Root for smaller jobs that don't need a full hall.
+- **P3-27 Blast Berm 8**: A blast berm in the Drift Engine Root: armoured berm round the root hall.
+- **P3-28 Blast Berm 9**: A blast berm in the Drift Engine Root: armoured berm round the root hall.
 
 <!-- purposes:end -->

@@ -48,6 +48,15 @@ def sqft(m2):
     return G.fmt_area_m2(m2)
 
 
+def status_line(n):
+    """Canon decks (every district file status canon, e.g. D5 and D6 since Jordan's 29 Nov 2026 approval) say so."""
+    d = os.path.join(APP, "data", "decks", "D%d" % n)
+    fs = [f for f in os.listdir(d) if f.endswith(".json")] if os.path.isdir(d) else []
+    if fs and all(json.load(open(os.path.join(d, f), encoding="utf-8")).get("status") == "canon" for f in fs):
+        return "**canon** (Jordan, 29 Nov 2026: \"Make everything canon on deck 6 and deck 5\")."
+    return "**proposed**: an engineering layer for Jordan to check, not canon."
+
+
 def report(L, city):
     global NEED_NAMES
     S = SY.spec()
@@ -59,8 +68,8 @@ def report(L, city):
          "Made by `Invicta/tools/systems_layers.py` on %s from the deck's design data and the thresholds in "
          "`Invicta/data/standards.json` (`systems`). The four layers are in `Invicta/data/systems/D%d.json` and show on the "
          "map with the **Systems** button. Everything the layers place (substation reach, bridges) is "
-         "**proposed**: an engineering layer for Jordan to check, not canon. Hull, deck outline, districts and the Spine "
-         "Atrium are untouched." % (datetime.date.today().isoformat(), L["deck"]), "",
+         "%s Hull, deck outline, districts and the Spine "
+         "Atrium are untouched." % (datetime.date.today().isoformat(), L["deck"], status_line(L["deck"])), "",
          "**Target (%s):** %s residents plus about %s daily transients, %s at peak. Sheet S%d lists a design "
          "population of %s; both stay on record." % (tg.get("decided", "Jordan, 28 Nov 2026").split(":")[0], n0(tg.get("residents", 0)), n0(tg.get("daily_transients", 0)),
                                                      n0(tg.get("peak_occupants", 0)), L["deck"], n0(tg.get("canon_sheet_population", 0))), ""]

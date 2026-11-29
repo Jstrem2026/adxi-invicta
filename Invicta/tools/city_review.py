@@ -272,7 +272,11 @@ def story_other(R, D):
       "packed precincts a support room became an in-hall emergency post." % added["emergency posts"])
     a("- **Day nurseries.** Nursery rooms in spare ground-floor flats of the biggest home buildings (%s rooms in all)." % n0(nu["rooms"]))
     a("")
-    a("Everything added is **proposed** and tagged `city review, 29 Nov 2026`; nothing canon was moved.")
+    dd = os.path.join(APP, "data", "decks", "D%d" % R["deck"])
+    if all(json.load(open(os.path.join(dd, f), encoding="utf-8")).get("status") == "canon" for f in os.listdir(dd) if f.endswith(".json")):
+        a("Everything added is tagged `city review, 29 Nov 2026` and is **canon** (Jordan, 29 Nov 2026: \"Make everything canon on deck 6 and deck 5\").")
+    else:
+        a("Everything added is **proposed** and tagged `city review, 29 Nov 2026`; nothing canon was moved.")
     a("")
     a("## 3. Checks")
     a("")

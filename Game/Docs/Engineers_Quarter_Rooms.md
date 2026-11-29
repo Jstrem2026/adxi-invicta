@@ -4,7 +4,7 @@ Deck 6 · Engineers' Quarter. Every building in the district, floor by floor, wi
 
 **113 buildings, 98,995 rooms.**
 
-This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
+This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
 ## P1 · Quarter Commons
 
@@ -14,7 +14,7 @@ Town centre: market, schools, clinic, civic hall, sports
 
 **What it is for:** The covered market: grocers, butchers, bakers and food stalls for the Quarter's families.
 
-34 ft (10.4 m) tall, 2 above deck, 721,800 sq ft (67,060 m²) of rooms. Room plan proposed.
+34 ft (10.4 m) tall, 2 above deck, 721,800 sq ft (67,060 m²) of rooms. Room plan canon.
 
 **Look:** A big covered market hall with a steel roof and stalls lit by hanging work lamps.
 
@@ -56,7 +56,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.4 m) floor to floor.
 
 **What it is for:** The main clinic for Deck 6's families: family doctors, children's care, dentists; serious cases go to Halcyon's hospitals (canon).
 
-57 ft (17.4 m) tall, 4 above deck, 673,100 sq ft (62,530 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 673,100 sq ft (62,530 m²) of rooms. Room plan canon.
 
 **Look:** A low white building with deep window reveals, a covered ambulance bay and a red stripe at the eaves.
 
@@ -100,7 +100,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A primary school for the Quarter's children (canon Q134: schooling for every child).
 
-28 ft (8.5 m) tall, 2 above deck, 471,100 sq ft (43,770 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 471,100 sq ft (43,770 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey school in pale brick with a planted roof and a colourful entrance canopy.
 
@@ -136,7 +136,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A secondary school with workshops and labs, where many pupils start towards an engineering career.
 
-54 ft (16.5 m) tall, 4 above deck, 924,300 sq ft (85,880 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 4 above deck, 924,300 sq ft (85,880 m²) of rooms. Room plan canon.
 
 **Look:** A larger teal-trimmed school with a sports hall and labs.
 
@@ -173,7 +173,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A local office of the Governor's Hall: housing, permits and help desks, and a hall for meetings.
 
-30 ft (9 m) tall, 2 above deck, 266,300 sq ft (24,740 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 266,300 sq ft (24,740 m²) of rooms. Room plan canon.
 
 **Look:** A civic hall in pale stone with the Machina gear crest over the door.
 
@@ -203,7 +203,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Fire and rescue for the Engineers' Quarter.
 
-51 ft (15.4 m) tall, 3 above deck, 236,300 sq ft (21,960 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 236,300 sq ft (21,960 m²) of rooms. Room plan canon.
 
 **Look:** An L of glass-fronted appliance bays and a crew wing in dark panels with red trim, around a drill yard.
 
@@ -257,7 +257,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Police station for the Engineers' Quarter.
 
-30 ft (9 m) tall, 2 above deck, 226,000 sq ft (21,000 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 226,000 sq ft (21,000 m²) of rooms. Room plan canon.
 
 **Look:** A tidy blue-trimmed police station with a lit blue lamp by the door.
 
@@ -290,7 +290,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Pitches, a track and a sports hall for the Quarter.
 
-46 ft (14 m) tall, open field; a changing pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, open field; a changing pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A green pitch ringed by a red running track and floodlights.
 
@@ -310,7 +310,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A public library with study rooms and a makers' workshop.
 
-30 ft (9.2 m) tall, 2 above deck, 212,000 sq ft (19,700 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 212,000 sq ft (19,700 m²) of rooms. Room plan canon.
 
 **Look:** A friendly library with big windows, a reading garden and a lit makers' space.
 
@@ -340,9 +340,9 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 ### P1-10 · Machina Hospital
 
-**What it is for:** The deck's hospital: emergency department, wards, intensive care, maternity, and a burns, radiation and trauma unit for injuries from the plants and reactors. Specialist care stays on Halcyon (canon). Proposed, so Machina meets the city review's 2.4 beds per 1,000 people.
+**What it is for:** The deck's hospital: emergency department, wards, intensive care, maternity, and a burns, radiation and trauma unit for injuries from the plants and reactors. Specialist care stays on Halcyon (canon). Added so Machina meets the city review's 2.4 beds per 1,000 people.
 
-46 ft (14 m) tall, 3 above deck, 858,000 sq ft (79,710 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 3 above deck, 858,000 sq ft (79,710 m²) of rooms. Room plan canon.
 
 **Look:** Machina's hospital: a white building with a red-edged roof, a lit emergency entrance and a sealed decontamination bay.
 
@@ -391,7 +391,7 @@ Floor at 33 ft (10 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** Shops and cafés along Commons Road, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 248,200 sq ft (23,050 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 248,200 sq ft (23,050 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -434,7 +434,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The Quarter Commons's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 521,100 sq ft (48,410 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 521,100 sq ft (48,410 m²) of rooms. Room plan canon.
 
 **Look:** A low ribbed shed with yellow-striped roller doors, a bank of grey transformers behind a mesh fence and pipe bridges running to the street.
 
@@ -492,7 +492,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Quarter Commons: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 242,100 sq ft (22,490 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 242,100 sq ft (22,490 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -534,7 +534,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Quarter Commons, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 305,600 sq ft (28,390 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 305,600 sq ft (28,390 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -577,7 +577,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** An apartment block in the Quarter Commons with one- to three-bedroom flats for engineers, plant operators and their families.
 
-46 ft (14.1 m) tall, 4 above deck, 517,500 sq ft (48,080 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 517,500 sq ft (48,080 m²) of rooms. Room plan canon.
 
 **Look:** A tall block of family flats with teal balconies and a lit lobby.
 
@@ -613,7 +613,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats for engineers and their families in the Quarter Commons, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
 
-36 ft (10.9 m) tall, 3 above deck, 484,700 sq ft (45,030 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 484,700 sq ft (45,030 m²) of rooms. Room plan canon.
 
 **Look:** A terrace of flats under a steel pipe bridge, with planters along the gallery and warm lit windows.
 
@@ -647,7 +647,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Quarter Commons: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -668,7 +668,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Quarter Commons, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 3,891,500 sq ft (361,530 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 3,891,500 sq ft (361,530 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -710,7 +710,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** An apartment block in the Quarter Commons with one- to three-bedroom flats for engineers, plant operators and their families.
 
-36 ft (10.9 m) tall, 3 above deck, 597,300 sq ft (55,490 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 597,300 sq ft (55,490 m²) of rooms. Room plan canon.
 
 **Look:** A tall block of family flats with teal balconies and a lit lobby.
 
@@ -743,7 +743,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats for engineers and their families in the Quarter Commons, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
 
-46 ft (14.1 m) tall, 4 above deck, 1,757,500 sq ft (163,280 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 1,757,500 sq ft (163,280 m²) of rooms. Room plan canon.
 
 **Look:** Flats built along a covered pipe gallery, the lagged pipes running overhead and blue lamps lighting the walkway below.
 
@@ -778,7 +778,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Quarter Commons: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -799,7 +799,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Quarter Commons, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 1,732,800 sq ft (160,980 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 1,732,800 sq ft (160,980 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -841,7 +841,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** An apartment block in the Quarter Commons with one- to three-bedroom flats for engineers, plant operators and their families.
 
-46 ft (14.1 m) tall, 4 above deck, 2,746,400 sq ft (255,150 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 2,746,400 sq ft (255,150 m²) of rooms. Room plan canon.
 
 **Look:** A tall block of family flats with teal balconies and a lit lobby.
 
@@ -874,7 +874,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats for engineers and their families in the Quarter Commons, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
 
-36 ft (10.9 m) tall, 3 above deck, 430,300 sq ft (39,980 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 430,300 sq ft (39,980 m²) of rooms. Room plan canon.
 
 **Look:** Flats built along a covered pipe gallery, the lagged pipes running overhead and blue lamps lighting the walkway below.
 
@@ -908,7 +908,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Quarter Commons: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -929,7 +929,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Quarter Commons, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 3,845,300 sq ft (357,240 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 3,845,300 sq ft (357,240 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -971,7 +971,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** An apartment block in the Quarter Commons with one- to three-bedroom flats for engineers, plant operators and their families.
 
-57 ft (17.3 m) tall, 5 above deck, 6,294,900 sq ft (584,820 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 6,294,900 sq ft (584,820 m²) of rooms. Room plan canon.
 
 **Look:** A block of flats in tan and grey with balconies round a courtyard garden.
 
@@ -1004,7 +1004,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats for engineers and their families in the Quarter Commons, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
 
-36 ft (10.9 m) tall, 3 above deck, 1,303,600 sq ft (121,110 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 1,303,600 sq ft (121,110 m²) of rooms. Room plan canon.
 
 **Look:** Flats built along a covered pipe gallery, the lagged pipes running overhead and blue lamps lighting the walkway below.
 
@@ -1039,7 +1039,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Quarter Commons: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1060,7 +1060,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Quarter Commons, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 2,754,200 sq ft (255,880 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 2,754,200 sq ft (255,880 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -1102,7 +1102,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** An apartment block in the Quarter Commons with one- to three-bedroom flats for engineers, plant operators and their families.
 
-46 ft (14.1 m) tall, 4 above deck, 2,952,200 sq ft (274,270 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 2,952,200 sq ft (274,270 m²) of rooms. Room plan canon.
 
 **Look:** A block of flats in tan and grey with balconies round a courtyard garden.
 
@@ -1136,7 +1136,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats for engineers and their families in the Quarter Commons, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
 
-36 ft (10.9 m) tall, 3 above deck, 1,666,100 sq ft (154,790 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 1,666,100 sq ft (154,790 m²) of rooms. Room plan canon.
 
 **Look:** Flats built along a covered pipe gallery, the lagged pipes running overhead and blue lamps lighting the walkway below.
 
@@ -1171,7 +1171,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Quarter Commons: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1192,7 +1192,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Quarter Commons, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 2,133,400 sq ft (198,200 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 2,133,400 sq ft (198,200 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -1234,7 +1234,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** An apartment block in the Quarter Commons with one- to three-bedroom flats for engineers, plant operators and their families.
 
-57 ft (17.3 m) tall, 5 above deck, 2,002,000 sq ft (185,990 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 2,002,000 sq ft (185,990 m²) of rooms. Room plan canon.
 
 **Look:** A tall block of family flats with teal balconies and a lit lobby.
 
@@ -1268,7 +1268,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats for engineers and their families in the Quarter Commons, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
 
-36 ft (10.9 m) tall, 3 above deck, 3,475,000 sq ft (322,840 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 3,475,000 sq ft (322,840 m²) of rooms. Room plan canon.
 
 **Look:** A terrace of flats under a steel pipe bridge, with planters along the gallery and warm lit windows.
 
@@ -1302,7 +1302,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Quarter Commons: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1323,7 +1323,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Quarter Commons, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 2,681,400 sq ft (249,110 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 2,681,400 sq ft (249,110 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -1365,7 +1365,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** An apartment block in the Quarter Commons with one- to three-bedroom flats for engineers, plant operators and their families.
 
-57 ft (17.3 m) tall, 5 above deck, 2,208,200 sq ft (205,150 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 2,208,200 sq ft (205,150 m²) of rooms. Room plan canon.
 
 **Look:** A block of flats in tan and grey with balconies round a courtyard garden.
 
@@ -1403,7 +1403,7 @@ Waterworks Keelway station (canon, F46), homes by the station, nursery
 
 **What it is for:** The Keelway stop named Waterworks (canon, F46). It sits on the edge between the Engineers' Quarter and Grid Control and is the station for both.
 
-39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 376,400 sq ft (34,970 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 376,400 sq ft (34,970 m²) of rooms. Room plan canon.
 
 **Look:** A gunmetal station shed with a long glazed roof over the platforms and a lit name band over the forecourt.
 
@@ -1424,7 +1424,7 @@ Floor at deck level; 39 ft (12 m) floor to floor.
 
 **What it is for:** Apartment towers by the station for engineers who travel to the plants each day.
 
-120 ft (36.5 m) tall, 11 above deck, 1,758,400 sq ft (163,360 m²) of rooms. Room plan proposed.
+120 ft (36.5 m) tall, 11 above deck, 1,758,400 sq ft (163,360 m²) of rooms. Room plan canon.
 
 **Look:** Slim apartment towers by the station with lit balconies.
 
@@ -1458,7 +1458,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A primary school for the homes round Waterworks station.
 
-28 ft (8.5 m) tall, 2 above deck, 285,800 sq ft (26,550 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 285,800 sq ft (26,550 m²) of rooms. Room plan canon.
 
 **Look:** A low teal-trimmed school with big windows round a sunny playground.
 
@@ -1494,7 +1494,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A day nursery for children under five, so parents on shift work have care close to home.
 
-13 ft (4 m) tall, 1 above deck, 107,060 sq ft (9,946 m²) of rooms. Room plan proposed.
+13 ft (4 m) tall, 1 above deck, 107,060 sq ft (9,946 m²) of rooms. Room plan canon.
 
 **Look:** A low, bright nursery with a fenced garden and big round windows.
 
@@ -1515,7 +1515,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The square outside Waterworks station, with cafés and seats.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A station square of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1536,7 +1536,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Station Homes: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 222,600 sq ft (20,680 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 222,600 sq ft (20,680 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -1578,7 +1578,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An apartment block in the Station Homes with one- to three-bedroom flats for engineers, plant operators and their families.
 
-46 ft (14.1 m) tall, 4 above deck, 6,275,300 sq ft (582,990 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 6,275,300 sq ft (582,990 m²) of rooms. Room plan canon.
 
 **Look:** A block of flats in tan and grey with balconies round a courtyard garden.
 
@@ -1611,7 +1611,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats for engineers and their families in the Station Homes, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
 
-46 ft (14.1 m) tall, 4 above deck, 498,100 sq ft (46,280 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 498,100 sq ft (46,280 m²) of rooms. Room plan canon.
 
 **Look:** Flats built along a covered pipe gallery, the lagged pipes running overhead and blue lamps lighting the walkway below.
 
@@ -1645,7 +1645,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Family homes round a shared inner garden in the Station Homes, quieter homes away from the plant halls.
 
-21 ft (6.4 m) tall, 2 above deck, 3,843,400 sq ft (357,060 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 3,843,400 sq ft (357,060 m²) of rooms. Room plan canon.
 
 **Look:** Low homes with balconies over a planted court.
 
@@ -1670,7 +1670,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Station Homes, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 798,900 sq ft (74,220 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 798,900 sq ft (74,220 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -1713,7 +1713,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A row of narrow row houses in the Station Homes for families who want their own front door.
 
-21 ft (6.4 m) tall, 2 above deck, 97,000 sq ft (9,012 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 97,000 sq ft (9,012 m²) of rooms. Room plan canon.
 
 **Look:** Row houses in tan and steel with blue door lamps.
 
@@ -1738,7 +1738,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A small park in the Station Homes: a playground, lawn and benches under the work lights, a few minutes' walk from every home.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1760,7 +1760,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apartment block in the Station Homes with one- to three-bedroom flats for engineers, plant operators and their families.
 
-36 ft (10.9 m) tall, 3 above deck, 4,564,000 sq ft (424,010 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 4,564,000 sq ft (424,010 m²) of rooms. Room plan canon.
 
 **Look:** A tall block of family flats with teal balconies and a lit lobby.
 
@@ -1794,7 +1794,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats for engineers and their families in the Station Homes, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
 
-36 ft (10.9 m) tall, 3 above deck, 3,188,900 sq ft (296,260 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 3,188,900 sq ft (296,260 m²) of rooms. Room plan canon.
 
 **Look:** A terrace of flats under a steel pipe bridge, with planters along the gallery and warm lit windows.
 
@@ -1828,7 +1828,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Family homes round a shared inner garden in the Station Homes, quieter homes away from the plant halls.
 
-21 ft (6.4 m) tall, 2 above deck, 3,493,100 sq ft (324,520 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 3,493,100 sq ft (324,520 m²) of rooms. Room plan canon.
 
 **Look:** Homes round a shared garden court lit by grow-lamps.
 
@@ -1853,7 +1853,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Station Homes, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 581,200 sq ft (54,000 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 581,200 sq ft (54,000 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -1896,7 +1896,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A row of narrow row houses in the Station Homes for families who want their own front door.
 
-21 ft (6.4 m) tall, 2 above deck, 331,800 sq ft (30,830 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 331,800 sq ft (30,830 m²) of rooms. Room plan canon.
 
 **Look:** Row houses in tan and steel with blue door lamps.
 
@@ -1928,7 +1928,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A small park in the Station Homes: a playground, lawn and benches under the work lights, a few minutes' walk from every home.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1949,7 +1949,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apartment block in the Station Homes with one- to three-bedroom flats for engineers, plant operators and their families.
 
-36 ft (10.9 m) tall, 3 above deck, 989,200 sq ft (91,900 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 989,200 sq ft (91,900 m²) of rooms. Room plan canon.
 
 **Look:** A block of flats in tan and grey with balconies round a courtyard garden.
 
@@ -1983,7 +1983,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats for engineers and their families in the Station Homes, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
 
-46 ft (14.1 m) tall, 4 above deck, 1,758,400 sq ft (163,360 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 1,758,400 sq ft (163,360 m²) of rooms. Room plan canon.
 
 **Look:** Flats built along a covered pipe gallery, the lagged pipes running overhead and blue lamps lighting the walkway below.
 
@@ -2018,7 +2018,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Family homes round a shared inner garden in the Station Homes, quieter homes away from the plant halls.
 
-21 ft (6.4 m) tall, 2 above deck, 1,962,600 sq ft (182,330 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 1,962,600 sq ft (182,330 m²) of rooms. Room plan canon.
 
 **Look:** Homes round a shared garden court lit by grow-lamps.
 
@@ -2043,7 +2043,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Station Homes, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 1,137,800 sq ft (105,700 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 1,137,800 sq ft (105,700 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -2085,7 +2085,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A row of narrow row houses in the Station Homes for families who want their own front door.
 
-21 ft (6.4 m) tall, 2 above deck, 476,600 sq ft (44,280 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 476,600 sq ft (44,280 m²) of rooms. Room plan canon.
 
 **Look:** A row of two-storey houses with small front yards under the work lights.
 
@@ -2114,7 +2114,7 @@ Homes along covered pipe galleries (canon), parks, school
 
 **What it is for:** A second primary school, for the homes near the hull.
 
-28 ft (8.5 m) tall, 2 above deck, 274,100 sq ft (25,470 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 274,100 sq ft (25,470 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey school in pale brick with a planted roof and a colourful entrance canopy.
 
@@ -2150,7 +2150,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A third secondary school, for the homes along the pipe galleries, so every Quarter child has a place (city review).
 
-41 ft (12.5 m) tall, 3 above deck, 765,600 sq ft (71,130 m²) of rooms. Room plan proposed.
+41 ft (12.5 m) tall, 3 above deck, 765,600 sq ft (71,130 m²) of rooms. Room plan canon.
 
 **Look:** A larger teal-trimmed school with a sports hall and labs.
 
@@ -2187,7 +2187,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A neighbourhood clinic and pharmacy.
 
-30 ft (9 m) tall, 2 above deck, 203,000 sq ft (18,860 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 203,000 sq ft (18,860 m²) of rooms. Room plan canon.
 
 **Look:** A white clinic with a red edge to its roof and a lit red cross over a glass entrance.
 
@@ -2227,7 +2227,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Corner shops, a café and a laundrette.
 
-30 ft (9.2 m) tall, 2 above deck, 221,800 sq ft (20,600 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 221,800 sq ft (20,600 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -2270,7 +2270,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Gallery Homes: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 227,600 sq ft (21,140 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 227,600 sq ft (21,140 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -2312,7 +2312,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An apartment block in the Gallery Homes with one- to three-bedroom flats for engineers, plant operators and their families.
 
-57 ft (17.3 m) tall, 5 above deck, 814,300 sq ft (75,650 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 814,300 sq ft (75,650 m²) of rooms. Room plan canon.
 
 **Look:** A tall block of family flats with teal balconies and a lit lobby.
 
@@ -2346,7 +2346,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats for engineers and their families in the Gallery Homes, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
 
-46 ft (14.1 m) tall, 4 above deck, 1,699,800 sq ft (157,920 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 1,699,800 sq ft (157,920 m²) of rooms. Room plan canon.
 
 **Look:** A terrace of flats under a steel pipe bridge, with planters along the gallery and warm lit windows.
 
@@ -2384,7 +2384,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Family homes round a shared inner garden in the Gallery Homes, quieter homes away from the plant halls.
 
-31 ft (9.4 m) tall, 3 above deck, 6,078,600 sq ft (564,720 m²) of rooms. Room plan proposed.
+31 ft (9.4 m) tall, 3 above deck, 6,078,600 sq ft (564,720 m²) of rooms. Room plan canon.
 
 **Look:** Homes round a shared garden court lit by grow-lamps.
 
@@ -2409,7 +2409,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Gallery Homes, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 297,800 sq ft (27,670 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 297,800 sq ft (27,670 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -2452,7 +2452,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A row of narrow row houses in the Gallery Homes for families who want their own front door.
 
-21 ft (6.4 m) tall, 2 above deck, 4,594,200 sq ft (426,820 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 4,594,200 sq ft (426,820 m²) of rooms. Room plan canon.
 
 **Look:** A row of two-storey houses with small front yards under the work lights.
 
@@ -2477,7 +2477,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A small park in the Gallery Homes: a playground, lawn and benches under the work lights, a few minutes' walk from every home.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -2499,7 +2499,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apartment block in the Gallery Homes with one- to three-bedroom flats for engineers, plant operators and their families.
 
-46 ft (14.1 m) tall, 4 above deck, 1,594,200 sq ft (148,110 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 1,594,200 sq ft (148,110 m²) of rooms. Room plan canon.
 
 **Look:** A tall block of family flats with teal balconies and a lit lobby.
 
@@ -2533,7 +2533,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats for engineers and their families in the Gallery Homes, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
 
-36 ft (10.9 m) tall, 3 above deck, 2,731,200 sq ft (253,740 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 2,731,200 sq ft (253,740 m²) of rooms. Room plan canon.
 
 **Look:** Flats built along a covered pipe gallery, the lagged pipes running overhead and blue lamps lighting the walkway below.
 
@@ -2568,7 +2568,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Family homes round a shared inner garden in the Gallery Homes, quieter homes away from the plant halls.
 
-21 ft (6.4 m) tall, 2 above deck, 3,335,700 sq ft (309,900 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 3,335,700 sq ft (309,900 m²) of rooms. Room plan canon.
 
 **Look:** Homes round a shared garden court lit by grow-lamps.
 
@@ -2594,7 +2594,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Gallery Homes, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 343,700 sq ft (31,930 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 343,700 sq ft (31,930 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -2637,7 +2637,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A row of narrow row houses in the Gallery Homes for families who want their own front door.
 
-21 ft (6.4 m) tall, 2 above deck, 2,260,500 sq ft (210,010 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 2,260,500 sq ft (210,010 m²) of rooms. Room plan canon.
 
 **Look:** A row of two-storey houses with small front yards under the work lights.
 
@@ -2663,7 +2663,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A small park in the Gallery Homes: a playground, lawn and benches under the work lights, a few minutes' walk from every home.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -2684,7 +2684,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apartment block in the Gallery Homes with one- to three-bedroom flats for engineers, plant operators and their families.
 
-57 ft (17.3 m) tall, 5 above deck, 1,463,000 sq ft (135,910 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 1,463,000 sq ft (135,910 m²) of rooms. Room plan canon.
 
 **Look:** A tall block of family flats with teal balconies and a lit lobby.
 
@@ -2718,7 +2718,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats for engineers and their families in the Gallery Homes, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
 
-46 ft (14.1 m) tall, 4 above deck, 1,895,900 sq ft (176,130 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 1,895,900 sq ft (176,130 m²) of rooms. Room plan canon.
 
 **Look:** A terrace of flats under a steel pipe bridge, with planters along the gallery and warm lit windows.
 
@@ -2753,7 +2753,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Family homes round a shared inner garden in the Gallery Homes, quieter homes away from the plant halls.
 
-21 ft (6.4 m) tall, 2 above deck, 4,419,000 sq ft (410,540 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 4,419,000 sq ft (410,540 m²) of rooms. Room plan canon.
 
 **Look:** Homes round a shared garden court lit by grow-lamps.
 
@@ -2778,7 +2778,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Gallery Homes, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 1,379,000 sq ft (128,110 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 1,379,000 sq ft (128,110 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -2821,7 +2821,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A row of narrow row houses in the Gallery Homes for families who want their own front door.
 
-21 ft (6.4 m) tall, 2 above deck, 2,966,400 sq ft (275,590 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 2,966,400 sq ft (275,590 m²) of rooms. Room plan canon.
 
 **Look:** A row of two-storey houses with small front yards under the work lights.
 
@@ -2846,7 +2846,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A small park in the Gallery Homes: a playground, lawn and benches under the work lights, a few minutes' walk from every home.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -2867,7 +2867,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apartment block in the Gallery Homes with one- to three-bedroom flats for engineers, plant operators and their families.
 
-57 ft (17.3 m) tall, 5 above deck, 11,272,500 sq ft (1,047,250 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 11,272,500 sq ft (1,047,250 m²) of rooms. Room plan canon.
 
 **Look:** A block of flats in tan and grey with balconies round a courtyard garden.
 
@@ -2903,7 +2903,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats for engineers and their families in the Gallery Homes, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
 
-46 ft (14.1 m) tall, 4 above deck, 1,791,800 sq ft (166,470 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 1,791,800 sq ft (166,470 m²) of rooms. Room plan canon.
 
 **Look:** Flats built along a covered pipe gallery, the lagged pipes running overhead and blue lamps lighting the walkway below.
 
@@ -2938,7 +2938,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Family homes round a shared inner garden in the Gallery Homes, quieter homes away from the plant halls.
 
-21 ft (6.4 m) tall, 2 above deck, 3,303,500 sq ft (306,910 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 3,303,500 sq ft (306,910 m²) of rooms. Room plan canon.
 
 **Look:** Low homes with balconies over a planted court.
 
@@ -2968,7 +2968,7 @@ Homes along the starboard hull, park, school
 
 **What it is for:** The Quarter's biggest park, with a lake fed from the Waterworks, under bright work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A the Quarter's main park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -2991,7 +2991,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A primary school for the homes near the hull.
 
-28 ft (8.5 m) tall, 2 above deck, 289,400 sq ft (26,880 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 289,400 sq ft (26,880 m²) of rooms. Room plan canon.
 
 **Look:** A low teal-trimmed school with big windows round a sunny playground.
 
@@ -3027,7 +3027,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A second secondary school, so every Quarter child has a place (city review).
 
-41 ft (12.5 m) tall, 3 above deck, 973,700 sq ft (90,460 m²) of rooms. Room plan proposed.
+41 ft (12.5 m) tall, 3 above deck, 973,700 sq ft (90,460 m²) of rooms. Room plan canon.
 
 **Look:** A larger teal-trimmed school with a sports hall and labs.
 
@@ -3064,7 +3064,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** Corner shops and a café.
 
-30 ft (9.2 m) tall, 2 above deck, 193,500 sq ft (17,980 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 193,500 sq ft (17,980 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -3107,7 +3107,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Hullside Homes: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 230,500 sq ft (21,420 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 230,500 sq ft (21,420 m²) of rooms. Room plan canon.
 
 **Look:** A square tower of ribbed grey panels with a big goods lift door on each side and pipe ducts climbing its walls.
 
@@ -3152,7 +3152,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An apartment block in the Hullside Homes with one- to three-bedroom flats for engineers, plant operators and their families.
 
-46 ft (14.1 m) tall, 4 above deck, 6,275,300 sq ft (582,990 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 6,275,300 sq ft (582,990 m²) of rooms. Room plan canon.
 
 **Look:** A block of flats in tan and grey with balconies round a courtyard garden.
 
@@ -3185,7 +3185,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats for engineers and their families in the Hullside Homes, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
 
-46 ft (14.1 m) tall, 4 above deck, 2,579,400 sq ft (239,630 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 2,579,400 sq ft (239,630 m²) of rooms. Room plan canon.
 
 **Look:** A terrace of flats under a steel pipe bridge, with planters along the gallery and warm lit windows.
 
@@ -3220,7 +3220,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Family homes round a shared inner garden in the Hullside Homes, quieter homes away from the plant halls.
 
-21 ft (6.4 m) tall, 2 above deck, 327,800 sq ft (30,460 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 327,800 sq ft (30,460 m²) of rooms. Room plan canon.
 
 **Look:** Homes round a shared garden court lit by grow-lamps.
 
@@ -3245,7 +3245,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Hullside Homes, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 838,200 sq ft (77,870 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 838,200 sq ft (77,870 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -3288,7 +3288,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A row of narrow row houses in the Hullside Homes for families who want their own front door.
 
-21 ft (6.4 m) tall, 2 above deck, 2,340,500 sq ft (217,440 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 2,340,500 sq ft (217,440 m²) of rooms. Room plan canon.
 
 **Look:** A row of two-storey houses with small front yards under the work lights.
 
@@ -3313,7 +3313,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A small park in the Hullside Homes: a playground, lawn and benches under the work lights, a few minutes' walk from every home.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -3335,7 +3335,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apartment block in the Hullside Homes with one- to three-bedroom flats for engineers, plant operators and their families.
 
-57 ft (17.3 m) tall, 5 above deck, 8,462,700 sq ft (786,210 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 8,462,700 sq ft (786,210 m²) of rooms. Room plan canon.
 
 **Look:** A tall block of family flats with teal balconies and a lit lobby.
 
@@ -3368,7 +3368,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats for engineers and their families in the Hullside Homes, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
 
-46 ft (14.1 m) tall, 4 above deck, 3,498,600 sq ft (325,030 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 3,498,600 sq ft (325,030 m²) of rooms. Room plan canon.
 
 **Look:** A terrace of flats under a steel pipe bridge, with planters along the gallery and warm lit windows.
 
@@ -3403,7 +3403,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Family homes round a shared inner garden in the Hullside Homes, quieter homes away from the plant halls.
 
-31 ft (9.4 m) tall, 3 above deck, 298,400 sq ft (27,720 m²) of rooms. Room plan proposed.
+31 ft (9.4 m) tall, 3 above deck, 298,400 sq ft (27,720 m²) of rooms. Room plan canon.
 
 **Look:** Homes round a shared garden court lit by grow-lamps.
 
@@ -3428,7 +3428,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Hullside Homes, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 1,725,100 sq ft (160,270 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 1,725,100 sq ft (160,270 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -3471,7 +3471,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A row of narrow row houses in the Hullside Homes for families who want their own front door.
 
-21 ft (6.4 m) tall, 2 above deck, 5,001,400 sq ft (464,640 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 5,001,400 sq ft (464,640 m²) of rooms. Room plan canon.
 
 **Look:** A row of two-storey houses with small front yards under the work lights.
 
@@ -3496,7 +3496,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A small park in the Hullside Homes: a playground, lawn and benches under the work lights, a few minutes' walk from every home.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -3518,7 +3518,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apartment block in the Hullside Homes with one- to three-bedroom flats for engineers, plant operators and their families.
 
-57 ft (17.3 m) tall, 5 above deck, 5,943,200 sq ft (552,140 m²) of rooms. Room plan proposed.
+57 ft (17.3 m) tall, 5 above deck, 5,943,200 sq ft (552,140 m²) of rooms. Room plan canon.
 
 **Look:** A block of flats in tan and grey with balconies round a courtyard garden.
 
@@ -3551,7 +3551,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats for engineers and their families in the Hullside Homes, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
 
-46 ft (14.1 m) tall, 4 above deck, 2,165,500 sq ft (201,180 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 2,165,500 sq ft (201,180 m²) of rooms. Room plan canon.
 
 **Look:** A terrace of flats under a steel pipe bridge, with planters along the gallery and warm lit windows.
 
@@ -3586,7 +3586,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Family homes round a shared inner garden in the Hullside Homes, quieter homes away from the plant halls.
 
-31 ft (9.4 m) tall, 3 above deck, 5,139,200 sq ft (477,450 m²) of rooms. Room plan proposed.
+31 ft (9.4 m) tall, 3 above deck, 5,139,200 sq ft (477,450 m²) of rooms. Room plan canon.
 
 **Look:** Homes round a shared garden court lit by grow-lamps.
 
@@ -3612,7 +3612,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Hullside Homes, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 1,170,300 sq ft (108,720 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 1,170,300 sq ft (108,720 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -3655,7 +3655,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A row of narrow row houses in the Hullside Homes for families who want their own front door.
 
-21 ft (6.4 m) tall, 2 above deck, 3,378,700 sq ft (313,890 m²) of rooms. Room plan proposed.
+21 ft (6.4 m) tall, 2 above deck, 3,378,700 sq ft (313,890 m²) of rooms. Room plan canon.
 
 **Look:** Row houses in tan and steel with blue door lamps.
 
@@ -3680,7 +3680,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 **What it is for:** A small park in the Hullside Homes: a playground, lawn and benches under the work lights, a few minutes' walk from every home.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -3702,7 +3702,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An apartment block in the Hullside Homes with one- to three-bedroom flats for engineers, plant operators and their families.
 
-36 ft (10.9 m) tall, 3 above deck, 5,109,100 sq ft (474,650 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 5,109,100 sq ft (474,650 m²) of rooms. Room plan canon.
 
 **Look:** A tall block of family flats with teal balconies and a lit lobby.
 
@@ -3735,7 +3735,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** Flats for engineers and their families in the Hullside Homes, built along a covered pipe gallery so the water, air and power lines run overhead in a walkway between the homes, as the canon sheet describes.
 
-36 ft (10.9 m) tall, 3 above deck, 1,454,900 sq ft (135,160 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 1,454,900 sq ft (135,160 m²) of rooms. Room plan canon.
 
 **Look:** Flats built along a covered pipe gallery, the lagged pipes running overhead and blue lamps lighting the walkway below.
 

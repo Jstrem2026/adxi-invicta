@@ -1,10 +1,10 @@
-# Air Plant — Precinct Plans (⏳ proposed, 29 Nov 2026, awaiting Jordan)
+# Air Plant — Precinct Plans (✅ canon, approved by Jordan 29 Nov 2026)
 
 Laid out 29 Nov 2026 (Jordan: "Lets build deck 6") following the Deck 5 pattern. The Air Plant fills the starboard side of Deck 6 (Machina) forward, F25 to F40, from just starboard of the Keelway to the hull. Canon (Sheet S6): air scrubbing, oxygen make-up and climate control, 13.5 sq mi (35.0 km²), 15,000 people (air engineers, climate technicians, plant operators), centre address D6-F33-T. The bible: Verdance's plants renew about 60% of the ship's oxygen; the Air Plant on Deck 6 makes the rest. Everything here is a proposal unless marked canon. Plans are true top views: **bow right, port up**.
 
 Layout rule: the mirror of the Waterworks. Stale air from every deck comes in at the bow end, is scrubbed in the halls along the hull, topped up with oxygen in the Oxygen Works, brought to the right temperature and humidity in Climate Control, and pushed back to the decks by the fan halls. Each deck has independent environmental zones (canon Q152).
 
-Common sizes (proposed, as on Deck 5): main roads 131 ft (40 m), streets 98 ft (30 m), the Keelway corridor 197 ft (60 m). Every building is kept 98 ft (30 m) clear of the streets, so no block edge ever cuts a building. Buildings follow their blocks and take a shape that suits their use. Deck 6 has no sky ceiling (canon): its 1,247 ft (380 m) of height is lit by work light. No stairs between decks (canon): deck-to-deck travel is by the Spine Atrium's lifts and pads.
+Common sizes (canon, as on Deck 5): main roads 131 ft (40 m), streets 98 ft (30 m), the Keelway corridor 197 ft (60 m). Every building is kept 98 ft (30 m) clear of the streets, so no block edge ever cuts a building. Buildings follow their blocks and take a shape that suits their use. Deck 6 has no sky ceiling (canon): its 1,247 ft (380 m) of height is lit by work light. No stairs between decks (canon): deck-to-deck travel is by the Spine Atrium's lifts and pads.
 
 ## Layout
 
@@ -20,7 +20,7 @@ Total 13.51 sq mi (34.99 km²).
 
 ## P1 · Scrubber Halls — F25 to F32, lanes R–Y
 
-11,203 × 8,666 ft (3.41 × 2.64 km), 3.02 sq mi (7.81 km²). The scrubber halls along the starboard hull, where carbon dioxide and dust are taken out of the ship's air. Status: proposed.
+11,203 × 8,666 ft (3.41 × 2.64 km), 3.02 sq mi (7.81 km²). The scrubber halls along the starboard hull, where carbon dioxide and dust are taken out of the ship's air. Status: canon.
 
 Streets: Scrubber Road, 131 ft (40 m); F29 Street, 98 ft (30 m).
 
@@ -54,10 +54,11 @@ Streets: Scrubber Road, 131 ft (40 m); F29 Street, 98 ft (30 m).
 | Works Shed 5 | 2,457 × 2,198 ft (749 × 670 m) | covered workshop | D6F4P1B12A3 |
 | Engineers' Offices 5 | 1,444 × 1,572 ft (440 × 479 m) | offices for engineers and planners · shape: U-shape | D6F4P1B14A3 |
 | Scrubber Halls Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F4P1B8A2 |
+| Duct House 6 | 886 × 184 ft (270 × 56 m) | **Proposed** by the systems build · duct junction (fills empty D6-F27-W, Jordan, 29 Nov 2026) | D6F4P1B7A1 |
 
 ## P2 · Oxygen Works — F32 to F40, lanes R–Y
 
-12,679 × 10,190 ft (3.86 × 3.11 km), 4.43 sq mi (11.48 km²). Makes the oxygen the Verdance farms don't (about 40%, bible), and keeps the nitrogen balance right. Status: proposed.
+12,679 × 10,190 ft (3.86 × 3.11 km), 4.43 sq mi (11.48 km²). Makes the oxygen the Verdance farms don't (about 40%, bible), and keeps the nitrogen balance right. Status: canon.
 
 Streets: Oxygen Road, 131 ft (40 m); F36 Street, 98 ft (30 m).
 
@@ -98,7 +99,7 @@ Streets: Oxygen Road, 131 ft (40 m); F36 Street, 98 ft (30 m).
 
 ## P3 · Air Intake Halls — F25 to F31, lanes N–R
 
-9,563 × 7,073 ft (2.91 × 2.16 km), 2.43 sq mi (6.28 km²). Stale air from every deck arrives up the Spine Atrium ducts and is pulled in by the return fans. Status: proposed.
+9,563 × 7,073 ft (2.91 × 2.16 km), 2.43 sq mi (6.28 km²). Stale air from every deck arrives up the Spine Atrium ducts and is pulled in by the return fans. Status: canon.
 
 Streets: F29 Street, 98 ft (30 m); Intake Lane, 98 ft (30 m).
 
@@ -129,7 +130,7 @@ Streets: F29 Street, 98 ft (30 m); Intake Lane, 98 ft (30 m).
 
 ## P4 · Climate Control — F31 to F36, lanes N–R
 
-8,202 × 7,073 ft (2.50 × 2.16 km), 2.08 sq mi (5.39 km²). Brings the cleaned air to the right warmth and humidity for each deck, then sends it back out. Status: proposed.
+8,202 × 7,073 ft (2.50 × 2.16 km), 2.08 sq mi (5.39 km²). Brings the cleaned air to the right warmth and humidity for each deck, then sends it back out. Status: canon.
 
 Streets: F34 Street, 98 ft (30 m); Climate Lane, 98 ft (30 m).
 
@@ -160,7 +161,7 @@ Streets: F34 Street, 98 ft (30 m); Climate Lane, 98 ft (30 m).
 
 ## P5 · Air Plant Centre — F36 to F40, lanes N–R
 
-6,118 × 7,073 ft (1.86 × 2.16 km), 1.55 sq mi (4.02 km²). The Air Plant's control centre, labs and training school, with homes and shops for shift crews. Status: proposed.
+6,118 × 7,073 ft (1.86 × 2.16 km), 1.55 sq mi (4.02 km²). The Air Plant's control centre, labs and training school, with homes and shops for shift crews. Status: canon.
 
 Streets: Centre Lane, 98 ft (30 m).
 
@@ -226,6 +227,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P1-26 Works Shed 5**: A covered workshop in the Scrubber Halls for smaller jobs that don't need a full hall.
 - **P1-27 Engineers' Offices 5**: Offices in the Scrubber Halls for the engineers and planners who design changes and keep the records for the plants around them.
 - **P1-28 Scrubber Halls Pod Stop 1**: A pod stop for the workplaces of Scrubber Halls: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-29 Duct House 6**: A duct junction house in the Scrubber Halls where the big air ducts meet and can be closed off.
 
 ### P2 Oxygen Works
 

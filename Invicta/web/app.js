@@ -537,7 +537,7 @@ function scaleBar(vb) {
   const x = vb[0] + w * 0.03, y = vb[1] + vb[3] - fs * 1.6;
   return `<g><rect x="${x}" y="${y}" width="${m}" height="${fs / 3}" fill="#e8f1fb"/>
     <text x="${x}" y="${y - fs * 0.5}" font-size="${fs * 0.8}" fill="#cfe3f7">${m >= 1000 ? (m / 1000) + " km" : m + " m"} (${n0(m * M_FT)} ft)</text>
-    <text x="${x + vb[2] - vb[2] * 0.06}" y="${y}" font-size="${fs * 0.8}" fill="#7fb0de" text-anchor="end">◀ stern · bow ▶ · port ▲</text></g>`;
+    <text x="${x + vb[2] - vb[2] * 0.06}" y="${y}" font-size="${fs * 0.8}" fill="#7fb0de" text-anchor="end">◀ stern · bow ▶ · port ▲ · starboard ▼</text></g>`;
 }
 function mapShell(svgInner, vb, tools, legend, hint) {
   return `<div class="mapwrap"><svg id="map" viewBox="${vb.map(v => v.toFixed(1)).join(" ")}" data-vb="${vb.join(",")}" preserveAspectRatio="xMidYMid meet">
@@ -709,6 +709,16 @@ const deckCrumb = d => [`Deck ${d.n} · ${d.name}`, `#/deck/${d.n}`];
 // "canon" choice saved under "adxi.hull" is ignored and everyone starts on the canon concept hull again.
 function shipHullMode() { try { return localStorage.getItem("adxi.hull2") === "canon" ? "canon" : "concept"; } catch (e) { return "concept"; } }
 function setShipHull(m) { try { localStorage.setItem("adxi.hull2", m); } catch (e) {} route(); }
+// Top view (Jordan, 29 Nov 2026: "If this is top view, why is the first selection deck 8?"): looking down, Deck 1 is on
+// top. The outlines are drawn from Deck 8 up to Deck 1, so Deck 1 lies over the rest and wins a click where they meet. Deck 1
+// is drawn brightest and named in its stern half (its bow half is under the Crown); every outline names its deck on hover.
+function topDecks() {
+  return D.model.decks.filter(d => d.outline_net).slice().sort((a, b) => b.n - a.n).map(d => {
+    const top = d.n === 1, xs = d.outline_net.map(p => p[0]);
+    const tag = top ? label((Math.max(...xs) + 18.7) / 2, 0, `DECK ${d.n} · ${d.name.toUpperCase()} (TOP)`, 380, { fill: "#6fd0ff", weight: 700 }) : "";
+    return `<g class="hit" onclick="go('#/deck/${d.n}')"><title>Deck ${d.n} · ${esc(d.name)}</title><path d="${pathOf(d.outline_net)}" fill="none" stroke="#6fd0ff" stroke-opacity="${top ? ".95" : ".35"}" stroke-width="${top ? 34 : 18}"/>${tag}</g>`;
+  }).join("");
+}
 function shipView() {
   const s = D.model.ship, ex = 2.5;
   const hasConcept = !!(s.hull_plan_concept && s.hull_side_concept);
@@ -740,7 +750,7 @@ function shipView() {
   const plan = (useConcept ? s.hull_plan_concept : s.hull_plan) || [];
   const otherPlan = hasConcept ? (useConcept ? s.hull_plan : s.hull_plan_concept) : null;
   const off = 8200;
-  g += `<g transform="translate(0,${off})"><path d="${pathOf(plan)}" fill="#0f3a6b" stroke="#cfe3f7" stroke-width="20"/>${otherPlan ? `<path pointer-events="none" d="${pathOf(otherPlan)}" fill="none" stroke="#ffc266" stroke-opacity=".8" stroke-width="45" stroke-dasharray="320 220"/>` : ""}${D.model.decks.map(d => d.outline_net ? `<path class="hit" onclick="go('#/deck/${d.n}')" d="${pathOf(d.outline_net)}" fill="none" stroke="#6fd0ff" stroke-opacity=".35" stroke-width="18"/>` : "").join("")}
+  g += `<g transform="translate(0,${off})"><path d="${pathOf(plan)}" fill="#0f3a6b" stroke="#cfe3f7" stroke-width="20"/>${otherPlan ? `<path pointer-events="none" d="${pathOf(otherPlan)}" fill="none" stroke="#ffc266" stroke-opacity=".8" stroke-width="45" stroke-dasharray="320 220"/>` : ""}${topDecks()}
     ${cr ? `<g class="hit" onclick="go('#/crown')"><title>The Crown, with the Crown Bridge at its front</title><path d="${pathOf(cr.crown_plan_km)}" fill="#3a2e12" fill-opacity=".85" stroke="#ffc266" stroke-width="22"/><path d="${pathOf(cr.level_plan_km)}" fill="none" stroke="#ffe2a8" stroke-width="14" stroke-dasharray="200 140"/><path d="${pathOf(cr.bridge_plan_km)}" fill="#ffc266" stroke="#ffe2a8" stroke-width="12"/>${label((cr.x_front_km + cr.x_back_km) / 2 + 0.6, 0, "CROWN · " + cr.bridge_level.name.toUpperCase(), 380, { fill: "#ffe2a8", weight: 700 })}</g>` : ""}
     <text x="${X(17)}" y="${Y(-7.2)}" font-size="520" fill="#7fb0de" text-anchor="middle">TOP VIEW · hull plan with the 8 deck outlines</text></g>`;
   g += `<text x="${X(17)}" y="${SY(topZ) - 700}" font-size="520" fill="#7fb0de" text-anchor="middle">SIDE VIEW · vertical scale ×${ex} · click a deck</text>`;

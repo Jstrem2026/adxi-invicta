@@ -2,23 +2,23 @@
 
 Made by `Invicta/tools/city_review.py` on 2026-11-29 from the deck's design data, the systems layers (`Invicta/data/systems/D6.json`) and the thresholds in `Invicta/data/standards.json` (`systems` > `city`). It asks one question: does Machina work like a real city, once you add the technology the Invicta has? The systems audit (`Game/Docs/Machina_Systems_Audit.md`) covers beds, power, air, water and the homes' walk test; this review adds work, emergencies, transit, services and supply.
 
-**Target (Assumption, 29 Nov 2026):** 160,000 residents plus about 10,000 daily arrivals, 170,000 at peak. Canon F2: the people are players and the nine city assistants, so these numbers are the capacity the city is built for.
+**Target (Jordan, 29 Nov 2026):** 160,000 residents plus about 10,000 daily arrivals, 170,000 at peak. Canon F2: the people are players and the nine city assistants, so these numbers are the capacity the city is built for.
 
 ## Summary
 
 | Check | Target | Now | |
 |---|---|---|---|
 | Homes with every daily need in a 5 and 10 minute walk | all | 100 of 100 | ✅ |
-| Workplaces with a pod stop or station within 1,312 ft (400 m) | all 689 with a street door | 0 missing | ✅ |
-| Workplaces with food (canteen, kiosk, market) within 1,312 ft (400 m) | all 689 with a street door | 0 missing | ✅ |
-| Workplaces with a first aid point within 1,312 ft (400 m) | all 689 with a street door | 0 missing | ✅ |
-| Every building within 1 mi (1.6 km) of a fire appliance | all 953 | 0 out of reach | ✅ |
-| Every building within 1.55 mi (2.5 km) of a medical responder | all 953 | 0 out of reach | ✅ |
+| Workplaces with a pod stop or station within 1,312 ft (400 m) | all 695 with a street door | 1 missing | ⚠️ |
+| Workplaces with food (canteen, kiosk, market) within 1,312 ft (400 m) | all 695 with a street door | 1 missing | ⚠️ |
+| Workplaces with a first aid point within 1,312 ft (400 m) | all 695 with a street door | 1 missing | ⚠️ |
+| Every building within 1 mi (1.6 km) of a fire appliance | all 974 | 0 out of reach | ✅ |
+| Every building within 1.55 mi (2.5 km) of a medical responder | all 974 | 0 out of reach | ✅ |
 | Hospital beds (2.4 per 1,000 at peak) | 408 | 664 | ✅ |
 | School places (16% aged 5 to 17, 28 a class) | 25,600 | 26,236 in 937 classrooms | ✅ |
 | Day nursery places (half of the 6% under five) | 4,800 | 4,800 in 400 rooms | ✅ |
 | Deck drone depot with repair bay beside the Core Plaza (canon Sheet S6) | 1 | 1 | ✅ |
-| Pod stops: 1 per 500 × 500 m block pair (canon errata D11) | 547 built cells | 493 have a stop in or within 820 ft (250 m) | ⚠️ |
+| Pod stops: 1 per 500 × 500 m block pair (canon errata D11) | 553 built cells | 499 have a stop in or within 820 ft (250 m) | ⚠️ |
 
 The pod-stop line is reported, not forced: errata D11 was written before the deck was laid out, and most cells without a stop are inside the plant halls, works yards and stores, where crews ride the hall's own carriers and walk to the stop at its door. The working test is the one above it: every workplace door has a pod stop within a 5-minute walk.
 
@@ -42,7 +42,7 @@ The pod-stop line is reported, not forced: errata D11 was written before the dec
 - **Fires and casualties.** 5 emergency posts (a fire appliance, paramedics and fire-and-rescue and medical responder drones); in packed precincts a support room became an in-hall emergency post.
 - **Day nurseries.** Nursery rooms in spare ground-floor flats of the biggest home buildings (400 rooms in all).
 
-Everything added is **proposed** and tagged `city review, 29 Nov 2026`; nothing canon was moved.
+Everything added is tagged `city review, 29 Nov 2026` and is **canon** (Jordan, 29 Nov 2026: "Make everything canon on deck 6 and deck 5").
 
 ## 3. Checks
 
@@ -52,11 +52,12 @@ Everything added is **proposed** and tagged `city review, 29 Nov 2026`; nothing 
 | Fire and rescue | a station within a 4-minute run | 86 fire stations, posts and emergency posts | ✅ |
 | Schools | a primary and secondary school near home | 937 classrooms, 26,236 places for 25,600 children | ✅ |
 | Childcare | day nurseries near home | 4,800 places for 4,800 children | ✅ |
-| Transit | metro and buses within a 5-minute walk | Keelway and cross-line stops (canon), pods from every stop | ✅ |
+| Transit | metro and buses within a 5-minute walk | Keelway and cross-line stops (canon), pods from every stop | ⚠️ |
 | Deliveries | vans and lorries | Hauler drones from the Machina Drone Depot | ✅ |
 
 ## 4. Still open
 
+- Workplaces still missing a need within 1,312 ft (400 m): 1 (Duct House 6).
 - The reach distances (fire 1 mi (1.6 km), medical 1.55 mi (2.5 km)) are the city planner's assumptions; they are not canon.
 - Pod stop density (errata D11) is reported above; whether every 500 × 500 m block pair inside the plant halls needs its own stop is Jordan's call.
 

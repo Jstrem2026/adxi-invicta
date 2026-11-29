@@ -2,9 +2,9 @@
 
 Deck 6 · Waterworks. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**142 buildings, 53,870 rooms.**
+**143 buildings, 53,883 rooms.**
 
-This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
+This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
 ## P1 · Intake Works
 
@@ -14,7 +14,7 @@ Used water arrives from every deck; screening, settling and sludge handling
 
 **What it is for:** Used water from all eight decks arrives here through the risers in the Spine Atrium and is screened for solids before treatment.
 
-94 ft (28.5 m) tall, 2 above deck, 3,489,000 sq ft (324,140 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 3,489,000 sq ft (324,140 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -65,7 +65,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Long settling tanks where solids sink out of the water before it goes on to the Reclamation Halls.
 
-67 ft (20.5 m) tall, 2 above deck, 2,561,400 sq ft (237,960 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 2,561,400 sq ft (237,960 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -108,7 +108,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Turns the settled sludge into dry solids that go to Ferrum and Verdance for reuse.
 
-94 ft (28.5 m) tall, 2 above deck, 1,646,800 sq ft (152,990 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 1,646,800 sq ft (152,990 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -168,7 +168,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Takes grease and oil out of the water from kitchens and workshops.
 
-61 ft (18.5 m) tall, 2 above deck, 801,700 sq ft (74,480 m²) of rooms. Room plan proposed.
+61 ft (18.5 m) tall, 2 above deck, 801,700 sq ft (74,480 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -215,7 +215,7 @@ Floor at 46 ft (14 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Operators watch every incoming main and can divert flow if a deck sends something it shouldn't.
 
-43 ft (13.2 m) tall, 3 above deck, 413,400 sq ft (38,400 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 413,400 sq ft (38,400 m²) of rooms. Room plan canon.
 
 **Look:** A steel-grey control block with a band of lit screens behind its glass.
 
@@ -252,7 +252,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The Intake Works's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 1,035,400 sq ft (96,190 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 1,035,400 sq ft (96,190 m²) of rooms. Room plan canon.
 
 **Look:** A windowless plant hall clad in dark corrugated metal, with a row of round air intakes along the top and a lit yellow plant number at each door.
 
@@ -319,7 +319,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Intake Works: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 412,400 sq ft (38,320 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 412,400 sq ft (38,320 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -361,7 +361,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A tank yard in the Intake Works: open yard of spare settling tanks and pipe stock.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare tanks and pipe stock under floodlights.
 
@@ -380,7 +380,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pump house in the Intake Works that lifts water between the treatment stages.
 
-48 ft (14.5 m) tall, 2 above deck, 6,801,900 sq ft (631,910 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 6,801,900 sq ft (631,910 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -434,7 +434,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Intake Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 807,400 sq ft (75,010 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 807,400 sq ft (75,010 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -489,7 +489,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Intake Works for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 143,200 sq ft (13,310 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 143,200 sq ft (13,310 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -520,7 +520,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A tank yard in the Intake Works: open yard of spare settling tanks and pipe stock.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare tanks and pipe stock under floodlights.
 
@@ -539,7 +539,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pump house in the Intake Works that lifts water between the treatment stages.
 
-48 ft (14.5 m) tall, 2 above deck, 3,161,000 sq ft (293,670 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,161,000 sq ft (293,670 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -593,7 +593,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Intake Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 363,300 sq ft (33,750 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 363,300 sq ft (33,750 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -640,7 +640,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Intake Works for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 4,407,800 sq ft (409,500 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 4,407,800 sq ft (409,500 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -672,7 +672,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A tank yard in the Intake Works: open yard of spare settling tanks and pipe stock.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare tanks and pipe stock under floodlights.
 
@@ -691,7 +691,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pump house in the Intake Works that lifts water between the treatment stages.
 
-48 ft (14.5 m) tall, 2 above deck, 6,912,900 sq ft (642,230 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 6,912,900 sq ft (642,230 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -745,7 +745,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Intake Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 7,115,300 sq ft (661,030 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 7,115,300 sq ft (661,030 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -800,7 +800,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A tank yard in the Intake Works: open yard of spare settling tanks and pipe stock.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare tanks and pipe stock under floodlights.
 
@@ -819,7 +819,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pump house in the Intake Works that lifts water between the treatment stages.
 
-48 ft (14.5 m) tall, 2 above deck, 4,980,100 sq ft (462,670 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 4,980,100 sq ft (462,670 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -873,7 +873,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Intake Works for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 3,601,900 sq ft (334,630 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 3,601,900 sq ft (334,630 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -903,7 +903,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A tank yard in the Intake Works: open yard of spare settling tanks and pipe stock.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of spare tanks and pipe stock under floodlights.
 
@@ -922,7 +922,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pump house in the Intake Works that lifts water between the treatment stages.
 
-48 ft (14.5 m) tall, 2 above deck, 5,167,800 sq ft (480,100 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 5,167,800 sq ft (480,100 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -976,7 +976,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Intake Works: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -997,7 +997,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Intake Works: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -1018,7 +1018,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Intake Works: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -1039,7 +1039,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** An emergency post for Intake Works: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
-36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan canon.
 
 **Look:** A low graphite post with red doors, a white-and-red medical stripe and drone hatches glowing along its roof.
 
@@ -1077,7 +1077,7 @@ Floor at 23 ft (7 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** An emergency post for Intake Works: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
-36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan canon.
 
 **Look:** A compact red-trimmed post with two big appliance doors, a row of roof drone hatches and a lit red and white emergency band.
 
@@ -1111,6 +1111,34 @@ Floor at 23 ft (7 m) above the deck; 13 ft (4 m) floor to floor.
 | Fitness room | 1 | 430 sq ft (40 m²) | Crews keep fit between calls. |
 | Office | 15 | 420 sq ft (39 m²) each | Rotas, reports and inspections. |
 
+### P1-29 · Works Shed 13
+
+**What it is for:** A covered workshop in the Intake Works for smaller jobs that don't need a full hall.
+
+48 ft (14.5 m) tall, 2 above deck, 81,000 sq ft (7,525 m²) of rooms. Room plan canon.
+
+**Look:** A grey works shed with a yellow dock edge.
+
+#### Level 1 to Level 2 · Hall floor (2 identical floors)
+
+Floor at deck level; 33 ft (10 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Work bay 1 | 1 | 6,230 sq ft (579 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 2 | 1 | 6,230 sq ft (579 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 3 | 1 | 6,240 sq ft (579 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 4 | 1 | 6,250 sq ft (581 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 5 | 1 | 6,210 sq ft (577 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 6 | 1 | 6,240 sq ft (580 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 7 | 1 | 6,230 sq ft (579 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 8 | 1 | 6,200 sq ft (576 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 9 | 1 | 6,260 sq ft (582 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 10 | 1 | 6,210 sq ft (577 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 11 | 1 | 6,260 sq ft (581 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 12 | 1 | 6,210 sq ft (577 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 13 | 1 | 6,240 sq ft (580 m²) | A bay with benches, a vice and a small crane. |
+
 ## P2 · Reclamation Halls
 
 Biological and membrane treatment halls along the hull
@@ -1119,7 +1147,7 @@ Biological and membrane treatment halls along the hull
 
 **What it is for:** Tanks where living cultures eat what is left in the water after settling.
 
-80 ft (24.5 m) tall, 2 above deck, 3,718,700 sq ft (345,480 m²) of rooms. Room plan proposed.
+80 ft (24.5 m) tall, 2 above deck, 3,718,700 sq ft (345,480 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -1166,7 +1194,7 @@ Floor at 66 ft (20 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The second bioreactor line, so one can be cleaned while the other runs (canon Q150: no single fault stops a system).
 
-80 ft (24.5 m) tall, 2 above deck, 3,661,700 sq ft (340,180 m²) of rooms. Room plan proposed.
+80 ft (24.5 m) tall, 2 above deck, 3,661,700 sq ft (340,180 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -1213,7 +1241,7 @@ Floor at 66 ft (20 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Fine membranes filter the treated water down to the size of viruses.
 
-94 ft (28.5 m) tall, 2 above deck, 2,834,800 sq ft (263,360 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 2,834,800 sq ft (263,360 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -1260,7 +1288,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** High-pressure membranes take out salts and anything still dissolved.
 
-94 ft (28.5 m) tall, 2 above deck, 2,273,700 sq ft (211,230 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 2,273,700 sq ft (211,230 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -1317,7 +1345,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Concentrates the leftover salts for Ferrum and the Verdance farms.
 
-94 ft (28.5 m) tall, 2 above deck, 1,247,600 sq ft (115,910 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 1,247,600 sq ft (115,910 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -1368,7 +1396,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Operators running the bioreactor and membrane lines.
 
-30 ft (9 m) tall, 2 above deck, 292,300 sq ft (27,150 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 292,300 sq ft (27,150 m²) of rooms. Room plan canon.
 
 **Look:** A steel-grey control block with a band of lit screens behind its glass.
 
@@ -1405,7 +1433,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The Reclamation Halls's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 1,021,500 sq ft (94,900 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 1,021,500 sq ft (94,900 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey block of perforated metal screens, lit from inside at night so the pumps and pipes show through.
 
@@ -1472,7 +1500,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Reclamation Halls: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 416,800 sq ft (38,720 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 416,800 sq ft (38,720 m²) of rooms. Room plan canon.
 
 **Look:** A square tower of ribbed grey panels with a big goods lift door on each side and pipe ducts climbing its walls.
 
@@ -1514,7 +1542,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A pump house in the Reclamation Halls that moves water between the halls.
 
-48 ft (14.5 m) tall, 2 above deck, 6,912,900 sq ft (642,230 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 6,912,900 sq ft (642,230 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -1571,7 +1599,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A membrane yard in the Reclamation Halls: open yard where membrane racks are cleaned and swapped.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of membrane racks being cleaned under floodlights.
 
@@ -1590,7 +1618,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reclamation Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 6,498,300 sq ft (603,710 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 6,498,300 sq ft (603,710 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -1645,7 +1673,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the Reclamation Halls where apprentices learn the plant around them.
 
-33 ft (10.2 m) tall, 2 above deck, 4,551,700 sq ft (422,870 m²) of rooms. Room plan proposed.
+33 ft (10.2 m) tall, 2 above deck, 4,551,700 sq ft (422,870 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -1677,7 +1705,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A pump house in the Reclamation Halls that moves water between the halls.
 
-48 ft (14.5 m) tall, 2 above deck, 3,701,700 sq ft (343,900 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,701,700 sq ft (343,900 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -1731,7 +1759,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A membrane yard in the Reclamation Halls: open yard where membrane racks are cleaned and swapped.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of membrane racks being cleaned under floodlights.
 
@@ -1750,7 +1778,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reclamation Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,161,000 sq ft (293,670 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,161,000 sq ft (293,670 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -1805,7 +1833,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the Reclamation Halls where apprentices learn the plant around them.
 
-33 ft (10.2 m) tall, 2 above deck, 947,400 sq ft (88,020 m²) of rooms. Room plan proposed.
+33 ft (10.2 m) tall, 2 above deck, 947,400 sq ft (88,020 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -1837,7 +1865,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A pump house in the Reclamation Halls that moves water between the halls.
 
-48 ft (14.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -1894,7 +1922,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A membrane yard in the Reclamation Halls: open yard where membrane racks are cleaned and swapped.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of membrane racks being cleaned under floodlights.
 
@@ -1913,7 +1941,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reclamation Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 388,700 sq ft (36,110 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 388,700 sq ft (36,110 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -1958,7 +1986,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the Reclamation Halls where apprentices learn the plant around them.
 
-47 ft (14.4 m) tall, 3 above deck, 6,842,200 sq ft (635,660 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 6,842,200 sq ft (635,660 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -1990,7 +2018,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A pump house in the Reclamation Halls that moves water between the halls.
 
-48 ft (14.5 m) tall, 2 above deck, 1,232,900 sq ft (114,540 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,232,900 sq ft (114,540 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -2044,7 +2072,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A membrane yard in the Reclamation Halls: open yard where membrane racks are cleaned and swapped.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of membrane racks being cleaned under floodlights.
 
@@ -2063,7 +2091,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reclamation Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 6,091,400 sq ft (565,910 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 6,091,400 sq ft (565,910 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -2118,7 +2146,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the Reclamation Halls where apprentices learn the plant around them.
 
-47 ft (14.4 m) tall, 3 above deck, 1,093,500 sq ft (101,590 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 1,093,500 sq ft (101,590 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -2151,7 +2179,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A pump house in the Reclamation Halls that moves water between the halls.
 
-48 ft (14.5 m) tall, 2 above deck, 3,569,900 sq ft (331,660 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,569,900 sq ft (331,660 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -2208,7 +2236,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A membrane yard in the Reclamation Halls: open yard where membrane racks are cleaned and swapped.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of membrane racks being cleaned under floodlights.
 
@@ -2227,7 +2255,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reclamation Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 1,848,700 sq ft (171,750 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,848,700 sq ft (171,750 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -2282,7 +2310,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Classrooms and practice rigs in the Reclamation Halls where apprentices learn the plant around them.
 
-47 ft (14.4 m) tall, 3 above deck, 3,698,200 sq ft (343,580 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 3,698,200 sq ft (343,580 m²) of rooms. Room plan canon.
 
 **Look:** A low training block with practice rigs visible through big windows.
 
@@ -2314,7 +2342,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A pump house in the Reclamation Halls that moves water between the halls.
 
-48 ft (14.5 m) tall, 2 above deck, 2,344,800 sq ft (217,840 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,344,800 sq ft (217,840 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -2368,7 +2396,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A membrane yard in the Reclamation Halls: open yard where membrane racks are cleaned and swapped.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of membrane racks being cleaned under floodlights.
 
@@ -2391,7 +2419,7 @@ Distillation, UV and final purification beside the Keelway
 
 **What it is for:** Vapour distillation for the cleanest water: drinking water and the reactors' coolant make-up.
 
-113 ft (34.5 m) tall, 2 above deck, 2,884,300 sq ft (267,960 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 2,884,300 sq ft (267,960 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -2441,7 +2469,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Ultraviolet light and ozone kill anything left alive before storage.
 
-94 ft (28.5 m) tall, 2 above deck, 1,154,200 sq ft (107,230 m²) of rooms. Room plan proposed.
+94 ft (28.5 m) tall, 2 above deck, 1,154,200 sq ft (107,230 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -2492,7 +2520,7 @@ Floor at 79 ft (24 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Adds back the minerals that make water good to drink.
 
-67 ft (20.5 m) tall, 2 above deck, 959,700 sq ft (89,160 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 959,700 sq ft (89,160 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -2542,7 +2570,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Operators running the final stages.
 
-43 ft (13.2 m) tall, 3 above deck, 392,400 sq ft (36,460 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 392,400 sq ft (36,460 m²) of rooms. Room plan canon.
 
 **Look:** A steel-grey control block with a band of lit screens behind its glass.
 
@@ -2577,7 +2605,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Chemists test samples from every stage and every deck round the clock.
 
-30 ft (9 m) tall, 2 above deck, 719,300 sq ft (66,820 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 719,300 sq ft (66,820 m²) of rooms. Room plan canon.
 
 **Look:** A clean white lab block with fume stacks on the roof.
 
@@ -2610,7 +2638,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Canteen for the purification shifts.
 
-31 ft (9.6 m) tall, 2 above deck, 279,200 sq ft (25,940 m²) of rooms. Room plan proposed.
+31 ft (9.6 m) tall, 2 above deck, 279,200 sq ft (25,940 m²) of rooms. Room plan canon.
 
 **Look:** A long low canteen in orange-trimmed dark panels, with big windows onto a terrace of tables.
 
@@ -2650,7 +2678,7 @@ Floor at 18 ft (5.4 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Purification Halls: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 403,400 sq ft (37,480 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 403,400 sq ft (37,480 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -2692,7 +2720,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A smaller plant hall in the Purification Halls with extra process tanks.
 
-67 ft (20.5 m) tall, 2 above deck, 4,168,900 sq ft (387,300 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 4,168,900 sq ft (387,300 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -2749,7 +2777,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A pump house in the Purification Halls that sends clean water on to the reservoirs.
 
-48 ft (14.5 m) tall, 2 above deck, 6,192,900 sq ft (575,340 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 6,192,900 sq ft (575,340 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -2803,7 +2831,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Purification Halls for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 4,467,600 sq ft (415,050 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 4,467,600 sq ft (415,050 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -2836,7 +2864,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered store in the Purification Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 791,600 sq ft (73,540 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 791,600 sq ft (73,540 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -2888,7 +2916,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A smaller plant hall in the Purification Halls with extra process tanks.
 
-67 ft (20.5 m) tall, 2 above deck, 4,511,800 sq ft (419,160 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 4,511,800 sq ft (419,160 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -2945,7 +2973,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A pump house in the Purification Halls that sends clean water on to the reservoirs.
 
-48 ft (14.5 m) tall, 2 above deck, 4,511,800 sq ft (419,160 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 4,511,800 sq ft (419,160 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -3002,7 +3030,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Purification Halls for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 421,300 sq ft (39,140 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 421,300 sq ft (39,140 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -3033,7 +3061,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered store in the Purification Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 2,660,900 sq ft (247,210 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 2,660,900 sq ft (247,210 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -3087,7 +3115,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A smaller plant hall in the Purification Halls with extra process tanks.
 
-67 ft (20.5 m) tall, 2 above deck, 3,254,800 sq ft (302,380 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 3,254,800 sq ft (302,380 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -3147,7 +3175,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A pump house in the Purification Halls that sends clean water on to the reservoirs.
 
-48 ft (14.5 m) tall, 2 above deck, 2,075,000 sq ft (192,780 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,075,000 sq ft (192,780 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -3201,7 +3229,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Purification Halls for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 1,431,000 sq ft (132,940 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 1,431,000 sq ft (132,940 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -3232,7 +3260,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered store in the Purification Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 317,500 sq ft (29,500 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 317,500 sq ft (29,500 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -3274,7 +3302,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A smaller plant hall in the Purification Halls with extra process tanks.
 
-67 ft (20.5 m) tall, 2 above deck, 3,366,200 sq ft (312,730 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 3,366,200 sq ft (312,730 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -3331,7 +3359,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A pump house in the Purification Halls that sends clean water on to the reservoirs.
 
-48 ft (14.5 m) tall, 2 above deck, 2,146,100 sq ft (199,380 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,146,100 sq ft (199,380 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -3385,7 +3413,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Purification Halls for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 216,700 sq ft (20,140 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 216,700 sq ft (20,140 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -3416,7 +3444,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered store in the Purification Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 3,219,900 sq ft (299,140 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 3,219,900 sq ft (299,140 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -3472,7 +3500,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A smaller plant hall in the Purification Halls with extra process tanks.
 
-67 ft (20.5 m) tall, 2 above deck, 1,265,700 sq ft (117,590 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 1,265,700 sq ft (117,590 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -3523,7 +3551,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A pump house in the Purification Halls that sends clean water on to the reservoirs.
 
-48 ft (14.5 m) tall, 2 above deck, 3,131,500 sq ft (290,930 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,131,500 sq ft (290,930 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -3577,7 +3605,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Purification Halls for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 5,040,400 sq ft (468,270 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 5,040,400 sq ft (468,270 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -3607,7 +3635,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered store in the Purification Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 5,113,800 sq ft (475,090 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 5,113,800 sq ft (475,090 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -3661,7 +3689,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A smaller plant hall in the Purification Halls with extra process tanks.
 
-67 ft (20.5 m) tall, 2 above deck, 5,561,400 sq ft (516,670 m²) of rooms. Room plan proposed.
+67 ft (20.5 m) tall, 2 above deck, 5,561,400 sq ft (516,670 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -3718,7 +3746,7 @@ Floor at 52 ft (16 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A pump house in the Purification Halls that sends clean water on to the reservoirs.
 
-48 ft (14.5 m) tall, 2 above deck, 2,384,300 sq ft (221,510 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,384,300 sq ft (221,510 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -3772,7 +3800,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Purification Halls for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 924,900 sq ft (85,930 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 924,900 sq ft (85,930 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -3810,7 +3838,7 @@ Covered clean-water reservoirs and the main pump station to every deck
 
 **What it is for:** A covered tank of clean drinking water, kept as the ship's day-to-day store.
 
-80 ft (24.5 m) tall, 2 above deck, 2,932,000 sq ft (272,390 m²) of rooms. Room plan proposed.
+80 ft (24.5 m) tall, 2 above deck, 2,932,000 sq ft (272,390 m²) of rooms. Room plan canon.
 
 **Look:** A low covered tank with inspection hatches along its roof.
 
@@ -3847,7 +3875,7 @@ Floor at 66 ft (20 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A second clean-water tank, so either can be emptied for inspection.
 
-80 ft (24.5 m) tall, 2 above deck, 2,438,400 sq ft (226,540 m²) of rooms. Room plan proposed.
+80 ft (24.5 m) tall, 2 above deck, 2,438,400 sq ft (226,540 m²) of rooms. Room plan canon.
 
 **Look:** A low covered tank with inspection hatches along its roof.
 
@@ -3898,7 +3926,7 @@ Floor at 66 ft (20 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Water kept only for fire fighting on Deck 6 and the decks it supplies.
 
-80 ft (24.5 m) tall, 2 above deck, 1,783,200 sq ft (165,670 m²) of rooms. Room plan proposed.
+80 ft (24.5 m) tall, 2 above deck, 1,783,200 sq ft (165,670 m²) of rooms. Room plan canon.
 
 **Look:** A low covered tank with inspection hatches along its roof.
 
@@ -3935,7 +3963,7 @@ Floor at 66 ft (20 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The big pumps that send clean water to every deck up and down the risers in the Spine Atrium.
 
-80 ft (24.5 m) tall, 2 above deck, 2,699,800 sq ft (250,820 m²) of rooms. Room plan proposed.
+80 ft (24.5 m) tall, 2 above deck, 2,699,800 sq ft (250,820 m²) of rooms. Room plan canon.
 
 **Look:** A long plant hall in steel grey with pipes running along its walls and a plume of steam at the roof vents.
 
@@ -3992,7 +4020,7 @@ Floor at 66 ft (20 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Operators balancing water supply across all eight decks.
 
-30 ft (9 m) tall, 2 above deck, 304,800 sq ft (28,310 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 304,800 sq ft (28,310 m²) of rooms. Room plan canon.
 
 **Look:** A steel-grey control block with a band of lit screens behind its glass.
 
@@ -4029,7 +4057,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Reservoir Halls: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 403,400 sq ft (37,480 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 403,400 sq ft (37,480 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -4071,7 +4099,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
 
-48 ft (14.5 m) tall, 2 above deck, 2,146,100 sq ft (199,380 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,146,100 sq ft (199,380 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -4125,7 +4153,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Reservoir Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 2,146,200 sq ft (199,390 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 2,146,200 sq ft (199,390 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -4179,7 +4207,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reservoir Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 1,265,700 sq ft (117,590 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,265,700 sq ft (117,590 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -4234,7 +4262,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
 
-48 ft (14.5 m) tall, 2 above deck, 7,001,000 sq ft (650,410 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 7,001,000 sq ft (650,410 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -4291,7 +4319,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Reservoir Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 4,511,800 sq ft (419,160 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 4,511,800 sq ft (419,160 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -4348,7 +4376,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reservoir Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 6,702,300 sq ft (622,660 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 6,702,300 sq ft (622,660 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -4403,7 +4431,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
 
-48 ft (14.5 m) tall, 2 above deck, 2,660,900 sq ft (247,210 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,660,900 sq ft (247,210 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -4457,7 +4485,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Reservoir Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,223,800 sq ft (113,700 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,223,800 sq ft (113,700 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -4511,7 +4539,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reservoir Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 2,075,100 sq ft (192,790 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,075,100 sq ft (192,790 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -4566,7 +4594,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
 
-48 ft (14.5 m) tall, 2 above deck, 245,400 sq ft (22,790 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 245,400 sq ft (22,790 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -4612,7 +4640,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Reservoir Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 3,113,300 sq ft (289,240 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 3,113,300 sq ft (289,240 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -4666,7 +4694,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reservoir Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,366,200 sq ft (312,730 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,366,200 sq ft (312,730 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -4721,7 +4749,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
 
-48 ft (14.5 m) tall, 2 above deck, 241,200 sq ft (22,410 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 241,200 sq ft (22,410 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -4775,7 +4803,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Reservoir Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 2,146,200 sq ft (199,390 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 2,146,200 sq ft (199,390 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -4829,7 +4857,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reservoir Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,219,900 sq ft (299,140 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,219,900 sq ft (299,140 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -4884,7 +4912,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
 
-48 ft (14.5 m) tall, 2 above deck, 1,265,600 sq ft (117,580 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,265,600 sq ft (117,580 m²) of rooms. Room plan canon.
 
 **Look:** A louvred plant house with pipe bridges.
 
@@ -4938,7 +4966,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Reservoir Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 2,668,500 sq ft (247,910 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 2,668,500 sq ft (247,910 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -4992,7 +5020,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Reservoir Halls for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 509,300 sq ft (47,310 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 509,300 sq ft (47,310 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -5047,7 +5075,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
 
-48 ft (14.5 m) tall, 2 above deck, 1,324,500 sq ft (123,050 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,324,500 sq ft (123,050 m²) of rooms. Room plan canon.
 
 **Look:** A small plant house in grey with yellow doors.
 
@@ -5101,7 +5129,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Reservoir Halls for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,631,400 sq ft (151,560 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,631,400 sq ft (151,560 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -5159,7 +5187,7 @@ Waterworks control centre, labs, training, clinic and homes for shift crews
 
 **What it is for:** The control room for the whole Waterworks: every tank, pump and pipe on screen, and the desk that talks to each deck's water engineers.
 
-43 ft (13.2 m) tall, 3 above deck, 787,300 sq ft (73,140 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 787,300 sq ft (73,140 m²) of rooms. Room plan canon.
 
 **Look:** A tall control block with a glass control floor looking over the plant, lit electric blue at night.
 
@@ -5194,7 +5222,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Chemists who develop treatments and investigate anything unusual in the water.
 
-30 ft (9 m) tall, 2 above deck, 475,100 sq ft (44,140 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 475,100 sq ft (44,140 m²) of rooms. Room plan canon.
 
 **Look:** A clean white lab block with fume stacks on the roof.
 
@@ -5227,7 +5255,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Trains new plant operators and certifies water engineers.
 
-47 ft (14.4 m) tall, 3 above deck, 614,900 sq ft (57,120 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 614,900 sq ft (57,120 m²) of rooms. Room plan canon.
 
 **Look:** A training block with practice rigs behind big windows.
 
@@ -5260,7 +5288,7 @@ Floor at 20 ft (6 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Clinic for the district's workers and their families.
 
-30 ft (9 m) tall, 2 above deck, 253,200 sq ft (23,520 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 253,200 sq ft (23,520 m²) of rooms. Room plan canon.
 
 **Look:** A white clinic with a red edge to its roof and a lit red cross over a glass entrance.
 
@@ -5302,7 +5330,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Fire and rescue for the Waterworks, trained for chemical spills and flooded halls.
 
-51 ft (15.4 m) tall, 3 above deck, 339,600 sq ft (31,550 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 339,600 sq ft (31,550 m²) of rooms. Room plan canon.
 
 **Look:** A compact red-and-graphite station whose bay doors fold up like wings, with the crew floor glazed above.
 
@@ -5357,7 +5385,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Police post for the Waterworks.
 
-28 ft (8.5 m) tall, 2 above deck, 231,500 sq ft (21,500 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 231,500 sq ft (21,500 m²) of rooms. Room plan canon.
 
 **Look:** A small post in dark blue panels with a lit blue lamp over the door.
 
@@ -5390,7 +5418,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** Apartment flats for plant operators who work night shifts in the Waterworks.
 
-36 ft (10.9 m) tall, 3 above deck, 963,600 sq ft (89,520 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 963,600 sq ft (89,520 m²) of rooms. Room plan canon.
 
 **Look:** A crew lodge in steel grey with a lit canteen on the ground floor.
 
@@ -5425,7 +5453,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A grocer, café and everyday shops for the district.
 
-30 ft (9.2 m) tall, 2 above deck, 328,900 sq ft (30,560 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 328,900 sq ft (30,560 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey corner hub in grey and orange under a lit canopy, with a blue police lamp and a red fire bay door.
 
@@ -5468,7 +5496,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The Waterworks Centre's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 922,500 sq ft (85,700 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 922,500 sq ft (85,700 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey block of perforated metal screens, lit from inside at night so the pumps and pipes show through.
 
@@ -5528,7 +5556,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Waterworks Centre: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 511,100 sq ft (47,480 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 511,100 sq ft (47,480 m²) of rooms. Room plan canon.
 
 **Look:** A square tower of ribbed grey panels with a big goods lift door on each side and pipe ducts climbing its walls.
 
@@ -5573,7 +5601,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 1,089,700 sq ft (101,240 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 1,089,700 sq ft (101,240 m²) of rooms. Room plan canon.
 
 **Look:** Flats in steel-grey and white with a blue light strip along each balcony.
 
@@ -5610,7 +5638,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Waterworks Centre: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -5631,7 +5659,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Waterworks Centre, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 401,700 sq ft (37,320 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 401,700 sq ft (37,320 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -5674,7 +5702,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Waterworks Centre for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 372,900 sq ft (34,640 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 372,900 sq ft (34,640 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -5705,7 +5733,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 1,682,200 sq ft (156,280 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 1,682,200 sq ft (156,280 m²) of rooms. Room plan canon.
 
 **Look:** A plain block of flats in grey panels with lit balconies, a short walk from the plant halls.
 
@@ -5739,7 +5767,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Waterworks Centre: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -5760,7 +5788,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Waterworks Centre, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 499,600 sq ft (46,410 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 499,600 sq ft (46,410 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -5803,7 +5831,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Waterworks Centre for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 474,100 sq ft (44,050 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 474,100 sq ft (44,050 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -5834,7 +5862,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
 
-36 ft (10.9 m) tall, 3 above deck, 5,560,100 sq ft (516,550 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 5,560,100 sq ft (516,550 m²) of rooms. Room plan canon.
 
 **Look:** A plain block of flats in grey panels with lit balconies, a short walk from the plant halls.
 
@@ -5867,7 +5895,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Waterworks Centre: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -5889,7 +5917,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Waterworks Centre, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 836,000 sq ft (77,670 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 836,000 sq ft (77,670 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -5932,7 +5960,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Waterworks Centre for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 8,597,100 sq ft (798,700 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 8,597,100 sq ft (798,700 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -5962,7 +5990,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 2,017,900 sq ft (187,470 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 2,017,900 sq ft (187,470 m²) of rooms. Room plan canon.
 
 **Look:** A long block of crew flats over a lit arcade, the pipes of the nearest plant running past at roof level.
 
@@ -5996,7 +6024,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Waterworks Centre: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -6018,7 +6046,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Waterworks Centre, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 2,229,900 sq ft (207,160 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 2,229,900 sq ft (207,160 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -6060,7 +6088,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Waterworks Centre for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 1,620,500 sq ft (150,550 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 1,620,500 sq ft (150,550 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -6091,7 +6119,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 7,162,000 sq ft (665,370 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 7,162,000 sq ft (665,370 m²) of rooms. Room plan canon.
 
 **Look:** Flats in steel-grey and white with a blue light strip along each balcony.
 
@@ -6125,7 +6153,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small park in the Waterworks Centre: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 

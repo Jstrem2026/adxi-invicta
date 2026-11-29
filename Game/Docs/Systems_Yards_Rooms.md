@@ -2,9 +2,9 @@
 
 Deck 6 · Systems Yards. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**143 buildings, 34,649 rooms.**
+**147 buildings, 34,808 rooms.**
 
-This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
+This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
 ## P1 · Yards Gate
 
@@ -14,7 +14,7 @@ Systems Yards Keelway station (F16, canon), crew check-in, clinic, fire and poli
 
 **What it is for:** The Keelway stop for the Systems Yards (canon, moved to F16 when the deck was cut back). Two platforms and crew turnstiles where every shift arrives and leaves.
 
-39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 469,700 sq ft (43,640 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, 1 (station hall and platforms, 39 ft (12 m) clear) and an open forecourt, 469,700 sq ft (43,640 m²) of rooms. Room plan canon.
 
 **Look:** A gunmetal station shed with a long glazed roof over the platforms and a lit name band over the forecourt.
 
@@ -35,7 +35,7 @@ Floor at deck level; 39 ft (12 m) floor to floor.
 
 **What it is for:** The yards' check-in hall: crews badge in, collect the day's work orders and kit, and see which depot, works or store they are posted to.
 
-51 ft (15.4 m) tall, 3 above deck, 871,400 sq ft (80,950 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 871,400 sq ft (80,950 m²) of rooms. Room plan canon.
 
 **Look:** A wide steel-and-glass concourse with glowing work boards above rows of turnstiles.
 
@@ -68,7 +68,7 @@ Floor at 23 ft (7 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Rest rooms and bunks for crews on long shifts and for fitters sent from other decks for a few days.
 
-46 ft (14.1 m) tall, 4 above deck, 1,016,200 sq ft (94,410 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 1,016,200 sq ft (94,410 m²) of rooms. Room plan canon.
 
 **Look:** A crew lodge in steel grey with a lit canteen on the ground floor.
 
@@ -106,7 +106,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A small clinic for the yards: first aid, injuries at work, and health checks for crews who handle heavy plates and machinery.
 
-30 ft (9 m) tall, 2 above deck, 272,000 sq ft (25,270 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 272,000 sq ft (25,270 m²) of rooms. Room plan canon.
 
 **Look:** A white clinic with a red edge to its roof and a lit red cross over a glass entrance.
 
@@ -149,7 +149,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Fire and rescue for the Systems Yards, with crews and fire and rescue drones trained for fires in plant halls and in the service layer below.
 
-51 ft (15.4 m) tall, 3 above deck, 299,100 sq ft (27,790 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 299,100 sq ft (27,790 m²) of rooms. Room plan canon.
 
 **Look:** A long low hall of red-framed glass bay doors under a dark crew block, with a slim drill tower lit red at the top.
 
@@ -204,7 +204,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The yards' police post: site security, stores theft and safety patrols.
 
-28 ft (8.5 m) tall, 2 above deck, 221,700 sq ft (20,600 m²) of rooms. Room plan proposed.
+28 ft (8.5 m) tall, 2 above deck, 221,700 sq ft (20,600 m²) of rooms. Room plan canon.
 
 **Look:** A small post in dark blue panels with a lit blue lamp over the door.
 
@@ -237,7 +237,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A big canteen open round the clock for the yards' three shifts.
 
-31 ft (9.6 m) tall, 2 above deck, 621,800 sq ft (57,770 m²) of rooms. Room plan proposed.
+31 ft (9.6 m) tall, 2 above deck, 621,800 sq ft (57,770 m²) of rooms. Room plan canon.
 
 **Look:** A long low canteen in orange-trimmed dark panels, with big windows onto a terrace of tables.
 
@@ -277,7 +277,7 @@ Floor at 18 ft (5.4 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A garden by the station where crews wait for trains and take their breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A formal garden of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -298,7 +298,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The Yards Gate's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 957,500 sq ft (88,960 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 957,500 sq ft (88,960 m²) of rooms. Room plan canon.
 
 **Look:** A plain louvred box in graphite panels, with yellow service doors and a steam-white plume from its cooling stacks.
 
@@ -362,7 +362,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Yards Gate: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 614,500 sq ft (57,090 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 614,500 sq ft (57,090 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -404,7 +404,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A gate yard in the Yards Gate: parking for crew pods and drone carriers.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew pods and drone carriers under floodlights.
 
@@ -423,7 +423,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 1,083,000 sq ft (100,610 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 1,083,000 sq ft (100,610 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -466,7 +466,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 589,000 sq ft (54,720 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 589,000 sq ft (54,720 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -497,7 +497,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small park in the Yards Gate: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -518,7 +518,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
 
-36 ft (10.9 m) tall, 3 above deck, 932,800 sq ft (86,660 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 932,800 sq ft (86,660 m²) of rooms. Room plan canon.
 
 **Look:** A plain block of flats in grey panels with lit balconies, a short walk from the plant halls.
 
@@ -553,7 +553,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A gate yard in the Yards Gate: parking for crew pods and drone carriers.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew pods and drone carriers under floodlights.
 
@@ -572,7 +572,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 3,123,800 sq ft (290,210 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 3,123,800 sq ft (290,210 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -614,7 +614,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 265,800 sq ft (24,700 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 265,800 sq ft (24,700 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -645,7 +645,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small park in the Yards Gate: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -666,7 +666,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 2,161,600 sq ft (200,820 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 2,161,600 sq ft (200,820 m²) of rooms. Room plan canon.
 
 **Look:** A long block of crew flats over a lit arcade, the pipes of the nearest plant running past at roof level.
 
@@ -700,7 +700,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A gate yard in the Yards Gate: parking for crew pods and drone carriers.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew pods and drone carriers under floodlights.
 
@@ -719,7 +719,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 1,031,300 sq ft (95,810 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 1,031,300 sq ft (95,810 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -762,7 +762,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 6,104,900 sq ft (567,160 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 6,104,900 sq ft (567,160 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -792,7 +792,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small park in the Yards Gate: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -813,7 +813,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
 
-46 ft (14.1 m) tall, 4 above deck, 7,276,800 sq ft (676,030 m²) of rooms. Room plan proposed.
+46 ft (14.1 m) tall, 4 above deck, 7,276,800 sq ft (676,030 m²) of rooms. Room plan canon.
 
 **Look:** A plain block of flats in grey panels with lit balconies, a short walk from the plant halls.
 
@@ -847,7 +847,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A gate yard in the Yards Gate: parking for crew pods and drone carriers.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew pods and drone carriers under floodlights.
 
@@ -866,7 +866,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 319,000 sq ft (29,630 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 319,000 sq ft (29,630 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -909,7 +909,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 1,535,900 sq ft (142,690 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 1,535,900 sq ft (142,690 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -940,7 +940,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small park in the Yards Gate: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -961,7 +961,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
 
-36 ft (10.9 m) tall, 3 above deck, 2,050,800 sq ft (190,530 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 2,050,800 sq ft (190,530 m²) of rooms. Room plan canon.
 
 **Look:** A plain block of flats in grey panels with lit balconies, a short walk from the plant halls.
 
@@ -995,7 +995,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A gate yard in the Yards Gate: parking for crew pods and drone carriers.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew pods and drone carriers under floodlights.
 
@@ -1014,7 +1014,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 595,300 sq ft (55,300 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 595,300 sq ft (55,300 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -1057,7 +1057,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 760,300 sq ft (70,630 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 760,300 sq ft (70,630 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -1088,7 +1088,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small park in the Yards Gate: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1109,7 +1109,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
 
-36 ft (10.9 m) tall, 3 above deck, 5,132,800 sq ft (476,860 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 5,132,800 sq ft (476,860 m²) of rooms. Room plan canon.
 
 **Look:** A long block of crew flats over a lit arcade, the pipes of the nearest plant running past at roof level.
 
@@ -1142,7 +1142,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A gate yard in the Yards Gate: parking for crew pods and drone carriers.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew pods and drone carriers under floodlights.
 
@@ -1161,7 +1161,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
 
-30 ft (9.2 m) tall, 2 above deck, 2,407,100 sq ft (223,620 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 2,407,100 sq ft (223,620 m²) of rooms. Room plan canon.
 
 **Look:** Corner shops in steel and glass with a café terrace under the work lights and a lit pharmacy cross.
 
@@ -1203,7 +1203,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 2,246,200 sq ft (208,680 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 2,246,200 sq ft (208,680 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -1233,7 +1233,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small park in the Yards Gate: lawn, benches and a playground under the work lights.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
 
@@ -1254,7 +1254,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
 
-36 ft (10.9 m) tall, 3 above deck, 4,831,300 sq ft (448,840 m²) of rooms. Room plan proposed.
+36 ft (10.9 m) tall, 3 above deck, 4,831,300 sq ft (448,840 m²) of rooms. Room plan canon.
 
 **Look:** Flats in steel-grey and white with a blue light strip along each balcony.
 
@@ -1288,7 +1288,7 @@ Floor at 15 ft (4.5 m) above the deck; 10 ft (3.2 m) floor to floor.
 
 **What it is for:** A gate yard in the Yards Gate: parking for crew pods and drone carriers.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew pods and drone carriers under floodlights.
 
@@ -1307,7 +1307,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Yards Gate: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -1324,6 +1324,48 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 | Pod lane (open air) | 1 | 4,960 sq ft (461 m²) | The lane where pods pull in, stop at the platform and pull away. |
 | Stop forecourt (open air) | 1 | 4,960 sq ft (461 m²) | Paved ground where workers walk in from the streets and building doors around. |
 
+### P1-43 · Pocket Park 8
+
+**What it is for:** A small park in the Yards Gate: lawn, benches and a playground under the work lights.
+
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
+
+**Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Kiosk | 1 | 1,030 sq ft (96 m²) | Sells drinks, ice cream and snacks. |
+| Toilets | 1 | 1,030 sq ft (96 m²) | Public toilets for garden visitors. |
+| Gardeners' store | 1 | 1,030 sq ft (96 m²) | Tools and mowers for the garden crew. |
+| Lawn (open air) | 1 | 118,300 sq ft (10,990 m²) | Open grass for sitting, picnics and games. |
+| Playground (open air) | 1 | 39,510 sq ft (3,671 m²) | Swings, a slide and a climbing frame. |
+| Paths and benches (open air) | 1 | 39,400 sq ft (3,660 m²) | Paved paths with benches and lamps that lead through the small park. |
+
+### P1-44 · Pocket Park 9
+
+**What it is for:** A small park in the Yards Gate: lawn, benches and a playground under the work lights.
+
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
+
+**Look:** A small park of lawns, shrubs and trees under the deck's white work lights (Machina has no sky ceiling), with grow-lamps over the beds and lamp posts along the paths.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Kiosk | 1 | 1,030 sq ft (96 m²) | Sells drinks, ice cream and snacks. |
+| Toilets | 1 | 1,030 sq ft (96 m²) | Public toilets for garden visitors. |
+| Gardeners' store | 1 | 1,030 sq ft (96 m²) | Tools and mowers for the garden crew. |
+| Lawn (open air) | 1 | 118,300 sq ft (10,990 m²) | Open grass for sitting, picnics and games. |
+| Paths and benches (open air) | 1 | 39,510 sq ft (3,671 m²) | Paved paths with benches and lamps that lead through the small park. |
+| Playground (open air) | 1 | 39,400 sq ft (3,660 m²) | Swings, a slide and a climbing frame. |
+
 ## P2 · Gravity Plate Works
 
 Gravity plate factory halls, test beds, coil works
@@ -1332,7 +1374,7 @@ Gravity plate factory halls, test beds, coil works
 
 **What it is for:** The main gravity plate factory: plates are built here, layer by layer, for decks that need new or spare plates.
 
-146 ft (44.5 m) tall, 2 above deck, 2,634,600 sq ft (244,760 m²) of rooms. Room plan proposed.
+146 ft (44.5 m) tall, 2 above deck, 2,634,600 sq ft (244,760 m²) of rooms. Room plan canon.
 
 **Look:** A vast steel hall with plates moving slowly along lit assembly lines.
 
@@ -1385,7 +1427,7 @@ Floor at 131 ft (40 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Each new or rebuilt plate is run here at full field before it is sent below a deck; inspectors sign off every one.
 
-113 ft (34.5 m) tall, 2 above deck, 2,573,400 sq ft (239,080 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 2,573,400 sq ft (239,080 m²) of rooms. Room plan canon.
 
 **Look:** A shielded hall with heavy doors and a blue glow from the test beds.
 
@@ -1428,7 +1470,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Makes the field coils inside every gravity plate.
 
-74 ft (22.5 m) tall, 2 above deck, 2,345,300 sq ft (217,880 m²) of rooms. Room plan proposed.
+74 ft (22.5 m) tall, 2 above deck, 2,345,300 sq ft (217,880 m²) of rooms. Room plan canon.
 
 **Look:** A long hall of humming winding machines.
 
@@ -1488,7 +1530,7 @@ Floor at 59 ft (18 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Worn plates lifted out of the service layer are stripped and rebuilt here.
 
-113 ft (34.5 m) tall, 2 above deck, 1,116,900 sq ft (103,760 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 1,116,900 sq ft (103,760 m²) of rooms. Room plan canon.
 
 **Look:** A grimy steel hall with plates on stands and sparks from the cutters.
 
@@ -1545,7 +1587,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Builds and repairs the inertial dampers that cancel the ship's acceleration (the plates' second job, canon).
 
-80 ft (24.5 m) tall, 2 above deck, 2,075,100 sq ft (192,790 m²) of rooms. Room plan proposed.
+80 ft (24.5 m) tall, 2 above deck, 2,075,100 sq ft (192,790 m²) of rooms. Room plan canon.
 
 **Look:** A clean grey hall with dampers on test stands.
 
@@ -1604,7 +1646,7 @@ Floor at 66 ft (20 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Finished plates waiting to be fitted, stacked by deck and frame.
 
-113 ft (34.5 m) tall, 2 above deck, 1,715,600 sq ft (159,380 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 1,715,600 sq ft (159,380 m²) of rooms. Room plan canon.
 
 **Look:** A huge windowless store with numbered doors and drones moving along its roof rails.
 
@@ -1665,7 +1707,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Runs the canon safe-mode procedures for local gravity failures (Q151) and trains the crews who carry them out.
 
-43 ft (13.2 m) tall, 3 above deck, 369,200 sq ft (34,300 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 369,200 sq ft (34,300 m²) of rooms. Room plan canon.
 
 **Look:** A steel-grey office with a live gravity map in its lobby window.
 
@@ -1700,7 +1742,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Canteen for the plate works' shifts.
 
-18 ft (5.4 m) tall, 1 above deck, 232,200 sq ft (21,580 m²) of rooms. Room plan proposed.
+18 ft (5.4 m) tall, 1 above deck, 232,200 sq ft (21,580 m²) of rooms. Room plan canon.
 
 **Look:** A long low canteen in orange-trimmed dark panels, with big windows onto a terrace of tables.
 
@@ -1728,7 +1770,7 @@ Floor at deck level; 18 ft (5.4 m) floor to floor.
 
 **What it is for:** The Gravity Plate Works's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 1,021,500 sq ft (94,900 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 1,021,500 sq ft (94,900 m²) of rooms. Room plan canon.
 
 **Look:** A low ribbed shed with yellow-striped roller doors, a bank of grey transformers behind a mesh fence and pipe bridges running to the street.
 
@@ -1795,7 +1837,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Gravity Plate Works: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 433,000 sq ft (40,230 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 433,000 sq ft (40,230 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -1837,7 +1879,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A plate yard in the Gravity Plate Works: open yard where plates are moved by heavy-lift drones between the halls.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of gravity plates waiting for transport under floodlights.
 
@@ -1856,7 +1898,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Gravity Plate Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,366,200 sq ft (312,730 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,366,200 sq ft (312,730 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -1914,7 +1956,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Gravity Plate Works for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 6,801,900 sq ft (631,910 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 6,801,900 sq ft (631,910 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -1968,7 +2010,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Gravity Plate Works for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 1,978,200 sq ft (183,780 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 1,978,200 sq ft (183,780 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -1999,7 +2041,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A plate yard in the Gravity Plate Works: open yard where plates are moved by heavy-lift drones between the halls.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of gravity plates waiting for transport under floodlights.
 
@@ -2018,7 +2060,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Gravity Plate Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,254,800 sq ft (302,380 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,254,800 sq ft (302,380 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -2076,7 +2118,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Gravity Plate Works for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 3,161,000 sq ft (293,670 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 3,161,000 sq ft (293,670 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -2130,7 +2172,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Gravity Plate Works for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 1,338,800 sq ft (124,380 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 1,338,800 sq ft (124,380 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -2161,7 +2203,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A plate yard in the Gravity Plate Works: open yard where plates are moved by heavy-lift drones between the halls.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of gravity plates waiting for transport under floodlights.
 
@@ -2180,7 +2222,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Gravity Plate Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -2238,7 +2280,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Gravity Plate Works for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 366,800 sq ft (34,080 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 366,800 sq ft (34,080 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -2282,7 +2324,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Gravity Plate Works for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 3,221,300 sq ft (299,270 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 3,221,300 sq ft (299,270 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -2312,7 +2354,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A plate yard in the Gravity Plate Works: open yard where plates are moved by heavy-lift drones between the halls.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of gravity plates waiting for transport under floodlights.
 
@@ -2331,7 +2373,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Gravity Plate Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 256,700 sq ft (23,850 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 256,700 sq ft (23,850 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -2376,7 +2418,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Gravity Plate Works for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -2430,7 +2472,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Gravity Plate Works for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 2,978,200 sq ft (276,690 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 2,978,200 sq ft (276,690 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -2460,7 +2502,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A plate yard in the Gravity Plate Works: open yard where plates are moved by heavy-lift drones between the halls.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of gravity plates waiting for transport under floodlights.
 
@@ -2479,7 +2521,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Gravity Plate Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,278,200 sq ft (304,560 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,278,200 sq ft (304,560 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -2537,7 +2579,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Gravity Plate Works for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 2,563,100 sq ft (238,120 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 2,563,100 sq ft (238,120 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -2591,7 +2633,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Gravity Plate Works for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 1,059,800 sq ft (98,460 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 1,059,800 sq ft (98,460 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -2622,7 +2664,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A plate yard in the Gravity Plate Works: open yard where plates are moved by heavy-lift drones between the halls.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of gravity plates waiting for transport under floodlights.
 
@@ -2641,7 +2683,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Gravity Plate Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,999,700 sq ft (371,590 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,999,700 sq ft (371,590 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -2696,7 +2738,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Gravity Plate Works for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,332,000 sq ft (123,750 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,332,000 sq ft (123,750 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -2750,7 +2792,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Gravity Plate Works for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 2,939,200 sq ft (273,060 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 2,939,200 sq ft (273,060 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -2781,7 +2823,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A plate yard in the Gravity Plate Works: open yard where plates are moved by heavy-lift drones between the halls.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of gravity plates waiting for transport under floodlights.
 
@@ -2800,7 +2842,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Gravity Plate Works for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 2,487,600 sq ft (231,110 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,487,600 sq ft (231,110 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -2855,7 +2897,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered store in the Gravity Plate Works for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,468,000 sq ft (136,380 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,468,000 sq ft (136,380 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -2909,7 +2951,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Gravity Plate Works for the engineers and planners who design changes and keep the records for the plants around them.
 
-57 ft (17.4 m) tall, 4 above deck, 1,488,800 sq ft (138,310 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 1,488,800 sq ft (138,310 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -2940,7 +2982,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A plate yard in the Gravity Plate Works: open yard where plates are moved by heavy-lift drones between the halls.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of gravity plates waiting for transport under floodlights.
 
@@ -2955,6 +2997,57 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 | Crane lane (open air) | 1 | 442,000 sq ft (41,060 m²) | A lane for mobile cranes and heavy-lift drones. |
 | Access lane (open air) | 1 | 442,500 sq ft (41,110 m²) | The lane in from the street. |
 
+### P2-40 · Works Shed 12
+
+**What it is for:** A covered workshop in the Gravity Plate Works for smaller jobs that don't need a full hall.
+
+48 ft (14.5 m) tall, 2 above deck, 240,100 sq ft (22,300 m²) of rooms. Room plan canon.
+
+**Look:** A grey works shed with a yellow dock edge.
+
+#### Level 1 · Hall floor
+
+Floor at deck level; 33 ft (10 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Work bay 1 | 1 | 10,380 sq ft (964 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 2 | 1 | 10,390 sq ft (966 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 3 | 1 | 10,380 sq ft (965 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 4 | 1 | 10,420 sq ft (968 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 5 | 1 | 10,360 sq ft (963 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 6 | 1 | 10,410 sq ft (967 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 7 | 1 | 10,400 sq ft (966 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 8 | 1 | 10,350 sq ft (962 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 9 | 1 | 10,410 sq ft (967 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 10 | 1 | 10,360 sq ft (963 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 11 | 1 | 10,400 sq ft (967 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 12 | 1 | 10,380 sq ft (964 m²) | A bay with benches, a vice and a small crane. |
+| Tool crib | 1 | 640 sq ft (60 m²) | Tools signed out to fitters. |
+| Locker room | 1 | 970 sq ft (90 m²) | Lockers and changing benches for staff arriving for their shift. |
+| Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
+| Bench room | 35 | 1,580 sq ft (147 m²) each | Benches. |
+
+#### Level 2 · Gallery floor
+
+Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Work bay 1 | 1 | 10,380 sq ft (964 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 2 | 1 | 10,390 sq ft (966 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 3 | 1 | 10,380 sq ft (965 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 4 | 1 | 10,420 sq ft (968 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 5 | 1 | 10,360 sq ft (963 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 6 | 1 | 10,410 sq ft (967 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 7 | 1 | 10,400 sq ft (966 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 8 | 1 | 10,350 sq ft (962 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 9 | 1 | 10,410 sq ft (967 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 10 | 1 | 10,360 sq ft (963 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 11 | 1 | 10,400 sq ft (967 m²) | A bay with benches, a vice and a small crane. |
+| Work bay 12 | 1 | 10,380 sq ft (964 m²) | A bay with benches, a vice and a small crane. |
+| Mezzanine store | 28 | 2,060 sq ft (191 m²) each | Light parts. |
+
 ## P3 · Maintenance Depots
 
 Depots that send maintenance crews and drones ship-wide, along the Keelway
@@ -2963,7 +3056,7 @@ Depots that send maintenance crews and drones ship-wide, along the Keelway
 
 **What it is for:** The main depot that plans and sends maintenance crews to every deck, with the job boards for the whole ship.
 
-54 ft (16.5 m) tall, 2 above deck, 2,451,200 sq ft (227,730 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 2,451,200 sq ft (227,730 m²) of rooms. Room plan canon.
 
 **Look:** A long depot with numbered crew bays and a giant lit job board in its lobby.
 
@@ -3021,7 +3114,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Home base for Machina's systems technician drones (canon type): charging racks, repair benches and the dispatch desk that sends them out.
 
-62 ft (19 m) tall, 2 above deck, 1,064,000 sq ft (98,850 m²) of rooms. Room plan proposed.
+62 ft (19 m) tall, 2 above deck, 1,064,000 sq ft (98,850 m²) of rooms. Room plan canon.
 
 **Look:** A long yellow-trimmed hall with a roof of drone hatches that open in rows, and a glass control gallery along one side.
 
@@ -3067,7 +3160,7 @@ Floor at 46 ft (14 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** Base for the hull crawler drones (canon type) that inspect the Void Ore hull (Q153), with their charging bays and inspection data room.
 
-62 ft (19 m) tall, 2 above deck, 922,800 sq ft (85,730 m²) of rooms. Room plan proposed.
+62 ft (19 m) tall, 2 above deck, 922,800 sq ft (85,730 m²) of rooms. Room plan canon.
 
 **Look:** A long yellow-trimmed hall with a roof of drone hatches that open in rows, and a glass control gallery along one side.
 
@@ -3116,7 +3209,7 @@ Floor at 46 ft (14 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** Pipe, valve and cable stock and the crews who replace them in the service layer.
 
-113 ft (34.5 m) tall, 2 above deck, 1,026,800 sq ft (95,390 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 1,026,800 sq ft (95,390 m²) of rooms. Room plan canon.
 
 **Look:** A huge windowless store with numbered doors and drones moving along its roof rails.
 
@@ -3174,7 +3267,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Crews who keep the deck's lifts, pressure doors and atrium shutters working.
 
-48 ft (14.5 m) tall, 2 above deck, 716,400 sq ft (66,560 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 716,400 sq ft (66,560 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -3229,7 +3322,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Benches and machine tools for repairs that are easier to bring back than to do on site.
 
-48 ft (14.5 m) tall, 2 above deck, 1,064,000 sq ft (98,850 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,064,000 sq ft (98,850 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -3284,7 +3377,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Ship inspectors who certify repairs, plates and lifts before they go back into service.
 
-43 ft (13.2 m) tall, 3 above deck, 461,000 sq ft (42,830 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 461,000 sq ft (42,830 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -3315,7 +3408,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Maintenance Depots: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 557,300 sq ft (51,780 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 557,300 sq ft (51,780 m²) of rooms. Room plan canon.
 
 **Look:** A low hangar-like headhouse over the shaft, with a yellow-and-black striped lift gate and a loading bay for trucks.
 
@@ -3357,7 +3450,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A depot yard in the Maintenance Depots: open yard for crew vehicles and drone carriers.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew vehicles and drone carriers under floodlights.
 
@@ -3376,7 +3469,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Maintenance Depots for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 9,191,400 sq ft (853,910 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 9,191,400 sq ft (853,910 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -3434,7 +3527,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Maintenance Depots for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 772,200 sq ft (71,740 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 772,200 sq ft (71,740 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -3465,7 +3558,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered store in the Maintenance Depots for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,008,900 sq ft (93,730 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,008,900 sq ft (93,730 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -3519,7 +3612,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A depot yard in the Maintenance Depots: open yard for crew vehicles and drone carriers.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew vehicles and drone carriers under floodlights.
 
@@ -3538,7 +3631,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Maintenance Depots for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 1,193,800 sq ft (110,910 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,193,800 sq ft (110,910 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -3596,7 +3689,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Maintenance Depots for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 248,000 sq ft (23,040 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 248,000 sq ft (23,040 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -3632,7 +3725,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered store in the Maintenance Depots for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 3,999,700 sq ft (371,590 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 3,999,700 sq ft (371,590 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -3686,7 +3779,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A depot yard in the Maintenance Depots: open yard for crew vehicles and drone carriers.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew vehicles and drone carriers under floodlights.
 
@@ -3705,7 +3798,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Maintenance Depots for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,311,100 sq ft (307,610 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,311,100 sq ft (307,610 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -3760,7 +3853,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Maintenance Depots for the engineers and planners who design changes and keep the records for the plants around them.
 
-30 ft (9 m) tall, 2 above deck, 4,902,400 sq ft (455,440 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 4,902,400 sq ft (455,440 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -3790,7 +3883,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered store in the Maintenance Depots for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 7,001,400 sq ft (650,450 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 7,001,400 sq ft (650,450 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -3844,7 +3937,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A depot yard in the Maintenance Depots: open yard for crew vehicles and drone carriers.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crew vehicles and drone carriers under floodlights.
 
@@ -3863,7 +3956,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered workshop in the Maintenance Depots for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,311,100 sq ft (307,610 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,311,100 sq ft (307,610 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -3918,7 +4011,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Offices in the Maintenance Depots for the engineers and planners who design changes and keep the records for the plants around them.
 
-43 ft (13.2 m) tall, 3 above deck, 1,380,100 sq ft (128,220 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 1,380,100 sq ft (128,220 m²) of rooms. Room plan canon.
 
 **Look:** A plain office block in steel grey with a band of windows on each floor.
 
@@ -3949,7 +4042,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A covered store in the Maintenance Depots for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 450,000 sq ft (41,810 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 450,000 sq ft (41,810 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -3999,7 +4092,7 @@ Strategic stores of spare systems and components (canon Q128)
 
 **What it is for:** Spare systems kept for the whole ship (canon Q128): pumps, fans, valves and transformers on racks to the roof, picked by drones.
 
-113 ft (34.5 m) tall, 2 above deck, 3,366,200 sq ft (312,730 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 3,366,200 sq ft (312,730 m²) of rooms. Room plan canon.
 
 **Look:** A huge windowless store with numbered doors and drones moving along its roof rails.
 
@@ -4057,7 +4150,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Spare control units, sensors and cable drums, kept dry and logged by serial number.
 
-113 ft (34.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan canon.
 
 **Look:** A huge windowless store with numbered doors and drones moving along its roof rails.
 
@@ -4118,7 +4211,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The biggest spares: reactor pumps, coolant heat exchangers and spare gravity plates.
 
-113 ft (34.5 m) tall, 2 above deck, 2,912,300 sq ft (270,560 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 2,912,300 sq ft (270,560 m²) of rooms. Room plan canon.
 
 **Look:** A huge windowless store with numbered doors and drones moving along its roof rails.
 
@@ -4166,7 +4259,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Small components sorted into bins and drawers for the depots and workshops.
 
-54 ft (16.5 m) tall, 2 above deck, 1,296,200 sq ft (120,420 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,296,200 sq ft (120,420 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -4220,7 +4313,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Emergency supplies for the ship (canon Q128): shelter kits, air candles, water purifiers and repair kits.
 
-113 ft (34.5 m) tall, 2 above deck, 1,247,600 sq ft (115,910 m²) of rooms. Room plan proposed.
+113 ft (34.5 m) tall, 2 above deck, 1,247,600 sq ft (115,910 m²) of rooms. Room plan canon.
 
 **Look:** A huge windowless store with numbered doors and drones moving along its roof rails.
 
@@ -4278,7 +4371,7 @@ Floor at 98 ft (30 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Keeps the stock list for every store and decides what to reorder from Ferrum.
 
-43 ft (13.2 m) tall, 3 above deck, 457,100 sq ft (42,460 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 457,100 sq ft (42,460 m²) of rooms. Room plan canon.
 
 **Look:** A small office block beside the stores.
 
@@ -4315,7 +4408,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Orders parts made in Ferrum (canon Q161: Ferrum makes, Machina installs and certifies).
 
-57 ft (17.4 m) tall, 4 above deck, 493,300 sq ft (45,830 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 493,300 sq ft (45,830 m²) of rooms. Room plan canon.
 
 **Look:** An office block with a glazed stair tower and the Machina gear crest over the door.
 
@@ -4346,7 +4439,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The Spare Systems Stores's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 991,300 sq ft (92,090 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 991,300 sq ft (92,090 m²) of rooms. Room plan canon.
 
 **Look:** A windowless plant hall clad in dark corrugated metal, with a row of round air intakes along the top and a lit yellow plant number at each door.
 
@@ -4408,7 +4501,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The way down to the 60 m service layer under the Spare Systems Stores: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 376,200 sq ft (34,950 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 376,200 sq ft (34,950 m²) of rooms. Room plan canon.
 
 **Look:** A square tower of ribbed grey panels with a big goods lift door on each side and pipe ducts climbing its walls.
 
@@ -4450,7 +4543,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A stores yard in the Spare Systems Stores: open stacking yard for crated spares.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crated spares under floodlights.
 
@@ -4469,7 +4562,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Spare Systems Stores for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 471,200 sq ft (43,770 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 471,200 sq ft (43,770 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -4523,7 +4616,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Spare Systems Stores for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 7,001,000 sq ft (650,410 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 7,001,000 sq ft (650,410 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -4578,7 +4671,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A stores yard in the Spare Systems Stores: open stacking yard for crated spares.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crated spares under floodlights.
 
@@ -4597,7 +4690,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Spare Systems Stores for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 3,708,700 sq ft (344,550 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 3,708,700 sq ft (344,550 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -4651,7 +4744,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Spare Systems Stores for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 450,100 sq ft (41,810 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 450,100 sq ft (41,810 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -4702,7 +4795,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A stores yard in the Spare Systems Stores: open stacking yard for crated spares.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crated spares under floodlights.
 
@@ -4721,7 +4814,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Spare Systems Stores for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 6,801,900 sq ft (631,910 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 6,801,900 sq ft (631,910 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -4778,7 +4871,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Spare Systems Stores for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 2,075,100 sq ft (192,790 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,075,100 sq ft (192,790 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -4836,7 +4929,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A stores yard in the Spare Systems Stores: open stacking yard for crated spares.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crated spares under floodlights.
 
@@ -4855,7 +4948,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Spare Systems Stores for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 265,300 sq ft (24,650 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 265,300 sq ft (24,650 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -4895,7 +4988,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Spare Systems Stores for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 1,715,600 sq ft (159,380 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 1,715,600 sq ft (159,380 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -4950,7 +5043,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A stores yard in the Spare Systems Stores: open stacking yard for crated spares.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crated spares under floodlights.
 
@@ -4969,7 +5062,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Spare Systems Stores for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 366,800 sq ft (34,080 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 366,800 sq ft (34,080 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -5013,7 +5106,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Spare Systems Stores for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,269,200 sq ft (303,720 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -5068,7 +5161,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A stores yard in the Spare Systems Stores: open stacking yard for crated spares.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crated spares under floodlights.
 
@@ -5087,7 +5180,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Spare Systems Stores for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 3,999,700 sq ft (371,590 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 3,999,700 sq ft (371,590 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -5141,7 +5234,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Spare Systems Stores for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,884,400 sq ft (360,870 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,884,400 sq ft (360,870 m²) of rooms. Room plan canon.
 
 **Look:** A grey works shed with a yellow dock edge.
 
@@ -5199,7 +5292,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A stores yard in the Spare Systems Stores: open stacking yard for crated spares.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crated spares under floodlights.
 
@@ -5218,7 +5311,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Spare Systems Stores for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 2,563,100 sq ft (238,120 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 2,563,100 sq ft (238,120 m²) of rooms. Room plan canon.
 
 **Look:** A store shed with lit bay numbers.
 
@@ -5275,7 +5368,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Spare Systems Stores for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 3,278,100 sq ft (304,550 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 3,278,100 sq ft (304,550 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -5330,7 +5423,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A stores yard in the Spare Systems Stores: open stacking yard for crated spares.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crated spares under floodlights.
 
@@ -5349,7 +5442,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Spare Systems Stores for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 462,500 sq ft (42,970 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 462,500 sq ft (42,970 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -5399,7 +5492,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Spare Systems Stores for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 4,723,900 sq ft (438,860 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 4,723,900 sq ft (438,860 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -5454,7 +5547,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A stores yard in the Spare Systems Stores: open stacking yard for crated spares.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crated spares under floodlights.
 
@@ -5473,7 +5566,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Spare Systems Stores for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 1,375,100 sq ft (127,750 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 1,375,100 sq ft (127,750 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -5527,7 +5620,7 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A covered workshop in the Spare Systems Stores for smaller jobs that don't need a full hall.
 
-48 ft (14.5 m) tall, 2 above deck, 2,487,600 sq ft (231,110 m²) of rooms. Room plan proposed.
+48 ft (14.5 m) tall, 2 above deck, 2,487,600 sq ft (231,110 m²) of rooms. Room plan canon.
 
 **Look:** A plain steel shed with roller doors.
 
@@ -5582,7 +5675,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A stores yard in the Spare Systems Stores: open stacking yard for crated spares.
 
-26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan proposed.
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
 
 **Look:** An open yard of crated spares under floodlights.
 
@@ -5601,7 +5694,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A covered store in the Spare Systems Stores for parts and tools in daily use.
 
-54 ft (16.5 m) tall, 2 above deck, 3,175,400 sq ft (295,000 m²) of rooms. Room plan proposed.
+54 ft (16.5 m) tall, 2 above deck, 3,175,400 sq ft (295,000 m²) of rooms. Room plan canon.
 
 **Look:** A plain grey store with roller doors.
 
@@ -5650,3 +5743,49 @@ Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
 | Rack bay 13 | 1 | 211,500 sq ft (19,650 m²) | A bay of racks to the roof. |
 | Rack bay 14 | 1 | 211,000 sq ft (19,600 m²) | A bay of racks to the roof. |
 | Mezzanine store | 64 | 1,710 sq ft (159 m²) each | Light parts. |
+
+### P4-39 · Parts Store 11
+
+**What it is for:** A covered store in the Spare Systems Stores for parts and tools in daily use.
+
+54 ft (16.5 m) tall, 2 above deck, 242,700 sq ft (22,550 m²) of rooms. Room plan canon.
+
+**Look:** A plain grey store with roller doors.
+
+#### Level 1 · Hall floor
+
+Floor at deck level; 39 ft (12 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Rack bay 1 | 1 | 12,440 sq ft (1,155 m²) | A bay of racks to the roof. |
+| Rack bay 2 | 1 | 12,460 sq ft (1,158 m²) | A bay of racks to the roof. |
+| Rack bay 3 | 1 | 12,460 sq ft (1,158 m²) | A bay of racks to the roof. |
+| Rack bay 4 | 1 | 12,520 sq ft (1,163 m²) | A bay of racks to the roof. |
+| Rack bay 5 | 1 | 12,470 sq ft (1,158 m²) | A bay of racks to the roof. |
+| Rack bay 6 | 1 | 12,480 sq ft (1,159 m²) | A bay of racks to the roof. |
+| Rack bay 7 | 1 | 12,390 sq ft (1,151 m²) | A bay of racks to the roof. |
+| Rack bay 8 | 1 | 12,510 sq ft (1,162 m²) | A bay of racks to the roof. |
+| Rack bay 9 | 1 | 12,460 sq ft (1,157 m²) | A bay of racks to the roof. |
+| Rack bay 10 | 1 | 12,460 sq ft (1,158 m²) | A bay of racks to the roof. |
+| Issue counter | 1 | 640 sq ft (60 m²) | Parts are signed out. |
+| Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
+| Small parts cage | 35 | 1,650 sq ft (153 m²) each | Small parts. |
+
+#### Level 2 · Gallery floor
+
+Floor at 39 ft (12 m) above the deck; 15 ft (4.5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Rack bay 1 | 1 | 12,440 sq ft (1,155 m²) | A bay of racks to the roof. |
+| Rack bay 2 | 1 | 12,460 sq ft (1,158 m²) | A bay of racks to the roof. |
+| Rack bay 3 | 1 | 12,460 sq ft (1,158 m²) | A bay of racks to the roof. |
+| Rack bay 4 | 1 | 12,520 sq ft (1,163 m²) | A bay of racks to the roof. |
+| Rack bay 5 | 1 | 12,470 sq ft (1,158 m²) | A bay of racks to the roof. |
+| Rack bay 6 | 1 | 12,480 sq ft (1,159 m²) | A bay of racks to the roof. |
+| Rack bay 7 | 1 | 12,390 sq ft (1,151 m²) | A bay of racks to the roof. |
+| Rack bay 8 | 1 | 12,510 sq ft (1,162 m²) | A bay of racks to the roof. |
+| Rack bay 9 | 1 | 12,460 sq ft (1,157 m²) | A bay of racks to the roof. |
+| Rack bay 10 | 1 | 12,460 sq ft (1,158 m²) | A bay of racks to the roof. |
+| Mezzanine store | 28 | 2,110 sq ft (196 m²) each | Light parts. |

@@ -1,10 +1,10 @@
-# Waterworks — Precinct Plans (⏳ proposed, 29 Nov 2026, awaiting Jordan)
+# Waterworks — Precinct Plans (✅ canon, approved by Jordan 29 Nov 2026)
 
 Laid out 29 Nov 2026 (Jordan: "Lets build deck 6") following the Deck 5 pattern. The Waterworks fill the port side of Deck 6 (Machina) forward, F25 to F40, from the hull to just starboard of the Keelway. Canon (Sheet S6): water reclamation for the whole ship, 15.4 sq mi (40.0 km²), 20,000 people (water engineers, chemists, plant operators), centre address D6-F33-G. The ship carries about 273,000 m³ of water outside the Glass Lakes (bible); the Waterworks clean and return it. The Keelway stop named Waterworks is at F46, beside Grid Control (canon). Everything here is a proposal unless marked canon. Plans are true top views: **bow right, port up**.
 
 Layout rule: used water comes in at the bow end (Intake Works), is cleaned in the Reclamation Halls along the hull, purified and tested in the halls along the Keelway, stored in the Reservoir Halls, and sent out to every deck through the Spine Atrium. The Waterworks Centre at the stern end holds control, labs and homes for shift crews.
 
-Common sizes (proposed, as on Deck 5): main roads 131 ft (40 m), streets 98 ft (30 m), the Keelway corridor 197 ft (60 m). Every building is kept 98 ft (30 m) clear of the streets, so no block edge ever cuts a building. Buildings follow their blocks and take a shape that suits their use. Deck 6 has no sky ceiling (canon): its 1,247 ft (380 m) of height is lit by work light. No stairs between decks (canon): deck-to-deck travel is by the Spine Atrium's lifts and pads.
+Common sizes (canon, as on Deck 5): main roads 131 ft (40 m), streets 98 ft (30 m), the Keelway corridor 197 ft (60 m). Every building is kept 98 ft (30 m) clear of the streets, so no block edge ever cuts a building. Buildings follow their blocks and take a shape that suits their use. Deck 6 has no sky ceiling (canon): its 1,247 ft (380 m) of height is lit by work light. No stairs between decks (canon): deck-to-deck travel is by the Spine Atrium's lifts and pads.
 
 ## Layout
 
@@ -20,7 +20,7 @@ Total 15.44 sq mi (40.00 km²).
 
 ## P1 · Intake Works — F25 to F32, lanes A–G
 
-11,203 × 8,666 ft (3.41 × 2.64 km), 3.02 sq mi (7.81 km²). Where the ship's used water arrives from every deck, is screened and settled. Status: proposed.
+11,203 × 8,666 ft (3.41 × 2.64 km), 3.02 sq mi (7.81 km²). Where the ship's used water arrives from every deck, is screened and settled. Status: canon.
 
 Streets: Intake Road, 131 ft (40 m); F29 Street, 98 ft (30 m).
 
@@ -54,10 +54,11 @@ Streets: Intake Road, 131 ft (40 m); F29 Street, 98 ft (30 m).
 | Intake Works Pod Stop 3 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F3P1B3A3 |
 | Intake Works Emergency Post 1 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) | D6F3P1B3A4 |
 | Intake Works Emergency Post 2 | 131 × 210 ft (40 × 64 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) | D6F3P1B3A5 |
+| Works Shed 13 | 886 × 184 ft (270 × 56 m) | **Proposed** by the systems build · covered workshop (fills empty D6-F27-C, Jordan, 29 Nov 2026) | D6F3P1B4A1 |
 
 ## P2 · Reclamation Halls — F32 to F40, lanes A–G
 
-12,679 × 10,190 ft (3.86 × 3.11 km), 4.43 sq mi (11.48 km²). The long treatment halls along the port hull, where the water is cleaned by bioreactors and membranes. Status: proposed.
+12,679 × 10,190 ft (3.86 × 3.11 km), 4.43 sq mi (11.48 km²). The long treatment halls along the port hull, where the water is cleaned by bioreactors and membranes. Status: canon.
 
 Streets: Reclamation Road, 131 ft (40 m); F36 Street, 98 ft (30 m).
 
@@ -96,7 +97,7 @@ Streets: Reclamation Road, 131 ft (40 m); F36 Street, 98 ft (30 m).
 
 ## P3 · Purification Halls — F25 to F31, lanes H–M
 
-9,563 × 9,331 ft (2.91 × 2.84 km), 3.20 sq mi (8.29 km²). The last stages: distillation, UV and mineral balancing, so the water leaving is fit to drink. Status: proposed.
+9,563 × 9,331 ft (2.91 × 2.84 km), 3.20 sq mi (8.29 km²). The last stages: distillation, UV and mineral balancing, so the water leaving is fit to drink. Status: canon.
 
 Streets: Keelway, 197 ft (60 m); F29 Street, 98 ft (30 m).
 
@@ -135,7 +136,7 @@ Streets: Keelway, 197 ft (60 m); F29 Street, 98 ft (30 m).
 
 ## P4 · Reservoir Halls — F31 to F36, lanes H–M
 
-8,202 × 9,331 ft (2.50 × 2.84 km), 2.75 sq mi (7.11 km²). Covered reservoirs of clean water, and the pump station that sends it to every deck through the Spine Atrium. Status: proposed.
+8,202 × 9,331 ft (2.50 × 2.84 km), 2.75 sq mi (7.11 km²). Covered reservoirs of clean water, and the pump station that sends it to every deck through the Spine Atrium. Status: canon.
 
 Streets: Keelway, 197 ft (60 m); F34 Street, 98 ft (30 m).
 
@@ -170,7 +171,7 @@ Streets: Keelway, 197 ft (60 m); F34 Street, 98 ft (30 m).
 
 ## P5 · Waterworks Centre — F36 to F40, lanes H–M
 
-6,118 × 9,331 ft (1.86 × 2.84 km), 2.05 sq mi (5.30 km²). The heart of the Waterworks: control centre, chemists' labs, the training school and homes for shift crews. Status: proposed.
+6,118 × 9,331 ft (1.86 × 2.84 km), 2.05 sq mi (5.30 km²). The heart of the Waterworks: control centre, chemists' labs, the training school and homes for shift crews. Status: canon.
 
 Streets: Keelway, 197 ft (60 m); Centre Road, 98 ft (30 m).
 
@@ -240,6 +241,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P1-26 Intake Works Pod Stop 3**: A pod stop for the workplaces of Intake Works: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 - **P1-27 Intake Works Emergency Post 1**: An emergency post for Intake Works: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 - **P1-28 Intake Works Emergency Post 2**: An emergency post for Intake Works: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
+- **P1-29 Works Shed 13**: A covered workshop in the Intake Works for smaller jobs that don't need a full hall.
 
 ### P2 Reclamation Halls
 

@@ -1,10 +1,10 @@
-# Reactor Halls — Precinct Plans (⏳ proposed, 29 Nov 2026, awaiting Jordan)
+# Reactor Halls — Precinct Plans (✅ canon, approved by Jordan 29 Nov 2026)
 
 Laid out 29 Nov 2026 (Jordan: "Lets build deck 6") following the Deck 5 pattern. The Reactor Halls are the stern of Deck 6 (Machina) on the port side, F51 to the stern wall, from the hull to 1.28 mi (2.06 km) starboard of the Keelway. Canon (Sheet S6 and the bible): the Void Reactor (everyday power, about 150 GW), the Fusion Reactor's six Sovereign-class cores (15 TW for battle and backup; any four can run the ship) and the Dark Matter Drive (feeds the five main engines; all three are interchangeable for power), 19.3 sq mi (50.0 km²), 15,000 people (reactor engineers, safety officers, certified operators), centre address D6-F63-D, Keelway stop Reactor Halls at F65, cross-line stop North Lock at F52. Landmark (canon): the Hex, a six-sided control hall at the centre of the Reactor Halls where all six cores can be seen at once. At the start of the story the reactors run at 1% (canon). Everything here is a proposal unless marked canon. Plans are true top views: **bow right, port up**.
 
 Layout rule: the Hex sits at the centre of the district with the six fusion core halls round it in a ring, so each core faces the Hex. The Void Reactor is along the port hull, the Dark Matter Drive at the stern end next to the main engines. Everyone enters the reactor zone through one of the two locks: North Lock (cross-line, canon) and the Reactor Station (Keelway, canon). Core and hall sizes are assumptions until Jordan sets them.
 
-Common sizes (proposed, as on Deck 5): main roads 131 ft (40 m), streets 98 ft (30 m), the Keelway corridor 197 ft (60 m). Every building is kept 98 ft (30 m) clear of the streets, so no block edge ever cuts a building. Buildings follow their blocks and take a shape that suits their use. Deck 6 has no sky ceiling (canon): its 1,247 ft (380 m) of height is lit by work light. No stairs between decks (canon): deck-to-deck travel is by the Spine Atrium's lifts and pads.
+Common sizes (canon, as on Deck 5): main roads 131 ft (40 m), streets 98 ft (30 m), the Keelway corridor 197 ft (60 m). Every building is kept 98 ft (30 m) clear of the streets, so no block edge ever cuts a building. Buildings follow their blocks and take a shape that suits their use. Deck 6 has no sky ceiling (canon): its 1,247 ft (380 m) of height is lit by work light. No stairs between decks (canon): deck-to-deck travel is by the Spine Atrium's lifts and pads.
 
 ## Layout
 
@@ -22,7 +22,7 @@ Total 19.30 sq mi (49.97 km²).
 
 ## P1 · North Lock — F51 to F56, lanes A–H
 
-8,173 × 10,190 ft (2.49 × 3.11 km), 2.99 sq mi (7.74 km²). The reactor zone's port-side way in, at the cross-line stop North Lock (canon, F52). Status: proposed.
+8,173 × 10,190 ft (2.49 × 3.11 km), 2.99 sq mi (7.74 km²). The reactor zone's port-side way in, at the cross-line stop North Lock (canon, F52). Status: canon.
 
 Streets: Cross-line, 131 ft (40 m); Lock Road, 131 ft (40 m).
 
@@ -67,7 +67,7 @@ Streets: Cross-line, 131 ft (40 m); Lock Road, 131 ft (40 m).
 
 ## P2 · The Hex — F56 to F62, lanes F–M
 
-9,843 × 10,499 ft (3.00 × 3.20 km), 3.71 sq mi (9.60 km²). The Hex (canon landmark), a six-sided control hall with the six fusion cores in a ring round it, all in sight at once. Status: proposed.
+9,843 × 10,499 ft (3.00 × 3.20 km), 3.71 sq mi (9.60 km²). The Hex (canon landmark), a six-sided control hall with the six fusion cores in a ring round it, all in sight at once. Status: canon.
 
 | Item | Size | Notes | Code |
 |---|---|---|---|
@@ -92,10 +92,17 @@ Streets: Cross-line, 131 ft (40 m); Lock Road, 131 ft (40 m).
 | The Hex Pod Stop 11 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P2B6A14 |
 | The Hex Emergency Post 1 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) | D6F7P2B10A1 |
 | The Hex Emergency Post 2 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) | D6F7P2B5A1 |
+| Blast Berm 10 | 1,575 × 3,215 ft (480 × 980 m) | **Proposed** by the systems build · armoured berm between the reactor halls (fills empty D6-F56-H, Jordan, 29 Nov 2026) | D6F7P2B2A1 |
+| Blast Berm 11 | 1,575 × 1,575 ft (480 × 480 m) | **Proposed** by the systems build · armoured berm between the reactor halls (fills empty D6-F56-J, Jordan, 29 Nov 2026) | D6F7P2B3A1 |
+| Blast Berm 12 | 1,575 × 3,051 ft (480 × 930 m) | **Proposed** by the systems build · armoured berm between the reactor halls (fills empty D6-F56-K, Jordan, 29 Nov 2026) | D6F7P2B4A1 |
+| Blast Berm 13 | 3,215 × 1,411 ft (980 × 430 m) | **Proposed** by the systems build · armoured berm between the reactor halls (fills empty D6-F57-L, Jordan, 29 Nov 2026) | D6F7P2B7A1 |
+| Blast Berm 14 | 3,215 × 755 ft (980 × 230 m) | **Proposed** by the systems build · armoured berm between the reactor halls (fills empty D6-F59-F, Jordan, 29 Nov 2026) | D6F7P2B8A1 |
+| Blast Berm 15 | 3,215 × 1,411 ft (980 × 430 m) | **Proposed** by the systems build · armoured berm between the reactor halls (fills empty D6-F59-L, Jordan, 29 Nov 2026) | D6F7P2B9A1 |
+| Blast Berm 16 | 1,575 × 1,575 ft (480 × 480 m) | **Proposed** by the systems build · armoured berm between the reactor halls (fills empty D6-F61-J, Jordan, 29 Nov 2026) | D6F7P2B12A1 |
 
 ## P3 · Void Reactor — F56 to F62, lanes A–E
 
-9,843 × 6,909 ft (3.00 × 2.11 km), 2.40 sq mi (6.21 km²). The Void Reactor (canon), which runs on refined Void Ore and carries the ship's everyday power. Status: proposed.
+9,843 × 6,909 ft (3.00 × 2.11 km), 2.40 sq mi (6.21 km²). The Void Reactor (canon), which runs on refined Void Ore and carries the ship's everyday power. Status: canon.
 
 Streets: Void Road, 131 ft (40 m).
 
@@ -126,7 +133,7 @@ Streets: Void Road, 131 ft (40 m).
 
 ## P4 · Drive Halls — F62 to F66, lanes A–K
 
-7,208 × 14,376 ft (2.20 × 4.38 km), 3.09 sq mi (7.99 km²). The Dark Matter Drive (canon) at the stern end, next to the five main engines it drives. Status: proposed.
+7,208 × 14,376 ft (2.20 × 4.38 km), 3.09 sq mi (7.99 km²). The Dark Matter Drive (canon) at the stern end, next to the five main engines it drives. Status: canon.
 
 Streets: Drive Road, 131 ft (40 m).
 
@@ -159,10 +166,12 @@ Streets: Drive Road, 131 ft (40 m).
 | Works Shed 6 | 2,451 × 2,264 ft (747 × 690 m) | covered workshop | D6F7P4B7A3 |
 | Parts Store 6 | 1,198 × 758 ft (365 × 231 m) | covered store | D6F7P4B16A2 |
 | Blast Berm 7 | 2,090 × 2,126 ft (637 × 648 m) | armoured berm between the drive halls | D6F7P4B18A3 |
+| Blast Berm 17 | 413 × 331 ft (126 × 101 m) | **Proposed** by the systems build · armoured berm between the reactor halls (fills empty D6-F64-B, Jordan, 29 Nov 2026) | D6F7P4B8A1 |
+| Blast Berm 18 | 348 × 423 ft (106 × 129 m) | **Proposed** by the systems build · armoured berm between the reactor halls (fills empty D6-F65-D, Jordan, 29 Nov 2026) | D6F7P4B15A1 |
 
 ## P5 · Reactor Station — F62 to F66, lanes L–Q
 
-7,208 × 10,045 ft (2.20 × 3.06 km), 2.60 sq mi (6.73 km²). The Keelway's end of the line, Reactor Halls (canon, F65), and the reactor zone's stern lock. Status: proposed.
+7,208 × 10,045 ft (2.20 × 3.06 km), 2.60 sq mi (6.73 km²). The Keelway's end of the line, Reactor Halls (canon, F65), and the reactor zone's stern lock. Status: canon.
 
 Streets: Keelway, 197 ft (60 m).
 
@@ -195,7 +204,7 @@ Streets: Keelway, 197 ft (60 m).
 
 ## P6 · Reactor Services — F51 to F56, lanes H–Q
 
-8,173 × 14,967 ft (2.49 × 4.56 km), 1.79 sq mi (4.63 km²). The reactor crews' workshops, stores and labs, between the Core Plaza and the Hex. Status: proposed.
+8,173 × 14,967 ft (2.49 × 4.56 km), 1.79 sq mi (4.63 km²). The reactor crews' workshops, stores and labs, between the Core Plaza and the Hex. Status: canon.
 
 Streets: Keelway, 197 ft (60 m); Cross-line, 131 ft (40 m).
 
@@ -224,10 +233,12 @@ Streets: Keelway, 197 ft (60 m); Cross-line, 131 ft (40 m).
 | Works Shed 3 | 850 × 1,824 ft (259 × 556 m) | covered workshop | D6F7P6B10A2 |
 | Reactor Services Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P6B12A3 |
 | Reactor Services Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F7P6B12A4 |
+| Works Shed 10 | 1,752 × 787 ft (534 × 240 m) | **Proposed** by the systems build · covered workshop (fills empty D6-F52-J, Jordan, 29 Nov 2026) | D6F7P6B5A1 |
+| Works Shed 11 | 1,155 × 2,297 ft (352 × 700 m) | **Proposed** by the systems build · covered workshop (fills empty D6-F54-M, Jordan, 29 Nov 2026) | D6F7P6B11A1 |
 
 ## P7 · Operators' Row — F56 to F62, lanes M–Q
 
-9,843 × 7,749 ft (3.00 × 2.36 km), 2.74 sq mi (7.09 km²). A street of homes, shops and a clinic for the operators who work the cores, between the Hex and the Keelway. Status: proposed.
+9,843 × 7,749 ft (3.00 × 2.36 km), 2.74 sq mi (7.09 km²). A street of homes, shops and a clinic for the operators who work the cores, between the Hex and the Keelway. Status: canon.
 
 Streets: Keelway, 197 ft (60 m).
 
@@ -322,15 +333,22 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P2-19 The Hex Pod Stop 11**: A pod stop for the workplaces of The Hex: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 - **P2-20 The Hex Emergency Post 1**: An emergency post for The Hex: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 - **P2-21 The Hex Emergency Post 2**: An emergency post for The Hex: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
+- **P2-22 Blast Berm 10**: A blast berm in the The Hex: armoured berm between the reactor halls.
+- **P2-23 Blast Berm 11**: A blast berm in the The Hex: armoured berm between the reactor halls.
+- **P2-24 Blast Berm 12**: A blast berm in the The Hex: armoured berm between the reactor halls.
+- **P2-25 Blast Berm 13**: A blast berm in the The Hex: armoured berm between the reactor halls.
+- **P2-26 Blast Berm 14**: A blast berm in the The Hex: armoured berm between the reactor halls.
+- **P2-27 Blast Berm 15**: A blast berm in the The Hex: armoured berm between the reactor halls.
+- **P2-28 Blast Berm 16**: A blast berm in the The Hex: armoured berm between the reactor halls.
 
 ### P3 Void Reactor
 
-- **P3-01 Void Reactor Hall**: Canon: the Void Reactor. It runs on refined Void Ore (a spoonful powers a deck for a year) and carries everyday life for the whole ship, about 150 GW. Hall size proposed.
+- **P3-01 Void Reactor Hall**: Canon: the Void Reactor. It runs on refined Void Ore (a spoonful powers a deck for a year) and carries everyday life for the whole ship, about 150 GW. Hall size canon (Jordan, 29 Nov 2026).
 - **P3-02 Void Ore Fuel Vault**: The guarded vault for the refined Void Ore that fuels the reactor, delivered from Ferrum.
 - **P3-03 Void Reactor Control Room**: Operators running the Void Reactor.
 - **P3-04 Fuel Handling Hall**: Where Void Ore fuel is loaded into the reactor by remote handlers.
-- **P3-05 Temporal Engine Hall**: The ship's time travel system. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. It sits beside the Void Reactor, which feeds it. How it works is not designed yet; hall name, size and place are proposed.
-- **P3-06 Dimensional Gate Hall**: The ship's inter-dimensional travel system, the way between dimensions. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. How it works is not designed yet; hall name, size and place are proposed.
+- **P3-05 Temporal Engine Hall**: The ship's time travel system. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. It sits beside the Void Reactor, which feeds it. How it works is not designed yet; hall name, size and place are canon (Jordan, 29 Nov 2026).
+- **P3-06 Dimensional Gate Hall**: The ship's inter-dimensional travel system, the way between dimensions. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. How it works is not designed yet; hall name, size and place are canon (Jordan, 29 Nov 2026).
 - **P3-07 Void Reactor Utility Plant**: The Void Reactor's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 - **P3-08 Void Reactor Service Shaft**: The way down to the 60 m service layer under the Void Reactor: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 - **P3-09 Blast Berm 1**: A blast berm in the Void Reactor: armoured berm between the reactor halls.
@@ -350,12 +368,12 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 
 ### P4 Drive Halls
 
-- **P4-01 Dark Matter Drive Hall**: Canon: the Dark Matter Propulsion Drive. It drives the five main engines at the stern and can feed the ship's grid (canon: the three systems are interchangeable). Hall size proposed.
+- **P4-01 Dark Matter Drive Hall**: Canon: the Dark Matter Propulsion Drive. It drives the five main engines at the stern and can feed the ship's grid (canon: the three systems are interchangeable). Hall size canon (Jordan, 29 Nov 2026).
 - **P4-02 Drive Control Room**: Engineers running the drive and talking to the Bridge's helm.
 - **P4-03 Engine Feed Hall**: Where the drive's output is split to the five main engines (3 large, 2 small, canon).
 - **P4-04 Drive Workshops**: Repairs for drive parts that can be brought out of the hall.
-- **P4-05 Teleport Core Hall**: The heart of the ship's teleporting: the core that powers and keeps in step the teleport pads across the ship. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. How it works is not designed yet; hall name, size and place are proposed.
-- **P4-06 Terraforming Engine Hall**: The ship's planet terraforming system, used to make a planet fit to live on. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. How it works is not designed yet; hall name, size and place are proposed.
+- **P4-05 Teleport Core Hall**: The heart of the ship's teleporting: the core that powers and keeps in step the teleport pads across the ship. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. How it works is not designed yet; hall name, size and place are canon (Jordan, 29 Nov 2026).
+- **P4-06 Terraforming Engine Hall**: The ship's planet terraforming system, used to make a planet fit to live on. Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional travel, teleporting and planet terraforming. How it works is not designed yet; hall name, size and place are canon (Jordan, 29 Nov 2026).
 - **P4-07 Drive Halls Utility Plant**: The Drive Halls's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 - **P4-08 Drive Halls Service Shaft**: The way down to the 60 m service layer under the Drive Halls: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 - **P4-09 Blast Berm 1**: A blast berm in the Drive Halls: armoured berm between the drive halls.
@@ -377,6 +395,8 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P4-25 Works Shed 6**: A covered workshop in the Drive Halls for smaller jobs that don't need a full hall.
 - **P4-26 Parts Store 6**: A covered store in the Drive Halls for parts and tools in daily use.
 - **P4-27 Blast Berm 7**: A blast berm in the Drive Halls: armoured berm between the drive halls.
+- **P4-28 Blast Berm 17**: A blast berm in the Drive Halls: armoured berm between the reactor halls.
+- **P4-29 Blast Berm 18**: A blast berm in the Drive Halls: armoured berm between the reactor halls.
 
 ### P5 Reactor Station
 
@@ -430,6 +450,8 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P6-21 Works Shed 3**: A covered workshop in the Reactor Services for smaller jobs that don't need a full hall.
 - **P6-22 Reactor Services Pod Stop 1**: A pod stop for the workplaces of Reactor Services: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 - **P6-23 Reactor Services Pod Stop 2**: A pod stop for the workplaces of Reactor Services: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P6-24 Works Shed 10**: A covered workshop in the Reactor Services for smaller jobs that don't need a full hall.
+- **P6-25 Works Shed 11**: A covered workshop in the Reactor Services for smaller jobs that don't need a full hall.
 
 ### P7 Operators' Row
 

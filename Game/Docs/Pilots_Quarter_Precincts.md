@@ -162,8 +162,8 @@ Streets: Keelway, 328 ft (100 m); Port Commons Road, 131 ft (40 m); Starboard Co
 | Commons Shops 11 | 1,132 × 883 ft (345 × 269 m) | **Canon** · shops with flats above · shape: L-shape | D5F6P3B18A3 |
 | Pocket Park 11 | 469 × 1,378 ft (143 × 420 m) | **Canon** · small park · shape: rounded corners | D5F6P3B19A2 |
 | Commons Shops 12 | 1,444 × 991 ft (440 × 302 m) | **Canon** · shops with flats above · shape: courtyard | D5F6P3B20A3 |
-| Pilots' Commons Neighbourhood Hub 1 | 210 × 157 ft (64 × 48 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
-| Pilots' Commons Neighbourhood Hub 2 | 157 × 210 ft (48 × 64 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
+| Pilots' Commons Neighbourhood Hub 1 | 210 × 157 ft (64 × 48 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) | D5F6P3B11A2 |
+| Pilots' Commons Neighbourhood Hub 2 | 157 × 210 ft (48 × 64 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) | D5F6P3B18A4 |
 
 ## P4 · Port Homes — F63 to F67, lanes A–L
 
@@ -212,7 +212,7 @@ Streets: Port Homes Road, 98 ft (30 m); F65 Street, 98 ft (30 m).
 | Terrace Row 5 | 2,310 × 2,215 ft (704 × 675 m) | **Canon** · row houses · shape: courtyard | D5F6P4B12A3 |
 | Apartment Block 6 | 2,195 × 2,215 ft (669 × 675 m) | **Canon** · flats for pilots' and crews' families · shape: L-shape | D5F6P4B13A3 |
 | Garden Court 6 | 1,985 × 1,444 ft (605 × 440 m) | **Canon** · homes round a shared garden · shape: courtyard | D5F6P4B14A3 |
-| Neighbourhood Park 6 | 466 × 522 ft (142 × 159 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · playground and lawn (fills empty D5-F64-B, Jordan, 29 Nov 2026) |  |
+| Neighbourhood Park 6 | 466 × 522 ft (142 × 159 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · playground and lawn (fills empty D5-F64-B, Jordan, 29 Nov 2026) | D5F6P4B8A1 |
 
 ## P5 · Quarter Station — F63 to F67, lanes L–N
 
@@ -235,13 +235,13 @@ Streets: Keelway, 328 ft (100 m); F64 Street, 98 ft (30 m).
 | Station Garden 3 | 1,394 × 292 ft (425 × 89 m) | **Canon** · garden by the station · shape: rounded corners | D5F6P5B1A2 |
 | Station Garden 4 | 2,090 × 2,100 ft (637 × 640 m) | **Canon** · garden by the station · shape: rounded corners | D5F6P5B5A3 |
 | Station Garden 5 | 1,178 × 1,499 ft (359 × 457 m) | **Canon** · garden by the station · shape: rounded corners | D5F6P5B6A3 |
-| Quarter Station Service Shaft | 197 × 164 ft (60 × 50 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · service shaft and water risers (systems build) |  |
-| Quarter Station Neighbourhood Hub 1 | 210 × 157 ft (64 × 48 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
-| Quarter Station Neighbourhood Hub 2 | 210 × 157 ft (64 × 48 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
-| Quarter Station Neighbourhood School 1 | 236 × 315 ft (72 × 96 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood school (systems build: a school within a 10-minute walk) |  |
-| Quarter Station Neighbourhood School 2 | 236 × 315 ft (72 × 96 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood school (systems build: a school within a 10-minute walk) |  |
-| Quarter Station Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Quarter Station Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Quarter Station Service Shaft | 197 × 164 ft (60 × 50 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · service shaft and water risers (systems build) | D5F6P5B3A2 |
+| Quarter Station Neighbourhood Hub 1 | 210 × 157 ft (64 × 48 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) | D5F6P5B3A3 |
+| Quarter Station Neighbourhood Hub 2 | 210 × 157 ft (64 × 48 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) | D5F6P5B3A4 |
+| Quarter Station Neighbourhood School 1 | 236 × 315 ft (72 × 96 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood school (systems build: a school within a 10-minute walk) | D5F6P5B3A5 |
+| Quarter Station Neighbourhood School 2 | 236 × 315 ft (72 × 96 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood school (systems build: a school within a 10-minute walk) | D5F6P5B3A6 |
+| Quarter Station Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D5F6P5B4A3 |
+| Quarter Station Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D5F6P5B3A7 |
 
 ## P6 · Starboard Homes — F63 to F67, lanes N–Y
 
@@ -288,7 +288,7 @@ Streets: Starboard Homes Road, 98 ft (30 m); F65 Street, 98 ft (30 m).
 | Garden Court 5 | 2,280 × 2,215 ft (695 × 675 m) | **Canon** · homes round a shared garden · shape: courtyard | D5F6P6B12A3 |
 | Neighbourhood Park 5 | 1,283 × 1,444 ft (391 × 440 m) | **Canon** · playground and lawn · shape: rounded corners | D5F6P6B13A3 |
 | Terrace Row 5 | 1,227 × 1,234 ft (374 × 376 m) | **Canon** · row houses · shape: courtyard | D5F6P6B14A2 |
-| Neighbourhood Park 7 | 466 × 522 ft (142 × 159 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · playground and lawn (fills empty D5-F64-W, Jordan, 29 Nov 2026) |  |
+| Neighbourhood Park 7 | 466 × 522 ft (142 × 159 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · playground and lawn (fills empty D5-F64-W, Jordan, 29 Nov 2026) | D5F6P6B8A1 |
 
 <!-- purposes:start -->
 ## What each building is for

@@ -4,7 +4,7 @@ Deck 5 · Flight Control. Every building in the district, floor by floor, with e
 
 **109 buildings, 37,102 rooms.**
 
-This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
+This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **canon** (approved by Jordan). Sizes are US first, metric in brackets.
 
 ## P1 · Port Approach
 
@@ -14,7 +14,7 @@ Approach control and sensors for the port docks and the Hall of Arrivals
 
 **What it is for:** The approach control room for the port side. Controllers here guide every ship and shuttle coming in to the port docks and the Hall of Arrivals.
 
-53 ft (16.2 m) tall, 3 above deck, 1,323,300 sq ft (122,940 m²) of rooms. Room plan proposed.
+53 ft (16.2 m) tall, 3 above deck, 1,323,300 sq ft (122,940 m²) of rooms. Room plan canon.
 
 **Look:** A long low control block in dark graphite with a band of blue-lit screens visible through tall tinted windows, and radio masts along its roof.
 
@@ -64,7 +64,7 @@ Floor at 39 ft (12 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The radar and sensor hall that tracks every craft approaching the port side of the ship.
 
-56 ft (17 m) tall, 2 above deck, 773,200 sq ft (71,830 m²) of rooms. Room plan proposed.
+56 ft (17 m) tall, 2 above deck, 773,200 sq ft (71,830 m²) of rooms. Room plan canon.
 
 **Look:** A tall windowless hall in ribbed dark metal, crowned with radomes and cable masts, with yellow service doors.
 
@@ -119,7 +119,7 @@ Floor at 39 ft (12 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** The base for pilot boats, small craft that fly out to meet big ships and guide them safely into their berths.
 
-60 ft (18.2 m) tall, 2 above deck, 873,300 sq ft (81,130 m²) of rooms. Room plan proposed.
+60 ft (18.2 m) tall, 2 above deck, 873,300 sq ft (81,130 m²) of rooms. Room plan canon.
 
 **Look:** A steel-grey hangar with tall striped doors and a lit pilot-boat badge over the entrance.
 
@@ -172,7 +172,7 @@ Floor at 46 ft (14 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Rest rooms for port approach controllers between shifts, so they stay close to the control room.
 
-48 ft (14.7 m) tall, 4 above deck, 823,000 sq ft (76,460 m²) of rooms. Room plan proposed.
+48 ft (14.7 m) tall, 4 above deck, 823,000 sq ft (76,460 m²) of rooms. Room plan canon.
 
 **Look:** A quiet port lodge in warm tan panels with small deep windows and a walled garden.
 
@@ -205,7 +205,7 @@ Floor at 15 ft (4.5 m) above the deck; 11 ft (3.4 m) floor to floor.
 
 **What it is for:** The fire and rescue station covering the Port Approach precinct and its control rooms.
 
-51 ft (15.4 m) tall, 3 above deck, 221,400 sq ft (20,570 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 221,400 sq ft (20,570 m²) of rooms. Room plan canon.
 
 **Look:** A graphite station with tall red roller doors, a lit red stripe along the crew floor and a training tower behind.
 
@@ -265,7 +265,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The plant that supplies power and cooling to the antennas on the hull above the port approaches.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 957,300 sq ft (88,930 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 957,300 sq ft (88,930 m²) of rooms. Room plan canon.
 
 **Look:** A low ribbed shed with yellow-striped roller doors, a bank of grey transformers behind a mesh fence and pipe bridges running to the street.
 
@@ -329,7 +329,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The utility plant for Port Approach, supplying power, air and water.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 691,900 sq ft (64,280 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 691,900 sq ft (64,280 m²) of rooms. Room plan canon.
 
 **Look:** A plain louvred box in graphite panels, with yellow service doors and a steam-white plume from its cooling stacks.
 
@@ -390,7 +390,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The Port Approach shaft down to the service layer, used for maintenance and deliveries.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 352,600 sq ft (32,760 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 352,600 sq ft (32,760 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -432,7 +432,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Port Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A fenced field of slim white masts and lattice towers, with red lights at their tips.
 
@@ -455,7 +455,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Port Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A field of tall masts and squat radomes, lit by low blue lamps along the cable paths.
 
@@ -476,7 +476,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Port Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** Rows of grey dish antennas and wire aerials on a gravel field, linked by cable trays.
 
@@ -498,7 +498,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Port Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A field of tall masts and squat radomes, lit by low blue lamps along the cable paths.
 
@@ -519,7 +519,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Port Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** Rows of grey dish antennas and wire aerials on a gravel field, linked by cable trays.
 
@@ -542,7 +542,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Port Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** Rows of grey dish antennas and wire aerials on a gravel field, linked by cable trays.
 
@@ -564,7 +564,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Port Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A fenced field of slim white masts and lattice towers, with red lights at their tips.
 
@@ -587,7 +587,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Port Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A field of tall masts and squat radomes, lit by low blue lamps along the cable paths.
 
@@ -609,7 +609,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Port Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** Rows of grey dish antennas and wire aerials on a gravel field, linked by cable trays.
 
@@ -631,7 +631,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Port Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A field of tall masts and squat radomes, lit by low blue lamps along the cable paths.
 
@@ -653,7 +653,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Port Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A field of tall masts and squat radomes, lit by low blue lamps along the cable paths.
 
@@ -674,7 +674,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Port Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A field of tall masts and squat radomes, lit by low blue lamps along the cable paths.
 
@@ -695,7 +695,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Port Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A fenced field of slim white masts and lattice towers, with red lights at their tips.
 
@@ -717,7 +717,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Port Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** Rows of grey dish antennas and wire aerials on a gravel field, linked by cable trays.
 
@@ -738,7 +738,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Port Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** Rows of grey dish antennas and wire aerials on a gravel field, linked by cable trays.
 
@@ -763,7 +763,7 @@ Main briefing hall, flight plans, space weather, investigations
 
 **What it is for:** The deck's main briefing hall, where crews gather every day for the flight briefing that covers traffic, weather and orders for the whole deck.
 
-56 ft (17.2 m) tall, 3 above deck, 3,067,400 sq ft (284,970 m²) of rooms. Room plan proposed.
+56 ft (17.2 m) tall, 3 above deck, 3,067,400 sq ft (284,970 m²) of rooms. Room plan canon.
 
 **Look:** A wide hall with a sweeping teal-lit roof edge and a tall glass foyer facing the street.
 
@@ -812,7 +812,7 @@ Floor at 43 ft (13 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** Smaller briefing rooms where individual crews and squadrons are briefed before flights and debriefed after.
 
-57 ft (17.4 m) tall, 4 above deck, 2,522,200 sq ft (234,320 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 2,522,200 sq ft (234,320 m²) of rooms. Room plan canon.
 
 **Look:** A long teal-trimmed block with a lit room board in the lobby and rows of small windows.
 
@@ -846,7 +846,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The office where every flight on and off the ship is filed and checked before it is cleared.
 
-43 ft (13.2 m) tall, 3 above deck, 531,800 sq ft (49,400 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 531,800 sq ft (49,400 m²) of rooms. Room plan canon.
 
 **Look:** A plain purple-trimmed office with a public counter behind a glass front.
 
@@ -881,7 +881,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The forecasting office for space weather, warning pilots and controllers of storms, debris and solar wind.
 
-30 ft (9 m) tall, 2 above deck, 291,300 sq ft (27,060 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 291,300 sq ft (27,060 m²) of rooms. Room plan canon.
 
 **Look:** A small office with a white radome on its roof and a lit storm-warning sign.
 
@@ -915,7 +915,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The library of navigation charts for the Drift Network, used by pilots and planners to plot routes.
 
-30 ft (9.2 m) tall, 2 above deck, 396,600 sq ft (36,840 m²) of rooms. Room plan proposed.
+30 ft (9.2 m) tall, 2 above deck, 396,600 sq ft (36,840 m²) of rooms. Room plan canon.
 
 **Look:** A small teal-trimmed library with tall windows onto its chart room.
 
@@ -946,7 +946,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The board that investigates every flight incident and accident, finds the cause and recommends changes.
 
-44 ft (13.4 m) tall, 3 above deck, 935,200 sq ft (86,880 m²) of rooms. Room plan proposed.
+44 ft (13.4 m) tall, 3 above deck, 935,200 sq ft (86,880 m²) of rooms. Room plan canon.
 
 **Look:** A sober grey block with a tall loading door for wreckage and a long window onto the hearing room.
 
@@ -1005,7 +1005,7 @@ Floor at 30 ft (9.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The flight officers' club, with dining and lounges for officers off duty.
 
-31 ft (9.4 m) tall, 2 above deck, 592,900 sq ft (55,080 m²) of rooms. Room plan proposed.
+31 ft (9.4 m) tall, 2 above deck, 592,900 sq ft (55,080 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey club in warm stone with tall windows, brass lamps and a terrace onto its garden.
 
@@ -1044,7 +1044,7 @@ Floor at 16 ft (5 m) above the deck; 14 ft (4.4 m) floor to floor.
 
 **What it is for:** The canteen serving meals to briefing staff and crews between briefings.
 
-18 ft (5.4 m) tall, 1 above deck, 208,000 sq ft (19,330 m²) of rooms. Room plan proposed.
+18 ft (5.4 m) tall, 1 above deck, 208,000 sq ft (19,330 m²) of rooms. Room plan canon.
 
 **Look:** A glass-fronted dining hall with a deep canopy, warm light spilling out and a lit menu wall inside.
 
@@ -1075,7 +1075,7 @@ Floor at deck level; 18 ft (5.4 m) floor to floor.
 
 **What it is for:** The utility plant for the Briefing Halls precinct, supplying power, air and water.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 624,300 sq ft (58,000 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 624,300 sq ft (58,000 m²) of rooms. Room plan canon.
 
 **Look:** A low ribbed shed with yellow-striped roller doors, a bank of grey transformers behind a mesh fence and pipe bridges running to the street.
 
@@ -1131,7 +1131,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The Briefing Halls shaft down to the service layer, used for maintenance and deliveries.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 307,600 sq ft (28,580 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 307,600 sq ft (28,580 m²) of rooms. Room plan canon.
 
 **Look:** A square tower of ribbed grey panels with a big goods lift door on each side and pipe ducts climbing its walls.
 
@@ -1173,7 +1173,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An overflow building with more briefing rooms in the Briefing Halls, used when the main hall and squadron rooms are full.
 
-30 ft (9 m) tall, 2 above deck, 433,900 sq ft (40,310 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 433,900 sq ft (40,310 m²) of rooms. Room plan canon.
 
 **Look:** A plain teal-trimmed block of briefing rooms with a lit room board in its glass lobby.
 
@@ -1210,7 +1210,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small garden in the Briefing Halls where briefing and planning staff take their breaks away from the halls.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A quiet garden of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1228,7 +1228,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An overflow building with more briefing rooms in the Briefing Halls, used when the main hall and squadron rooms are full.
 
-43 ft (13.2 m) tall, 3 above deck, 542,300 sq ft (50,380 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 542,300 sq ft (50,380 m²) of rooms. Room plan canon.
 
 **Look:** A compact annex with a glazed stair tower and teal-framed windows.
 
@@ -1265,7 +1265,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small garden in the Briefing Halls where briefing and planning staff take their breaks away from the halls.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A quiet garden of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1283,7 +1283,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An overflow building with more briefing rooms in the Briefing Halls, used when the main hall and squadron rooms are full.
 
-57 ft (17.4 m) tall, 4 above deck, 924,900 sq ft (85,920 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 924,900 sq ft (85,920 m²) of rooms. Room plan canon.
 
 **Look:** A compact annex with a glazed stair tower and teal-framed windows.
 
@@ -1320,7 +1320,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small garden in the Briefing Halls where briefing and planning staff take their breaks away from the halls.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A quiet garden of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1339,7 +1339,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An overflow building with more briefing rooms in the Briefing Halls, used when the main hall and squadron rooms are full.
 
-30 ft (9 m) tall, 2 above deck, 3,384,400 sq ft (314,420 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 3,384,400 sq ft (314,420 m²) of rooms. Room plan canon.
 
 **Look:** A long three-storey annex in grey panels with a teal stripe and rows of small windows.
 
@@ -1375,7 +1375,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small garden in the Briefing Halls where briefing and planning staff take their breaks away from the halls.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A quiet garden of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1394,7 +1394,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An overflow building with more briefing rooms in the Briefing Halls, used when the main hall and squadron rooms are full.
 
-43 ft (13.2 m) tall, 3 above deck, 4,077,700 sq ft (378,830 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 4,077,700 sq ft (378,830 m²) of rooms. Room plan canon.
 
 **Look:** A plain teal-trimmed block of briefing rooms with a lit room board in its glass lobby.
 
@@ -1430,7 +1430,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small garden in the Briefing Halls where briefing and planning staff take their breaks away from the halls.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A quiet garden of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1448,7 +1448,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An overflow building with more briefing rooms in the Briefing Halls, used when the main hall and squadron rooms are full.
 
-43 ft (13.2 m) tall, 3 above deck, 3,771,100 sq ft (350,350 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 3,771,100 sq ft (350,350 m²) of rooms. Room plan canon.
 
 **Look:** A plain teal-trimmed block of briefing rooms with a lit room board in its glass lobby.
 
@@ -1484,7 +1484,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small garden in the Briefing Halls where briefing and planning staff take their breaks away from the halls.
 
-39 ft (12 m) tall, open ground. Room plan proposed.
+39 ft (12 m) tall, open ground. Room plan canon.
 
 **Look:** A quiet garden of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1503,7 +1503,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An overflow building with more briefing rooms in the Briefing Halls, used when the main hall and squadron rooms are full.
 
-30 ft (9 m) tall, 2 above deck, 3,498,400 sq ft (325,010 m²) of rooms. Room plan proposed.
+30 ft (9 m) tall, 2 above deck, 3,498,400 sq ft (325,010 m²) of rooms. Room plan canon.
 
 **Look:** A plain teal-trimmed block of briefing rooms with a lit room board in its glass lobby.
 
@@ -1543,7 +1543,7 @@ The Beacon tower (canon), master traffic control room, Keelway
 
 **What it is for:** The Beacon, Aerion's flight control tower and the landmark of Flight Control, overlooking the flight deck.
 
-262 ft (80 m) tall, 11 above deck, 2,659,700 sq ft (247,090 m²) of rooms. Room plan proposed.
+262 ft (80 m) tall, 11 above deck, 2,659,700 sq ft (247,090 m²) of rooms. Room plan canon.
 
 **Look:** Aerion's landmark: the tallest block in Flight Control, eleven storeys of dark glass ribs, its top floor a band of lit blue glass where the controllers sit looking out over the deck; a red beacon light pulses on the roof.
 
@@ -1596,7 +1596,7 @@ Floor at 174 ft (53 m) above the deck; 23 ft (7 m) floor to floor.
 
 **What it is for:** The deck's master traffic room. Controllers here follow every craft on Deck 5 from launch to landing.
 
-91 ft (27.8 m) tall, 5 above deck, 2,751,200 sq ft (255,600 m²) of rooms. Room plan proposed.
+91 ft (27.8 m) tall, 5 above deck, 2,751,200 sq ft (255,600 m²) of rooms. Room plan canon.
 
 **Look:** A broad, low, hardened block of dark concrete with a single long window of blue light across its front, and a forest of aerials on the roof.
 
@@ -1676,7 +1676,7 @@ Floor at 75 ft (22.8 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** A hardened standby control room that takes over traffic control if the main Traffic Control Centre fails.
 
-20 ft (6 m) tall, 1 above deck, 1 below, 498,400 sq ft (46,300 m²) of rooms. Room plan proposed.
+20 ft (6 m) tall, 1 above deck, 1 below, 498,400 sq ft (46,300 m²) of rooms. Room plan canon.
 
 **Look:** A squat, windowless concrete block with rounded edges, a single blast door and a ring of short aerials.
 
@@ -1709,7 +1709,7 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 
 **What it is for:** The square at the foot of the Beacon, the open heart of Flight Control.
 
-46 ft (14 m) tall, open square; a kiosk, 1,720 sq ft (160 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, open square; a kiosk, 1,720 sq ft (160 m²) of rooms. Room plan canon.
 
 **Look:** A wide stone square with a compass rose set in the paving and an avenue of trees leading to the Beacon.
 
@@ -1730,7 +1730,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** Quiet rooms where traffic controllers rest between shifts.
 
-37 ft (11.3 m) tall, 3 above deck, 548,200 sq ft (50,930 m²) of rooms. Room plan proposed.
+37 ft (11.3 m) tall, 3 above deck, 548,200 sq ft (50,930 m²) of rooms. Room plan canon.
 
 **Look:** A low, quiet building in muted purple panels with deep-set windows onto a garden.
 
@@ -1761,7 +1761,7 @@ Floor at 15 ft (4.5 m) above the deck; 11 ft (3.4 m) floor to floor.
 
 **What it is for:** The pod stop on the Keelway beside the Beacon, bringing controllers and visitors to Flight Control.
 
-16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 25,620 sq ft (2,380 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform) and open pod lanes, 25,620 sq ft (2,380 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over a platform of pale paving, lit from below, with a lit stop name at each end.
 
@@ -1778,7 +1778,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** The utility plant for the Beacon precinct, supplying power, air and water.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 755,900 sq ft (70,220 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 755,900 sq ft (70,220 m²) of rooms. Room plan canon.
 
 **Look:** A windowless plant hall clad in dark corrugated metal, with a row of round air intakes along the top and a lit yellow plant number at each door.
 
@@ -1841,7 +1841,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A garden in the Beacon around the Beacon tower, where controllers and visitors can sit outside.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden by the Beacon of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1864,7 +1864,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden in the Beacon around the Beacon tower, where controllers and visitors can sit outside.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden by the Beacon of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1887,7 +1887,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden in the Beacon around the Beacon tower, where controllers and visitors can sit outside.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden by the Beacon of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1909,7 +1909,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden in the Beacon around the Beacon tower, where controllers and visitors can sit outside.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden by the Beacon of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1931,7 +1931,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden in the Beacon around the Beacon tower, where controllers and visitors can sit outside.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden by the Beacon of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1954,7 +1954,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden in the Beacon around the Beacon tower, where controllers and visitors can sit outside.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden by the Beacon of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -1976,7 +1976,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A garden in the Beacon around the Beacon tower, where controllers and visitors can sit outside.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A garden by the Beacon of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -2107,7 +2107,7 @@ Dispatch centre, schedules, analysts, controller training
 
 **What it is for:** The dispatch centre, where dispatchers assign craft, crews and time slots for every flight.
 
-70 ft (21.2 m) tall, 4 above deck, 2,407,300 sq ft (223,650 m²) of rooms. Room plan proposed.
+70 ft (21.2 m) tall, 4 above deck, 2,407,300 sq ft (223,650 m²) of rooms. Room plan canon.
 
 **Look:** A big four-storey block in dark panels with purple light lines, and a glass front showing the lit departures board inside.
 
@@ -2160,7 +2160,7 @@ Floor at 56 ft (17 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The office that draws up and publishes the timetables for every shuttle service.
 
-57 ft (17.4 m) tall, 4 above deck, 949,000 sq ft (88,160 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 949,000 sq ft (88,160 m²) of rooms. Room plan canon.
 
 **Look:** A slim office block with a lit timetable board running up its glass stair tower.
 
@@ -2195,7 +2195,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The office that coordinates Flight Control with the escort cruisers, keeping their movements in step with deck traffic.
 
-43 ft (13.2 m) tall, 3 above deck, 383,200 sq ft (35,600 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 383,200 sq ft (35,600 m²) of rooms. Room plan canon.
 
 **Look:** A small dark block with the escort fleet's emblem over a guarded door and narrow lit windows.
 
@@ -2230,7 +2230,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A hall of analysts who study traffic data and incidents to make flying on the deck safer and smoother.
 
-57 ft (17.4 m) tall, 4 above deck, 1,030,300 sq ft (95,720 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 1,030,300 sq ft (95,720 m²) of rooms. Room plan canon.
 
 **Look:** A grey office block with long strip windows and a glowing chart wall visible on the ground floor.
 
@@ -2270,7 +2270,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The training centre for new traffic controllers, with simulators that recreate the control rooms.
 
-47 ft (14.4 m) tall, 3 above deck, 1,352,500 sq ft (125,650 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 1,352,500 sq ft (125,650 m²) of rooms. Room plan canon.
 
 **Look:** A teal-trimmed training centre with a white domed roof over the tower simulator.
 
@@ -2322,7 +2322,7 @@ Floor at 33 ft (10.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The hub for the ship-wide flight radio and data links between controllers and craft.
 
-41 ft (12.5 m) tall, 2 above deck, 719,100 sq ft (66,800 m²) of rooms. Room plan proposed.
+41 ft (12.5 m) tall, 2 above deck, 719,100 sq ft (66,800 m²) of rooms. Room plan canon.
 
 **Look:** A blank yellow-trimmed equipment hall with a cluster of masts and dishes on its roof.
 
@@ -2374,7 +2374,7 @@ Floor at 26 ft (8 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The canteen serving meals to dispatch staff.
 
-18 ft (5.4 m) tall, 1 above deck, 181,600 sq ft (16,870 m²) of rooms. Room plan proposed.
+18 ft (5.4 m) tall, 1 above deck, 181,600 sq ft (16,870 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey food hall with a glazed dining floor upstairs and kitchen doors and delivery bay at the back.
 
@@ -2402,7 +2402,7 @@ Floor at deck level; 18 ft (5.4 m) floor to floor.
 
 **What it is for:** The fire and rescue station for the Dispatch precinct.
 
-51 ft (15.4 m) tall, 3 above deck, 229,700 sq ft (21,340 m²) of rooms. Room plan proposed.
+51 ft (15.4 m) tall, 3 above deck, 229,700 sq ft (21,340 m²) of rooms. Room plan canon.
 
 **Look:** An L of glass-fronted appliance bays and a crew wing in dark panels with red trim, around a drill yard.
 
@@ -2457,7 +2457,7 @@ Floor at 37 ft (11.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The utility plant for the Dispatch precinct, supplying power, air and water.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 586,100 sq ft (54,460 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 586,100 sq ft (54,460 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey block of perforated metal screens, lit from inside at night so the pumps and pipes show through.
 
@@ -2514,7 +2514,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The Dispatch shaft down to the service layer, used for maintenance and deliveries.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 339,900 sq ft (31,570 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 339,900 sq ft (31,570 m²) of rooms. Room plan canon.
 
 **Look:** A squat concrete drum with a ring of yellow hazard lights round the lift doors and a steel gantry crane on its roof.
 
@@ -2559,7 +2559,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An overflow building with more dispatch desks in the Dispatch, used at busy times.
 
-43 ft (13.2 m) tall, 3 above deck, 639,800 sq ft (59,440 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 639,800 sq ft (59,440 m²) of rooms. Room plan canon.
 
 **Look:** A narrow block in dark panels with purple light lines at each floor.
 
@@ -2596,7 +2596,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small garden in the Dispatch where dispatch staff take their breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A staff garden of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -2618,7 +2618,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An overflow building with more dispatch desks in the Dispatch, used at busy times.
 
-57 ft (17.4 m) tall, 4 above deck, 566,900 sq ft (52,670 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 566,900 sq ft (52,670 m²) of rooms. Room plan canon.
 
 **Look:** A narrow block in dark panels with purple light lines at each floor.
 
@@ -2655,7 +2655,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small garden in the Dispatch where dispatch staff take their breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A staff garden of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -2677,7 +2677,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An overflow building with more dispatch desks in the Dispatch, used at busy times.
 
-43 ft (13.2 m) tall, 3 above deck, 692,000 sq ft (64,290 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 692,000 sq ft (64,290 m²) of rooms. Room plan canon.
 
 **Look:** A plain purple-trimmed office block, its windows lit by rows of screens.
 
@@ -2714,7 +2714,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small garden in the Dispatch where dispatch staff take their breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A staff garden of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -2735,7 +2735,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An overflow building with more dispatch desks in the Dispatch, used at busy times.
 
-57 ft (17.4 m) tall, 4 above deck, 2,724,800 sq ft (253,140 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 2,724,800 sq ft (253,140 m²) of rooms. Room plan canon.
 
 **Look:** A grey annex with a glass stair and a lit flight board in the lobby.
 
@@ -2772,7 +2772,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small garden in the Dispatch where dispatch staff take their breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A staff garden of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -2794,7 +2794,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An overflow building with more dispatch desks in the Dispatch, used at busy times.
 
-43 ft (13.2 m) tall, 3 above deck, 3,748,200 sq ft (348,220 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 3,748,200 sq ft (348,220 m²) of rooms. Room plan canon.
 
 **Look:** A plain purple-trimmed office block, its windows lit by rows of screens.
 
@@ -2830,7 +2830,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small garden in the Dispatch where dispatch staff take their breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A staff garden of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -2851,7 +2851,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An overflow building with more dispatch desks in the Dispatch, used at busy times.
 
-57 ft (17.4 m) tall, 4 above deck, 5,153,500 sq ft (478,780 m²) of rooms. Room plan proposed.
+57 ft (17.4 m) tall, 4 above deck, 5,153,500 sq ft (478,780 m²) of rooms. Room plan canon.
 
 **Look:** A grey annex with a glass stair and a lit flight board in the lobby.
 
@@ -2887,7 +2887,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A small garden in the Dispatch where dispatch staff take their breaks.
 
-39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan proposed.
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
 
 **Look:** A staff garden of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
 
@@ -2908,7 +2908,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An overflow building with more dispatch desks in the Dispatch, used at busy times.
 
-43 ft (13.2 m) tall, 3 above deck, 5,230,400 sq ft (485,920 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 5,230,400 sq ft (485,920 m²) of rooms. Room plan canon.
 
 **Look:** A plain purple-trimmed office block, its windows lit by rows of screens.
 
@@ -2948,7 +2948,7 @@ Approach control for the Cruiser Gates, rescue coordination, evacuation craft
 
 **What it is for:** The approach control room for the starboard side. Controllers here guide cruisers through the three Cruiser Gates.
 
-67 ft (20.4 m) tall, 4 above deck, 3,025,500 sq ft (281,080 m²) of rooms. Room plan proposed.
+67 ft (20.4 m) tall, 4 above deck, 3,025,500 sq ft (281,080 m²) of rooms. Room plan canon.
 
 **Look:** A long low control block in dark graphite with a band of blue-lit screens visible through tall tinted windows, and radio masts along its roof.
 
@@ -2998,7 +2998,7 @@ Floor at 39 ft (12 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The radar and sensor hall tracking every craft approaching the starboard side of the ship.
 
-56 ft (17 m) tall, 2 above deck, 698,700 sq ft (64,910 m²) of rooms. Room plan proposed.
+56 ft (17 m) tall, 2 above deck, 698,700 sq ft (64,910 m²) of rooms. Room plan canon.
 
 **Look:** A tall windowless hall in ribbed dark metal, crowned with radomes and cable masts, with yellow service doors.
 
@@ -3050,7 +3050,7 @@ Floor at 39 ft (12 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** The desk that books time slots for cruisers using the three Cruiser Gates.
 
-43 ft (13.2 m) tall, 3 above deck, 399,300 sq ft (37,100 m²) of rooms. Room plan proposed.
+43 ft (13.2 m) tall, 3 above deck, 399,300 sq ft (37,100 m²) of rooms. Room plan canon.
 
 **Look:** A small purple-trimmed office with a big window facing the cruiser gates.
 
@@ -3087,7 +3087,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The centre that runs search and rescue for Aerion and organises evacuation flights in an emergency.
 
-47 ft (14.4 m) tall, 3 above deck, 945,600 sq ft (87,850 m²) of rooms. Room plan proposed.
+47 ft (14.4 m) tall, 3 above deck, 945,600 sq ft (87,850 m²) of rooms. Room plan canon.
 
 **Look:** A red-trimmed operations block with a lit red stripe and a rescue-craft pad marked on its roof.
 
@@ -3142,7 +3142,7 @@ Floor at 33 ft (10.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The hangar holding Aerion's evacuation craft, kept ready to fly people out in an emergency.
 
-89 ft (27 m) tall, 2 above deck, 2,862,900 sq ft (265,970 m²) of rooms. Room plan proposed.
+89 ft (27 m) tall, 2 above deck, 2,862,900 sq ft (265,970 m²) of rooms. Room plan canon.
 
 **Look:** A huge steel-grey hangar with a row of tall doors striped orange and white, and readiness lights over each door.
 
@@ -3195,7 +3195,7 @@ Floor at 72 ft (22 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** Rest rooms for starboard approach controllers between shifts.
 
-37 ft (11.3 m) tall, 3 above deck, 438,900 sq ft (40,780 m²) of rooms. Room plan proposed.
+37 ft (11.3 m) tall, 3 above deck, 438,900 sq ft (40,780 m²) of rooms. Room plan canon.
 
 **Look:** A quiet starboard lodge in warm tan panels with small deep windows and a walled garden.
 
@@ -3231,7 +3231,7 @@ Floor at 15 ft (4.5 m) above the deck; 11 ft (3.4 m) floor to floor.
 
 **What it is for:** The utility plant for Starboard Approach, supplying power, air and water.
 
-46 ft (14 m) tall, 2 above deck, 1 below, 710,800 sq ft (66,030 m²) of rooms. Room plan proposed.
+46 ft (14 m) tall, 2 above deck, 1 below, 710,800 sq ft (66,030 m²) of rooms. Room plan canon.
 
 **Look:** A low ribbed shed with yellow-striped roller doors, a bank of grey transformers behind a mesh fence and pipe bridges running to the street.
 
@@ -3289,7 +3289,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The Starboard Approach shaft down to the service layer.
 
-49 ft (15 m) tall, 2 above deck, 1 below, 342,800 sq ft (31,850 m²) of rooms. Room plan proposed.
+49 ft (15 m) tall, 2 above deck, 1 below, 342,800 sq ft (31,850 m²) of rooms. Room plan canon.
 
 **Look:** A square tower of ribbed grey panels with a big goods lift door on each side and pipe ducts climbing its walls.
 
@@ -3334,7 +3334,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Starboard Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** Rows of grey dish antennas and wire aerials on a gravel field, linked by cable trays.
 
@@ -3355,7 +3355,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Starboard Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A fenced field of slim white masts and lattice towers, with red lights at their tips.
 
@@ -3377,7 +3377,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Starboard Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A field of tall masts and squat radomes, lit by low blue lamps along the cable paths.
 
@@ -3399,7 +3399,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Starboard Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A field of tall masts and squat radomes, lit by low blue lamps along the cable paths.
 
@@ -3421,7 +3421,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Starboard Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** Rows of grey dish antennas and wire aerials on a gravel field, linked by cable trays.
 
@@ -3442,7 +3442,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Starboard Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A fenced field of slim white masts and lattice towers, with red lights at their tips.
 
@@ -3464,7 +3464,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Starboard Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** Rows of grey dish antennas and wire aerials on a gravel field, linked by cable trays.
 
@@ -3487,7 +3487,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Starboard Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A fenced field of slim white masts and lattice towers, with red lights at their tips.
 
@@ -3508,7 +3508,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Starboard Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A field of tall masts and squat radomes, lit by low blue lamps along the cable paths.
 
@@ -3531,7 +3531,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Starboard Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** Rows of grey dish antennas and wire aerials on a gravel field, linked by cable trays.
 
@@ -3554,7 +3554,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Starboard Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A field of tall masts and squat radomes, lit by low blue lamps along the cable paths.
 
@@ -3575,7 +3575,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Starboard Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** Rows of grey dish antennas and wire aerials on a gravel field, linked by cable trays.
 
@@ -3597,7 +3597,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Starboard Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A fenced field of slim white masts and lattice towers, with red lights at their tips.
 
@@ -3619,7 +3619,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An open field of ground antennas and sensor masts in the Starboard Approach, feeding traffic data to the approach controllers.
 
-131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan proposed.
+131 ft (40 m) tall, open field; one small equipment hut, 1,210 sq ft (112 m²) of rooms. Room plan canon.
 
 **Look:** A fenced field of slim white masts and lattice towers, with red lights at their tips.
 
