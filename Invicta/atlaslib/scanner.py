@@ -62,7 +62,7 @@ class Scan:
         checks = [self.ship_checks, self.deck_checks, self.district_checks, self.transit_checks,
                   self.zone_checks, self.game_checks, self.precinct_checks, self.building_checks,
                   self.docs_vs_data, self.reference_checks, self.unit_checks, self.mirror_checks,
-                  self.link_checks, self.term_checks, self.decision_checks, self.block_checks, self.room_checks, self.gap_checks, self.systems_checks]
+                  self.link_checks, self.term_checks, self.decision_checks, self.block_checks, self.room_checks, self.gap_checks, self.systems_checks, self.drone_checks]
         for c in checks:
             try:
                 c()
@@ -701,6 +701,42 @@ class Scan:
                          ent, info["file"], fix="python Invicta/tools/systems_layers.py %s --write" % n)
             for title, detail in _systems_gaps(info.get("summary") or {}):
                 self.add("gap", "systems", title, "Deck %s: %s See %s." % (n, detail, info["audit"]), ent, info["audit"])
+
+    # ------------------------------------------------------------------ drone fleet
+    def drone_checks(self):
+        """Drone fleet (Jordan, 29 Nov 2026). Class totals must equal the canon complement (errata D4), each type's decks
+        must match the drones each deck sheet lists, every picture must exist, and a base group that finds no building is
+        listed as not built yet."""
+        dr = self.m.get("drones") or {}
+        if not dr:
+            return
+        rel = dr.get("file")
+        for c in dr.get("classes", []):
+            got = dr.get("class_totals", {}).get(c["key"], 0)
+            if got != c["complement"]:
+                self.add("error", "drones", "Drone class total differs from canon",
+                         "%s drones add up to %s; errata D4 says %s." % (c["name"], "{:,}".format(got), "{:,}".format(c["complement"])), "ship", rel)
+        sheet = {d["n"]: (d.get("drones") or "") for d in self.m.get("decks", [])}
+        for n, text in sorted(sheet.items()):
+            if not text:
+                continue
+            listed = {_norm(x).split(" and ")[0] if not x.strip().lower().startswith("fire") else "fire" for x in text.strip(" .").split(",") if x.strip()}
+            ours = set()
+            for t in dr.get("types", []):
+                if n in t["decks"]:
+                    nm = _norm(t["name"])
+                    ours.add("fire" if nm.startswith("fire") else nm.split(" and ")[0])
+            if listed != ours:
+                self.add("warning", "drones", "Deck drones differ from the deck sheet",
+                         "Deck %d sheet lists %s; drones.json stations %s." % (n, ", ".join(sorted(listed)), ", ".join(sorted(ours))), "D%d" % n, rel)
+        for t in dr.get("types", []):
+            for k in ("image", "thumb"):
+                if not os.path.isfile(os.path.join(self.root, *t[k].split("/"))):
+                    self.add("error", "drones", "Drone picture missing", "%s: %s is not there." % (t["name"], t[k]), None, rel)
+        for g in dr.get("missing_bases", []):
+            self.add("gap", "drones", "Drone base not built yet",
+                     "Deck %d %s drones: no building yet for '%s'; its share is held by the other bases for now." % (g["deck"], g["type_name"], g["label"]),
+                     "D%d" % g["deck"], rel)
 
     # ------------------------------------------------------------------ mirrored docs
     def mirror_checks(self):

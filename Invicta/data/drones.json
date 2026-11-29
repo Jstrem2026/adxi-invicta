@@ -1,0 +1,207 @@
+{
+  "schema": "invicta-atlas/drones@1",
+  "note": "The Invicta's drone fleet (game data). Canon: the four kinds and the 16 types with their jobs and main cities (Design Bible, Drones), the class totals (errata D4), the drones stationed on each deck (deck data sheets S1-S8, section 7) and where they are kept (Design Bible: a Drone Depot beside every Atrium Plaza, charging alcoves in every district, Aerion keeps Strike and Intercept with the strike hangars). Everything marked 'assumption' was filled in to make the fleet countable and must be confirmed by Jordan. atlaslib/drones.py works out the per-deck counts and the Deck 5 home bases from this file every time the app loads.",
+  "updated": "2026-11-29",
+  "sources": {
+    "types": "Docs/1_Canon_Source/Invicta/docs/Luxuria Invicta — Design Bible.pdf",
+    "classes": "Game/Docs/02_Canon_Errata.md",
+    "blueprint_images": "Docs/1_Canon_Source/Invicta/blueprints/index.html"
+  },
+  "classes": [
+    {"key": "worker", "name": "Worker", "job": "Do the labour: building, hauling, farming, manufacturing.", "complement": 120000, "status": "canon", "source": "errata D4"},
+    {"key": "maintenance", "name": "Maintenance", "job": "Inspect, clean and repair the ship and its systems.", "complement": 60000, "status": "canon", "source": "errata D4"},
+    {"key": "emergency", "name": "Emergency", "job": "Fires, rescues and first aid (the Design Bible counts these with Maintenance; errata D4 splits them out).", "complement": 20000, "status": "canon", "source": "errata D4"},
+    {"key": "defensive", "name": "Defensive", "job": "Protect the ship, its cities and the people aboard.", "complement": 40000, "status": "canon", "source": "errata D4"},
+    {"key": "offensive", "name": "Offensive", "job": "Attack threats to the ship.", "complement": 20000, "status": "canon", "source": "errata D4"}
+  ],
+  "command": "A drone answers only to someone with access to it. Each deck assistant runs the worker and maintenance drones of its own city; crew and officers with clearance can override it. Defensive and offensive drones answer only to Sentinel and Avalon among the assistants. Max, as Captain, can command any drone. Residents have no access except residential drones and drones their career needs. No one can make a drone go against its programming. Broken drones go to the maintenance bay in each city's Drone Depot; Fabricator drones in Ferrum build replacements. (Design Bible, canon.)",
+  "design_population": {
+    "_source": "Deck data sheets S1-S8 (design population). Deck 5 is counted at its peak target (180,000 residents + 25,000 daily transients, data/standards.json systems), so Deck 5 gets its fair share at peak and the ship totals still equal the canon complement.",
+    "1": 200000, "2": 240000, "3": 520000, "4": 180000, "5": 205000, "6": 160000, "7": 40000, "8": 280000
+  },
+  "split_rule": "Assumption (29 Nov 2026): each class's canon total is shared equally between its types; each type's total is shared between the decks it is stationed on by population. Intercept drones are all with Aerion's strike hangars until the hull batteries are designed.",
+  "size_rule": "Assumption: sizes are estimates read off the reference images (against the people, doors and crates in them). They are not designed; confirm or change them.",
+  "types": [
+    {
+      "key": "builder", "name": "Builder", "class": "worker", "status": "canon",
+      "job": "Constructs and fits out districts as settlers arrive; builds each Drone Depot and charging alcove as part of the district it serves.",
+      "main_city": "All cities", "decks": [1, 2, 3, 4, 5, 6, 7, 8],
+      "image_shows": "A yellow and white six-legged walker with a long crane arm and a welding arm, working on a tower under construction.",
+      "moves": "Six legs",
+      "size_m": [6.0, 4.0, 5.5], "size_status": "assumption",
+      "complement": 20000
+    },
+    {
+      "key": "hauler", "name": "Hauler", "class": "worker", "status": "canon",
+      "job": "Carries cargo and stores along the Keelway and between loading docks, warehouses and berths.",
+      "main_city": "Aerion, Ferrum", "decks": [5, 8],
+      "image_shows": "A long tracked truck with a low cab, carrying stacked cargo containers through a freight yard.",
+      "moves": "Four track units",
+      "size_m": [14.0, 4.5, 5.0], "size_status": "assumption",
+      "complement": 20000
+    },
+    {
+      "key": "farmer", "name": "Farmer", "class": "worker", "status": "canon",
+      "job": "Tends the farms, hydroponics and biospheres.",
+      "main_city": "Meridian", "decks": [3],
+      "image_shows": "A four-legged walker with nutrient tanks, a spray arm and a harvesting tray, working hydroponic beds under a glass dome.",
+      "moves": "Four legs",
+      "size_m": [4.5, 3.0, 3.5], "size_status": "assumption",
+      "complement": 20000
+    },
+    {
+      "key": "fabricator", "name": "Fabricator", "class": "worker", "status": "canon",
+      "job": "Runs manufacturing and the refining of void ore; builds replacement drones.",
+      "main_city": "Ferrum", "decks": [8],
+      "image_shows": "A heavy four-legged walker with a cutting beam and claws, handling purple void ore crystals on a conveyor beside a foundry.",
+      "moves": "Four legs",
+      "size_m": [5.0, 4.0, 4.5], "size_status": "assumption",
+      "complement": 20000
+    },
+    {
+      "key": "lab", "name": "Lab assistant", "class": "worker", "status": "canon",
+      "job": "Handles samples and equipment in labs.",
+      "main_city": "Halcyon", "decks": [2],
+      "image_shows": "A white humanoid-style robot on four wheels with four arms, carrying sample trays and a vial in a clean lab.",
+      "moves": "Four wheels",
+      "size_m": [1.2, 1.0, 1.8], "size_status": "assumption",
+      "complement": 20000
+    },
+    {
+      "key": "residential", "name": "Residential and consumer", "class": "worker", "status": "canon",
+      "job": "Home helpers, deliveries and cleaning in homes. One of the two kinds of drone residents may command.",
+      "main_city": "Residential districts", "decks": [1, 2, 3],
+      "image_shows": "A small friendly tracked robot with a face screen and storage cubbies, carrying groceries, a duster and a vacuum in a home.",
+      "moves": "Two tracks",
+      "size_m": [1.0, 0.8, 1.5], "size_status": "assumption",
+      "complement": 20000
+    },
+    {
+      "key": "crawler", "name": "Hull crawler", "class": "maintenance", "status": "canon",
+      "job": "Inspects and repairs the armour belt and the outside of the hull. Docks at hull airlocks in Machina.",
+      "main_city": "Machina", "decks": [6],
+      "image_shows": "A low six-legged walker with magnetic feet climbing the outer hull in space, scanning and welding a plate.",
+      "moves": "Six magnetic legs",
+      "size_m": [5.0, 3.5, 2.0], "size_status": "assumption",
+      "complement": 20000
+    },
+    {
+      "key": "systems", "name": "Systems technician", "class": "maintenance", "status": "canon",
+      "job": "Services power, air, water and gravity systems, including the service layer under the deck.",
+      "main_city": "Machina", "decks": [6],
+      "image_shows": "A four-legged walker with tool arms and a diagnostic screen, repairing glowing pipes and cables through an open floor hatch.",
+      "moves": "Four legs",
+      "size_m": [3.5, 3.0, 3.0], "size_status": "assumption",
+      "complement": 20000
+    },
+    {
+      "key": "cleaner", "name": "Cleaner", "class": "maintenance", "status": "canon",
+      "job": "Keeps streets, atriums and ducts clean.",
+      "main_city": "All cities", "decks": [1, 2, 3, 4, 5, 6, 7, 8],
+      "image_shows": "A four-legged street sweeper with rotating brushes, a vacuum hose and tanks, washing the floor of a busy concourse.",
+      "moves": "Four legs on brush pads",
+      "size_m": [3.5, 3.0, 2.8], "size_status": "assumption",
+      "complement": 20000
+    },
+    {
+      "key": "medical", "name": "Medical responder", "class": "emergency", "status": "canon",
+      "job": "Carries medical supplies and gives first aid; brings patients in on its stretcher.",
+      "main_city": "All cities", "decks": [1, 2, 3, 4, 5, 6, 7, 8],
+      "image_shows": "A white four-legged walker with red crosses, supply cases and a stretcher arm, on a medical landing pad.",
+      "moves": "Four legs",
+      "size_m": [3.5, 3.0, 3.0], "size_status": "assumption",
+      "complement": 10000
+    },
+    {
+      "key": "fire", "name": "Fire and rescue", "class": "emergency", "status": "canon",
+      "job": "Puts out fires and finds and carries out trapped people.",
+      "main_city": "All cities", "decks": [1, 2, 3, 4, 5, 6, 7, 8],
+      "image_shows": "A red and white four-legged walker with a water cannon, a searchlight, hose reels and a rescue claw carrying a stretcher.",
+      "moves": "Four legs",
+      "size_m": [4.0, 3.0, 3.5], "size_status": "assumption",
+      "complement": 10000
+    },
+    {
+      "key": "sentry", "name": "Sentry", "class": "defensive", "status": "canon",
+      "job": "Patrols and guards key sites.",
+      "main_city": "Bastion", "decks": [4],
+      "image_shows": "An armoured four-legged walker with a rotary cannon and a missile pod, standing guard in a fortress yard with troops behind.",
+      "moves": "Four legs",
+      "size_m": [4.5, 3.5, 3.5], "size_status": "assumption",
+      "complement": 13334
+    },
+    {
+      "key": "shield", "name": "Shield guardian", "class": "defensive", "status": "canon",
+      "job": "Carries the hexagonal shield emitters that protect crowds and structures.",
+      "main_city": "Bastion", "decks": [4],
+      "image_shows": "A four-legged walker with two large hexagonal emitter panels, throwing a blue hexagon-pattern force dome over a crowd.",
+      "moves": "Four legs",
+      "size_m": [4.5, 5.0, 4.0], "size_status": "assumption",
+      "complement": 13333
+    },
+    {
+      "key": "intercept", "name": "Intercept", "class": "defensive", "status": "canon",
+      "job": "Shoots down incoming missiles and fighters.",
+      "main_city": "Hull and Aerion", "decks": [5],
+      "image_shows": "A fast swept-wing flying drone with nose guns, firing at enemy fighters high above a planet.",
+      "moves": "Flies (engines)",
+      "size_m": [10.0, 9.0, 2.5], "size_status": "assumption",
+      "complement": 13333
+    },
+    {
+      "key": "strike", "name": "Strike", "class": "offensive", "status": "canon",
+      "job": "Attacks enemy ships and fighters.",
+      "main_city": "Aerion", "decks": [5],
+      "image_shows": "A heavier flying drone with a long cannon and twin missile pods, firing on enemy ships in battle above a planet.",
+      "moves": "Flies (engines)",
+      "size_m": [14.0, 12.0, 3.5], "size_status": "assumption",
+      "complement": 10000
+    },
+    {
+      "key": "boarding", "name": "Boarding", "class": "offensive", "status": "canon",
+      "job": "Clears hostile ships and boarding parties.",
+      "main_city": "Bastion", "decks": [4],
+      "image_shows": "An armoured tracked carrier with turrets and a rear ramp, breaking through a wall with armed figures coming down the ramp.",
+      "moves": "Four track units",
+      "size_m": [11.0, 6.0, 5.5], "size_status": "assumption",
+      "complement": 10000
+    }
+  ],
+  "bases": {
+    "_about": "Where each type is kept on a deck, as groups of buildings with a share of that deck's count. A group is picked by building category and/or a name pattern (regular expression); counts are split evenly over the buildings found (largest remainder). A group that finds no building gives its share to the other groups and the scan lists it as not built yet. All base choices are 'assumption' except where the Design Bible names the place.",
+    "5": {
+      "builder": [
+        {"label": "Aerion Drone Depot (canon: beside the Atrium Plaza)", "name": "Drone Depot$", "district": "atrium-plaza", "share": 0.6, "status": "canon"},
+        {"label": "District charging alcoves (canon), kept at each utility plant until alcoves are designed", "category": ["utilities"], "name": "Utility Plant", "share": 0.4, "status": "assumption"}
+      ],
+      "cleaner": [
+        {"label": "Aerion Drone Depot (canon: beside the Atrium Plaza)", "name": "Drone Depot$", "district": "atrium-plaza", "share": 0.2, "status": "canon"},
+        {"label": "District charging alcoves (canon), kept at each utility plant until alcoves are designed", "category": ["utilities"], "name": "Utility Plant", "share": 0.8, "status": "assumption"}
+      ],
+      "medical": [
+        {"label": "Clinics, hospitals and first aid posts", "category": ["medical"], "share": 0.5, "status": "assumption"},
+        {"label": "Emergency posts (fire and medical responder racks)", "name": "Emergency Post", "share": 0.5, "status": "assumption"}
+      ],
+      "fire": [
+        {"label": "Fire stations, rescue centre and emergency posts", "category": ["fire"], "share": 1.0, "status": "assumption"}
+      ],
+      "hauler": [
+        {"label": "Freight sheds, warehouses, cargo halls and depots", "name": "Warehouse|Freight Shed|Stores Shed|Cargo Sorting|Bonded|Cold Store|Container Yard|Baggage Logistics|Ground Vehicle Depot|Heavy Transporter|Teleport Hall to Ferrum|Cargo Teleport|Hazardous Cargo|Yard Stores|Repair Parts Depot", "category": ["industry", "transit"], "share": 0.75, "status": "assumption"},
+        {"label": "Aerion Drone Depot: last-mile deliveries and pod stop kiosk restocking", "name": "Drone Depot$", "district": "atrium-plaza", "share": 0.15, "status": "assumption"},
+        {"label": "Loader Drone Depot: rounds from the magazines to the racks (canon building)", "name": "^Loader Drone Depot$", "district": "strike-hangars", "share": 0.1, "status": "canon"}
+      ],
+      "intercept": [
+        {"label": "Intercept Drone Racks, Strike Hangars (canon: Aerion keeps Intercept drones with the strike hangars)", "name": "^Intercept Drone Racks$", "district": "strike-hangars", "share": 1.0, "status": "canon"}
+      ],
+      "strike": [
+        {"label": "Strike Drone Racks, Strike Hangars (canon: Aerion keeps Strike drones with the strike hangars)", "name": "^Strike Drone Racks$", "district": "strike-hangars", "share": 1.0, "status": "canon"}
+      ]
+    }
+  },
+  "repair": {
+    "5": [
+      {"name": "Drone Depot$", "district": "atrium-plaza", "label": "Maintenance bay in the Aerion Drone Depot (canon: every Drone Depot has one)"},
+      {"name": "^Drone Repair Bay$", "district": "strike-hangars", "label": "Drone Repair Bay, Strike Hangars: strike and intercept drones (canon building)"}
+    ]
+  }
+}

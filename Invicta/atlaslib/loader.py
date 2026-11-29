@@ -426,6 +426,17 @@ class Loader:
                            "stale": L.get("inputs") != SY.inputs_hash(n), "summary": _systems_summary(L)}
         return out
 
+    # -------------------------------------------------------------- drone fleet
+    def drones(self, model):
+        """The drone fleet (data/drones.json, worked out by atlaslib/drones.py): types, counts per deck, home bases."""
+        from . import drones as DR
+        self.used[DR.REL] = "Drone fleet: types, classes, counts and home bases"
+        try:
+            return DR.build(model)
+        except (OSError, ValueError, KeyError, TypeError, re.error) as e:
+            self.fail("error", "Drone fleet file does not load", "%s: %s" % (DR.REL, e), DR.REL)
+            return {}
+
     # -------------------------------------------------------------- everything
     def model(self):
         t0 = time.time()
@@ -462,6 +473,7 @@ class Loader:
             "categories": category_legend(), "load_ms": 0,
         }
         model["systems"] = self.systems_layers()
+        model["drones"] = self.drones(model)
         model["sources"] = [{"path": p, "role": role, "exists": self.r.exists(p) or os.path.isfile(_atlas_abs(p)),
                              "mtime": self.r.mtime(p) or _mtime(_atlas_abs(p))} for p, role in sorted(self.used.items())]
         model["load_problems"] = self.problems

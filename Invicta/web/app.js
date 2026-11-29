@@ -236,7 +236,7 @@ function route() {
   if (!D) return;
   const h = location.hash.replace(/^#\/?/, "") || "dashboard";
   const [kind, a, b] = h.split("/").map(decodeURIComponent);
-  const tab = { dashboard: "dashboard", issues: "issues", sources: "sources", help: "help" }[kind] || "explore";
+  const tab = { dashboard: "dashboard", issues: "issues", sources: "sources", help: "help", drones: "drones" }[kind] || "explore";
   document.querySelectorAll("#tabs a").forEach(x => x.classList.toggle("active", x.dataset.tab === tab));
   const app = document.getElementById("app");
   try {
@@ -244,6 +244,7 @@ function route() {
     else if (kind === "issues") { app.innerHTML = issuesPage(); bindIssues(); }
     else if (kind === "sources") app.innerHTML = sourcesPage();
     else if (kind === "help") app.innerHTML = helpPage();
+    else if (kind === "drones") app.innerHTML = a ? droneView(a) : dronesPage();
     else explore(kind, a, b);
     if (window.sysDraw) sysDraw();   // systems layers on top of the map (web/systems.js)
   } catch (e) {
@@ -841,7 +842,7 @@ function deckView(n) {
     <h3>Districts (${d.districts.length})</h3><ul class="list">${dl}</ul>
     <h3>Keelway</h3><div class="kv">${stopsT || "<div class='muted'>none listed</div>"}</div>
     <h3>Systems (peacetime)</h3><div class="kv">${(d.systems || []).map(s => `<div>${esc(s.load)}</div><div>${esc(s.draw)}</div>`).join("")}</div>
-    <h3>Drones</h3><div class="small">${esc(d.drones)}</div>
+    <h3>Drones</h3><div class="small">${esc(d.drones)} <a href="#/drones">See the drones</a></div>
     ${window.sysPanel ? sysPanel(n) : ""}
     ${issueBlock("D" + n, "Issues on this deck")}`;
   return layout([["Invicta", "#/ship"], deckCrumb(d)], mapShell(g, vb, window.sysTools ? sysTools(n) : "", legend, "Click a district · scroll to zoom"), panel);
@@ -1206,6 +1207,7 @@ function buildingView(uid) {
       ${b.doors_km ? `<div>Dock doors</div><div>${b.doors_km.length} in the hull, ${dims((b.doors_km[0][1] - b.doors_km[0][0]) * 1000, (b.doors_km[0][3] - b.doors_km[0][2]) * 1000)} as drawn</div>` : ""}
       <div>Position</div><div>${r ? `${nd(r[0], 2)}–${nd(r[1], 2)} km from the prow, ${nd(r[2], 2)} to ${nd(r[3], 2)} km across` : ND}</div></div>
     <details class="sect" open><summary><h3>Architecture</h3></summary><div class="kv">${arch}</div></details>
+    ${window.dronesHere ? dronesHere(uid) : ""}
     ${conceptBlock(uid, b)}
     <h3>Sources</h3><div class="small">${fileLink(ps.doc, "precinct plans doc")} (${esc(p.id)} table) · ${fileLink(p.blueprint, "blueprint")} · ${fileLink(ps.file, "app data")}</div>
     ${issueBlock(uid, "Issues with this building")}`;
