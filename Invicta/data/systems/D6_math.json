@@ -1,0 +1,446 @@
+{
+ "schema": "invicta-atlas/engineering-math@1",
+ "deck": 6,
+ "updated": "2026-11-29",
+ "about": "Engineering math for Deck 6 Machina; see tools/machina_math.py and Game/Docs/Machina_Engineering_Math.md",
+ "calcs": [
+  {
+   "id": "A1",
+   "part": "real",
+   "title": "Power budget and Deck 6's share",
+   "finding": "The canon sheets agree with each other: the eight loads add to 150 GW and Deck 6's share works out to Sheet S6's 9.07 GW.",
+   "data": {
+    "budget_gw": 150,
+    "deck6_gw": 9.073,
+    "rows": [
+     [
+      "Sky ceilings and the Lumen",
+      25,
+      0.0
+     ],
+     [
+      "Verdance grow lights",
+      15,
+      0.0
+     ],
+     [
+      "Hangar operations",
+      7,
+      0.0
+     ],
+     [
+      "Gravity plates",
+      40,
+      5.641
+     ],
+     [
+      "Homes, hotels and services",
+      18,
+      1.582
+     ],
+     [
+      "Ferrum",
+      30,
+      0.0
+     ],
+     [
+      "Air, water and cooling",
+      10,
+      1.41
+     ],
+     [
+      "Computing and sensors",
+      5,
+      0.44
+     ]
+    ]
+   },
+   "inputs": [
+    [
+     "Ship peacetime budget, by load",
+     "150 GW",
+     "canon blueprint Sheet 6 (power grid)"
+    ],
+    [
+     "Net floor, all decks",
+     "1,950.0 km²",
+     "canon Sheet S0 (general arrangement)"
+    ],
+    [
+     "People, all decks",
+     "1,820,000",
+     "canon Sheet S0 (general arrangement)"
+    ],
+    [
+     "Deck 6 floor and people",
+     "275 km², 160,000",
+     "canon Sheet S6 (Deck 6 Machina)"
+    ],
+    [
+     "Rule",
+     "area loads pro rata by floor area, people loads by population, single-deck loads in full",
+     "canon Sheet S6 (Deck 6 Machina)"
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "part": "real",
+   "title": "Grid: Spine Bus, ring main and substations",
+   "finding": "\"One ring main per city\" at 100 kV cannot be a single cable: Deck 6 alone needs about 55,142 A, so the ring main is a bundle of at least 28 parallel circuits (or a superconducting bus). In battle the Spine Bus carries about 3.2 million A a line, which copper can do at 1% loss with 253 sq in (0.16 m²) of conductor a line; it does not need superconductors.",
+   "data": {
+    "bus_a_peace": 50000,
+    "bus_a_battle": 3233333,
+    "ring_a_d6": 55142,
+    "ring_circuits_min": 28,
+    "zone_mw": 141.8,
+    "battery_gwh": 218
+   },
+   "inputs": [
+    [
+     "Spine Bus",
+     "1 MV DC on 3 lines",
+     "canon blueprint Sheet 6 (power grid)"
+    ],
+    [
+     "Ring main",
+     "100 kV, one per city",
+     "canon blueprint Sheet 6 (power grid)"
+    ],
+    [
+     "Zone substations",
+     "10 kV, one per frame zone; 24 hours of batteries",
+     "canon blueprint Sheet 6 (power grid); Deck 6 seed (canon)"
+    ],
+    [
+     "Battle total",
+     "about 9.7 TW",
+     "canon blueprint Sheet 6 (power grid)"
+    ],
+    [
+     "Bus length",
+     "about 18.6 mi (30 km)",
+     "assumption"
+    ],
+    [
+     "Copper resistivity",
+     "1.68×10^-8 Ω·m",
+     "engineering reference"
+    ],
+    [
+     "Loss allowed in the bus",
+     "1%",
+     "assumption"
+    ],
+    [
+     "Power factor",
+     "0.95",
+     "assumption"
+    ],
+    [
+     "One 100 kV cable circuit",
+     "about 2,000 A",
+     "engineering reference"
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "part": "real",
+   "title": "Heat: radiators and the keel tanks",
+   "finding": "Rejecting 150 GW is the biggest single engineering job on the ship. Cool radiators (300 K, 80 °F) would need about 70 sq mi (181 km²) of panel, a fifth of the hull's whole 356 sq mi (921 km²) of skin (canon S0); run hot (1,000 K, 1,340 °F) they need 0.6 sq mi (1.5 km²). So the Twin Vent Pods must run their radiators hot, and the Core Coolant Plant has to pump the heat up to that temperature.",
+   "data": {
+    "radiator_km2": {
+     "300": 181.44,
+     "500": 23.51,
+     "800": 3.59,
+     "1000": 1.47
+    },
+    "keel_tank_t": 955566
+   },
+   "inputs": [
+    [
+     "Peacetime power, all of it ends as heat",
+     "150 GW",
+     "canon blueprint Sheet 6 (power grid)"
+    ],
+    [
+     "Radiators",
+     "the Twin Vent Pods",
+     "canon (Core Coolant Plant)"
+    ],
+    [
+     "Battle heat to keel tanks",
+     "at most 1 TW",
+     "canon errata B8"
+    ],
+    [
+     "Lance shot",
+     "240 s",
+     "canon errata B1"
+    ],
+    [
+     "Emissivity",
+     "0.9",
+     "engineering reference"
+    ],
+    [
+     "Water temperature rise in the tanks",
+     "60 K (108 °F)",
+     "assumption"
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "part": "real",
+   "title": "Water: one loop for 1.82 million people",
+   "finding": "Water is easy for the ship: a day's use is 0.04% of the water aboard, and lifting it to Decks 1 to 5 takes about 44 MW, under 1% of the 10 GW air, water and cooling budget. Water from Decks 7 and 8 comes up the other way, and used water falling back to Deck 6 can drive turbines. Where the 2% make-up comes from is not designed yet.",
+   "data": {
+    "flow_m3_day": 273000,
+    "flow_m3_s": 3.16,
+    "makeup_m3_day": 5460,
+    "riser_m": 1.27,
+    "lift_mw": 43.5
+   },
+   "inputs": [
+    [
+     "People",
+     "1,820,000",
+     "canon Sheet S0 (general arrangement)"
+    ],
+    [
+     "Water per person",
+     "40 US gal (150 L) a day",
+     "data/standards.json"
+    ],
+    [
+     "Recovery",
+     "98%",
+     "engineering reference (ISS)"
+    ],
+    [
+     "Pipe velocity",
+     "8.2 ft/s (2.5 m/s)",
+     "engineering reference"
+    ],
+    [
+     "Pump efficiency",
+     "80%",
+     "engineering reference"
+    ],
+    [
+     "Water aboard",
+     "0.7 billion tonnes",
+     "canon Sheet S0 (general arrangement) mass budget"
+    ],
+    [
+     "Deck floor heights",
+     "Sheet S0 section 7",
+     "canon Sheet S0 (general arrangement)"
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "part": "real",
+   "title": "Air: oxygen, carbon dioxide, scrubbers and ducts",
+   "finding": "The city air is a huge buffer: with every scrubber off the CO₂ would take about 451 days to reach 1,000 ppm, so an Air Plant breakdown gives the crews months, not minutes, to fix it. Moving the air is the hard part: about 43,127 sq ft (4,007 m²) of duct between the decks and the Air Plant, and the Oxygen Works, scrubbers and fans together use about 429 MW, about 4% of the 10 GW air, water and cooling budget.",
+   "data": {
+    "o2_t_day": 1529,
+    "co2_t_day": 1893,
+    "co2_buffer_days": 451,
+    "o2_works_mw": 181,
+    "scrub_mw": 77,
+    "return_air_m3_s": 60100,
+    "duct_m2": 4007,
+    "fan_mw": 172
+   },
+   "inputs": [
+    [
+     "People",
+     "1,820,000",
+     "canon Sheet S0 (general arrangement)"
+    ],
+    [
+     "Oxygen used",
+     "1.85 lb (0.84 kg) a person a day",
+     "engineering reference (NASA BVAD)"
+    ],
+    [
+     "Carbon dioxide made",
+     "2.29 lb (1.04 kg) a person a day",
+     "engineering reference (NASA BVAD)"
+    ],
+    [
+     "City air",
+     "808 km³ at 1.2 kg/m³",
+     "canon Sheet S0 (general arrangement)"
+    ],
+    [
+     "CO₂ limit",
+     "1,000 ppm (now 420)",
+     "engineering reference (ASHRAE)"
+    ],
+    [
+     "Oxygen Works share",
+     "about 40% (Verdance makes the rest)",
+     "bible (Deck 6 seed)"
+    ],
+    [
+     "Electrolysis efficiency",
+     "70%",
+     "assumption"
+    ],
+    [
+     "Return to supply CO₂ difference",
+     "200 ppm",
+     "assumption"
+    ],
+    [
+     "Duct air speed, fan pressure",
+     "49 ft/s (15 m/s), 2 kPa, fans 70%",
+     "engineering reference"
+    ]
+   ]
+  },
+  {
+   "id": "A6",
+   "part": "real",
+   "title": "Fuel: the fusion cores and the Void Reactor",
+   "finding": "The fusion numbers are real physics: all six cores at 15 TW burn about 0.24 lb (0.11 kg) of deuterium-tritium a second. The Void Reactor is not: a spoonful of anything holds at most 1.02×10^16 J even if all of its mass turned to energy, and a deck-year needs 28 times that. So Void Ore cannot be a fuel that burns its own mass; it must draw energy from somewhere outside normal physics. That fits canon, which says what Void Ore is remains unknown (Q154).",
+   "data": {
+    "fusion_kg_s": 0.1,
+    "deck_year_j": 2.8633031208791206e+17,
+    "deck_year_kg": 3.186,
+    "void_ratio_min": 28
+   },
+   "inputs": [
+    [
+     "Fusion Reactor",
+     "6 cores, 15 TW (2.5 TW each), plus 2 backup cores of 0.5 TW",
+     "canon blueprint Sheet 6 (power grid)"
+    ],
+    [
+     "Void Reactor",
+     "a spoonful of Void Ore powers a deck for a year; everyday 150 GW",
+     "canon (blueprint, errata B5)"
+    ],
+    [
+     "D-T fusion",
+     "17.59 MeV per reaction",
+     "physics"
+    ],
+    [
+     "Heat to electricity",
+     "40%",
+     "assumption"
+    ]
+   ]
+  },
+  {
+   "id": "B1",
+   "part": "theory",
+   "title": "Teleporting (Teleport Core Hall)",
+   "finding": "A pad cannot work by turning people into energy and back: one trip would take 1.5 years of the ship's power. Moving the pattern costs almost nothing by comparison (2 s of the ship's power). The Teleport Core Hall would work on information, not mass, and physics says the person leaving is not copied: they are moved.",
+   "data": {
+    "mc2_j": 7.190041429894541e+18,
+    "landauer_j": 287097888507.87244
+   },
+   "inputs": [
+    [
+     "A person",
+     "176 lb (80 kg)",
+     "assumption"
+    ],
+    [
+     "Bits to describe a body",
+     "about 10^32 (estimates run 10^28 to 10^32)",
+     "physics literature (order of magnitude)"
+    ],
+    [
+     "Temperature",
+     "300 K (80 °F)",
+     "assumption"
+    ]
+   ]
+  },
+  {
+   "id": "B2",
+   "part": "theory",
+   "title": "Time travel (Temporal Engine Hall)",
+   "finding": "General relativity allows time machines on paper, but they need negative energy, which no known matter has, in amounts near a third of Jupiter's mass for every metre of throat; Hawking's chronology protection conjecture says nature may forbid them. The Temporal Engine Hall sits beside the Void Reactor, whose energy already lies outside normal physics (A6).",
+   "data": {
+    "neg_mass_kg_per_m": 6.732954607500545e+26,
+    "gamma_099": 7.089
+   },
+   "inputs": [
+    [
+     "Model",
+     "a traversable wormhole with one mouth moved at high speed (Morris, Thorne and Yurtsever, 1988)",
+     "physics"
+    ],
+    [
+     "Throat radius",
+     "3.3 ft (1 m)",
+     "assumption"
+    ],
+    [
+     "Speed of the moving mouth",
+     "0.99 c",
+     "assumption"
+    ]
+   ]
+  },
+  {
+   "id": "B3",
+   "part": "theory",
+   "title": "Inter-dimensional travel (Dimensional Gate Hall)",
+   "finding": "If the other dimensions are tiny, reaching them takes about 1.96 billion J for every single particle, far beyond any machine; if they are large (brane worlds) the cost could be small but no one has found them. Canon says the void lies between dimensions and that the Invicta later found a way out; how the Dimensional Gate Hall works is not designed.",
+   "data": {
+    "planck_j": 1956390329.8267326
+   },
+   "inputs": [
+    [
+     "Model",
+     "extra dimensions (Kaluza–Klein, brane worlds); canon: the void lies between dimensions",
+     "physics; canon story"
+    ],
+    [
+     "Sizes tried",
+     "Planck length 1.6×10^-35 m, 10^-18 m, 50 µm",
+     "physics (50 µm is about the smallest tested by gravity experiments)"
+    ]
+   ]
+  },
+  {
+   "id": "B4",
+   "part": "theory",
+   "title": "Planet terraforming (Terraforming Engine Hall)",
+   "finding": "The ship can never heat a planet with its own power (50,080 years at 150 GW), but the planet's sun delivers the same heat in about 173 days. So a terraforming engine works by steering what a planet already has: trapping sunlight, moving gas and water, seeding life. The math points the design that way; how the Terraforming Engine Hall works is not designed.",
+   "data": {
+    "atmosphere_kg": 3.931317167742004e+18,
+    "warm_j": 2.3705842521484288e+23,
+    "years_150gw": 50079.5213017557,
+    "sun_days": 172.90733849178176
+   },
+   "inputs": [
+    [
+     "Example planet",
+     "Mars: radius 2,106 mi (3,390 km), gravity 0.38 g",
+     "physics"
+    ],
+    [
+     "Goal",
+     "one Earth atmosphere (101.3 kPa), warmed by 60 K (108 °F)",
+     "assumption"
+    ],
+    [
+     "Sunlight at Mars",
+     "586 W/m², 25% reflected",
+     "physics"
+    ]
+   ]
+  }
+ ]
+}
