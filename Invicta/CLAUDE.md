@@ -120,6 +120,8 @@ to keep in sync and no build step.
   Where no land is free, `systems_build.py 5 groundfloor` puts missing daily needs (grocer, café, pharmacy, pod stop, clinic, civic
   desk, fire and police posts, classrooms) into spare ground-floor rooms (Jordan, 29 Nov 2026), tagged `planner` in the plan. A
   `design_rooms.py --redo` of those buildings wipes them: run the groundfloor step again afterwards.
+- No support beams (Jordan, 29 Nov 2026, errata C12): void ore is indestructible, so there are no keel girders, sky columns or
+  load checks; ring frames are only the walls between the sealable zones.
 - Label everything. Anything without its own name gets a generic one: Street A, Warehouse 3,
   Berth 2. Real names always win.
 - Keep game data separate from website data.

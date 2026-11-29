@@ -6,7 +6,7 @@
 
 const SYS = { data: {}, loading: {} };
 const SYS_LAYERS = [
-  ["structure", "Structure", "ring frames, keel girders, sky columns, movement joints"],
+  ["structure", "Sealed zones", "ring frames, the walls between the sealable zones"],
   ["air", "Air zones", "negative pressure (hangars, yards) and positive (homes, civic), air curtains"],
   ["power", "Power", "substations (hollow = under the floor, in the service layer), their 0.62 mi (1 km) reach, gaps, dual feeds"],
   ["water", "Water and data", "street mains, service shafts (risers), flight data net"],
@@ -86,12 +86,10 @@ const sysPoly = (polys, attrs) => polys.map(rs => `<path fill-rule="evenodd" d="
 const sysDot = (p, r, attrs) => `<circle cx="${X(p[0]).toFixed(0)}" cy="${Y(p[1]).toFixed(0)}" r="${r.toFixed(0)}" ${attrs}/>`;
 
 function sysStructure(L, fs) {
+  // void ore needs no support beams (errata C12): only the ring frames, as the walls between sealable zones
   const S = L.structure; let g = "";
-  for (const f of S.frames) g += sysLine(f.line, `stroke="#9fb4c9" stroke-opacity=".35" stroke-width="${fs / 14}"`);
-  for (const k of S.keel_girders) g += sysLine(k.line, `stroke="#cfe3f7" stroke-opacity=".7" stroke-width="${fs / 3}" stroke-dasharray="${fs} ${fs / 2}"`);
-  for (const j of S.joints) g += sysLine(j.line, `stroke="#ff9f43" stroke-width="${fs / 7}" stroke-dasharray="${fs / 2} ${fs / 4}"`);
-  for (const t of S.transfer_girders || []) g += sysLine(t.line, `stroke="#ff6bd6" stroke-width="${fs / 5}"`);
-  for (const c of S.sky_columns) g += sysDot(c.at, Math.max(20, fs / 3), `fill="${c.through ? "#ff6bd6" : "#ffffff"}" stroke="#0b2140" stroke-width="${fs / 12}"`);
+  (S.zones || []).forEach((z, i) => { g += sysPoly(z.shape, `fill="${i % 2 ? "#6fa8dc" : "#9fb4c9"}" fill-opacity=".12" stroke="none"`); });
+  for (const f of S.frames) g += sysLine(f.line, `stroke="#cfe3f7" stroke-opacity=".7" stroke-width="${fs / 8}"`);
   return g;
 }
 function sysAir(L, fs) {
@@ -160,7 +158,7 @@ function sysPanel(n) {
   if (c.residents) rows.push([ok(c.residents.ok), "Residents' beds", `${n0(c.residents.have)} of ${n0(c.residents.want)}`]);
   if (c.arrivals_per_hour) rows.push([ok(c.arrivals_per_hour.ok), "Arrivals per hour", `${n0(c.arrivals_per_hour.have)} (need ${n0(c.arrivals_per_hour.want[0])} to ${n0(c.arrivals_per_hour.want[1])})`]);
   if (c.heights) rows.push([ok(c.heights.ok), "Heights", c.heights.missing ? `${c.heights.missing} missing` : "all set"]);
-  if (st.heavy_on_frames) rows.push([ok(st.heavy_on_frames.ok), "Heavy loads on structure", `${st.heavy_on_frames.of} (${st.heavy_on_frames.girders || 0} on transfer girders)`]);
+  if (st.sealable_zones) rows.push([ok(st.sealable_zones.ok), "Sealable zones", `${st.sealable_zones.count} zones`]);
   if (st.sky_columns) rows.push([ok(st.sky_columns.ok), "Sky columns", `${st.sky_columns.have}`]);
   if (u.substation_reach) rows.push([ok(u.substation_reach.ok), "Substation reach", u.substation_reach.ok ? "everywhere" : `${area(u.substation_reach.gap_km2)} out of reach`]);
   if (u.n_plus_1) rows.push([ok(u.n_plus_1.ok), "Second feed (N+1)", u.n_plus_1.ok ? "everywhere" : `${area(u.n_plus_1.single_feed_km2)} on one feed`]);

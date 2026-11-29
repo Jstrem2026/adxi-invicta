@@ -4,14 +4,14 @@ Four layers, worked out with exact geometry (Shapely) from the deck's design dat
 data/standards.json "systems":
 
   capacity    beds for residents and visitors (from the room plans), floor area by use, arrivals throughput
-  structure   ring frames, keel girders, sky columns, structural sectors with movement joints, heavy loads
+  structure   ring frames and the sealable zones between them (void ore needs no support beams, errata C12)
   utilities   air pressure zones, substations and their reach, dual feeds, mains, risers, the flight data net
   walk        5 and 10 minute walks (400 m and 750 m) from every home to daily needs, without crossing hangar
               aprons, freight roads or berths
 
 build(model, n) returns the layers as plain data (coordinates in ship km, rounded to 0.1 m). It never
 changes the design files. tools/systems_layers.py writes the result to data/systems/D<n>.json and writes the
-audit report. Everything this module places (sky columns, joints, substation sites, pedestrian bridges) is
+audit report. Everything this module places (substation sites, pedestrian bridges) is
 'proposed': it is the engineering layer for Jordan to check, not canon.
 """
 
@@ -301,165 +301,33 @@ def capacity(D):
 # ---------------------------------------------------------------------------------------- structure
 
 def structure(D):
+    """Ring frames and the sealable zones between them. Void ore needs no support beams (Jordan, 29 Nov 2026,
+    errata C12), so there are no keel girders, sky columns, movement joints or load checks."""
     T = D.S["structure"]
-    fl = D.floor
     minx, miny, maxx, maxy = D.outline.bounds
-    frames = [k for k in range(0, 69) if minx <= k * 0.5 <= maxx]
+    sp = T["ring_frame_spacing_m"] / 1000.0
+    f0, f1 = T["sealable_zone_frames"]
     frame_lines = []
-    for k in frames:
-        seg = LineString([(k * 0.5, -7), (k * 0.5, 7)]).intersection(D.outline)
+    for k in range(0, 69):
+        if not (minx <= k * sp <= maxx):
+            continue
+        seg = LineString([(k * sp, -7), (k * sp, 7)]).intersection(D.outline)
         for g in getattr(seg, "geoms", [seg]):
             if g.length > 0:
                 frame_lines.append({"frame": "F%d" % k, "line": line(g)})
-    keels = []
-    for y in T["keel_girder_y_km"]:
-        seg = LineString([(minx - 1, y), (maxx + 1, y)]).intersection(D.outline)
-        for g in getattr(seg, "geoms", [seg]):
-            if g.length > 0:
-                keels.append({"y_km": y, "line": line(g)})
-    solid = [x for x in D.buildings if not x["road"] and x["kind"] not in ("park", "plaza")]
+    zones = []
+    outside = D.floor.difference(box(f0 * sp, -7, f1 * sp, 7))
+    for k in range(f0, f1):
+        z = box(k * sp, -7, (k + 1) * sp, 7).intersection(D.floor)
+        if not z.is_empty and z.area > 1e-6:
+            zones.append({"id": "Z%d" % (k - f0 + 1), "frames": "F%d-F%d" % (k, k + 1),
+                          "area_km2": round(z.area, 3), "shape": ring(z, 0.004)})
+    return {"frames": frame_lines, "zones": zones,
+            # the sheet's 66 zones run F1 to F67; after the deck was cut to the concept hull (errata C10) fewer frame
+            # pairs reach the floor. The check is that every part of the floor is inside a zone.
+            "checks": {"sealable_zones": {"count": len(zones), "sheet": f1 - f0, "outside_km2": round(outside.area, 3),
+                                          "ok": outside.area < 0.01}}}
 
-    # Movement joints on a 1 km grid: try both frame parities and both lane parities, keep the one that cuts the
-    # fewest buildings (by count, then by length). Lane boundaries sit at (i - 12) * 0.5 +- 0.25 km.
-    def crossings(xs, ys):
-        n, cut = 0, 0.0
-        for x in solid:
-            s = x["shape"]
-            bx = s.bounds
-            for X in xs:
-                if bx[0] + 1e-6 < X < bx[2] - 1e-6:
-                    n += 1
-                    cut += s.intersection(LineString([(X, bx[1] - 1), (X, bx[3] + 1)])).length
-            for Y in ys:
-                if bx[1] + 1e-6 < Y < bx[3] - 1e-6:
-                    n += 1
-                    cut += s.intersection(LineString([(bx[0] - 1, Y), (bx[2] + 1, Y)])).length
-        return n, cut
-
-    best = None
-    for px in (0, 1):
-        xs = [k * 0.5 for k in range(0, 69) if k % 2 == px and minx < k * 0.5 < maxx]
-        nx = crossings(xs, [])
-        if best is None or nx < best[0]:
-            best = (nx, xs)
-    xs = best[1]
-    besty = None
-    for py in (0, 1):
-        ys = [(i - 12) * 0.5 + 0.25 for i in range(-1, 25) if i % 2 == py and miny < (i - 12) * 0.5 + 0.25 < maxy]
-        ny = crossings([], ys)
-        if besty is None or ny < besty[0]:
-            besty = (ny, ys)
-    ys = besty[1]
-    joints = []
-    for X in xs:
-        seg = LineString([(X, -7), (X, 7)]).intersection(fl)
-        for g in getattr(seg, "geoms", [seg]):
-            if g.length > 0:
-                joints.append({"at": "F%d" % round(X / 0.5), "line": line(g)})
-    for Y in ys:
-        seg = LineString([(minx - 1, Y), (maxx + 1, Y)]).intersection(fl)
-        for g in getattr(seg, "geoms", [seg]):
-            if g.length > 0:
-                joints.append({"at": "lane line %s|%s" % (G.lane_at(Y - 0.01), G.lane_at(Y + 0.01)), "line": line(g)})
-    # sectors: the 1 km cells between joints, clipped to the deck floor
-    gx = [minx - 0.001] + xs + [maxx + 0.001]
-    gy = [miny - 0.001] + ys + [maxy + 0.001]
-    sectors = []
-    for i in range(len(gx) - 1):
-        for j in range(len(gy) - 1):
-            cell = box(gx[i], gy[j], gx[i + 1], gy[j + 1]).intersection(fl)
-            if cell.area > 1e-4:
-                sectors.append({"id": "S%s%s" % (G.frame_at((gx[i] + gx[i + 1]) / 2), G.lane_at((gy[j] + gy[j + 1]) / 2)),
-                                "cell": [r4(gx[i]), r4(gx[i + 1]), r4(gy[j]), r4(gy[j + 1])], "area_km2": round(cell.area, 3)})
-    # A building on a joint line: a small one (under 0.02 km², about 5 acres) has the joint jog round it along
-    # its walls; a bigger one gets its own movement joint through the building on that line.
-    cross, jogs = [], []
-    for x in solid:
-        bx = x["shape"].bounds
-        at = ["F%d" % round(X / 0.5) for X in xs if bx[0] + 1e-6 < X < bx[2] - 1e-6]
-        at += ["lane line %s|%s" % (G.lane_at(Y - 0.01), G.lane_at(Y + 0.01)) for Y in ys if bx[1] + 1e-6 < Y < bx[3] - 1e-6]
-        if at:
-            (jogs if x["shape"].area < 0.02 else cross).append({"uid": x["uid"], "name": x["name"], "joints": at})
-    # flexible couplings: every street (and the mains under it) where it crosses a joint
-    couplings = []
-    jl = unary_union([LineString(j["line"]) for j in joints])
-    for s in D.streets:
-        hit = s["shape"].intersection(jl)
-        for g in getattr(hit, "geoms", [hit]):
-            if not g.is_empty:
-                c = g.centroid
-                couplings.append([r4(c.x), r4(c.y)])
-    # sky columns: one per km² (canon), 40 m across, on a ring frame at the middle of each 1 km sector,
-    # moved along the frame (then along the lane line) to the nearest spot clear of buildings and streets
-    blocked = unary_union([x["shape"] for x in solid] + [s["shape"] for s in D.streets]).buffer(0.025)
-    bprep = prep(blocked)
-    fprep = prep(fl.buffer(-0.03))
-    cols = []
-    rcol = T["sky_column_diameter_m"] / 2000.0
-    for sct in sectors:
-        if sct["area_km2"] < 0.5:
-            continue
-        x0, x1, y0, y1 = sct["cell"]
-        cx = round(((x0 + x1) / 2) / 0.5) * 0.5
-        if not (x0 < cx < x1):
-            cx = (x0 + x1) / 2
-        cy = (y0 + y1) / 2
-        spot, inside = None, None
-        for d in [i * 0.01 for i in range(0, 46)]:
-            for (px, py) in ((cx, cy + d), (cx, cy - d), (cx + d, cy), (cx - d, cy)):
-                pt = Point(px, py)
-                if not (x0 < px < x1 and y0 < py < y1) or not fprep.contains(pt):
-                    continue
-                if inside is None:
-                    inside = (px, py)
-                if not bprep.intersects(pt.buffer(rcol)):
-                    spot = (px, py)
-                    break
-            if spot:
-                break
-        where, through = spot or inside, None
-        if where is None:
-            continue
-        if spot is None:
-            hit = [x for x in solid if x["shape"].contains(Point(*where))]
-            through = hit[0]["uid"] if hit else None
-        cols.append({"id": "SC-%s" % sct["id"][1:], "at": [r4(where[0]), r4(where[1]), ], "address": G.address(D.n, *where),
-                     "on_frame": abs(where[0] / 0.5 - round(where[0] / 0.5)) < 1e-6, "through": through})
-    colpts = [Point(c["at"]) for c in cols]
-    colu = unary_union([p.buffer(T["column_tie_reach_m"] / 1000.0) for p in colpts]) if colpts else Polygon()
-    frame_l = unary_union([LineString(f["line"]) for f in frame_lines] + [LineString(k["line"]) for k in keels])
-    heavy_w, heavy_k = rx(T["heavy_load_words"]), set(T["heavy_load_kinds"])
-    heavy, tall, girders = [], [], []
-    for x in solid:
-        h = x["b"].get("height_m") or 0
-        on_frame = x["shape"].intersects(frame_l)
-        near_col = x["shape"].intersects(colu)
-        if x["kind"] in heavy_k or heavy_w.search(x["name"]) or is_bay(x):
-            via = "ring frame or keel girder" if on_frame else ("sky column" if near_col else None)
-            if via is None:
-                # a transfer girder under the slab carries it to the nearest ring frame (at most 820 ft (250 m))
-                c = x["shape"].centroid
-                k = round(c.x / 0.5)
-                ls = LineString([(c.x, c.y), (k * 0.5, c.y)])
-                girders.append({"uid": x["uid"], "frame": "F%d" % k, "length_m": round(ls.length * 1000), "line": line(ls)})
-                via = "transfer girder to F%d (%s)" % (k, G.fmt_len_m(ls.length * 1000))
-            heavy.append({"uid": x["uid"], "name": x["name"], "via": via, "ok": True})
-        if h > T["tall_building_m"]:
-            ok = on_frame or near_col
-            tall.append({"uid": x["uid"], "name": x["name"], "height_m": h, "on_frame": on_frame, "near_column": near_col, "ok": ok})
-    return {"frames": frame_lines, "keel_girders": keels, "joints": joints, "sectors": sectors, "sky_columns": cols,
-            "crossing_joints": cross, "joint_jogs": jogs, "couplings": couplings, "heavy_loads": heavy,
-            "transfer_girders": girders, "tall": tall,
-            "checks": {"sky_columns": {"have": len(cols), "want": round(D.floor.area), "ok": abs(len(cols) - D.floor.area) <= 0.1 * D.floor.area,
-                                       "clear": sum(1 for c in cols if not c["through"])},
-                       "heavy_on_frames": {"have": len(heavy) - len(girders), "of": len(heavy), "girders": len(girders), "ok": all(h["ok"] for h in heavy)},
-                       "tall_tied": {"have": sum(1 for t in tall if t["ok"]), "of": len(tall), "ok": all(t["ok"] for t in tall)},
-                       "sectors": {"count": len(sectors), "size_m": 1000},
-                       "buildings_on_joints": {"count": len(cross), "jogs": len(jogs)},
-                       "couplings": {"count": len(couplings)}}}
-
-
-# ---------------------------------------------------------------------------------------- utilities
 
 def utilities(D, cap):
     U, S = D.S["utilities"], D.S

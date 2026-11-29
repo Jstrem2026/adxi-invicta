@@ -937,9 +937,9 @@ def _systems_gaps(sm):
         out.append(("Homes without every need in a 5 and 10 minute walk", "%d of %d home buildings pass (%s of %s residents)." % (
             w["homes_ok"], w["homes"], "{:,}".format(w["residents_ok"]), "{:,}".format(w["residents"]))))
     s = sm.get("structure") or {}
-    for k, t in (("heavy_on_frames", "Heavy loads not on the main structure"), ("tall_tied", "Tall buildings not tied to the structure")):
-        if s.get(k) and not s[k]["ok"]:
-            out.append((t, "%d of %d pass." % (s[k]["have"], s[k]["of"])))
+    z = s.get("sealable_zones")
+    if z and not z["ok"]:
+        out.append(("Floor outside the sealable zones", "%s km² of the floor is outside every zone between the ring frames." % z["outside_km2"]))
     f = sm.get("flight") or {}
     for k, t in (("in_berths", "Buildings standing in a berth or hull door"), ("too_high", "Buildings within 197 ft (60 m) of the ceiling")):
         if f.get(k) and not f[k]["ok"]:

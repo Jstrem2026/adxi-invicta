@@ -1,6 +1,6 @@
 # Deck 5 Aerion: systems audit
 
-Made by `Invicta/tools/systems_layers.py` on 2026-11-29 from the deck's design data and the thresholds in `Invicta/data/standards.json` (`systems`). The four layers are in `Invicta/data/systems/D5.json` and show on the map with the **Systems** button. Everything the layers place (sky columns, joints, substation reach, bridges) is **proposed**: an engineering layer for Jordan to check, not canon. Hull, deck outline, districts and the Spine Atrium are untouched.
+Made by `Invicta/tools/systems_layers.py` on 2026-11-29 from the deck's design data and the thresholds in `Invicta/data/standards.json` (`systems`). The four layers are in `Invicta/data/systems/D5.json` and show on the map with the **Systems** button. Everything the layers place (substation reach, bridges) is **proposed**: an engineering layer for Jordan to check, not canon. Hull, deck outline, districts and the Spine Atrium are untouched.
 
 **Target (Jordan, 28 Nov 2026):** 180,000 residents plus about 25,000 daily transients, 205,000 at peak. Sheet S5 lists a design population of 200,000; both stay on record.
 
@@ -14,9 +14,7 @@ Made by `Invicta/tools/systems_layers.py` on 2026-11-29 from the deck's design d
 | Arrivals cleared per hour | 2,500 to 3,200 | 287,520 (4,792 booths and lanes) | ✅ |
 | Buildings with a height | all | 0 missing (11 roads stay at deck level) | ✅ |
 | Nothing in a berth or within 197 ft (60 m) of the ceiling | none | 0 in berths, 0 too high | ✅ |
-| Sky columns (one per km²) | about 300 | 295 (259 on open ground) | ✅ |
-| Heavy loads carried by the main structure | all | 353 of 353 (55 of them on a transfer girder) | ✅ |
-| Buildings over 197 ft (60 m) tied to the structure | all | 26 of 26 | ✅ |
+| Every part of the floor inside a sealable zone | all | 62 zones, nothing outside | ✅ |
 | Substation within 0.62 mi (1 km) of every spot | all | 2.5 acres (10,000 m²) outside reach | ✅ |
 | A second substation within 1.24 mi (2 km) (N+1) | all | nothing on one feed | ✅ |
 | Service shaft (water, waste risers) in every precinct | all | 0 missing | ✅ |
@@ -79,72 +77,9 @@ Tallest buildings: Grand Port Hotel 263 ft (80 m), The Beacon 262 ft (80 m), Rac
 
 ## 2. Structure
 
-From Sheet S0: 69 ring frames (20 × 20 m trusses) every 1,640 ft (500 m), five keel girders the full length, and about one sky column (131 ft (40 m) across) per km². The keel girders' positions are not drawn on any sheet; the layer spaces them 8,202 ft (2.5 km) apart (assumption).
+The Invicta is built of void ore, which needs no support beams (Jordan, 29 Nov 2026, errata C12): no keel girders, sky columns, movement joints or load checks. The ring frames every 1,640 ft (500 m) stay only as the walls between the sealable zones, so a fire, a breach or bad air can be shut into one zone.
 
-- **Sectors and movement joints:** 345 sectors of about 3,281 ft (1 km), with 2 ft (0.6 m) movement joints on the frame and lane lines that cut the fewest buildings. 301 buildings span a joint and need their own movement joint on that line; 468 street crossings need flexible couplings in the mains.
-- **Sky columns:** 295 placed on ring frames at the middle of each full sector, 259 on open ground; 36 pass through a building (they become part of its core).
-- **Heavy loads** (hangars, berths, cranes, lifts, teleport halls, towers, depots): 298 of 353 stand on a ring frame, keel girder or within 820 ft (250 m) of a sky column. The other 55 get a transfer girder under the slab to the nearest ring frame (never more than 820 ft (250 m), since frames are 1,640 ft (500 m) apart); the girders are in the layer.
-- **Tall buildings** over 197 ft (60 m): 26 of 26 are tied in.
-
-On transfer girders:
-
-- Berths Fire Station (`D5-cruiser-docks-P1-13`): transfer girder to F44 (796 ft (242 m)).
-- Berth Utility Plant (`D5-cruiser-docks-P1-15`): transfer girder to F46 (804 ft (245 m)).
-- Quay Yard 5 (`D5-cruiser-docks-P1-21`): transfer girder to F44 (352 ft (107 m)).
-- Dock Freight Office (`D5-cruiser-docks-P4-07`): transfer girder to F36 (386 ft (118 m)).
-- Dock Freight Utility Plant (`D5-cruiser-docks-P4-12`): transfer girder to F40 (545 ft (166 m)).
-- Dock Freight Service Shaft (`D5-cruiser-docks-P4-13`): transfer girder to F40 (566 ft (172 m)).
-- Container Stacks 3 (`D5-cruiser-docks-P4-18`): transfer girder to F36 (386 ft (118 m)).
-- Dockside Offices (`D5-cruiser-docks-P6-03`): transfer girder to F48 (530 ft (162 m)).
-- Dockside Hostel (`D5-cruiser-docks-P6-05`): transfer girder to F50 (479 ft (146 m)).
-- Dockside Pod Stop (`D5-cruiser-docks-P6-08`): transfer girder to F53 (804 ft (245 m)).
-- Dockside Shops 2 (`D5-cruiser-docks-P6-13`): transfer girder to F50 (479 ft (146 m)).
-- Dockside Shops 8 (`D5-cruiser-docks-P6-25`): transfer girder to F53 (779 ft (238 m)).
-- Dockside Shops 9 (`D5-cruiser-docks-P6-27`): transfer girder to F54 (820 ft (250 m)).
-- Dockside Neighbourhood Hub 2 (`D5-cruiser-docks-P6-30`): transfer girder to F54 (85 ft (26 m)).
-- Antenna Field 3 (`D5-flight-control-P1-11`): transfer girder to F56 (766 ft (234 m)).
-- Beacon Utility Plant (`D5-flight-control-P3-07`): transfer girder to F58 (491 ft (150 m)).
-- Antenna Field 11 (`D5-flight-control-P5-19`): transfer girder to F58 (650 ft (198 m)).
-- Pilots' Towers 2 (`D5-pilots-quarter-P4-02`): transfer girder to F64 (405 ft (123 m)).
-- Starboard Towers 1 (`D5-pilots-quarter-P6-01`): transfer girder to F63 (257 ft (78 m)).
-- Arrival hangar (`D5-port-of-arrivals-P2-02`): transfer girder to F42 (525 ft (160 m)).
-- Arrivals Crew Airlocks (`D5-port-of-arrivals-P2-24`): transfer girder to F43 (768 ft (234 m)).
-- Station Pod Depot (`D5-port-of-arrivals-P7-07`): transfer girder to F48 (787 ft (240 m)).
-- Bow Docks Fire Station (`D5-port-of-arrivals-P1-02`): transfer girder to F39 (802 ft (244 m)).
-- Bow Docks Chandlery (`D5-port-of-arrivals-P1-03`): transfer girder to F39 (787 ft (240 m)).
-- Bow Docks Police Post (`D5-port-of-arrivals-P1-04`): transfer girder to F40 (820 ft (250 m)).
-- Bow Docks Utility Plant (`D5-port-of-arrivals-P1-08`): transfer girder to F38 (738 ft (225 m)).
-- Bow Docks Service Shaft (`D5-port-of-arrivals-P1-09`): transfer girder to F39 (361 ft (110 m)).
-- Bow Guard Berth (`D5-port-of-arrivals-P1-13`): transfer girder to F41 (246 ft (75 m)).
-- Bow Docks Crew Airlocks (`D5-port-of-arrivals-P1-15`): transfer girder to F39 (736 ft (224 m)).
-- Stern Docks Private Flights Lounge (`D5-port-of-arrivals-P3-02`): transfer girder to F47 (820 ft (250 m)).
-- Stern Docks Police Post (`D5-port-of-arrivals-P3-04`): transfer girder to F48 (554 ft (169 m)).
-- Stern Docks Utility Plant (`D5-port-of-arrivals-P3-12`): transfer girder to F54 (574 ft (175 m)).
-- Stern Guard Berth (`D5-port-of-arrivals-P3-19`): transfer girder to F55 (230 ft (70 m)).
-- Stern Docks Crew Airlocks (`D5-port-of-arrivals-P3-20`): transfer girder to F51 (45 ft (14 m)).
-- Engine Test Hall (`D5-port-of-arrivals-P8-19`): transfer girder to F48 (509 ft (155 m)).
-- Strike Hangars Clinic (`D5-strike-hangars-P1-07`): transfer girder to F5 (806 ft (246 m)).
-- Gate Yard 6 (`D5-strike-hangars-P1-24`): transfer girder to F7 (796 ft (242 m)).
-- Fuel Control Room (`D5-strike-hangars-P2-15`): transfer girder to F14 (669 ft (204 m)).
-- Blast Berm 7 (`D5-strike-hangars-P2-36`): transfer girder to F14 (384 ft (117 m)).
-- Blast Berm 10 (`D5-strike-hangars-P2-42`): transfer girder to F10 (347 ft (106 m)).
-- Port Launch Service Shaft (`D5-strike-hangars-P3-12`): transfer girder to F26 (647 ft (197 m)).
-- Starboard Launch Ready Rooms (`D5-strike-hangars-P4-10`): transfer girder to F22 (772 ft (235 m)).
-- Launch Apron 7 (`D5-strike-hangars-P4-20`): transfer girder to F24 (224 ft (68 m)).
-- Port Rack Lift Control (`D5-strike-hangars-P5-08`): transfer girder to F20 (372 ft (113 m)).
-- Port Racks Service Shaft (`D5-strike-hangars-P5-23`): transfer girder to F26 (361 ft (110 m)).
-- Taxi Apron 5 (`D5-strike-hangars-P5-33`): transfer girder to F26 (361 ft (110 m)).
-- Open Bay 9 (`D5-strike-hangars-P5-40`): transfer girder to F20 (259 ft (79 m)).
-- Open Bay 12 (`D5-strike-hangars-P5-46`): transfer girder to F25 (796 ft (242 m)).
-- Taxi Apron 13 (`D5-strike-hangars-P5-49`): transfer girder to F26 (820 ft (250 m)).
-- Starboard Hangar Canteen (`D5-strike-hangars-P6-18`): transfer girder to F24 (544 ft (166 m)).
-- Starboard Racks Service Shaft (`D5-strike-hangars-P6-24`): transfer girder to F26 (443 ft (135 m)).
-- Taxi Apron 6 (`D5-strike-hangars-P6-36`): transfer girder to F26 (443 ft (135 m)).
-- Taxi Apron 9 (`D5-strike-hangars-P6-42`): transfer girder to F20 (259 ft (79 m)).
-- Open Bay 12 (`D5-strike-hangars-P6-47`): transfer girder to F21 (820 ft (250 m)).
-- Hangar Commissary (`D5-strike-hangars-P8-15`): transfer girder to F32 (796 ft (243 m)).
-
-Buildings with their own movement joint (where a sector joint runs through them): 301. Small buildings on a joint line (12) have the joint jog round them instead.
+- **Sealable zones:** 62, one between each pair of ring frames the deck floor reaches. Sheet S5 counts 66 (F1 to F67); the deck was cut back to the concept hull (errata C10), so the zones at the tip of the bow fall outside it.
 
 ## 3. Utilities
 

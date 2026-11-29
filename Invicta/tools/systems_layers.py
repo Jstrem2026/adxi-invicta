@@ -58,7 +58,7 @@ def report(L, city):
     o = ["# Deck %d %s: systems audit" % (L["deck"], city), "",
          "Made by `Invicta/tools/systems_layers.py` on %s from the deck's design data and the thresholds in "
          "`Invicta/data/standards.json` (`systems`). The four layers are in `Invicta/data/systems/D%d.json` and show on the "
-         "map with the **Systems** button. Everything the layers place (sky columns, joints, substation reach, bridges) is "
+         "map with the **Systems** button. Everything the layers place (substation reach, bridges) is "
          "**proposed**: an engineering layer for Jordan to check, not canon. Hull, deck outline, districts and the Spine "
          "Atrium are untouched." % (datetime.date.today().isoformat(), L["deck"]), "",
          "**Target (Jordan, 28 Nov 2026):** %s residents plus about %s daily transients, %s at peak. Sheet S%d lists a design "
@@ -78,9 +78,7 @@ def report(L, city):
           "| Buildings with a height | all | %d missing (%d roads stay at deck level) | %s |" % (cc["heights"]["missing"], cc["heights"]["roads_at_deck_level"], ok(cc["heights"]["ok"])),
           "| Nothing in a berth or within 197 ft (60 m) of the ceiling | none | %d in berths, %d too high | %s |" % (fc["in_berths"]["count"], fc["too_high"]["count"],
                                                                                                               ok(fc["in_berths"]["ok"] and fc["too_high"]["ok"])),
-          "| Sky columns (one per km²) | about %d | %d (%d on open ground) | %s |" % (tc["sky_columns"]["want"], tc["sky_columns"]["have"], tc["sky_columns"]["clear"], ok(tc["sky_columns"]["ok"])),
-          "| Heavy loads carried by the main structure | all | %d of %d (%d of them on a transfer girder) | %s |" % (tc["heavy_on_frames"]["of"], tc["heavy_on_frames"]["of"], tc["heavy_on_frames"].get("girders", 0), ok(tc["heavy_on_frames"]["ok"])),
-          "| Buildings over 197 ft (60 m) tied to the structure | all | %d of %d | %s |" % (tc["tall_tied"]["have"], tc["tall_tied"]["of"], ok(tc["tall_tied"]["ok"])),
+          "| Every part of the floor inside a sealable zone | all | %d zones, %s outside | %s |" % (tc["sealable_zones"]["count"], G.fmt_area_km2(tc["sealable_zones"]["outside_km2"]) if tc["sealable_zones"]["outside_km2"] else "nothing", ok(tc["sealable_zones"]["ok"])),
           "| Substation within 0.62 mi (1 km) of every spot | all | %s outside reach | %s |" % (G.fmt_area_km2(uc["substation_reach"]["gap_km2"]) if uc["substation_reach"]["gap_km2"] else "nothing", ok(uc["substation_reach"]["ok"])),
           "| A second substation within 1.24 mi (2 km) (N+1) | all | %s on one feed | %s |" % (G.fmt_area_km2(uc["n_plus_1"]["single_feed_km2"]) if uc["n_plus_1"]["single_feed_km2"] else "nothing", ok(uc["n_plus_1"]["ok"])),
           "| Service shaft (water, waste risers) in every precinct | all | %d missing | %s |" % (len(uc["risers_per_precinct"]["missing"]), ok(uc["risers_per_precinct"]["ok"])),
@@ -116,24 +114,12 @@ def report(L, city):
           "so no building stands in an approach path (%d buildings inside a berth or door)." % (G.fmt_len_m(fc["ceiling_m"]), fc["in_berths"]["count"]), ""]
     # ---- 2 structure
     o += ["## 2. Structure", "",
-          "From Sheet S0: 69 ring frames (20 × 20 m trusses) every 1,640 ft (500 m), five keel girders the full length, and about one sky column "
-          "(131 ft (40 m) across) per km². The keel girders' positions are not drawn on any sheet; the layer spaces them 8,202 ft (2.5 km) apart (assumption).", "",
-          "- **Sectors and movement joints:** %d sectors of about 3,281 ft (1 km), with 2 ft (0.6 m) movement joints on the frame and lane lines that cut the fewest buildings. "
-          "%d buildings span a joint and need their own movement joint on that line; %d street crossings need flexible couplings in the mains." % (
-              tc["sectors"]["count"], tc["buildings_on_joints"]["count"], tc["couplings"]["count"]),
-          "- **Sky columns:** %d placed on ring frames at the middle of each full sector, %d on open ground; %d pass through a building (they become part of its core)." % (
-              tc["sky_columns"]["have"], tc["sky_columns"]["clear"], tc["sky_columns"]["have"] - tc["sky_columns"]["clear"]),
-          "- **Heavy loads** (hangars, berths, cranes, lifts, teleport halls, towers, depots): %d of %d stand on a ring frame, keel girder or within 820 ft (250 m) of a sky column. "
-          "The other %d get a transfer girder under the slab to the nearest ring frame (never more than 820 ft (250 m), since frames are 1,640 ft (500 m) apart); the girders are in the layer." % (
-              tc["heavy_on_frames"]["have"], tc["heavy_on_frames"]["of"], tc["heavy_on_frames"].get("girders", 0)),
-          "- **Tall buildings** over 197 ft (60 m): %d of %d are tied in." % (tc["tall_tied"]["have"], tc["tall_tied"]["of"]), ""]
-    gird = [h for h in T["heavy_loads"] if h["via"].startswith("transfer")]
-    if gird:
-        o += ["On transfer girders:", ""] + ["- %s (`%s`): %s." % (h["name"], h["uid"], h["via"]) for h in gird]
-        o.append("")
-    if T.get("crossing_joints"):
-        o += ["Buildings with their own movement joint (where a sector joint runs through them): %d. Small buildings on a joint line "
-              "(%d) have the joint jog round them instead." % (len(T["crossing_joints"]), len(T.get("joint_jogs") or [])), ""]
+          "The Invicta is built of void ore, which needs no support beams (Jordan, 29 Nov 2026, errata C12): no keel girders, sky columns, "
+          "movement joints or load checks. The ring frames every 1,640 ft (500 m) stay only as the walls between the sealable zones, "
+          "so a fire, a breach or bad air can be shut into one zone.", "",
+          "- **Sealable zones:** %d, one between each pair of ring frames the deck floor reaches. Sheet S5 counts %d (F%d to F%d); the "
+          "deck was cut back to the concept hull (errata C10), so the zones at the tip of the bow fall outside it." % (
+              tc["sealable_zones"]["count"], tc["sealable_zones"]["sheet"], S["structure"]["sealable_zone_frames"][0], S["structure"]["sealable_zone_frames"][1]), ""]
     # ---- 3 utilities
     t = U["totals"]
     o += ["## 3. Utilities", "",
