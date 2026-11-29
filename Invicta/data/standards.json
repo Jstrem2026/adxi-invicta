@@ -546,40 +546,13 @@
       "duty_bed_note": "Bunks and bedrooms in fire stations, police posts, clinics, offices, hangars and plants are on-duty beds for crews on shift, not homes."
     },
     "structure": {
+      "_about": "Void ore needs no support beams (Jordan, 29 Nov 2026, errata C12): no keel girders, sky columns, movement joints or load checks. The ring frames stay only as the walls between the sealable zones.",
       "ring_frame_spacing_m": 500,
-      "ring_frame_section_m": [
-        20,
-        20
+      "sealable_zone_frames": [
+        1,
+        67
       ],
-      "keel_girders": 5,
-      "keel_girder_section_m": [
-        300,
-        100
-      ],
-      "keel_girder_y_km": [
-        -5.0,
-        -2.5,
-        0.0,
-        2.5,
-        5.0
-      ],
-      "keel_girder_note": "Sheet S0: five keel girders run the full 34 km. Their positions across the beam are not drawn on any canon sheet; even spacing at 8,202 ft (2.5 km) is an assumption.",
-      "sky_column_diameter_m": 40,
-      "sky_columns_per_km2": 1,
-      "sector_max_m": 1000,
-      "sector_min_m": 500,
-      "us_sector": "structural sectors 1,640 to 3,281 ft (500 m to 1 km) across",
-      "joint_width_m": 0.6,
-      "us_joint_width": "2 ft movement joint",
-      "heavy_load_words": "hangar|berth|dock|launch|crane|gantry|lift|teleport|freight gate|cargo|tower|beacon|depot|test hall|rack|silo|tank|fuel",
-      "heavy_load_kinds": [
-        "hangar",
-        "bays",
-        "yard"
-      ],
-      "tall_building_m": 60,
-      "us_tall_building": "196 ft (60 m): taller buildings tie into a sky column or stand on a ring frame",
-      "column_tie_reach_m": 250
+      "us_ring_frame_spacing": "every 1,640 ft (500 m)"
     },
     "utilities": {
       "air_l_per_s_per_person": [
