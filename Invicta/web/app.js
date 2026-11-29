@@ -1045,8 +1045,9 @@ function fileSrc(rel) {
 }
 function conceptBlock(uid, b) {
   const list = (((D.concepts || {}).buildings || {})[uid] || []).slice();
-  // Concept render made from the building's own 3D plan (tools/concepts, Jordan 27 Nov 2026): shown first.
-  if (b.concept_render) list.unshift({ file: b.concept_render, title: "Concept render from the 3D plan", by: "ADXI renderer", render: true });
+  // Concept art first (people's uploads and the AI concept images, Jordan 28 Nov 2026), then the
+  // concept render made from the building's own 3D plan (tools/concepts, Jordan 27 Nov 2026).
+  if (b.concept_render) list.push({ file: b.concept_render, title: "Concept render from the 3D plan", by: "ADXI renderer", render: true });
   const add = window.adxiAddConcept ? `<button class="concept-add" onclick="adxiAddConcept('${uid}', '${esc(b.id)} ${esc(b.name).replace(/'/g, "")}')">Add concept art</button>` : "";
   if (!list.length && !add) return "";
   return `<h3>Concept art</h3>
