@@ -27,17 +27,19 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 |---|---|---|---|
 | Governor's Hall | 1,325 × 1,444 ft (404 × 440 m) | **Canon** ·  · shape: courtyard | D6F1P1B2A1 |
 | Machina City Council Chamber | 387 × 1,444 ft (118 × 440 m) | · shape: oval | D6F1P1B2A2 |
-| Deck Chief Engineer's Office | 384 × 984 ft (117 × 300 m) |  | D6F1P1B3A1 |
-| Hall of Records | 974 × 522 ft (297 × 159 m) |  | D6F1P1B4A1 |
-| Governor's Guard Post | 778 × 230 ft (237 × 70 m) | · shape: rounded corners | D6F1P1B5A1 |
-| Governor's Garden | 1,621 × 558 ft (494 × 170 m) | · shape: rounded corners | D6F1P1B6A1 |
-| Rim Garden 1 | 545 × 1,050 ft (166 × 320 m) | garden on the plaza ring · shape: rounded corners | D6F1P1B3A2 |
-| Plaza Pavilion 1 | 974 × 531 ft (297 × 162 m) | kiosks and seating · shape: oval | D6F1P1B4A2 |
-| Rim Garden 2 | 778 × 1,148 ft (237 × 350 m) | garden on the plaza ring · shape: rounded corners | D6F1P1B5A2 |
-| Plaza Pavilion 2 | 1,759 × 2,100 ft (536 × 640 m) | kiosks and seating · shape: oval | D6F1P1B3A3 |
-| Rim Garden 3 | 1,962 × 1,549 ft (598 × 472 m) | garden on the plaza ring · shape: rounded corners | D6F1P1B4A3 |
-| Plaza Pavilion 3 | 2,159 × 1,444 ft (658 × 440 m) | kiosks and seating · shape: oval | D6F1P1B5A3 |
-| Rim Garden 4 | 951 × 1,476 ft (290 × 450 m) | garden on the plaza ring · shape: rounded corners | D6F1P1B6A2 |
+| Deck Chief Engineer's Office | 709 × 354 ft (216 × 108 m) |  | D6F1P1B3A1 |
+| Hall of Records | 745 × 374 ft (227 × 114 m) | · shape: curved front | D6F1P1B3A2 |
+| Governor's Guard Post | 151 × 1,247 ft (46 × 380 m) | · shape: rounded corners | D6F1P1B4A1 |
+| Governor's Garden | 873 × 781 ft (266 × 238 m) | · shape: rounded corners | D6F1P1B5A1 |
+| Governor's Quarter Service Shaft | 328 × 295 ft (100 × 90 m) | access to the 60 m service layer | D6F1P1B6A1 |
+| Rim Garden 1 | 620 × 1,240 ft (189 × 378 m) | garden on the plaza ring · shape: rounded corners | D6F1P1B3A3 |
+| Plaza Pavilion 1 | 1,132 × 1,115 ft (345 × 340 m) | kiosks and seating · shape: rounded corners | D6F1P1B4A2 |
+| Rim Garden 2 | 873 × 597 ft (266 × 182 m) | garden on the plaza ring · shape: rounded corners | D6F1P1B5A2 |
+| Plaza Pavilion 2 | 1,558 × 2,100 ft (475 × 640 m) | kiosks and seating · shape: oval | D6F1P1B3A4 |
+| Rim Garden 3 | 1,588 × 1,549 ft (484 × 472 m) | garden on the plaza ring · shape: rounded corners | D6F1P1B4A3 |
+| Plaza Pavilion 3 | 2,064 × 1,444 ft (629 × 440 m) | kiosks and seating · shape: oval | D6F1P1B5A3 |
+| Governor's Quarter Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F1P1B6A2 |
+| Governor's Quarter Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F1P1B1A1 |
 
 ## P2 · Station Quarter — F48.4 to F52, lanes M–Q
 
@@ -50,13 +52,18 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Atrium Central Station | 1,312 × 525 ft (400 × 160 m) | Canon stop for the Keelway and the cross-line | D6F1P2B3A1 |
 | Interchange Walk | 328 × 984 ft (100 × 300 m) |  | D6F1P2B1A1 |
 | Station Plaza | 984 × 1,289 ft (300 × 393 m) | · shape: rounded corners | D6F1P2B3A2 |
-| Transit Crews' Hall | 1,237 × 886 ft (377 × 270 m) | · shape: courtyard | D6F1P2B5A1 |
-| Help Desk Pavilion | 643 × 256 ft (196 × 78 m) | · shape: rounded corners | D6F1P2B7A1 |
-| Rim Garden 1 | 3,084 × 1,444 ft (940 × 440 m) | garden on the plaza ring · shape: rounded corners | D6F1P2B4A1 |
-| Plaza Pavilion 1 | 892 × 1,237 ft (272 × 377 m) | kiosks and seating · shape: rounded corners | D6F1P2B5A2 |
-| Rim Garden 2 | 653 × 312 ft (199 × 95 m) | garden on the plaza ring · shape: rounded corners | D6F1P2B7A2 |
+| Transit Crews' Hall | 745 × 394 ft (227 × 120 m) | · shape: rounded corners | D6F1P2B4A1 |
+| Help Desk Pavilion | 558 × 476 ft (170 × 145 m) | · shape: rounded corners | D6F1P2B5A1 |
+| Station Quarter Service Shaft | 604 × 233 ft (184 × 71 m) | access to the 60 m service layer | D6F1P2B7A1 |
+| Rim Garden 1 | 735 × 876 ft (224 × 267 m) | garden on the plaza ring · shape: rounded corners | D6F1P2B4A2 |
+| Plaza Pavilion 1 | 902 × 1,014 ft (275 × 309 m) | kiosks and seating · shape: rounded corners | D6F1P2B5A2 |
+| Rim Garden 2 | 692 × 285 ft (211 × 87 m) | garden on the plaza ring · shape: rounded corners | D6F1P2B7A2 |
 | Plaza Pavilion 2 | 1,362 × 1,549 ft (415 × 472 m) | kiosks and seating · shape: rounded corners | D6F1P2B8A1 |
-| Rim Garden 3 | 1,362 × 1,066 ft (415 × 325 m) | garden on the plaza ring · shape: rounded corners | D6F1P2B7A3 |
+| Rim Garden 3 | 2,274 × 1,444 ft (693 × 440 m) | garden on the plaza ring · shape: rounded corners | D6F1P2B4A3 |
+| Plaza Pavilion 3 | 476 × 1,263 ft (145 × 385 m) | kiosks and seating · shape: rounded corners | D6F1P2B5A3 |
+| Rim Garden 4 | 1,362 × 1,093 ft (415 × 333 m) | garden on the plaza ring · shape: rounded corners | D6F1P2B7A3 |
+| Station Quarter Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F1P2B3A3 |
+| Station Quarter Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F1P2B1A2 |
 
 ## P3 · Guild Quarter — F52 to F55.6, lanes I–M
 
@@ -68,14 +75,16 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 |---|---|---|---|
 | Engineers' Guild | 591 × 1,552 ft (180 × 473 m) | **Canon** ·  · shape: L-shape | D6F1P3B1A1 |
 | Machina Drone Depot | 846 × 1,444 ft (258 × 440 m) | **Canon** · | D6F1P3B2A1 |
-| Certification Hall | 1,739 × 210 ft (530 × 64 m) | · shape: rounded corners | D6F1P3B3A1 |
-| Guild Archive | 587 × 604 ft (179 × 184 m) | · shape: L-shape | D6F1P3B5A1 |
-| Rim Garden 1 | 587 × 774 ft (179 × 236 m) | garden on the plaza ring · shape: rounded corners | D6F1P3B5A2 |
+| Certification Hall | 1,178 × 636 ft (359 × 194 m) | · shape: courtyard | D6F1P3B3A1 |
+| Guild Archive | 577 × 636 ft (176 × 194 m) | · shape: curved front | D6F1P3B3A2 |
+| Guild Quarter Service Shaft | 512 × 610 ft (156 × 186 m) | access to the 60 m service layer | D6F1P3B5A1 |
+| Rim Garden 1 | 692 × 1,444 ft (211 × 440 m) | garden on the plaza ring · shape: rounded corners | D6F1P3B5A2 |
 | Plaza Pavilion 1 | 2,362 × 2,100 ft (720 × 640 m) | kiosks and seating · shape: rounded corners | D6F1P3B6A1 |
 | Rim Garden 2 | 2,346 × 1,470 ft (715 × 448 m) | garden on the plaza ring · shape: rounded corners | D6F1P3B1A2 |
 | Plaza Pavilion 2 | 2,090 × 1,444 ft (637 × 440 m) | kiosks and seating · shape: oval | D6F1P3B2A2 |
-| Rim Garden 3 | 1,230 × 1,824 ft (375 × 556 m) | garden on the plaza ring · shape: rounded corners | D6F1P3B3A2 |
-| Plaza Pavilion 3 | 1,037 × 1,352 ft (316 × 412 m) | kiosks and seating · shape: rounded corners | D6F1P3B5A3 |
+| Rim Garden 3 | 896 × 1,398 ft (273 × 426 m) | garden on the plaza ring · shape: rounded corners | D6F1P3B3A3 |
+| Plaza Pavilion 3 | 942 × 768 ft (287 × 234 m) | kiosks and seating · shape: rounded corners | D6F1P3B5A3 |
+| Guild Quarter Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F1P3B4A1 |
 
 ## P4 · Spine Bus Quarter — F52 to F55.6, lanes M–Q
 
@@ -113,13 +122,15 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P1-04 Hall of Records**: Clerks: permits, citizenship and housing desks for Deck 6.
 - **P1-05 Governor's Guard Post**: The plaza guards.
 - **P1-06 Governor's Garden**: A formal garden on the plaza rim.
-- **P1-07 Rim Garden 1**: A garden on the Core Plaza ring in the Governor's Quarter, with seats under the work lights.
-- **P1-08 Plaza Pavilion 1**: A pavilion in the Governor's Quarter with kiosks, a café counter and seating.
-- **P1-09 Rim Garden 2**: A garden on the Core Plaza ring in the Governor's Quarter, with seats under the work lights.
-- **P1-10 Plaza Pavilion 2**: A pavilion in the Governor's Quarter with kiosks, a café counter and seating.
-- **P1-11 Rim Garden 3**: A garden on the Core Plaza ring in the Governor's Quarter, with seats under the work lights.
-- **P1-12 Plaza Pavilion 3**: A pavilion in the Governor's Quarter with kiosks, a café counter and seating.
-- **P1-13 Rim Garden 4**: A garden on the Core Plaza ring in the Governor's Quarter, with seats under the work lights.
+- **P1-07 Governor's Quarter Service Shaft**: The way down to the 60 m service layer under the Governor's Quarter: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
+- **P1-08 Rim Garden 1**: A garden on the Core Plaza ring in the Governor's Quarter, with seats under the work lights.
+- **P1-09 Plaza Pavilion 1**: A pavilion in the Governor's Quarter with kiosks, a café counter and seating.
+- **P1-10 Rim Garden 2**: A garden on the Core Plaza ring in the Governor's Quarter, with seats under the work lights.
+- **P1-11 Plaza Pavilion 2**: A pavilion in the Governor's Quarter with kiosks, a café counter and seating.
+- **P1-12 Rim Garden 3**: A garden on the Core Plaza ring in the Governor's Quarter, with seats under the work lights.
+- **P1-13 Plaza Pavilion 3**: A pavilion in the Governor's Quarter with kiosks, a café counter and seating.
+- **P1-14 Governor's Quarter Pod Stop 1**: A pod stop for the workplaces of Governor's Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-15 Governor's Quarter Pod Stop 2**: A pod stop for the workplaces of Governor's Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P2 Station Quarter
 
@@ -128,11 +139,16 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P2-03 Station Plaza**: The square outside Atrium Central.
 - **P2-04 Transit Crews' Hall**: The base for Deck 6's transit crews.
 - **P2-05 Help Desk Pavilion**: Maps, lost property and help for visitors to Machina.
-- **P2-06 Rim Garden 1**: A garden on the Core Plaza ring in the Station Quarter, with seats under the work lights.
-- **P2-07 Plaza Pavilion 1**: A pavilion in the Station Quarter with kiosks, a café counter and seating.
-- **P2-08 Rim Garden 2**: A garden on the Core Plaza ring in the Station Quarter, with seats under the work lights.
-- **P2-09 Plaza Pavilion 2**: A pavilion in the Station Quarter with kiosks, a café counter and seating.
-- **P2-10 Rim Garden 3**: A garden on the Core Plaza ring in the Station Quarter, with seats under the work lights.
+- **P2-06 Station Quarter Service Shaft**: The way down to the 60 m service layer under the Station Quarter: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
+- **P2-07 Rim Garden 1**: A garden on the Core Plaza ring in the Station Quarter, with seats under the work lights.
+- **P2-08 Plaza Pavilion 1**: A pavilion in the Station Quarter with kiosks, a café counter and seating.
+- **P2-09 Rim Garden 2**: A garden on the Core Plaza ring in the Station Quarter, with seats under the work lights.
+- **P2-10 Plaza Pavilion 2**: A pavilion in the Station Quarter with kiosks, a café counter and seating.
+- **P2-11 Rim Garden 3**: A garden on the Core Plaza ring in the Station Quarter, with seats under the work lights.
+- **P2-12 Plaza Pavilion 3**: A pavilion in the Station Quarter with kiosks, a café counter and seating.
+- **P2-13 Rim Garden 4**: A garden on the Core Plaza ring in the Station Quarter, with seats under the work lights.
+- **P2-14 Station Quarter Pod Stop 1**: A pod stop for the workplaces of Station Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-15 Station Quarter Pod Stop 2**: A pod stop for the workplaces of Station Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P3 Guild Quarter
 
@@ -140,12 +156,14 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P3-02 Machina Drone Depot**: Canon (Sheet S6): the drone depot beside the plaza with its repair bay. Home base for Deck 6's drones (builders, cleaners, medical responders, fire and rescue, systems technicians, hull crawlers).
 - **P3-03 Certification Hall**: Machina certifies the mechanical readiness of the ship's systems and weapons (canon Q109, Q161).
 - **P3-04 Guild Archive**: Every engineer's record and every certificate the guild has issued.
-- **P3-05 Rim Garden 1**: A garden on the Core Plaza ring in the Guild Quarter, with seats under the work lights.
-- **P3-06 Plaza Pavilion 1**: A pavilion in the Guild Quarter with kiosks, a café counter and seating.
-- **P3-07 Rim Garden 2**: A garden on the Core Plaza ring in the Guild Quarter, with seats under the work lights.
-- **P3-08 Plaza Pavilion 2**: A pavilion in the Guild Quarter with kiosks, a café counter and seating.
-- **P3-09 Rim Garden 3**: A garden on the Core Plaza ring in the Guild Quarter, with seats under the work lights.
-- **P3-10 Plaza Pavilion 3**: A pavilion in the Guild Quarter with kiosks, a café counter and seating.
+- **P3-05 Guild Quarter Service Shaft**: The way down to the 60 m service layer under the Guild Quarter: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
+- **P3-06 Rim Garden 1**: A garden on the Core Plaza ring in the Guild Quarter, with seats under the work lights.
+- **P3-07 Plaza Pavilion 1**: A pavilion in the Guild Quarter with kiosks, a café counter and seating.
+- **P3-08 Rim Garden 2**: A garden on the Core Plaza ring in the Guild Quarter, with seats under the work lights.
+- **P3-09 Plaza Pavilion 2**: A pavilion in the Guild Quarter with kiosks, a café counter and seating.
+- **P3-10 Rim Garden 3**: A garden on the Core Plaza ring in the Guild Quarter, with seats under the work lights.
+- **P3-11 Plaza Pavilion 3**: A pavilion in the Guild Quarter with kiosks, a café counter and seating.
+- **P3-12 Guild Quarter Pod Stop 1**: A pod stop for the workplaces of Guild Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P4 Spine Bus Quarter
 

@@ -49,6 +49,11 @@ Streets: Intake Road, 131 ft (40 m); F29 Street, 98 ft (30 m).
 | Engineers' Offices 4 | 1,394 × 1,667 ft (425 × 508 m) | offices for engineers and planners · shape: courtyard | D6F3P1B9A3 |
 | Tank Yard 5 | 1,394 × 1,503 ft (425 × 458 m) | open yard of spare settling tanks and pipe stock | D6F3P1B11A3 |
 | Pump House 5 | 2,306 × 2,198 ft (703 × 670 m) | pump house | D6F3P1B13A3 |
+| Intake Works Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F3P1B3A2 |
+| Intake Works Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F3P1B8A2 |
+| Intake Works Pod Stop 3 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F3P1B3A3 |
+| Intake Works Emergency Post 1 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) | D6F3P1B3A4 |
+| Intake Works Emergency Post 2 | 131 × 210 ft (40 × 64 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) | D6F3P1B3A5 |
 
 ## P2 · Reclamation Halls — F32 to F40, lanes A–G
 
@@ -98,33 +103,35 @@ Streets: Keelway, 197 ft (60 m); F29 Street, 98 ft (30 m).
 | Item | Size | Notes | Code |
 |---|---|---|---|
 | Distillation Hall | 1,398 × 2,264 ft (426 × 690 m) | · shape: courtyard | D6F3P3B1A1 |
-| UV and Ozone Hall | 551 × 2,165 ft (168 × 660 m) | · shape: L-shape | D6F3P3B4A1 |
-| Mineral Balancing Plant | 607 × 1,444 ft (185 × 440 m) |  | D6F3P3B7A1 |
-| Purification Control Room | 682 × 531 ft (208 × 162 m) | · shape: U-shape | D6F3P3B11A1 |
-| Water Quality Lab | 1,394 × 659 ft (425 × 201 m) | · shape: U-shape | D6F3P3B14A1 |
-| Purification Canteen | 804 × 404 ft (245 × 123 m) | · shape: U-shape | D6F3P3B17A1 |
+| UV and Ozone Hall | 1,007 × 1,444 ft (307 × 440 m) | · shape: L-shape | D6F3P3B3A1 |
+| Mineral Balancing Plant | 755 × 1,204 ft (230 × 367 m) |  | D6F3P3B6A1 |
+| Purification Control Room | 453 × 719 ft (138 × 219 m) | · shape: L-shape | D6F3P3B9A1 |
+| Water Quality Lab | 1,394 × 833 ft (425 × 254 m) | · shape: U-shape | D6F3P3B12A1 |
+| Purification Canteen | 673 × 440 ft (205 × 134 m) | · shape: L-shape | D6F3P3B15A1 |
+| Purification Halls Service Shaft | 659 × 292 ft (201 × 89 m) | access to the 60 m service layer | D6F3P3B18A1 |
 | Plant Annex 1 | 2,805 × 1,444 ft (855 × 440 m) | more process tanks | D6F3P3B2A1 |
-| Pump House 1 | 2,805 × 1,444 ft (855 × 440 m) | pump house | D6F3P3B3A1 |
+| Pump House 1 | 2,805 × 2,165 ft (855 × 660 m) | pump house | D6F3P3B4A1 |
 | Engineers' Offices 1 | 2,805 × 833 ft (855 × 254 m) | offices for engineers and planners · shape: courtyard | D6F3P3B5A1 |
-| Crew Flats 1 | 3,035 × 2,264 ft (925 × 690 m) | apartment flats for shift crews and their families · shape: L-shape | D6F3P3B6A1 |
-| Plant Annex 2 | 3,035 × 1,444 ft (925 × 440 m) | more process tanks | D6F3P3B8A1 |
-| Pump House 2 | 3,035 × 2,165 ft (925 × 660 m) | pump house | D6F3P3B9A1 |
-| Engineers' Offices 2 | 3,035 × 833 ft (925 × 254 m) | offices for engineers and planners · shape: courtyard | D6F3P3B10A1 |
-| Crew Flats 2 | 646 × 531 ft (197 × 162 m) | apartment flats for shift crews and their families · shape: curved front | D6F3P3B11A2 |
-| Plant Annex 3 | 1,394 × 833 ft (425 × 254 m) | more process tanks | D6F3P3B12A1 |
+| Parts Store 1 | 755 × 994 ft (230 × 303 m) | covered store | D6F3P3B6A2 |
+| Plant Annex 2 | 3,035 × 1,444 ft (925 × 440 m) | more process tanks | D6F3P3B7A1 |
+| Pump House 2 | 3,035 × 1,444 ft (925 × 440 m) | pump house | D6F3P3B8A1 |
+| Engineers' Offices 2 | 453 × 1,381 ft (138 × 421 m) | offices for engineers and planners · shape: curved front | D6F3P3B9A2 |
+| Parts Store 2 | 3,035 × 833 ft (925 × 254 m) | covered store | D6F3P3B10A1 |
+| Plant Annex 3 | 1,394 × 2,264 ft (425 × 690 m) | more process tanks | D6F3P3B11A1 |
 | Pump House 3 | 1,394 × 1,444 ft (425 × 440 m) | pump house | D6F3P3B13A1 |
-| Engineers' Offices 3 | 1,394 × 2,165 ft (425 × 660 m) | offices for engineers and planners · shape: courtyard | D6F3P3B15A1 |
-| Crew Flats 3 | 1,444 × 2,264 ft (440 × 690 m) | apartment flats for shift crews and their families · shape: U-shape | D6F3P3B16A1 |
-| Plant Annex 4 | 574 × 404 ft (175 × 123 m) | more process tanks | D6F3P3B17A2 |
-| Pump House 4 | 1,444 × 1,444 ft (440 × 440 m) | pump house | D6F3P3B18A1 |
-| Engineers' Offices 4 | 1,444 × 2,165 ft (440 × 660 m) | offices for engineers and planners · shape: courtyard | D6F3P3B19A1 |
-| Crew Flats 4 | 1,444 × 833 ft (440 × 254 m) | apartment flats for shift crews and their families · shape: L-shape | D6F3P3B20A1 |
-| Plant Annex 5 | 1,339 × 2,264 ft (408 × 690 m) | more process tanks | D6F3P3B1A2 |
-| Pump House 5 | 2,185 × 2,165 ft (666 × 660 m) | pump house | D6F3P3B4A2 |
-| Engineers' Offices 5 | 2,362 × 1,444 ft (720 × 440 m) | offices for engineers and planners · shape: U-shape | D6F3P3B7A2 |
-| Crew Flats 5 | 1,394 × 1,667 ft (425 × 508 m) | apartment flats for shift crews and their families · shape: L-shape | D6F3P3B11A3 |
-| Plant Annex 6 | 1,394 × 719 ft (425 × 219 m) | more process tanks | D6F3P3B14A2 |
-| Pump House 6 | 1,444 × 974 ft (440 × 297 m) | pump house | D6F3P3B17A3 |
+| Engineers' Offices 3 | 1,394 × 1,444 ft (425 × 440 m) | offices for engineers and planners · shape: L-shape | D6F3P3B14A1 |
+| Parts Store 3 | 656 × 440 ft (200 × 134 m) | covered store | D6F3P3B15A2 |
+| Plant Annex 4 | 1,444 × 2,264 ft (440 × 690 m) | more process tanks | D6F3P3B16A1 |
+| Pump House 4 | 1,444 × 1,444 ft (440 × 440 m) | pump house | D6F3P3B17A1 |
+| Engineers' Offices 4 | 719 × 292 ft (219 × 89 m) | offices for engineers and planners · shape: rounded corners | D6F3P3B18A2 |
+| Parts Store 4 | 1,444 × 2,165 ft (440 × 660 m) | covered store | D6F3P3B19A1 |
+| Plant Annex 5 | 1,444 × 833 ft (440 × 254 m) | more process tanks | D6F3P3B20A1 |
+| Pump House 5 | 1,339 × 2,264 ft (408 × 690 m) | pump house | D6F3P3B1A2 |
+| Engineers' Offices 5 | 1,729 × 1,444 ft (527 × 440 m) | offices for engineers and planners · shape: courtyard | D6F3P3B3A2 |
+| Parts Store 5 | 2,215 × 2,264 ft (675 × 690 m) | covered store | D6F3P3B6A3 |
+| Plant Annex 6 | 2,516 × 2,165 ft (767 × 660 m) | more process tanks | D6F3P3B9A3 |
+| Pump House 6 | 1,394 × 1,660 ft (425 × 506 m) | pump house | D6F3P3B15A3 |
+| Engineers' Offices 6 | 1,444 × 1,086 ft (440 × 331 m) | offices for engineers and planners · shape: L-shape | D6F3P3B18A3 |
 
 ## P4 · Reservoir Halls — F31 to F36, lanes H–M
 
@@ -136,27 +143,30 @@ Streets: Keelway, 197 ft (60 m); F34 Street, 98 ft (30 m).
 |---|---|---|---|
 | Clean Water Reservoir 1 | 1,444 × 2,264 ft (440 × 690 m) | · shape: courtyard | D6F3P4B1A1 |
 | Clean Water Reservoir 2 | 1,444 × 2,165 ft (440 × 660 m) | · shape: L-shape | D6F3P4B4A1 |
-| Fire Water Reservoir | 640 × 2,165 ft (195 × 660 m) | · shape: L-shape | D6F3P4B9A1 |
-| Main Pump Station | 1,394 × 1,444 ft (425 × 440 m) |  | D6F3P4B13A1 |
-| Distribution Control Room | 860 × 469 ft (262 × 143 m) | · shape: U-shape | D6F3P4B17A1 |
+| Fire Water Reservoir | 1,175 × 1,444 ft (358 × 440 m) | · shape: courtyard | D6F3P4B7A1 |
+| Main Pump Station | 1,394 × 1,877 ft (425 × 572 m) |  | D6F3P4B11A1 |
+| Distribution Control Room | 856 × 472 ft (261 × 144 m) | · shape: L-shape | D6F3P4B14A1 |
+| Reservoir Halls Service Shaft | 659 × 292 ft (201 × 89 m) | access to the 60 m service layer | D6F3P4B17A1 |
 | Valve House 1 | 1,444 × 1,444 ft (440 × 440 m) | valve house | D6F3P4B2A1 |
 | Parts Store 1 | 1,444 × 1,444 ft (440 × 440 m) | covered store | D6F3P4B3A1 |
-| Crew Flats 1 | 1,444 × 833 ft (440 × 254 m) | apartment flats for shift crews and their families · shape: courtyard | D6F3P4B5A1 |
+| Works Shed 1 | 1,444 × 833 ft (440 × 254 m) | covered workshop | D6F3P4B5A1 |
 | Valve House 2 | 3,035 × 2,264 ft (925 × 690 m) | valve house | D6F3P4B6A1 |
-| Parts Store 2 | 3,035 × 1,444 ft (925 × 440 m) | covered store | D6F3P4B7A1 |
-| Crew Flats 2 | 3,035 × 1,444 ft (925 × 440 m) | apartment flats for shift crews and their families · shape: L-shape | D6F3P4B8A1 |
+| Parts Store 2 | 3,035 × 1,444 ft (925 × 440 m) | covered store | D6F3P4B8A1 |
+| Works Shed 2 | 3,035 × 2,165 ft (925 × 660 m) | covered workshop | D6F3P4B9A1 |
 | Valve House 3 | 3,035 × 833 ft (925 × 254 m) | valve house | D6F3P4B10A1 |
-| Parts Store 3 | 1,394 × 2,264 ft (425 × 690 m) | covered store | D6F3P4B11A1 |
-| Crew Flats 3 | 1,394 × 833 ft (425 × 254 m) | apartment flats for shift crews and their families · shape: courtyard | D6F3P4B12A1 |
-| Valve House 4 | 1,394 × 1,444 ft (425 × 440 m) | valve house | D6F3P4B14A1 |
+| Parts Store 3 | 1,394 × 833 ft (425 × 254 m) | covered store | D6F3P4B12A1 |
+| Works Shed 3 | 1,394 × 1,444 ft (425 × 440 m) | covered workshop | D6F3P4B13A1 |
+| Valve House 4 | 472 × 472 ft (144 × 144 m) | valve house | D6F3P4B14A2 |
 | Parts Store 4 | 1,394 × 2,165 ft (425 × 660 m) | covered store | D6F3P4B15A1 |
-| Crew Flats 4 | 1,444 × 2,264 ft (440 × 690 m) | apartment flats for shift crews and their families · shape: courtyard | D6F3P4B16A1 |
-| Valve House 5 | 518 × 469 ft (158 × 143 m) | valve house | D6F3P4B17A2 |
+| Works Shed 4 | 1,444 × 2,264 ft (440 × 690 m) | covered workshop | D6F3P4B16A1 |
+| Valve House 5 | 719 × 292 ft (219 × 89 m) | valve house | D6F3P4B17A2 |
 | Parts Store 5 | 1,444 × 1,444 ft (440 × 440 m) | covered store | D6F3P4B18A1 |
-| Crew Flats 5 | 1,444 × 2,165 ft (440 × 660 m) | apartment flats for shift crews and their families · shape: U-shape | D6F3P4B19A1 |
+| Works Shed 5 | 1,444 × 2,165 ft (440 × 660 m) | covered workshop | D6F3P4B19A1 |
 | Valve House 6 | 1,444 × 833 ft (440 × 254 m) | valve house | D6F3P4B20A1 |
-| Parts Store 6 | 2,329 × 2,165 ft (710 × 660 m) | covered store | D6F3P4B9A2 |
-| Crew Flats 6 | 1,444 × 909 ft (440 × 277 m) | apartment flats for shift crews and their families · shape: L-shape | D6F3P4B17A3 |
+| Parts Store 6 | 1,795 × 1,444 ft (547 × 440 m) | covered store | D6F3P4B7A2 |
+| Works Shed 6 | 1,394 × 322 ft (425 × 98 m) | covered workshop | D6F3P4B11A2 |
+| Valve House 7 | 1,394 × 906 ft (425 × 276 m) | valve house | D6F3P4B14A3 |
+| Parts Store 7 | 1,444 × 1,086 ft (440 × 331 m) | covered store | D6F3P4B17A3 |
 
 ## P5 · Waterworks Centre — F36 to F40, lanes H–M
 
@@ -177,23 +187,23 @@ Streets: Keelway, 197 ft (60 m); Centre Road, 98 ft (30 m).
 | Waterworks Centre Utility Plant | 489 × 912 ft (149 × 278 m) | substation · air · water | D6F3P5B9A1 |
 | Waterworks Centre Service Shaft | 292 × 833 ft (89 × 254 m) | access to the 60 m service layer | D6F3P5B10A1 |
 | Crew Flats 1 | 892 × 912 ft (272 × 278 m) | apartment flats for shift crews and their families · shape: U-shape | D6F3P5B1A2 |
-| Corner Shops 1 | 879 × 636 ft (268 × 194 m) | a grocer, café and everyday shops with flats above · shape: U-shape | D6F3P5B3A2 |
-| Crew Flats 2 | 433 × 1,470 ft (132 × 448 m) | apartment flats for shift crews and their families · shape: curved front | D6F3P5B4A2 |
-| Pocket Park 1 | 322 × 833 ft (98 × 254 m) | small park · shape: rounded corners | D6F3P5B5A2 |
-| Crew Flats 3 | 669 × 1,821 ft (204 × 555 m) | apartment flats for shift crews and their families · shape: U-shape | D6F3P5B6A2 |
-| Corner Shops 2 | 738 × 689 ft (225 × 210 m) | a grocer, café and everyday shops with flats above · shape: L-shape | D6F3P5B8A2 |
-| Crew Flats 4 | 489 × 1,188 ft (149 × 362 m) | apartment flats for shift crews and their families · shape: U-shape | D6F3P5B9A2 |
-| Pocket Park 2 | 764 × 833 ft (233 × 254 m) | small park · shape: rounded corners | D6F3P5B10A2 |
-| Crew Flats 5 | 2,126 × 2,264 ft (648 × 690 m) | apartment flats for shift crews and their families · shape: courtyard | D6F3P5B1A3 |
-| Corner Shops 3 | 2,264 × 1,230 ft (690 × 375 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F3P5B2A2 |
-| Crew Flats 6 | 2,139 × 1,558 ft (652 × 475 m) | apartment flats for shift crews and their families · shape: L-shape | D6F3P5B3A3 |
-| Pocket Park 3 | 2,585 × 2,165 ft (788 × 660 m) | small park · shape: rounded corners | D6F3P5B4A3 |
-| Crew Flats 7 | 2,136 × 833 ft (651 × 254 m) | apartment flats for shift crews and their families · shape: U-shape | D6F3P5B5A3 |
-| Corner Shops 4 | 1,906 × 2,264 ft (581 × 690 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F3P5B6A3 |
-| Crew Flats 8 | 1,640 × 1,230 ft (500 × 375 m) | apartment flats for shift crews and their families · shape: courtyard | D6F3P5B7A2 |
-| Pocket Park 4 | 1,837 × 1,558 ft (560 × 475 m) | small park · shape: rounded corners | D6F3P5B8A3 |
-| Crew Flats 9 | 2,087 × 2,165 ft (636 × 660 m) | apartment flats for shift crews and their families · shape: courtyard | D6F3P5B9A3 |
-| Corner Shops 5 | 1,453 × 833 ft (443 × 254 m) | a grocer, café and everyday shops with flats above · shape: L-shape | D6F3P5B10A3 |
+| Pocket Park 1 | 879 × 636 ft (268 × 194 m) | small park · shape: rounded corners | D6F3P5B3A2 |
+| Corner Shops 1 | 433 × 1,470 ft (132 × 448 m) | a grocer, café and everyday shops with flats above · shape: curved front | D6F3P5B4A2 |
+| Engineers' Offices 1 | 322 × 833 ft (98 × 254 m) | offices for engineers and planners · shape: curved front | D6F3P5B5A2 |
+| Crew Flats 2 | 669 × 1,821 ft (204 × 555 m) | apartment flats for shift crews and their families · shape: U-shape | D6F3P5B6A2 |
+| Pocket Park 2 | 738 × 689 ft (225 × 210 m) | small park · shape: rounded corners | D6F3P5B8A2 |
+| Corner Shops 2 | 489 × 1,188 ft (149 × 362 m) | a grocer, café and everyday shops with flats above · shape: U-shape | D6F3P5B9A2 |
+| Engineers' Offices 2 | 764 × 833 ft (233 × 254 m) | offices for engineers and planners · shape: U-shape | D6F3P5B10A2 |
+| Crew Flats 3 | 2,126 × 2,264 ft (648 × 690 m) | apartment flats for shift crews and their families · shape: courtyard | D6F3P5B1A3 |
+| Pocket Park 3 | 2,264 × 1,230 ft (690 × 375 m) | small park · shape: rounded corners | D6F3P5B2A2 |
+| Corner Shops 3 | 2,139 × 1,558 ft (652 × 475 m) | a grocer, café and everyday shops with flats above · shape: L-shape | D6F3P5B3A3 |
+| Engineers' Offices 3 | 2,585 × 2,165 ft (788 × 660 m) | offices for engineers and planners · shape: courtyard | D6F3P5B4A3 |
+| Crew Flats 4 | 2,136 × 833 ft (651 × 254 m) | apartment flats for shift crews and their families · shape: U-shape | D6F3P5B5A3 |
+| Pocket Park 4 | 1,906 × 2,264 ft (581 × 690 m) | small park · shape: rounded corners | D6F3P5B6A3 |
+| Corner Shops 4 | 1,640 × 1,230 ft (500 × 375 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F3P5B7A2 |
+| Engineers' Offices 4 | 1,837 × 1,558 ft (560 × 475 m) | offices for engineers and planners · shape: U-shape | D6F3P5B8A3 |
+| Crew Flats 5 | 2,087 × 2,165 ft (636 × 660 m) | apartment flats for shift crews and their families · shape: courtyard | D6F3P5B9A3 |
+| Pocket Park 5 | 1,453 × 833 ft (443 × 254 m) | small park · shape: rounded corners | D6F3P5B10A3 |
 
 <!-- purposes:start -->
 ## What each building is for
@@ -225,6 +235,11 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P1-21 Engineers' Offices 4**: Offices in the Intake Works for the engineers and planners who design changes and keep the records for the plants around them.
 - **P1-22 Tank Yard 5**: A tank yard in the Intake Works: open yard of spare settling tanks and pipe stock.
 - **P1-23 Pump House 5**: A pump house in the Intake Works that lifts water between the treatment stages.
+- **P1-24 Intake Works Pod Stop 1**: A pod stop for the workplaces of Intake Works: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-25 Intake Works Pod Stop 2**: A pod stop for the workplaces of Intake Works: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-26 Intake Works Pod Stop 3**: A pod stop for the workplaces of Intake Works: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-27 Intake Works Emergency Post 1**: An emergency post for Intake Works: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
+- **P1-28 Intake Works Emergency Post 2**: An emergency post for Intake Works: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
 ### P2 Reclamation Halls
 
@@ -267,28 +282,30 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P3-04 Purification Control Room**: Operators running the final stages.
 - **P3-05 Water Quality Lab**: Chemists test samples from every stage and every deck round the clock.
 - **P3-06 Purification Canteen**: Canteen for the purification shifts.
-- **P3-07 Plant Annex 1**: A smaller plant hall in the Purification Halls with extra process tanks.
-- **P3-08 Pump House 1**: A pump house in the Purification Halls that sends clean water on to the reservoirs.
-- **P3-09 Engineers' Offices 1**: Offices in the Purification Halls for the engineers and planners who design changes and keep the records for the plants around them.
-- **P3-10 Crew Flats 1**: Apartment flats in the Purification Halls for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P3-11 Plant Annex 2**: A smaller plant hall in the Purification Halls with extra process tanks.
-- **P3-12 Pump House 2**: A pump house in the Purification Halls that sends clean water on to the reservoirs.
-- **P3-13 Engineers' Offices 2**: Offices in the Purification Halls for the engineers and planners who design changes and keep the records for the plants around them.
-- **P3-14 Crew Flats 2**: Apartment flats in the Purification Halls for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P3-15 Plant Annex 3**: A smaller plant hall in the Purification Halls with extra process tanks.
-- **P3-16 Pump House 3**: A pump house in the Purification Halls that sends clean water on to the reservoirs.
-- **P3-17 Engineers' Offices 3**: Offices in the Purification Halls for the engineers and planners who design changes and keep the records for the plants around them.
-- **P3-18 Crew Flats 3**: Apartment flats in the Purification Halls for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P3-19 Plant Annex 4**: A smaller plant hall in the Purification Halls with extra process tanks.
-- **P3-20 Pump House 4**: A pump house in the Purification Halls that sends clean water on to the reservoirs.
-- **P3-21 Engineers' Offices 4**: Offices in the Purification Halls for the engineers and planners who design changes and keep the records for the plants around them.
-- **P3-22 Crew Flats 4**: Apartment flats in the Purification Halls for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P3-23 Plant Annex 5**: A smaller plant hall in the Purification Halls with extra process tanks.
-- **P3-24 Pump House 5**: A pump house in the Purification Halls that sends clean water on to the reservoirs.
-- **P3-25 Engineers' Offices 5**: Offices in the Purification Halls for the engineers and planners who design changes and keep the records for the plants around them.
-- **P3-26 Crew Flats 5**: Apartment flats in the Purification Halls for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P3-27 Plant Annex 6**: A smaller plant hall in the Purification Halls with extra process tanks.
-- **P3-28 Pump House 6**: A pump house in the Purification Halls that sends clean water on to the reservoirs.
+- **P3-07 Purification Halls Service Shaft**: The way down to the 60 m service layer under the Purification Halls: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
+- **P3-08 Plant Annex 1**: A smaller plant hall in the Purification Halls with extra process tanks.
+- **P3-09 Pump House 1**: A pump house in the Purification Halls that sends clean water on to the reservoirs.
+- **P3-10 Engineers' Offices 1**: Offices in the Purification Halls for the engineers and planners who design changes and keep the records for the plants around them.
+- **P3-11 Parts Store 1**: A covered store in the Purification Halls for parts and tools in daily use.
+- **P3-12 Plant Annex 2**: A smaller plant hall in the Purification Halls with extra process tanks.
+- **P3-13 Pump House 2**: A pump house in the Purification Halls that sends clean water on to the reservoirs.
+- **P3-14 Engineers' Offices 2**: Offices in the Purification Halls for the engineers and planners who design changes and keep the records for the plants around them.
+- **P3-15 Parts Store 2**: A covered store in the Purification Halls for parts and tools in daily use.
+- **P3-16 Plant Annex 3**: A smaller plant hall in the Purification Halls with extra process tanks.
+- **P3-17 Pump House 3**: A pump house in the Purification Halls that sends clean water on to the reservoirs.
+- **P3-18 Engineers' Offices 3**: Offices in the Purification Halls for the engineers and planners who design changes and keep the records for the plants around them.
+- **P3-19 Parts Store 3**: A covered store in the Purification Halls for parts and tools in daily use.
+- **P3-20 Plant Annex 4**: A smaller plant hall in the Purification Halls with extra process tanks.
+- **P3-21 Pump House 4**: A pump house in the Purification Halls that sends clean water on to the reservoirs.
+- **P3-22 Engineers' Offices 4**: Offices in the Purification Halls for the engineers and planners who design changes and keep the records for the plants around them.
+- **P3-23 Parts Store 4**: A covered store in the Purification Halls for parts and tools in daily use.
+- **P3-24 Plant Annex 5**: A smaller plant hall in the Purification Halls with extra process tanks.
+- **P3-25 Pump House 5**: A pump house in the Purification Halls that sends clean water on to the reservoirs.
+- **P3-26 Engineers' Offices 5**: Offices in the Purification Halls for the engineers and planners who design changes and keep the records for the plants around them.
+- **P3-27 Parts Store 5**: A covered store in the Purification Halls for parts and tools in daily use.
+- **P3-28 Plant Annex 6**: A smaller plant hall in the Purification Halls with extra process tanks.
+- **P3-29 Pump House 6**: A pump house in the Purification Halls that sends clean water on to the reservoirs.
+- **P3-30 Engineers' Offices 6**: Offices in the Purification Halls for the engineers and planners who design changes and keep the records for the plants around them.
 
 ### P4 Reservoir Halls
 
@@ -297,24 +314,27 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P4-03 Fire Water Reservoir**: Water kept only for fire fighting on Deck 6 and the decks it supplies.
 - **P4-04 Main Pump Station**: The big pumps that send clean water to every deck up and down the risers in the Spine Atrium.
 - **P4-05 Distribution Control Room**: Operators balancing water supply across all eight decks.
-- **P4-06 Valve House 1**: A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
-- **P4-07 Parts Store 1**: A covered store in the Reservoir Halls for parts and tools in daily use.
-- **P4-08 Crew Flats 1**: Apartment flats in the Reservoir Halls for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-09 Valve House 2**: A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
-- **P4-10 Parts Store 2**: A covered store in the Reservoir Halls for parts and tools in daily use.
-- **P4-11 Crew Flats 2**: Apartment flats in the Reservoir Halls for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-12 Valve House 3**: A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
-- **P4-13 Parts Store 3**: A covered store in the Reservoir Halls for parts and tools in daily use.
-- **P4-14 Crew Flats 3**: Apartment flats in the Reservoir Halls for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-15 Valve House 4**: A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
-- **P4-16 Parts Store 4**: A covered store in the Reservoir Halls for parts and tools in daily use.
-- **P4-17 Crew Flats 4**: Apartment flats in the Reservoir Halls for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-18 Valve House 5**: A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
-- **P4-19 Parts Store 5**: A covered store in the Reservoir Halls for parts and tools in daily use.
-- **P4-20 Crew Flats 5**: Apartment flats in the Reservoir Halls for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P4-21 Valve House 6**: A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
-- **P4-22 Parts Store 6**: A covered store in the Reservoir Halls for parts and tools in daily use.
-- **P4-23 Crew Flats 6**: Apartment flats in the Reservoir Halls for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P4-06 Reservoir Halls Service Shaft**: The way down to the 60 m service layer under the Reservoir Halls: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
+- **P4-07 Valve House 1**: A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
+- **P4-08 Parts Store 1**: A covered store in the Reservoir Halls for parts and tools in daily use.
+- **P4-09 Works Shed 1**: A covered workshop in the Reservoir Halls for smaller jobs that don't need a full hall.
+- **P4-10 Valve House 2**: A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
+- **P4-11 Parts Store 2**: A covered store in the Reservoir Halls for parts and tools in daily use.
+- **P4-12 Works Shed 2**: A covered workshop in the Reservoir Halls for smaller jobs that don't need a full hall.
+- **P4-13 Valve House 3**: A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
+- **P4-14 Parts Store 3**: A covered store in the Reservoir Halls for parts and tools in daily use.
+- **P4-15 Works Shed 3**: A covered workshop in the Reservoir Halls for smaller jobs that don't need a full hall.
+- **P4-16 Valve House 4**: A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
+- **P4-17 Parts Store 4**: A covered store in the Reservoir Halls for parts and tools in daily use.
+- **P4-18 Works Shed 4**: A covered workshop in the Reservoir Halls for smaller jobs that don't need a full hall.
+- **P4-19 Valve House 5**: A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
+- **P4-20 Parts Store 5**: A covered store in the Reservoir Halls for parts and tools in daily use.
+- **P4-21 Works Shed 5**: A covered workshop in the Reservoir Halls for smaller jobs that don't need a full hall.
+- **P4-22 Valve House 6**: A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
+- **P4-23 Parts Store 6**: A covered store in the Reservoir Halls for parts and tools in daily use.
+- **P4-24 Works Shed 6**: A covered workshop in the Reservoir Halls for smaller jobs that don't need a full hall.
+- **P4-25 Valve House 7**: A valve house in the Reservoir Halls where the main pipes can be shut off zone by zone.
+- **P4-26 Parts Store 7**: A covered store in the Reservoir Halls for parts and tools in daily use.
 
 ### P5 Waterworks Centre
 
@@ -329,22 +349,22 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P5-09 Waterworks Centre Utility Plant**: The Waterworks Centre's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 - **P5-10 Waterworks Centre Service Shaft**: The way down to the 60 m service layer under the Waterworks Centre: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 - **P5-11 Crew Flats 1**: Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P5-12 Corner Shops 1**: A row of everyday shops in the Waterworks Centre, a grocer, café and pharmacy counter, with flats above.
-- **P5-13 Crew Flats 2**: Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P5-14 Pocket Park 1**: A small park in the Waterworks Centre: lawn, benches and a playground under the work lights.
-- **P5-15 Crew Flats 3**: Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P5-16 Corner Shops 2**: A row of everyday shops in the Waterworks Centre, a grocer, café and pharmacy counter, with flats above.
-- **P5-17 Crew Flats 4**: Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P5-18 Pocket Park 2**: A small park in the Waterworks Centre: lawn, benches and a playground under the work lights.
-- **P5-19 Crew Flats 5**: Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P5-20 Corner Shops 3**: A row of everyday shops in the Waterworks Centre, a grocer, café and pharmacy counter, with flats above.
-- **P5-21 Crew Flats 6**: Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P5-22 Pocket Park 3**: A small park in the Waterworks Centre: lawn, benches and a playground under the work lights.
-- **P5-23 Crew Flats 7**: Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P5-24 Corner Shops 4**: A row of everyday shops in the Waterworks Centre, a grocer, café and pharmacy counter, with flats above.
-- **P5-25 Crew Flats 8**: Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P5-26 Pocket Park 4**: A small park in the Waterworks Centre: lawn, benches and a playground under the work lights.
-- **P5-27 Crew Flats 9**: Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P5-28 Corner Shops 5**: A row of everyday shops in the Waterworks Centre, a grocer, café and pharmacy counter, with flats above.
+- **P5-12 Pocket Park 1**: A small park in the Waterworks Centre: lawn, benches and a playground under the work lights.
+- **P5-13 Corner Shops 1**: A row of everyday shops in the Waterworks Centre, a grocer, café and pharmacy counter, with flats above.
+- **P5-14 Engineers' Offices 1**: Offices in the Waterworks Centre for the engineers and planners who design changes and keep the records for the plants around them.
+- **P5-15 Crew Flats 2**: Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P5-16 Pocket Park 2**: A small park in the Waterworks Centre: lawn, benches and a playground under the work lights.
+- **P5-17 Corner Shops 2**: A row of everyday shops in the Waterworks Centre, a grocer, café and pharmacy counter, with flats above.
+- **P5-18 Engineers' Offices 2**: Offices in the Waterworks Centre for the engineers and planners who design changes and keep the records for the plants around them.
+- **P5-19 Crew Flats 3**: Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P5-20 Pocket Park 3**: A small park in the Waterworks Centre: lawn, benches and a playground under the work lights.
+- **P5-21 Corner Shops 3**: A row of everyday shops in the Waterworks Centre, a grocer, café and pharmacy counter, with flats above.
+- **P5-22 Engineers' Offices 3**: Offices in the Waterworks Centre for the engineers and planners who design changes and keep the records for the plants around them.
+- **P5-23 Crew Flats 4**: Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P5-24 Pocket Park 4**: A small park in the Waterworks Centre: lawn, benches and a playground under the work lights.
+- **P5-25 Corner Shops 4**: A row of everyday shops in the Waterworks Centre, a grocer, café and pharmacy counter, with flats above.
+- **P5-26 Engineers' Offices 4**: Offices in the Waterworks Centre for the engineers and planners who design changes and keep the records for the plants around them.
+- **P5-27 Crew Flats 5**: Apartment flats in the Waterworks Centre for plant crews and their families, so night-shift workers live a short walk from their work.
+- **P5-28 Pocket Park 5**: A small park in the Waterworks Centre: lawn, benches and a playground under the work lights.
 
 <!-- purposes:end -->

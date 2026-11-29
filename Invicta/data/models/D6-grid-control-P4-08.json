@@ -1,0 +1,5923 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-grid-control-P4-08",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  162.4,
+  241.2
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground floor",
+   "z_m": 0.0,
+   "height_m": 5.0,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Upper floor",
+   "z_m": 5.0,
+   "height_m": 4.2,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Hub courtyard",
+   "level": "L1",
+   "outline_m": [
+    [
+     22.0,
+     219.2
+    ],
+    [
+     22.0,
+     22.0
+    ],
+    [
+     122.8,
+     22.0
+    ],
+    [
+     134.2,
+     64.9
+    ],
+    [
+     138.8,
+     92.9
+    ],
+    [
+     140.4,
+     120.6
+    ],
+    [
+     138.8,
+     148.4
+    ],
+    [
+     134.2,
+     176.3
+    ],
+    [
+     122.8,
+     219.2
+    ]
+   ],
+   "about": "A small planted courtyard with café tables, where neighbours sit and children play.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     9.5,
+     110.2
+    ],
+    [
+     12.5,
+     110.2
+    ],
+    [
+     12.5,
+     228.6
+    ],
+    [
+     11.0,
+     228.6
+    ],
+    [
+     11.0,
+     230.2
+    ],
+    [
+     9.5,
+     230.2
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     9.5,
+     9.5
+    ],
+    [
+     31.8,
+     9.5
+    ],
+    [
+     31.8,
+     12.5
+    ],
+    [
+     12.5,
+     12.5
+    ],
+    [
+     12.5,
+     110.2
+    ],
+    [
+     9.5,
+     110.2
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     9.5
+    ],
+    [
+     138.0,
+     30.5
+    ],
+    [
+     135.1,
+     31.3
+    ],
+    [
+     130.1,
+     12.5
+    ],
+    [
+     31.8,
+     12.5
+    ],
+    [
+     31.8,
+     9.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     152.9,
+     120.6
+    ],
+    [
+     151.3,
+     149.4
+    ],
+    [
+     148.3,
+     149.2
+    ],
+    [
+     149.9,
+     120.6
+    ],
+    [
+     148.3,
+     91.9
+    ],
+    [
+     143.5,
+     62.9
+    ],
+    [
+     135.1,
+     31.3
+    ],
+    [
+     138.0,
+     30.5
+    ],
+    [
+     146.4,
+     62.3
+    ],
+    [
+     151.2,
+     91.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     231.7
+    ],
+    [
+     94.3,
+     231.7
+    ],
+    [
+     94.3,
+     228.7
+    ],
+    [
+     130.1,
+     228.7
+    ],
+    [
+     143.5,
+     178.3
+    ],
+    [
+     148.3,
+     149.4
+    ],
+    [
+     148.3,
+     149.2
+    ],
+    [
+     151.3,
+     149.4
+    ],
+    [
+     151.2,
+     149.8
+    ],
+    [
+     146.4,
+     178.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     94.3,
+     231.7
+    ],
+    [
+     11.0,
+     231.7
+    ],
+    [
+     11.0,
+     228.6
+    ],
+    [
+     12.5,
+     228.6
+    ],
+    [
+     12.5,
+     228.7
+    ],
+    [
+     94.3,
+     228.7
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     12.5,
+     192.6
+    ],
+    [
+     12.5,
+     184.6
+    ],
+    [
+     22.0,
+     184.6
+    ],
+    [
+     22.0,
+     192.6
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     12.5,
+     122.0
+    ],
+    [
+     12.5,
+     114.0
+    ],
+    [
+     22.0,
+     114.0
+    ],
+    [
+     22.0,
+     122.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     12.5,
+     51.3
+    ],
+    [
+     12.5,
+     43.3
+    ],
+    [
+     22.0,
+     43.3
+    ],
+    [
+     22.0,
+     51.3
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     53.8,
+     12.5
+    ],
+    [
+     61.8,
+     12.5
+    ],
+    [
+     61.8,
+     22.0
+    ],
+    [
+     53.8,
+     22.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     121.8,
+     18.5
+    ],
+    [
+     124.1,
+     17.9
+    ],
+    [
+     124.5,
+     18.1
+    ],
+    [
+     124.5,
+     12.5
+    ],
+    [
+     130.1,
+     12.5
+    ],
+    [
+     132.6,
+     21.9
+    ],
+    [
+     123.4,
+     24.3
+    ],
+    [
+     122.8,
+     22.0
+    ],
+    [
+     122.7,
+     22.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     146.8,
+     83.3
+    ],
+    [
+     148.1,
+     91.2
+    ],
+    [
+     138.8,
+     92.7
+    ],
+    [
+     137.5,
+     84.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     147.3,
+     155.2
+    ],
+    [
+     146.0,
+     163.1
+    ],
+    [
+     136.6,
+     161.5
+    ],
+    [
+     137.9,
+     153.7
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     126.4,
+     219.1
+    ],
+    [
+     126.4,
+     221.5
+    ],
+    [
+     124.9,
+     222.7
+    ],
+    [
+     131.2,
+     224.4
+    ],
+    [
+     130.1,
+     228.7
+    ],
+    [
+     119.2,
+     228.7
+    ],
+    [
+     119.2,
+     219.2
+    ],
+    [
+     122.8,
+     219.2
+    ],
+    [
+     122.8,
+     219.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     56.6,
+     228.7
+    ],
+    [
+     48.6,
+     228.7
+    ],
+    [
+     48.6,
+     219.2
+    ],
+    [
+     56.6,
+     219.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Grocer and food hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     192.2
+    ],
+    [
+     9.5,
+     192.2
+    ],
+    [
+     9.5,
+     231.6
+    ],
+    [
+     4.8,
+     231.6
+    ],
+    [
+     4.8,
+     236.4
+    ],
+    [
+     0.0,
+     236.4
+    ]
+   ],
+   "about": "The neighbourhood's grocer and a food hall with hot counters, so fresh food is a short walk from every home.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Café",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     192.2
+    ],
+    [
+     0.0,
+     177.5
+    ],
+    [
+     9.5,
+     177.5
+    ],
+    [
+     9.5,
+     192.2
+    ]
+   ],
+   "about": "A café and meeting place for the neighbourhood, open from early till late.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Pharmacy and first aid",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     177.5
+    ],
+    [
+     0.0,
+     168.0
+    ],
+    [
+     9.5,
+     168.0
+    ],
+    [
+     9.5,
+     177.5
+    ]
+   ],
+   "about": "A pharmacist hands out medicines and gives first aid; a defibrillator by the door.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Police post",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     168.0
+    ],
+    [
+     0.0,
+     159.6
+    ],
+    [
+     9.5,
+     159.6
+    ],
+    [
+     9.5,
+     168.0
+    ]
+   ],
+   "about": "A small police post with a front desk, where two officers are on duty round the clock.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Fire post appliance bay",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     159.6
+    ],
+    [
+     0.0,
+     142.8
+    ],
+    [
+     9.5,
+     142.8
+    ],
+    [
+     9.5,
+     159.6
+    ]
+   ],
+   "about": "A fire post with one fast rescue appliance and its crew, for fires and rescues in the neighbourhood.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Fire post crew room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     142.8
+    ],
+    [
+     0.0,
+     137.5
+    ],
+    [
+     9.5,
+     137.5
+    ],
+    [
+     9.5,
+     142.8
+    ]
+   ],
+   "about": "The fire post crew rest and eat here between calls.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Community and civic desk",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     137.5
+    ],
+    [
+     0.0,
+     129.1
+    ],
+    [
+     9.5,
+     129.1
+    ],
+    [
+     9.5,
+     137.5
+    ]
+   ],
+   "about": "A city desk where residents register, report problems, book rooms and get help from the city.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Parcel lockers",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     129.1
+    ],
+    [
+     0.0,
+     125.8
+    ],
+    [
+     9.5,
+     125.8
+    ],
+    [
+     9.5,
+     129.1
+    ]
+   ],
+   "about": "Lockers where residents collect parcels day or night.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Pod stop",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     125.8
+    ],
+    [
+     0.0,
+     113.1
+    ],
+    [
+     9.5,
+     113.1
+    ],
+    [
+     9.5,
+     125.8
+    ]
+   ],
+   "about": "A covered pod stop at the hub's kerb, with seats and arrival boards, linking the neighbourhood to the Keelway and the rest of the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     113.1
+    ],
+    [
+     0.0,
+     106.8
+    ],
+    [
+     9.5,
+     106.8
+    ],
+    [
+     9.5,
+     113.1
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Cleaners' room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     106.8
+    ],
+    [
+     0.0,
+     103.5
+    ],
+    [
+     9.5,
+     103.5
+    ],
+    [
+     9.5,
+     106.8
+    ]
+   ],
+   "about": "Cleaning machines, supplies and a sink for the building's cleaning crew.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     103.5
+    ],
+    [
+     0.0,
+     84.5
+    ],
+    [
+     9.5,
+     84.5
+    ],
+    [
+     9.5,
+     103.5
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     84.5
+    ],
+    [
+     0.0,
+     65.6
+    ],
+    [
+     9.5,
+     65.6
+    ],
+    [
+     9.5,
+     84.5
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     65.6
+    ],
+    [
+     0.0,
+     46.6
+    ],
+    [
+     9.5,
+     46.6
+    ],
+    [
+     9.5,
+     65.6
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     46.6
+    ],
+    [
+     0.0,
+     27.7
+    ],
+    [
+     9.5,
+     27.7
+    ],
+    [
+     9.5,
+     46.6
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     27.7
+    ],
+    [
+     0.0,
+     8.7
+    ],
+    [
+     9.6,
+     8.7
+    ],
+    [
+     9.6,
+     9.5
+    ],
+    [
+     9.5,
+     9.5
+    ],
+    [
+     9.5,
+     27.7
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     9.6,
+     8.7
+    ],
+    [
+     4.8,
+     8.7
+    ],
+    [
+     0.0,
+     8.7
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     19.7,
+     0.0
+    ],
+    [
+     19.7,
+     9.5
+    ],
+    [
+     9.6,
+     9.5
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     19.7,
+     0.0
+    ],
+    [
+     38.6,
+     0.0
+    ],
+    [
+     38.6,
+     9.5
+    ],
+    [
+     19.7,
+     9.5
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     38.6,
+     0.0
+    ],
+    [
+     57.6,
+     0.0
+    ],
+    [
+     57.6,
+     9.5
+    ],
+    [
+     38.6,
+     9.5
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     57.6,
+     0.0
+    ],
+    [
+     76.5,
+     0.0
+    ],
+    [
+     76.5,
+     9.5
+    ],
+    [
+     57.6,
+     9.5
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     76.5,
+     0.0
+    ],
+    [
+     95.5,
+     0.0
+    ],
+    [
+     95.5,
+     9.5
+    ],
+    [
+     76.5,
+     9.5
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     95.5,
+     0.0
+    ],
+    [
+     114.4,
+     0.0
+    ],
+    [
+     114.4,
+     9.5
+    ],
+    [
+     95.5,
+     9.5
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     133.4,
+     0.0
+    ],
+    [
+     133.4,
+     9.6
+    ],
+    [
+     132.43,
+     9.6
+    ],
+    [
+     132.4,
+     9.5
+    ],
+    [
+     114.4,
+     9.5
+    ],
+    [
+     114.4,
+     0.0
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     133.4,
+     9.6
+    ],
+    [
+     133.4,
+     5.5
+    ],
+    [
+     133.4,
+     0.0
+    ],
+    [
+     139.7,
+     0.0
+    ],
+    [
+     144.8,
+     19.3
+    ],
+    [
+     135.65,
+     21.69
+    ],
+    [
+     132.43,
+     9.6
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     144.8,
+     19.3
+    ],
+    [
+     149.7,
+     37.6
+    ],
+    [
+     140.51,
+     40.0
+    ],
+    [
+     138.0,
+     30.5
+    ],
+    [
+     135.65,
+     21.69
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     154.5,
+     55.9
+    ],
+    [
+     145.4,
+     58.3
+    ],
+    [
+     141.2,
+     42.61
+    ],
+    [
+     140.51,
+     40.0
+    ],
+    [
+     149.7,
+     37.6
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     155.7,
+     60.3
+    ],
+    [
+     158.1,
+     74.9
+    ],
+    [
+     148.8,
+     76.5
+    ],
+    [
+     146.4,
+     62.3
+    ],
+    [
+     145.4,
+     58.3
+    ],
+    [
+     154.5,
+     55.9
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     160.7,
+     90.5
+    ],
+    [
+     160.9,
+     94.2
+    ],
+    [
+     151.4,
+     94.7
+    ],
+    [
+     151.2,
+     91.5
+    ],
+    [
+     148.8,
+     76.5
+    ],
+    [
+     158.1,
+     74.9
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     160.9,
+     94.2
+    ],
+    [
+     162.0,
+     113.1
+    ],
+    [
+     152.5,
+     113.6
+    ],
+    [
+     151.4,
+     94.7
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     162.4,
+     120.6
+    ],
+    [
+     161.7,
+     132.6
+    ],
+    [
+     152.27,
+     132.0
+    ],
+    [
+     152.9,
+     120.6
+    ],
+    [
+     152.5,
+     113.6
+    ],
+    [
+     162.0,
+     113.1
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     160.7,
+     150.8
+    ],
+    [
+     160.5,
+     152.0
+    ],
+    [
+     151.1,
+     150.4
+    ],
+    [
+     151.2,
+     149.8
+    ],
+    [
+     151.3,
+     149.4
+    ],
+    [
+     152.27,
+     132.0
+    ],
+    [
+     161.7,
+     132.6
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     151.1,
+     150.4
+    ],
+    [
+     160.5,
+     152.0
+    ],
+    [
+     157.4,
+     170.7
+    ],
+    [
+     148.02,
+     169.1
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     153.4,
+     189.6
+    ],
+    [
+     144.2,
+     187.2
+    ],
+    [
+     146.4,
+     178.9
+    ],
+    [
+     148.02,
+     169.1
+    ],
+    [
+     157.4,
+     170.7
+    ],
+    [
+     155.7,
+     180.9
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     153.4,
+     189.6
+    ],
+    [
+     148.5,
+     207.9
+    ],
+    [
+     139.34,
+     205.51
+    ],
+    [
+     144.12,
+     187.49
+    ],
+    [
+     144.2,
+     187.2
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     143.7,
+     226.3
+    ],
+    [
+     134.5,
+     223.8
+    ],
+    [
+     134.99,
+     221.94
+    ],
+    [
+     139.34,
+     205.51
+    ],
+    [
+     148.5,
+     207.9
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     139.7,
+     241.2
+    ],
+    [
+     128.9,
+     241.2
+    ],
+    [
+     128.9,
+     231.7
+    ],
+    [
+     132.4,
+     231.7
+    ],
+    [
+     134.5,
+     223.8
+    ],
+    [
+     143.7,
+     226.3
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     128.9,
+     241.2
+    ],
+    [
+     110.0,
+     241.2
+    ],
+    [
+     110.0,
+     231.7
+    ],
+    [
+     128.9,
+     231.7
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     110.0,
+     241.2
+    ],
+    [
+     91.0,
+     241.2
+    ],
+    [
+     91.0,
+     231.7
+    ],
+    [
+     110.0,
+     231.7
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     91.0,
+     241.2
+    ],
+    [
+     72.1,
+     241.2
+    ],
+    [
+     72.1,
+     231.7
+    ],
+    [
+     91.0,
+     231.7
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.1,
+     241.2
+    ],
+    [
+     53.1,
+     241.2
+    ],
+    [
+     53.1,
+     231.7
+    ],
+    [
+     72.1,
+     231.7
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     53.1,
+     241.2
+    ],
+    [
+     34.2,
+     241.2
+    ],
+    [
+     34.2,
+     231.7
+    ],
+    [
+     53.1,
+     231.7
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     34.2,
+     241.2
+    ],
+    [
+     15.2,
+     241.2
+    ],
+    [
+     15.2,
+     231.7
+    ],
+    [
+     34.2,
+     231.7
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     15.2,
+     241.2
+    ],
+    [
+     4.8,
+     241.2
+    ],
+    [
+     4.8,
+     231.6
+    ],
+    [
+     9.5,
+     231.6
+    ],
+    [
+     9.5,
+     231.7
+    ],
+    [
+     15.2,
+     231.7
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.5,
+     205.0
+    ],
+    [
+     22.0,
+     205.0
+    ],
+    [
+     22.0,
+     219.1
+    ],
+    [
+     17.2,
+     219.1
+    ],
+    [
+     17.2,
+     223.9
+    ],
+    [
+     12.5,
+     223.9
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.5,
+     205.0
+    ],
+    [
+     12.5,
+     192.6
+    ],
+    [
+     22.0,
+     192.6
+    ],
+    [
+     22.0,
+     205.0
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.5,
+     184.6
+    ],
+    [
+     12.5,
+     165.7
+    ],
+    [
+     22.0,
+     165.7
+    ],
+    [
+     22.0,
+     184.6
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.5,
+     165.7
+    ],
+    [
+     12.5,
+     146.7
+    ],
+    [
+     22.0,
+     146.7
+    ],
+    [
+     22.0,
+     165.7
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E064",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.5,
+     146.7
+    ],
+    [
+     12.5,
+     122.0
+    ],
+    [
+     22.0,
+     122.0
+    ],
+    [
+     22.0,
+     146.7
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E065",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.5,
+     114.0
+    ],
+    [
+     12.5,
+     95.0
+    ],
+    [
+     22.0,
+     95.0
+    ],
+    [
+     22.0,
+     114.0
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E066",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.5,
+     95.0
+    ],
+    [
+     12.5,
+     76.1
+    ],
+    [
+     22.0,
+     76.1
+    ],
+    [
+     22.0,
+     95.0
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E067",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.5,
+     76.1
+    ],
+    [
+     12.5,
+     51.3
+    ],
+    [
+     22.0,
+     51.3
+    ],
+    [
+     22.0,
+     76.1
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E068",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.5,
+     43.3
+    ],
+    [
+     12.5,
+     24.4
+    ],
+    [
+     22.0,
+     24.4
+    ],
+    [
+     22.0,
+     43.3
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E069",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.5,
+     12.5
+    ],
+    [
+     29.1,
+     12.5
+    ],
+    [
+     29.1,
+     22.0
+    ],
+    [
+     22.0,
+     22.0
+    ],
+    [
+     22.0,
+     24.4
+    ],
+    [
+     12.5,
+     24.4
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E070",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     29.1,
+     12.5
+    ],
+    [
+     53.8,
+     12.5
+    ],
+    [
+     53.8,
+     22.0
+    ],
+    [
+     29.1,
+     22.0
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E071",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     61.8,
+     12.5
+    ],
+    [
+     80.8,
+     12.5
+    ],
+    [
+     80.8,
+     22.0
+    ],
+    [
+     61.8,
+     22.0
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E072",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     80.8,
+     12.5
+    ],
+    [
+     99.7,
+     12.5
+    ],
+    [
+     99.7,
+     22.0
+    ],
+    [
+     80.8,
+     22.0
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E073",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     99.7,
+     12.5
+    ],
+    [
+     124.5,
+     12.5
+    ],
+    [
+     124.5,
+     18.1
+    ],
+    [
+     124.1,
+     17.9
+    ],
+    [
+     121.8,
+     18.5
+    ],
+    [
+     122.7,
+     22.0
+    ],
+    [
+     99.7,
+     22.0
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E074",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.6,
+     21.9
+    ],
+    [
+     137.4,
+     40.2
+    ],
+    [
+     128.2,
+     42.6
+    ],
+    [
+     123.4,
+     24.3
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E075",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     137.4,
+     40.2
+    ],
+    [
+     142.3,
+     58.5
+    ],
+    [
+     133.1,
+     60.9
+    ],
+    [
+     128.2,
+     42.6
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E076",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     143.5,
+     62.9
+    ],
+    [
+     146.8,
+     83.3
+    ],
+    [
+     137.5,
+     84.8
+    ],
+    [
+     134.2,
+     64.9
+    ],
+    [
+     133.1,
+     60.9
+    ],
+    [
+     142.3,
+     58.5
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E077",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     148.3,
+     91.9
+    ],
+    [
+     149.3,
+     110.6
+    ],
+    [
+     139.8,
+     111.1
+    ],
+    [
+     138.8,
+     92.9
+    ],
+    [
+     138.8,
+     92.7
+    ],
+    [
+     148.1,
+     91.2
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E078",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     149.9,
+     120.6
+    ],
+    [
+     149.3,
+     130.0
+    ],
+    [
+     139.9,
+     129.5
+    ],
+    [
+     140.4,
+     120.6
+    ],
+    [
+     139.8,
+     111.1
+    ],
+    [
+     149.3,
+     110.6
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E079",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     139.9,
+     129.5
+    ],
+    [
+     149.3,
+     130.0
+    ],
+    [
+     148.43,
+     146.86
+    ],
+    [
+     148.3,
+     149.2
+    ],
+    [
+     148.3,
+     149.4
+    ],
+    [
+     147.3,
+     155.2
+    ],
+    [
+     137.9,
+     153.7
+    ],
+    [
+     138.8,
+     148.4
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E080",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     143.5,
+     178.3
+    ],
+    [
+     142.4,
+     182.2
+    ],
+    [
+     133.3,
+     179.7
+    ],
+    [
+     134.2,
+     176.3
+    ],
+    [
+     136.6,
+     161.5
+    ],
+    [
+     146.0,
+     163.1
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E081",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     133.3,
+     179.7
+    ],
+    [
+     142.4,
+     182.2
+    ],
+    [
+     137.77,
+     199.83
+    ],
+    [
+     137.6,
+     200.5
+    ],
+    [
+     128.4,
+     198.0
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E082",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     137.27,
+     201.75
+    ],
+    [
+     131.2,
+     224.4
+    ],
+    [
+     124.91,
+     222.69
+    ],
+    [
+     126.4,
+     221.5
+    ],
+    [
+     126.4,
+     219.1
+    ],
+    [
+     122.83,
+     219.1
+    ],
+    [
+     128.4,
+     198.0
+    ],
+    [
+     137.6,
+     200.5
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E083",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     119.2,
+     228.7
+    ],
+    [
+     100.3,
+     228.7
+    ],
+    [
+     100.3,
+     219.2
+    ],
+    [
+     119.2,
+     219.2
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E084",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     100.3,
+     228.7
+    ],
+    [
+     81.3,
+     228.7
+    ],
+    [
+     81.3,
+     219.2
+    ],
+    [
+     100.3,
+     219.2
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E085",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     81.3,
+     228.7
+    ],
+    [
+     56.6,
+     228.7
+    ],
+    [
+     56.6,
+     219.2
+    ],
+    [
+     81.3,
+     219.2
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E086",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     48.6,
+     228.7
+    ],
+    [
+     29.6,
+     228.7
+    ],
+    [
+     29.6,
+     219.2
+    ],
+    [
+     48.6,
+     219.2
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E087",
+   "type": "room",
+   "name": "Shop unit",
+   "level": "L1",
+   "outline_m": [
+    [
+     29.6,
+     228.7
+    ],
+    [
+     17.2,
+     228.7
+    ],
+    [
+     17.2,
+     219.1
+    ],
+    [
+     22.0,
+     219.1
+    ],
+    [
+     22.0,
+     219.2
+    ],
+    [
+     29.6,
+     219.2
+    ]
+   ],
+   "about": "A small shop: bakery, hairdresser, repairs or flowers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E088",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     9.5,
+     110.2
+    ],
+    [
+     12.5,
+     110.2
+    ],
+    [
+     12.5,
+     228.6
+    ],
+    [
+     11.0,
+     228.6
+    ],
+    [
+     11.0,
+     230.2
+    ],
+    [
+     9.5,
+     230.2
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E089",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     9.5,
+     9.5
+    ],
+    [
+     31.8,
+     9.5
+    ],
+    [
+     31.8,
+     12.5
+    ],
+    [
+     12.5,
+     12.5
+    ],
+    [
+     12.5,
+     110.2
+    ],
+    [
+     9.5,
+     110.2
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E090",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     9.5
+    ],
+    [
+     138.0,
+     30.5
+    ],
+    [
+     135.1,
+     31.3
+    ],
+    [
+     130.1,
+     12.5
+    ],
+    [
+     31.8,
+     12.5
+    ],
+    [
+     31.8,
+     9.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E091",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     152.9,
+     120.6
+    ],
+    [
+     151.3,
+     149.4
+    ],
+    [
+     148.3,
+     149.2
+    ],
+    [
+     149.9,
+     120.6
+    ],
+    [
+     148.3,
+     91.9
+    ],
+    [
+     143.5,
+     62.9
+    ],
+    [
+     135.1,
+     31.3
+    ],
+    [
+     138.0,
+     30.5
+    ],
+    [
+     146.4,
+     62.3
+    ],
+    [
+     151.2,
+     91.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E092",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.4,
+     231.7
+    ],
+    [
+     94.3,
+     231.7
+    ],
+    [
+     94.3,
+     228.7
+    ],
+    [
+     130.1,
+     228.7
+    ],
+    [
+     143.5,
+     178.3
+    ],
+    [
+     148.3,
+     149.4
+    ],
+    [
+     148.3,
+     149.2
+    ],
+    [
+     151.3,
+     149.4
+    ],
+    [
+     151.2,
+     149.8
+    ],
+    [
+     146.4,
+     178.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E093",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     94.3,
+     231.7
+    ],
+    [
+     11.0,
+     231.7
+    ],
+    [
+     11.0,
+     228.6
+    ],
+    [
+     12.5,
+     228.6
+    ],
+    [
+     12.5,
+     228.7
+    ],
+    [
+     94.3,
+     228.7
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E094",
+   "type": "room",
+   "name": "Family clinic",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     209.1
+    ],
+    [
+     9.5,
+     209.1
+    ],
+    [
+     9.5,
+     231.6
+    ],
+    [
+     4.8,
+     231.6
+    ],
+    [
+     4.8,
+     236.4
+    ],
+    [
+     0.0,
+     236.4
+    ]
+   ],
+   "about": "A doctors' and nurses' clinic for the neighbourhood: check-ups, vaccinations and minor treatment.",
+   "status": "proposed"
+  },
+  {
+   "id": "E095",
+   "type": "room",
+   "name": "Clinic waiting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     209.1
+    ],
+    [
+     0.0,
+     202.8
+    ],
+    [
+     9.5,
+     202.8
+    ],
+    [
+     9.5,
+     209.1
+    ]
+   ],
+   "about": "Where patients wait to be seen.",
+   "status": "proposed"
+  },
+  {
+   "id": "E096",
+   "type": "room",
+   "name": "Community hall",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     202.8
+    ],
+    [
+     0.0,
+     181.7
+    ],
+    [
+     9.5,
+     181.7
+    ],
+    [
+     9.5,
+     202.8
+    ]
+   ],
+   "about": "A hall residents book for meetings, classes, parties and the orientation talks for new arrivals.",
+   "status": "proposed"
+  },
+  {
+   "id": "E097",
+   "type": "room",
+   "name": "Meeting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     181.7
+    ],
+    [
+     0.0,
+     178.4
+    ],
+    [
+     9.5,
+     178.4
+    ],
+    [
+     9.5,
+     181.7
+    ]
+   ],
+   "about": "A small room for meetings and tutoring.",
+   "status": "proposed"
+  },
+  {
+   "id": "E098",
+   "type": "room",
+   "name": "Meeting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     178.4
+    ],
+    [
+     0.0,
+     175.1
+    ],
+    [
+     9.5,
+     175.1
+    ],
+    [
+     9.5,
+     178.4
+    ]
+   ],
+   "about": "A small room for meetings and tutoring.",
+   "status": "proposed"
+  },
+  {
+   "id": "E099",
+   "type": "room",
+   "name": "Hub manager's office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     175.1
+    ],
+    [
+     0.0,
+     171.7
+    ],
+    [
+     9.5,
+     171.7
+    ],
+    [
+     9.5,
+     175.1
+    ]
+   ],
+   "about": "The hub manager runs the building and the community bookings.",
+   "status": "proposed"
+  },
+  {
+   "id": "E100",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     171.7
+    ],
+    [
+     0.0,
+     165.4
+    ],
+    [
+     9.5,
+     165.4
+    ],
+    [
+     9.5,
+     171.7
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E101",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     165.4
+    ],
+    [
+     0.0,
+     152.8
+    ],
+    [
+     9.5,
+     152.8
+    ],
+    [
+     9.5,
+     165.4
+    ]
+   ],
+   "about": "Air handling units, pumps and electrical boards that keep this floor running.",
+   "status": "proposed"
+  },
+  {
+   "id": "E102",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     152.8
+    ],
+    [
+     0.0,
+     140.2
+    ],
+    [
+     9.5,
+     140.2
+    ],
+    [
+     9.5,
+     152.8
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E103",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     140.2
+    ],
+    [
+     0.0,
+     127.5
+    ],
+    [
+     9.5,
+     127.5
+    ],
+    [
+     9.5,
+     140.2
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E104",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     127.5
+    ],
+    [
+     0.0,
+     114.9
+    ],
+    [
+     9.5,
+     114.9
+    ],
+    [
+     9.5,
+     127.5
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E105",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     114.9
+    ],
+    [
+     0.0,
+     102.3
+    ],
+    [
+     9.5,
+     102.3
+    ],
+    [
+     9.5,
+     114.9
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E106",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     102.3
+    ],
+    [
+     0.0,
+     89.6
+    ],
+    [
+     9.5,
+     89.6
+    ],
+    [
+     9.5,
+     102.3
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E107",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     89.6
+    ],
+    [
+     0.0,
+     77.0
+    ],
+    [
+     9.5,
+     77.0
+    ],
+    [
+     9.5,
+     89.6
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E108",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     77.0
+    ],
+    [
+     0.0,
+     64.4
+    ],
+    [
+     9.5,
+     64.4
+    ],
+    [
+     9.5,
+     77.0
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E109",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     64.4
+    ],
+    [
+     0.0,
+     51.7
+    ],
+    [
+     9.5,
+     51.7
+    ],
+    [
+     9.5,
+     64.4
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E110",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     51.7
+    ],
+    [
+     0.0,
+     39.1
+    ],
+    [
+     9.5,
+     39.1
+    ],
+    [
+     9.5,
+     51.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E111",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     39.1
+    ],
+    [
+     0.0,
+     26.5
+    ],
+    [
+     9.5,
+     26.5
+    ],
+    [
+     9.5,
+     39.1
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E112",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     26.5
+    ],
+    [
+     0.0,
+     13.8
+    ],
+    [
+     9.5,
+     13.8
+    ],
+    [
+     9.5,
+     26.5
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E113",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     8.3,
+     0.0
+    ],
+    [
+     8.3,
+     4.8
+    ],
+    [
+     8.3,
+     9.6
+    ],
+    [
+     9.5,
+     9.6
+    ],
+    [
+     9.5,
+     13.8
+    ],
+    [
+     0.0,
+     13.8
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E114",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     8.3,
+     0.0
+    ],
+    [
+     20.9,
+     0.0
+    ],
+    [
+     20.9,
+     9.5
+    ],
+    [
+     9.5,
+     9.5
+    ],
+    [
+     9.5,
+     9.6
+    ],
+    [
+     8.3,
+     9.6
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E115",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     20.9,
+     0.0
+    ],
+    [
+     33.6,
+     0.0
+    ],
+    [
+     33.6,
+     9.5
+    ],
+    [
+     20.9,
+     9.5
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E116",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     33.6,
+     0.0
+    ],
+    [
+     46.2,
+     0.0
+    ],
+    [
+     46.2,
+     9.5
+    ],
+    [
+     33.6,
+     9.5
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E117",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     46.2,
+     0.0
+    ],
+    [
+     58.8,
+     0.0
+    ],
+    [
+     58.8,
+     9.5
+    ],
+    [
+     46.2,
+     9.5
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E118",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     58.8,
+     0.0
+    ],
+    [
+     71.4,
+     0.0
+    ],
+    [
+     71.4,
+     9.5
+    ],
+    [
+     58.8,
+     9.5
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E119",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     71.4,
+     0.0
+    ],
+    [
+     84.1,
+     0.0
+    ],
+    [
+     84.1,
+     9.5
+    ],
+    [
+     71.4,
+     9.5
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E120",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     84.1,
+     0.0
+    ],
+    [
+     96.7,
+     0.0
+    ],
+    [
+     96.7,
+     9.5
+    ],
+    [
+     84.1,
+     9.5
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E121",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     96.7,
+     0.0
+    ],
+    [
+     109.3,
+     0.0
+    ],
+    [
+     109.3,
+     9.5
+    ],
+    [
+     96.7,
+     9.5
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E122",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     109.3,
+     0.0
+    ],
+    [
+     122.0,
+     0.0
+    ],
+    [
+     122.0,
+     9.5
+    ],
+    [
+     109.3,
+     9.5
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E123",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     134.6,
+     0.0
+    ],
+    [
+     134.6,
+     9.6
+    ],
+    [
+     132.43,
+     9.6
+    ],
+    [
+     132.4,
+     9.5
+    ],
+    [
+     122.0,
+     9.5
+    ],
+    [
+     122.0,
+     0.0
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E124",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     134.6,
+     9.6
+    ],
+    [
+     134.6,
+     6.0
+    ],
+    [
+     134.6,
+     0.0
+    ],
+    [
+     139.7,
+     0.0
+    ],
+    [
+     143.5,
+     14.3
+    ],
+    [
+     134.35,
+     16.79
+    ],
+    [
+     132.43,
+     9.6
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E125",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     143.5,
+     14.3
+    ],
+    [
+     146.7,
+     26.6
+    ],
+    [
+     137.6,
+     29.0
+    ],
+    [
+     134.34,
+     16.79
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E126",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     146.7,
+     26.6
+    ],
+    [
+     150.0,
+     38.8
+    ],
+    [
+     140.82,
+     41.19
+    ],
+    [
+     138.0,
+     30.5
+    ],
+    [
+     137.6,
+     29.0
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E127",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     150.0,
+     38.8
+    ],
+    [
+     153.2,
+     51.0
+    ],
+    [
+     144.05,
+     53.39
+    ],
+    [
+     140.82,
+     41.19
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E128",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     156.3,
+     63.7
+    ],
+    [
+     146.9,
+     65.2
+    ],
+    [
+     146.4,
+     62.3
+    ],
+    [
+     144.05,
+     53.39
+    ],
+    [
+     153.2,
+     51.0
+    ],
+    [
+     155.7,
+     60.3
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E129",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     156.3,
+     63.7
+    ],
+    [
+     158.3,
+     76.2
+    ],
+    [
+     149.0,
+     77.7
+    ],
+    [
+     146.9,
+     65.2
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E130",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     158.3,
+     76.2
+    ],
+    [
+     160.4,
+     88.6
+    ],
+    [
+     151.0,
+     90.2
+    ],
+    [
+     149.0,
+     77.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E131",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     160.7,
+     90.5
+    ],
+    [
+     161.3,
+     101.7
+    ],
+    [
+     151.83,
+     102.2
+    ],
+    [
+     151.2,
+     91.5
+    ],
+    [
+     151.0,
+     90.2
+    ],
+    [
+     160.4,
+     88.6
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E132",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     162.0,
+     114.3
+    ],
+    [
+     152.6,
+     114.9
+    ],
+    [
+     152.19,
+     108.4
+    ],
+    [
+     151.83,
+     102.2
+    ],
+    [
+     161.3,
+     101.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E133",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     162.4,
+     120.6
+    ],
+    [
+     162.0,
+     127.5
+    ],
+    [
+     152.55,
+     126.9
+    ],
+    [
+     152.9,
+     120.6
+    ],
+    [
+     152.6,
+     114.9
+    ],
+    [
+     162.0,
+     114.3
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E134",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     162.0,
+     127.5
+    ],
+    [
+     161.3,
+     140.1
+    ],
+    [
+     151.85,
+     139.5
+    ],
+    [
+     152.55,
+     126.9
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E135",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     160.7,
+     150.8
+    ],
+    [
+     160.3,
+     153.2
+    ],
+    [
+     150.9,
+     151.6
+    ],
+    [
+     151.2,
+     149.8
+    ],
+    [
+     151.3,
+     149.4
+    ],
+    [
+     151.85,
+     139.5
+    ],
+    [
+     161.3,
+     140.1
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E136",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     158.2,
+     165.6
+    ],
+    [
+     148.9,
+     164.1
+    ],
+    [
+     150.8,
+     152.22
+    ],
+    [
+     150.9,
+     151.6
+    ],
+    [
+     160.3,
+     153.2
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E137",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     158.2,
+     165.6
+    ],
+    [
+     156.2,
+     178.1
+    ],
+    [
+     146.8,
+     176.5
+    ],
+    [
+     148.9,
+     164.1
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E138",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     155.7,
+     180.9
+    ],
+    [
+     153.1,
+     190.8
+    ],
+    [
+     143.9,
+     188.4
+    ],
+    [
+     146.4,
+     178.9
+    ],
+    [
+     146.8,
+     176.5
+    ],
+    [
+     156.2,
+     178.1
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E139",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     153.1,
+     190.8
+    ],
+    [
+     149.8,
+     203.0
+    ],
+    [
+     140.7,
+     200.6
+    ],
+    [
+     143.9,
+     188.4
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E140",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     149.8,
+     203.0
+    ],
+    [
+     146.6,
+     215.2
+    ],
+    [
+     137.41,
+     212.8
+    ],
+    [
+     137.98,
+     210.67
+    ],
+    [
+     140.7,
+     200.6
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E141",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     143.4,
+     227.4
+    ],
+    [
+     134.2,
+     225.0
+    ],
+    [
+     136.36,
+     216.78
+    ],
+    [
+     137.41,
+     212.8
+    ],
+    [
+     146.6,
+     215.2
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E142",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     143.4,
+     227.4
+    ],
+    [
+     139.7,
+     241.2
+    ],
+    [
+     134.0,
+     241.2
+    ],
+    [
+     134.0,
+     235.6
+    ],
+    [
+     134.0,
+     231.6
+    ],
+    [
+     132.43,
+     231.6
+    ],
+    [
+     134.2,
+     225.0
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E143",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     134.0,
+     241.2
+    ],
+    [
+     121.4,
+     241.2
+    ],
+    [
+     121.4,
+     231.7
+    ],
+    [
+     132.4,
+     231.7
+    ],
+    [
+     132.43,
+     231.6
+    ],
+    [
+     134.0,
+     231.6
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E144",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     121.4,
+     241.2
+    ],
+    [
+     108.7,
+     241.2
+    ],
+    [
+     108.7,
+     231.7
+    ],
+    [
+     121.4,
+     231.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E145",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     108.7,
+     241.2
+    ],
+    [
+     96.1,
+     241.2
+    ],
+    [
+     96.1,
+     231.7
+    ],
+    [
+     108.7,
+     231.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E146",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     96.1,
+     241.2
+    ],
+    [
+     83.5,
+     241.2
+    ],
+    [
+     83.5,
+     231.7
+    ],
+    [
+     96.1,
+     231.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E147",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     83.5,
+     241.2
+    ],
+    [
+     70.8,
+     241.2
+    ],
+    [
+     70.8,
+     231.7
+    ],
+    [
+     83.5,
+     231.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E148",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     70.8,
+     241.2
+    ],
+    [
+     58.2,
+     241.2
+    ],
+    [
+     58.2,
+     231.7
+    ],
+    [
+     70.8,
+     231.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E149",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     58.2,
+     241.2
+    ],
+    [
+     45.6,
+     241.2
+    ],
+    [
+     45.6,
+     231.7
+    ],
+    [
+     58.2,
+     231.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E150",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     45.6,
+     241.2
+    ],
+    [
+     33.0,
+     241.2
+    ],
+    [
+     33.0,
+     231.7
+    ],
+    [
+     45.6,
+     231.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E151",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     33.0,
+     241.2
+    ],
+    [
+     20.3,
+     241.2
+    ],
+    [
+     20.3,
+     231.7
+    ],
+    [
+     33.0,
+     231.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E152",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     20.3,
+     241.2
+    ],
+    [
+     4.8,
+     241.2
+    ],
+    [
+     4.8,
+     231.6
+    ],
+    [
+     9.5,
+     231.6
+    ],
+    [
+     9.5,
+     231.7
+    ],
+    [
+     20.3,
+     231.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E153",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     211.3
+    ],
+    [
+     22.0,
+     211.3
+    ],
+    [
+     22.0,
+     219.1
+    ],
+    [
+     17.2,
+     219.1
+    ],
+    [
+     17.2,
+     223.9
+    ],
+    [
+     12.5,
+     223.9
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E154",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     211.3
+    ],
+    [
+     12.5,
+     198.7
+    ],
+    [
+     22.0,
+     198.7
+    ],
+    [
+     22.0,
+     211.3
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E155",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     198.7
+    ],
+    [
+     12.5,
+     192.6
+    ],
+    [
+     22.0,
+     192.6
+    ],
+    [
+     22.0,
+     198.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E156",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     184.6
+    ],
+    [
+     12.5,
+     172.0
+    ],
+    [
+     22.0,
+     172.0
+    ],
+    [
+     22.0,
+     184.6
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E157",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     172.0
+    ],
+    [
+     12.5,
+     159.4
+    ],
+    [
+     22.0,
+     159.4
+    ],
+    [
+     22.0,
+     172.0
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E158",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     159.4
+    ],
+    [
+     12.5,
+     146.7
+    ],
+    [
+     22.0,
+     146.7
+    ],
+    [
+     22.0,
+     159.4
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E159",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     146.7
+    ],
+    [
+     12.5,
+     134.1
+    ],
+    [
+     22.0,
+     134.1
+    ],
+    [
+     22.0,
+     146.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E160",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     134.1
+    ],
+    [
+     12.5,
+     122.0
+    ],
+    [
+     22.0,
+     122.0
+    ],
+    [
+     22.0,
+     134.1
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E161",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     114.0
+    ],
+    [
+     12.5,
+     101.3
+    ],
+    [
+     22.0,
+     101.3
+    ],
+    [
+     22.0,
+     114.0
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E162",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     101.3
+    ],
+    [
+     12.5,
+     88.7
+    ],
+    [
+     22.0,
+     88.7
+    ],
+    [
+     22.0,
+     101.3
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E163",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     88.7
+    ],
+    [
+     12.5,
+     76.1
+    ],
+    [
+     22.0,
+     76.1
+    ],
+    [
+     22.0,
+     88.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E164",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     76.1
+    ],
+    [
+     12.5,
+     63.4
+    ],
+    [
+     22.0,
+     63.4
+    ],
+    [
+     22.0,
+     76.1
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E165",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     63.4
+    ],
+    [
+     12.5,
+     51.3
+    ],
+    [
+     22.0,
+     51.3
+    ],
+    [
+     22.0,
+     63.4
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E166",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     43.3
+    ],
+    [
+     12.5,
+     30.7
+    ],
+    [
+     22.0,
+     30.7
+    ],
+    [
+     22.0,
+     43.3
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E167",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     30.7
+    ],
+    [
+     12.5,
+     18.1
+    ],
+    [
+     22.1,
+     18.1
+    ],
+    [
+     22.1,
+     22.0
+    ],
+    [
+     22.0,
+     22.0
+    ],
+    [
+     22.0,
+     30.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E168",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     22.1,
+     18.1
+    ],
+    [
+     18.8,
+     18.1
+    ],
+    [
+     12.5,
+     18.1
+    ],
+    [
+     12.5,
+     12.5
+    ],
+    [
+     29.1,
+     12.5
+    ],
+    [
+     29.1,
+     22.0
+    ],
+    [
+     22.1,
+     22.0
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E169",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     29.1,
+     12.5
+    ],
+    [
+     41.7,
+     12.5
+    ],
+    [
+     41.7,
+     22.0
+    ],
+    [
+     29.1,
+     22.0
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E170",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     41.7,
+     12.5
+    ],
+    [
+     53.8,
+     12.5
+    ],
+    [
+     53.8,
+     22.0
+    ],
+    [
+     41.7,
+     22.0
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E171",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     61.8,
+     12.5
+    ],
+    [
+     74.5,
+     12.5
+    ],
+    [
+     74.5,
+     22.0
+    ],
+    [
+     61.8,
+     22.0
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E172",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     74.5,
+     12.5
+    ],
+    [
+     87.1,
+     12.5
+    ],
+    [
+     87.1,
+     22.0
+    ],
+    [
+     74.5,
+     22.0
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E173",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     87.1,
+     12.5
+    ],
+    [
+     99.7,
+     12.5
+    ],
+    [
+     99.7,
+     22.0
+    ],
+    [
+     87.1,
+     22.0
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E174",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     99.7,
+     12.5
+    ],
+    [
+     112.4,
+     12.5
+    ],
+    [
+     112.4,
+     22.0
+    ],
+    [
+     99.7,
+     22.0
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E175",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     112.4,
+     12.5
+    ],
+    [
+     124.5,
+     12.5
+    ],
+    [
+     124.5,
+     18.1
+    ],
+    [
+     124.1,
+     17.9
+    ],
+    [
+     121.8,
+     18.5
+    ],
+    [
+     122.7,
+     22.0
+    ],
+    [
+     112.4,
+     22.0
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E176",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.6,
+     21.9
+    ],
+    [
+     135.8,
+     34.1
+    ],
+    [
+     126.6,
+     36.5
+    ],
+    [
+     123.4,
+     24.3
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E177",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     126.6,
+     36.5
+    ],
+    [
+     135.8,
+     34.1
+    ],
+    [
+     138.5,
+     44.07
+    ],
+    [
+     139.09,
+     46.3
+    ],
+    [
+     129.9,
+     48.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E178",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     133.1,
+     60.9
+    ],
+    [
+     129.9,
+     48.7
+    ],
+    [
+     139.09,
+     46.3
+    ],
+    [
+     140.04,
+     49.89
+    ],
+    [
+     142.3,
+     58.5
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E179",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     133.1,
+     60.9
+    ],
+    [
+     142.3,
+     58.5
+    ],
+    [
+     143.5,
+     62.9
+    ],
+    [
+     144.89,
+     71.3
+    ],
+    [
+     135.5,
+     72.9
+    ],
+    [
+     134.2,
+     64.9
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E180",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     137.5,
+     84.8
+    ],
+    [
+     135.5,
+     72.9
+    ],
+    [
+     144.89,
+     71.3
+    ],
+    [
+     145.11,
+     72.64
+    ],
+    [
+     146.8,
+     83.3
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E181",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     138.8,
+     92.7
+    ],
+    [
+     148.1,
+     91.2
+    ],
+    [
+     148.3,
+     91.9
+    ],
+    [
+     148.99,
+     104.3
+    ],
+    [
+     139.5,
+     104.8
+    ],
+    [
+     138.8,
+     92.9
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E182",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     140.2,
+     117.4
+    ],
+    [
+     139.5,
+     104.8
+    ],
+    [
+     148.99,
+     104.3
+    ],
+    [
+     149.69,
+     116.9
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E183",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     140.4,
+     120.6
+    ],
+    [
+     140.2,
+     117.4
+    ],
+    [
+     149.69,
+     116.9
+    ],
+    [
+     149.9,
+     120.6
+    ],
+    [
+     149.3,
+     130.0
+    ],
+    [
+     139.9,
+     129.5
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E184",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     149.3,
+     130.0
+    ],
+    [
+     148.6,
+     142.7
+    ],
+    [
+     139.2,
+     142.1
+    ],
+    [
+     139.9,
+     129.5
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E185",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     139.2,
+     142.1
+    ],
+    [
+     148.6,
+     142.7
+    ],
+    [
+     148.34,
+     148.4
+    ],
+    [
+     148.3,
+     149.2
+    ],
+    [
+     148.3,
+     149.4
+    ],
+    [
+     147.3,
+     155.2
+    ],
+    [
+     137.9,
+     153.7
+    ],
+    [
+     138.8,
+     148.4
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E186",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     146.0,
+     163.1
+    ],
+    [
+     143.9,
+     175.6
+    ],
+    [
+     134.5,
+     174.0
+    ],
+    [
+     136.6,
+     161.5
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E187",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     143.5,
+     178.3
+    ],
+    [
+     140.8,
+     188.3
+    ],
+    [
+     131.6,
+     185.8
+    ],
+    [
+     134.2,
+     176.3
+    ],
+    [
+     134.5,
+     174.0
+    ],
+    [
+     143.9,
+     175.6
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E188",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     185.8
+    ],
+    [
+     140.8,
+     188.3
+    ],
+    [
+     137.77,
+     199.83
+    ],
+    [
+     137.6,
+     200.5
+    ],
+    [
+     128.4,
+     198.0
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E189",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     125.2,
+     210.2
+    ],
+    [
+     128.4,
+     198.0
+    ],
+    [
+     137.6,
+     200.5
+    ],
+    [
+     137.46,
+     201.02
+    ],
+    [
+     134.3,
+     212.7
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E190",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     134.3,
+     212.7
+    ],
+    [
+     131.2,
+     224.4
+    ],
+    [
+     124.91,
+     222.69
+    ],
+    [
+     126.4,
+     221.5
+    ],
+    [
+     126.4,
+     219.1
+    ],
+    [
+     122.83,
+     219.1
+    ],
+    [
+     125.2,
+     210.2
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E191",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     119.2,
+     228.7
+    ],
+    [
+     106.6,
+     228.7
+    ],
+    [
+     106.6,
+     219.2
+    ],
+    [
+     119.2,
+     219.2
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E192",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     106.6,
+     228.7
+    ],
+    [
+     94.0,
+     228.7
+    ],
+    [
+     94.0,
+     219.2
+    ],
+    [
+     106.6,
+     219.2
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E193",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     94.0,
+     228.7
+    ],
+    [
+     81.3,
+     228.7
+    ],
+    [
+     81.3,
+     219.2
+    ],
+    [
+     94.0,
+     219.2
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E194",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     81.3,
+     228.7
+    ],
+    [
+     68.7,
+     228.7
+    ],
+    [
+     68.7,
+     219.2
+    ],
+    [
+     81.3,
+     219.2
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E195",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     68.7,
+     228.7
+    ],
+    [
+     56.6,
+     228.7
+    ],
+    [
+     56.6,
+     219.2
+    ],
+    [
+     68.7,
+     219.2
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E196",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     48.6,
+     228.7
+    ],
+    [
+     35.9,
+     228.7
+    ],
+    [
+     35.9,
+     219.2
+    ],
+    [
+     48.6,
+     219.2
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E197",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     35.9,
+     228.7
+    ],
+    [
+     23.3,
+     228.7
+    ],
+    [
+     23.3,
+     219.2
+    ],
+    [
+     35.9,
+     219.2
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E198",
+   "type": "room",
+   "name": "Community room",
+   "level": "L2",
+   "outline_m": [
+    [
+     23.3,
+     228.7
+    ],
+    [
+     17.2,
+     228.7
+    ],
+    [
+     17.2,
+     219.1
+    ],
+    [
+     22.0,
+     219.1
+    ],
+    [
+     22.0,
+     219.2
+    ],
+    [
+     23.3,
+     219.2
+    ]
+   ],
+   "about": "A room residents can book: clubs, classes and children's groups.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

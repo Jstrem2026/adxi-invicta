@@ -1,0 +1,262 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-engineers-quarter-P2-01",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  400.0,
+  130.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Station",
+   "z_m": 0.0,
+   "height_m": 12.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Platforms",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     43.3
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     400.0,
+     0.0
+    ],
+    [
+     400.0,
+     43.3
+    ]
+   ],
+   "about": "The covered platforms where trains stop to pick up and drop off passengers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "fixture",
+   "name": "Tracks",
+   "level": "L1",
+   "outline_m": [
+    [
+     8.0,
+     17.3
+    ],
+    [
+     392.0,
+     17.3
+    ],
+    [
+     392.0,
+     26.0
+    ],
+    [
+     8.0,
+     26.0
+    ]
+   ],
+   "about": "The tracks through the station.",
+   "parent": "E001",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "room",
+   "name": "Station hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     43.3
+    ],
+    [
+     400.0,
+     43.3
+    ],
+    [
+     400.0,
+     86.7
+    ],
+    [
+     0.0,
+     86.7
+    ]
+   ],
+   "about": "The station's hall: ticket gates, departure boards and seats while people wait for the next train.",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "fixture",
+   "name": "Departure boards",
+   "level": "L1",
+   "outline_m": [
+    [
+     40.0,
+     47.7
+    ],
+    [
+     360.0,
+     47.7
+    ],
+    [
+     360.0,
+     50.3
+    ],
+    [
+     40.0,
+     50.3
+    ]
+   ],
+   "about": "Boards showing the next trains.",
+   "parent": "E003",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "fixture",
+   "name": "Ticket gates",
+   "level": "L1",
+   "outline_m": [
+    [
+     40.0,
+     78.0
+    ],
+    [
+     360.0,
+     78.0
+    ],
+    [
+     360.0,
+     80.6
+    ],
+    [
+     40.0,
+     80.6
+    ]
+   ],
+   "about": "Gates where passengers tap in and out.",
+   "parent": "E003",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "zone",
+   "name": "Station forecourt",
+   "level": "L1",
+   "outline_m": [
+    [
+     400.0,
+     86.7
+    ],
+    [
+     400.0,
+     130.0
+    ],
+    [
+     0.0,
+     130.0
+    ],
+    [
+     0.0,
+     86.7
+    ]
+   ],
+   "about": "Open ground in front of the station where people walk in from the streets.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "room",
+   "name": "Ticket and information office",
+   "level": "L1",
+   "outline_m": [
+    [
+     235.1,
+     128.7
+    ],
+    [
+     235.1,
+     116.7
+    ],
+    [
+     247.1,
+     116.7
+    ],
+    [
+     247.1,
+     128.7
+    ]
+   ],
+   "about": "Staff sell tickets and help passengers find their way.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "room",
+   "name": "Station staff room",
+   "level": "L1",
+   "outline_m": [
+    [
+     247.1,
+     128.7
+    ],
+    [
+     247.1,
+     116.7
+    ],
+    [
+     253.1,
+     116.7
+    ],
+    [
+     253.1,
+     128.7
+    ]
+   ],
+   "about": "The station's staff take their breaks here.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     253.1,
+     128.7
+    ],
+    [
+     253.1,
+     116.7
+    ],
+    [
+     259.1,
+     116.7
+    ],
+    [
+     259.1,
+     128.7
+    ]
+   ],
+   "about": "Public toilets.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

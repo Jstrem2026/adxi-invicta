@@ -61,20 +61,25 @@ def report(L, city):
          "map with the **Systems** button. Everything the layers place (substation reach, bridges) is "
          "**proposed**: an engineering layer for Jordan to check, not canon. Hull, deck outline, districts and the Spine "
          "Atrium are untouched." % (datetime.date.today().isoformat(), L["deck"]), "",
-         "**Target (Jordan, 28 Nov 2026):** %s residents plus about %s daily transients, %s at peak. Sheet S%d lists a design "
-         "population of %s; both stay on record." % (n0(tg.get("residents", 0)), n0(tg.get("daily_transients", 0)),
+         "**Target (%s):** %s residents plus about %s daily transients, %s at peak. Sheet S%d lists a design "
+         "population of %s; both stay on record." % (tg.get("decided", "Jordan, 28 Nov 2026").split(":")[0], n0(tg.get("residents", 0)), n0(tg.get("daily_transients", 0)),
                                                      n0(tg.get("peak_occupants", 0)), L["deck"], n0(tg.get("canon_sheet_population", 0))), ""]
     # ---- summary
     walk_ok = W and W["checks"]["ok"]
     o += ["## Summary", "", "| Check | Target | Now | |", "|---|---|---|---|",
           "| Beds for residents | %s | %s | %s |" % (n0(cc["residents"]["want"]), n0(cc["residents"]["have"]), ok(cc["residents"]["ok"])),
           "| Home floor area | %s (35 m² each) | %s (%s m² each) | %s |" % (sqft(cc["res_gfa"]["want_m2"]), sqft(cc["res_gfa"]["have_m2"]),
-                                                                       cc["res_gfa"]["m2_per_resident"], ok(cc["res_gfa"]["ok"])),
+                                                                       cc["res_gfa"]["m2_per_resident"], ok(cc["res_gfa"]["ok"]))]
+    if cc["arrivals_gfa"].get("na"):
+        o.append("| Arrivals | none on this deck | no arrivals hall (checks do not apply) | ✅ |")
+    else:
+        o += [
           "| Arrivals floor area | %s to %s | %s | %s |" % (sqft(cc["arrivals_gfa"]["want_m2"][0]), sqft(cc["arrivals_gfa"]["want_m2"][1]),
                                                         sqft(cc["arrivals_gfa"]["have_m2"]), ok(cc["arrivals_gfa"]["ok"])),
           "| Arrivals cleared per hour | %s to %s | %s (%s booths and lanes) | %s |" % (n0(cc["arrivals_per_hour"]["want"][0]), n0(cc["arrivals_per_hour"]["want"][1]),
                                                                                    n0(cc["arrivals_per_hour"]["have"]), n0(cc["arrivals_per_hour"]["positions"]),
-                                                                                   ok(cc["arrivals_per_hour"]["ok"])),
+                                                                                   ok(cc["arrivals_per_hour"]["ok"]))]
+    o += [
           "| Buildings with a height | all | %d missing (%d roads stay at deck level) | %s |" % (cc["heights"]["missing"], cc["heights"]["roads_at_deck_level"], ok(cc["heights"]["ok"])),
           "| Nothing in a berth or within 197 ft (60 m) of the ceiling | none | %d in berths, %d too high | %s |" % (fc["in_berths"]["count"], fc["too_high"]["count"],
                                                                                                               ok(fc["in_berths"]["ok"] and fc["too_high"]["ok"])),
@@ -106,7 +111,7 @@ def report(L, city):
     for p in C["precincts"]:
         o.append("| %s %s | %s | %s | %s | %s |" % (p["uid"].split("-")[-1], p["name"], p["district"], n0(p["residents"]), n0(p["transient_beds"]), sqft(p["floor_area_m2"])))
     o += ["", "**Heights.** The other AI's \"81 buildings missing heights\" is the Deck 3 Canal Gardens (Kylee's district: 74 in Grand Canal, 7 in Garden Squares). "
-          "On Deck 5, %d stations, stops and depots have no height yet; %d roads stay at deck level and need none." % (cc["heights"]["missing"], cc["heights"]["roads_at_deck_level"])]
+          "On Deck %d, %d stations, stops and depots have no height yet; %d roads stay at deck level and need none." % (L["deck"], cc["heights"]["missing"], cc["heights"]["roads_at_deck_level"])]
     if cc["heights"]["missing_list"]:
         o += [""] + ["- %s (`%s`)" % (x["name"], x["uid"]) for x in cc["heights"]["missing_list"]]
     o += ["", "Tallest buildings: " + ", ".join("%s %s" % (x["name"], G.fmt_len_m(x["height_m"])) for x in cc["heights"]["tallest"]) +

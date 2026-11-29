@@ -1,0 +1,135 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-waterworks-P1-19",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  652.2,
+  670.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground",
+   "z_m": 0.0,
+   "height_m": 4.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Stacking area",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     63.6
+    ],
+    [
+     307.7,
+     0.0
+    ],
+    [
+     652.2,
+     0.0
+    ],
+    [
+     652.2,
+     451.7
+    ],
+    [
+     0.0,
+     451.7
+    ]
+   ],
+   "about": "Open ground where spare tanks and pipe stock are stacked in marked rows.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Yard office",
+   "level": "L1",
+   "outline_m": [
+    [
+     17.7,
+     341.7
+    ],
+    [
+     17.7,
+     333.7
+    ],
+    [
+     29.7,
+     333.7
+    ],
+    [
+     29.7,
+     341.7
+    ]
+   ],
+   "about": "The yard foreman's hut.",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Crane lane",
+   "level": "L1",
+   "outline_m": [
+    [
+     652.2,
+     451.7
+    ],
+    [
+     652.2,
+     560.8
+    ],
+    [
+     0.0,
+     560.8
+    ],
+    [
+     0.0,
+     451.7
+    ]
+   ],
+   "about": "A lane for mobile cranes and heavy-lift drones.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Access lane",
+   "level": "L1",
+   "outline_m": [
+    [
+     652.2,
+     560.8
+    ],
+    [
+     652.2,
+     670.0
+    ],
+    [
+     0.0,
+     670.0
+    ],
+    [
+     0.0,
+     560.8
+    ]
+   ],
+   "about": "The lane in from the street.",
+   "outdoor": true,
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

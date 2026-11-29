@@ -36,36 +36,37 @@ Streets: Keelway, 197 ft (60 m); Gate Road, 98 ft (30 m); Depot Road, 98 ft (30 
 | Yards Gate Utility Plant | 686 × 679 ft (209 × 207 m) | substation · air · water | D6F2P1B21A1 |
 | Yards Gate Service Shaft | 663 × 581 ft (202 × 177 m) | access to the 60 m service layer | D6F2P1B24A1 |
 | Gate Yard 1 | 2,346 × 1,558 ft (715 × 475 m) | parking for crew pods and drone carriers | D6F2P1B4A1 |
-| Crew Flats 1 | 2,346 × 1,230 ft (715 × 375 m) | apartment flats for shift crews and their families · shape: U-shape | D6F2P1B5A1 |
-| Corner Shops 1 | 361 × 1,332 ft (110 × 406 m) | a grocer, café and everyday shops with flats above · shape: rounded corners | D6F2P1B6A2 |
-| Engineers' Offices 1 | 705 × 2,165 ft (215 × 660 m) | offices for engineers and planners · shape: curved front | D6F2P1B7A1 |
-| Pocket Park 1 | 705 × 1,230 ft (215 × 375 m) | small park · shape: rounded corners | D6F2P1B8A1 |
+| Corner Shops 1 | 2,346 × 1,230 ft (715 × 375 m) | a grocer, café and everyday shops with flats above · shape: U-shape | D6F2P1B5A1 |
+| Engineers' Offices 1 | 361 × 1,332 ft (110 × 406 m) | offices for engineers and planners · shape: rounded corners | D6F2P1B6A2 |
+| Pocket Park 1 | 705 × 2,165 ft (215 × 660 m) | small park · shape: rounded corners | D6F2P1B7A1 |
+| Crew Flats 1 | 705 × 1,230 ft (215 × 375 m) | apartment flats for shift crews and their families · shape: U-shape | D6F2P1B8A1 |
 | Gate Yard 2 | 515 × 745 ft (157 × 227 m) | parking for crew pods and drone carriers | D6F2P1B9A2 |
-| Crew Flats 2 | 2,346 × 1,444 ft (715 × 440 m) | apartment flats for shift crews and their families · shape: courtyard | D6F2P1B10A1 |
-| Corner Shops 2 | 594 × 584 ft (181 × 178 m) | a grocer, café and everyday shops with flats above · shape: L-shape | D6F2P1B11A2 |
-| Engineers' Offices 2 | 656 × 2,165 ft (200 × 660 m) | offices for engineers and planners · shape: U-shape | D6F2P1B13A2 |
-| Pocket Park 2 | 3,084 × 1,230 ft (940 × 375 m) | small park · shape: rounded corners | D6F2P1B14A1 |
+| Corner Shops 2 | 2,346 × 1,444 ft (715 × 440 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F2P1B10A1 |
+| Engineers' Offices 2 | 594 × 584 ft (181 × 178 m) | offices for engineers and planners · shape: L-shape | D6F2P1B11A2 |
+| Pocket Park 2 | 656 × 2,165 ft (200 × 660 m) | small park · shape: rounded corners | D6F2P1B13A2 |
+| Crew Flats 2 | 3,084 × 1,230 ft (940 × 375 m) | apartment flats for shift crews and their families · shape: L-shape | D6F2P1B14A1 |
 | Gate Yard 3 | 1,224 × 807 ft (373 × 246 m) | parking for crew pods and drone carriers | D6F2P1B15A2 |
-| Crew Flats 3 | 3,084 × 1,444 ft (940 × 440 m) | apartment flats for shift crews and their families · shape: L-shape | D6F2P1B16A1 |
-| Corner Shops 3 | 3,084 × 1,444 ft (940 × 440 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F2P1B17A1 |
-| Engineers' Offices 3 | 804 × 676 ft (245 × 206 m) | offices for engineers and planners · shape: U-shape | D6F2P1B18A2 |
-| Pocket Park 3 | 3,084 × 1,230 ft (940 × 375 m) | small park · shape: rounded corners | D6F2P1B19A1 |
+| Corner Shops 3 | 3,084 × 1,444 ft (940 × 440 m) | a grocer, café and everyday shops with flats above · shape: L-shape | D6F2P1B16A1 |
+| Engineers' Offices 3 | 3,084 × 1,444 ft (940 × 440 m) | offices for engineers and planners · shape: courtyard | D6F2P1B17A1 |
+| Pocket Park 3 | 804 × 676 ft (245 × 206 m) | small park · shape: rounded corners | D6F2P1B18A2 |
+| Crew Flats 3 | 3,084 × 1,230 ft (940 × 375 m) | apartment flats for shift crews and their families · shape: courtyard | D6F2P1B19A1 |
 | Gate Yard 4 | 3,084 × 2,165 ft (940 × 660 m) | parking for crew pods and drone carriers | D6F2P1B20A1 |
-| Crew Flats 4 | 686 × 814 ft (209 × 248 m) | apartment flats for shift crews and their families · shape: L-shape | D6F2P1B21A2 |
-| Corner Shops 4 | 3,084 × 1,444 ft (940 × 440 m) | a grocer, café and everyday shops with flats above · shape: U-shape | D6F2P1B22A1 |
-| Engineers' Offices 4 | 3,084 × 1,444 ft (940 × 440 m) | offices for engineers and planners · shape: courtyard | D6F2P1B23A1 |
-| Pocket Park 4 | 1,532 × 1,161 ft (467 × 354 m) | small park · shape: rounded corners | D6F2P1B24A2 |
+| Corner Shops 4 | 686 × 814 ft (209 × 248 m) | a grocer, café and everyday shops with flats above · shape: L-shape | D6F2P1B21A2 |
+| Engineers' Offices 4 | 3,084 × 1,444 ft (940 × 440 m) | offices for engineers and planners · shape: U-shape | D6F2P1B22A1 |
+| Pocket Park 4 | 3,084 × 1,444 ft (940 × 440 m) | small park · shape: rounded corners | D6F2P1B23A1 |
+| Crew Flats 4 | 1,532 × 1,224 ft (467 × 373 m) | apartment flats for shift crews and their families · shape: courtyard | D6F2P1B24A2 |
 | Gate Yard 5 | 1,444 × 2,165 ft (440 × 660 m) | parking for crew pods and drone carriers | D6F2P1B25A1 |
-| Crew Flats 5 | 1,444 × 1,230 ft (440 × 375 m) | apartment flats for shift crews and their families · shape: L-shape | D6F2P1B26A1 |
-| Corner Shops 5 | 1,096 × 1,444 ft (334 × 440 m) | a grocer, café and everyday shops with flats above · shape: U-shape | D6F2P1B2A2 |
-| Engineers' Offices 5 | 1,608 × 1,444 ft (490 × 440 m) | offices for engineers and planners · shape: L-shape | D6F2P1B3A2 |
-| Pocket Park 5 | 1,919 × 2,165 ft (585 × 660 m) | small park · shape: rounded corners | D6F2P1B6A3 |
+| Corner Shops 5 | 1,444 × 1,230 ft (440 × 375 m) | a grocer, café and everyday shops with flats above · shape: L-shape | D6F2P1B26A1 |
+| Engineers' Offices 5 | 1,096 × 1,444 ft (334 × 440 m) | offices for engineers and planners · shape: U-shape | D6F2P1B2A2 |
+| Pocket Park 5 | 1,608 × 1,444 ft (490 × 440 m) | small park · shape: rounded corners | D6F2P1B3A2 |
+| Crew Flats 5 | 1,919 × 2,165 ft (585 × 660 m) | apartment flats for shift crews and their families · shape: courtyard | D6F2P1B6A3 |
 | Gate Yard 6 | 1,765 × 1,558 ft (538 × 475 m) | parking for crew pods and drone carriers | D6F2P1B9A3 |
-| Crew Flats 6 | 1,686 × 1,444 ft (514 × 440 m) | apartment flats for shift crews and their families · shape: courtyard | D6F2P1B11A3 |
-| Corner Shops 6 | 1,063 × 1,558 ft (324 × 475 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F2P1B15A3 |
-| Engineers' Offices 6 | 2,215 × 1,558 ft (675 × 475 m) | offices for engineers and planners · shape: L-shape | D6F2P1B18A3 |
-| Pocket Park 6 | 2,333 × 1,558 ft (711 × 475 m) | small park · shape: rounded corners | D6F2P1B21A3 |
+| Corner Shops 6 | 1,686 × 1,444 ft (514 × 440 m) | a grocer, café and everyday shops with flats above · shape: courtyard | D6F2P1B11A3 |
+| Engineers' Offices 6 | 1,063 × 1,558 ft (324 × 475 m) | offices for engineers and planners · shape: courtyard | D6F2P1B15A3 |
+| Pocket Park 6 | 2,215 × 1,558 ft (675 × 475 m) | small park · shape: rounded corners | D6F2P1B18A3 |
+| Crew Flats 6 | 2,333 × 1,558 ft (711 × 475 m) | apartment flats for shift crews and their families · shape: courtyard | D6F2P1B21A3 |
 | Gate Yard 7 | 761 × 1,558 ft (232 × 475 m) | parking for crew pods and drone carriers | D6F2P1B24A3 |
+| Yards Gate Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D6F2P1B13A3 |
 
 ## P2 · Gravity Plate Works — F18 to F25, lanes D–K
 
@@ -125,25 +126,28 @@ Streets: Keelway, 197 ft (60 m); F21 Street, 98 ft (30 m).
 |---|---|---|---|
 | Ship Maintenance Depot | 1,444 × 1,647 ft (440 × 502 m) |  | D6F2P3B1A1 |
 | Systems Technician Drone Depot | 1,444 × 696 ft (440 × 212 m) |  | D6F2P3B2A1 |
-| Hull Crawler Depot | 627 × 1,375 ft (191 × 419 m) |  | D6F2P3B4A1 |
+| Hull Crawler Depot | 627 × 1,375 ft (191 × 419 m) |  | D6F2P3B3A1 |
 | Pipe and Cable Depot | 669 × 1,444 ft (204 × 440 m) |  | D6F2P3B5A1 |
-| Lift and Door Depot | 830 × 935 ft (253 × 285 m) |  | D6F2P3B7A1 |
-| Depot Workshops | 1,444 × 696 ft (440 × 212 m) |  | D6F2P3B8A1 |
-| Inspectors' Office | 1,237 × 525 ft (377 × 160 m) | · shape: U-shape | D6F2P3B10A1 |
-| Depot Yard 1 | 3,035 × 2,986 ft (925 × 910 m) | open yard for crew vehicles and drone carriers | D6F2P3B3A1 |
-| Works Shed 1 | 627 × 1,545 ft (191 × 471 m) | covered workshop | D6F2P3B4A2 |
+| Lift and Door Depot | 548 × 1,214 ft (167 × 370 m) |  | D6F2P3B6A1 |
+| Depot Workshops | 1,444 × 696 ft (440 × 212 m) |  | D6F2P3B7A1 |
+| Inspectors' Office | 449 × 945 ft (137 × 288 m) | · shape: curved front | D6F2P3B9A1 |
+| Maintenance Depots Service Shaft | 518 × 525 ft (158 × 160 m) | access to the 60 m service layer | D6F2P3B10A1 |
+| Depot Yard 1 | 627 × 1,545 ft (191 × 471 m) | open yard for crew vehicles and drone carriers | D6F2P3B3A2 |
+| Works Shed 1 | 3,035 × 2,986 ft (925 × 910 m) | covered workshop | D6F2P3B4A1 |
 | Engineers' Offices 1 | 669 × 1,476 ft (204 × 450 m) | offices for engineers and planners · shape: L-shape | D6F2P3B5A2 |
-| Crew Flats 1 | 3,035 × 2,986 ft (925 × 910 m) | apartment flats for shift crews and their families · shape: L-shape | D6F2P3B6A1 |
-| Depot Yard 2 | 548 × 935 ft (167 × 285 m) | open yard for crew vehicles and drone carriers | D6F2P3B7A2 |
-| Works Shed 2 | 1,722 × 2,986 ft (525 × 910 m) | covered workshop | D6F2P3B9A1 |
-| Engineers' Offices 2 | 1,722 × 2,264 ft (525 × 690 m) | offices for engineers and planners · shape: courtyard | D6F2P3B11A1 |
-| Crew Flats 2 | 1,444 × 1,273 ft (440 × 388 m) | apartment flats for shift crews and their families · shape: U-shape | D6F2P3B1A2 |
-| Depot Yard 3 | 1,444 × 2,224 ft (440 × 678 m) | open yard for crew vehicles and drone carriers | D6F2P3B2A2 |
-| Works Shed 3 | 2,343 × 2,986 ft (714 × 910 m) | covered workshop | D6F2P3B4A3 |
-| Engineers' Offices 3 | 2,303 × 2,986 ft (702 × 910 m) | offices for engineers and planners · shape: courtyard | D6F2P3B5A3 |
-| Crew Flats 3 | 1,444 × 1,985 ft (440 × 605 m) | apartment flats for shift crews and their families · shape: courtyard | D6F2P3B7A3 |
-| Depot Yard 4 | 1,444 × 2,224 ft (440 × 678 m) | open yard for crew vehicles and drone carriers | D6F2P3B8A2 |
-| Works Shed 4 | 423 × 525 ft (129 × 160 m) | covered workshop | D6F2P3B10A2 |
+| Parts Store 1 | 548 × 1,706 ft (167 × 520 m) | covered store | D6F2P3B6A2 |
+| Depot Yard 2 | 1,444 × 2,986 ft (440 × 910 m) | open yard for crew vehicles and drone carriers | D6F2P3B8A1 |
+| Works Shed 2 | 1,207 × 945 ft (368 × 288 m) | covered workshop | D6F2P3B9A2 |
+| Engineers' Offices 2 | 285 × 525 ft (87 × 160 m) | offices for engineers and planners · shape: rounded corners | D6F2P3B10A2 |
+| Parts Store 2 | 1,722 × 2,264 ft (525 × 690 m) | covered store | D6F2P3B11A1 |
+| Depot Yard 3 | 1,444 × 1,273 ft (440 × 388 m) | open yard for crew vehicles and drone carriers | D6F2P3B1A2 |
+| Works Shed 3 | 1,444 × 2,224 ft (440 × 678 m) | covered workshop | D6F2P3B2A2 |
+| Engineers' Offices 3 | 2,343 × 2,986 ft (714 × 910 m) | offices for engineers and planners · shape: courtyard | D6F2P3B3A3 |
+| Parts Store 3 | 2,303 × 2,986 ft (702 × 910 m) | covered store | D6F2P3B5A3 |
+| Depot Yard 4 | 2,421 × 2,986 ft (738 × 910 m) | open yard for crew vehicles and drone carriers | D6F2P3B6A3 |
+| Works Shed 4 | 1,444 × 2,228 ft (440 × 679 m) | covered workshop | D6F2P3B7A2 |
+| Engineers' Offices 4 | 1,722 × 1,975 ft (525 × 602 m) | offices for engineers and planners · shape: L-shape | D6F2P3B9A3 |
+| Parts Store 4 | 791 × 525 ft (241 × 160 m) | covered store | D6F2P3B10A3 |
 
 ## P4 · Spare Systems Stores — F18 to F25, lanes N–V
 
@@ -210,36 +214,37 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P1-09 Yards Gate Utility Plant**: The Yards Gate's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of batteries (canon), plus the air handlers and water pumps for the buildings around it.
 - **P1-10 Yards Gate Service Shaft**: The way down to the 60 m service layer under the Yards Gate: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
 - **P1-11 Gate Yard 1**: A gate yard in the Yards Gate: parking for crew pods and drone carriers.
-- **P1-12 Crew Flats 1**: Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-13 Corner Shops 1**: A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
-- **P1-14 Engineers' Offices 1**: Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
-- **P1-15 Pocket Park 1**: A small park in the Yards Gate: lawn, benches and a playground under the work lights.
+- **P1-12 Corner Shops 1**: A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
+- **P1-13 Engineers' Offices 1**: Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-14 Pocket Park 1**: A small park in the Yards Gate: lawn, benches and a playground under the work lights.
+- **P1-15 Crew Flats 1**: Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
 - **P1-16 Gate Yard 2**: A gate yard in the Yards Gate: parking for crew pods and drone carriers.
-- **P1-17 Crew Flats 2**: Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-18 Corner Shops 2**: A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
-- **P1-19 Engineers' Offices 2**: Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
-- **P1-20 Pocket Park 2**: A small park in the Yards Gate: lawn, benches and a playground under the work lights.
+- **P1-17 Corner Shops 2**: A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
+- **P1-18 Engineers' Offices 2**: Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-19 Pocket Park 2**: A small park in the Yards Gate: lawn, benches and a playground under the work lights.
+- **P1-20 Crew Flats 2**: Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
 - **P1-21 Gate Yard 3**: A gate yard in the Yards Gate: parking for crew pods and drone carriers.
-- **P1-22 Crew Flats 3**: Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-23 Corner Shops 3**: A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
-- **P1-24 Engineers' Offices 3**: Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
-- **P1-25 Pocket Park 3**: A small park in the Yards Gate: lawn, benches and a playground under the work lights.
+- **P1-22 Corner Shops 3**: A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
+- **P1-23 Engineers' Offices 3**: Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-24 Pocket Park 3**: A small park in the Yards Gate: lawn, benches and a playground under the work lights.
+- **P1-25 Crew Flats 3**: Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
 - **P1-26 Gate Yard 4**: A gate yard in the Yards Gate: parking for crew pods and drone carriers.
-- **P1-27 Crew Flats 4**: Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-28 Corner Shops 4**: A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
-- **P1-29 Engineers' Offices 4**: Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
-- **P1-30 Pocket Park 4**: A small park in the Yards Gate: lawn, benches and a playground under the work lights.
+- **P1-27 Corner Shops 4**: A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
+- **P1-28 Engineers' Offices 4**: Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-29 Pocket Park 4**: A small park in the Yards Gate: lawn, benches and a playground under the work lights.
+- **P1-30 Crew Flats 4**: Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
 - **P1-31 Gate Yard 5**: A gate yard in the Yards Gate: parking for crew pods and drone carriers.
-- **P1-32 Crew Flats 5**: Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-33 Corner Shops 5**: A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
-- **P1-34 Engineers' Offices 5**: Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
-- **P1-35 Pocket Park 5**: A small park in the Yards Gate: lawn, benches and a playground under the work lights.
+- **P1-32 Corner Shops 5**: A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
+- **P1-33 Engineers' Offices 5**: Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-34 Pocket Park 5**: A small park in the Yards Gate: lawn, benches and a playground under the work lights.
+- **P1-35 Crew Flats 5**: Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
 - **P1-36 Gate Yard 6**: A gate yard in the Yards Gate: parking for crew pods and drone carriers.
-- **P1-37 Crew Flats 6**: Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P1-38 Corner Shops 6**: A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
-- **P1-39 Engineers' Offices 6**: Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
-- **P1-40 Pocket Park 6**: A small park in the Yards Gate: lawn, benches and a playground under the work lights.
+- **P1-37 Corner Shops 6**: A row of everyday shops in the Yards Gate, a grocer, café and pharmacy counter, with flats above.
+- **P1-38 Engineers' Offices 6**: Offices in the Yards Gate for the engineers and planners who design changes and keep the records for the plants around them.
+- **P1-39 Pocket Park 6**: A small park in the Yards Gate: lawn, benches and a playground under the work lights.
+- **P1-40 Crew Flats 6**: Apartment flats in the Yards Gate for plant crews and their families, so night-shift workers live a short walk from their work.
 - **P1-41 Gate Yard 7**: A gate yard in the Yards Gate: parking for crew pods and drone carriers.
+- **P1-42 Yards Gate Pod Stop 1**: A pod stop for the workplaces of Yards Gate: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P2 Gravity Plate Works
 
@@ -292,20 +297,23 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P3-05 Lift and Door Depot**: Crews who keep the deck's lifts, pressure doors and atrium shutters working.
 - **P3-06 Depot Workshops**: Benches and machine tools for repairs that are easier to bring back than to do on site.
 - **P3-07 Inspectors' Office**: Ship inspectors who certify repairs, plates and lifts before they go back into service.
-- **P3-08 Depot Yard 1**: A depot yard in the Maintenance Depots: open yard for crew vehicles and drone carriers.
-- **P3-09 Works Shed 1**: A covered workshop in the Maintenance Depots for smaller jobs that don't need a full hall.
-- **P3-10 Engineers' Offices 1**: Offices in the Maintenance Depots for the engineers and planners who design changes and keep the records for the plants around them.
-- **P3-11 Crew Flats 1**: Apartment flats in the Maintenance Depots for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P3-12 Depot Yard 2**: A depot yard in the Maintenance Depots: open yard for crew vehicles and drone carriers.
-- **P3-13 Works Shed 2**: A covered workshop in the Maintenance Depots for smaller jobs that don't need a full hall.
-- **P3-14 Engineers' Offices 2**: Offices in the Maintenance Depots for the engineers and planners who design changes and keep the records for the plants around them.
-- **P3-15 Crew Flats 2**: Apartment flats in the Maintenance Depots for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P3-16 Depot Yard 3**: A depot yard in the Maintenance Depots: open yard for crew vehicles and drone carriers.
-- **P3-17 Works Shed 3**: A covered workshop in the Maintenance Depots for smaller jobs that don't need a full hall.
-- **P3-18 Engineers' Offices 3**: Offices in the Maintenance Depots for the engineers and planners who design changes and keep the records for the plants around them.
-- **P3-19 Crew Flats 3**: Apartment flats in the Maintenance Depots for plant crews and their families, so night-shift workers live a short walk from their work.
-- **P3-20 Depot Yard 4**: A depot yard in the Maintenance Depots: open yard for crew vehicles and drone carriers.
-- **P3-21 Works Shed 4**: A covered workshop in the Maintenance Depots for smaller jobs that don't need a full hall.
+- **P3-08 Maintenance Depots Service Shaft**: The way down to the 60 m service layer under the Maintenance Depots: lifts and stairs for crews and drones who work on the gravity plates, pipes and cables below the deck floor.
+- **P3-09 Depot Yard 1**: A depot yard in the Maintenance Depots: open yard for crew vehicles and drone carriers.
+- **P3-10 Works Shed 1**: A covered workshop in the Maintenance Depots for smaller jobs that don't need a full hall.
+- **P3-11 Engineers' Offices 1**: Offices in the Maintenance Depots for the engineers and planners who design changes and keep the records for the plants around them.
+- **P3-12 Parts Store 1**: A covered store in the Maintenance Depots for parts and tools in daily use.
+- **P3-13 Depot Yard 2**: A depot yard in the Maintenance Depots: open yard for crew vehicles and drone carriers.
+- **P3-14 Works Shed 2**: A covered workshop in the Maintenance Depots for smaller jobs that don't need a full hall.
+- **P3-15 Engineers' Offices 2**: Offices in the Maintenance Depots for the engineers and planners who design changes and keep the records for the plants around them.
+- **P3-16 Parts Store 2**: A covered store in the Maintenance Depots for parts and tools in daily use.
+- **P3-17 Depot Yard 3**: A depot yard in the Maintenance Depots: open yard for crew vehicles and drone carriers.
+- **P3-18 Works Shed 3**: A covered workshop in the Maintenance Depots for smaller jobs that don't need a full hall.
+- **P3-19 Engineers' Offices 3**: Offices in the Maintenance Depots for the engineers and planners who design changes and keep the records for the plants around them.
+- **P3-20 Parts Store 3**: A covered store in the Maintenance Depots for parts and tools in daily use.
+- **P3-21 Depot Yard 4**: A depot yard in the Maintenance Depots: open yard for crew vehicles and drone carriers.
+- **P3-22 Works Shed 4**: A covered workshop in the Maintenance Depots for smaller jobs that don't need a full hall.
+- **P3-23 Engineers' Offices 4**: Offices in the Maintenance Depots for the engineers and planners who design changes and keep the records for the plants around them.
+- **P3-24 Parts Store 4**: A covered store in the Maintenance Depots for parts and tools in daily use.
 
 ### P4 Spare Systems Stores
 

@@ -1,0 +1,131 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-grid-control-P3-25",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  575.3,
+  89.1
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground",
+   "z_m": 0.0,
+   "height_m": 4.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Stacking area",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     383.5,
+     0.0
+    ],
+    [
+     383.5,
+     89.1
+    ],
+    [
+     0.0,
+     89.1
+    ]
+   ],
+   "about": "Open ground where spare switchgear and cable drums are stacked in marked rows.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Yard office",
+   "level": "L1",
+   "outline_m": [
+    [
+     336.8,
+     14.5
+    ],
+    [
+     336.8,
+     6.5
+    ],
+    [
+     348.8,
+     6.5
+    ],
+    [
+     348.8,
+     14.5
+    ]
+   ],
+   "about": "The yard foreman's hut.",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Crane lane",
+   "level": "L1",
+   "outline_m": [
+    [
+     383.5,
+     0.0
+    ],
+    [
+     479.4,
+     0.0
+    ],
+    [
+     479.4,
+     89.1
+    ],
+    [
+     383.5,
+     89.1
+    ]
+   ],
+   "about": "A lane for mobile cranes and heavy-lift drones.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Access lane",
+   "level": "L1",
+   "outline_m": [
+    [
+     479.4,
+     0.0
+    ],
+    [
+     575.3,
+     0.0
+    ],
+    [
+     575.3,
+     89.1
+    ],
+    [
+     479.4,
+     89.1
+    ]
+   ],
+   "about": "The lane in from the street.",
+   "outdoor": true,
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

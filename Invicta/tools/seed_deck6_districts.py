@@ -78,6 +78,10 @@ def B(name, L, W, purpose, notes="", kind="building", **kw):
     return d
 
 
+J = ("Jordan, 29 Nov 2026 (canon, errata D15): the Reactor Halls hold everything that allows time travel, inter-dimensional "
+     "travel, teleporting and planet terraforming. ")
+
+
 def U(prec, L=170, W=120):
     return [B("%s Utility Plant" % prec, L, W,
               "The %s's local utility plant: a zone substation stepping the 100 kV ring main down to 10 kV with 24 hours of "
@@ -463,6 +467,9 @@ QUARTER["precincts"] = [
          B("Quarter Police Station", 160, 110, "Police station for the Engineers' Quarter."),
          B("Quarter Sports Ground", 300, 200, "Pitches, a track and a sports hall for the Quarter.", kind="park"),
          B("Quarter Library", 160, 110, "A public library with study rooms and a makers' workshop."),
+         B("Machina Hospital", 300, 200, "The deck's hospital: emergency department, wards, intensive care, maternity, and a burns, "
+           "radiation and trauma unit for injuries from the plants and reactors. Specialist care stays on Halcyon (canon). Proposed, "
+           "so Machina meets the city review's 2.4 beds per 1,000 people.", cat="medical"),
          B("Commons Shops", 220, 120, "Shops and cafés along Commons Road, with flats above.", "shops with apartment flats above"),
      ] + U("Quarter Commons"),
      "fill": [("Pocket Park", "small park", PARK, "A small park in the {p}: playground, lawn and benches.")]},
@@ -476,6 +483,7 @@ QUARTER["precincts"] = [
                  "is the station for both."),
          B("Station Towers", 200, 160, "Apartment towers by the station for engineers who travel to the plants each day.",
            "apartment flats by the station"),
+         B("Station Primary School", 220, 140, "A primary school for the homes round Waterworks station."),
          B("Quarter Nursery", 160, 110, "A day nursery for children under five, so parents on shift work have care close to home."),
          B("Station Square", 200, 140, "The square outside Waterworks station, with cafés and seats.", kind="plaza"),
      ],
@@ -486,6 +494,7 @@ QUARTER["precincts"] = [
      "streets": [("Gallery Road", "y", 3.8, 40), ("F43 Street", "x", 21.5, 30)],
      "items": [
          B("Gallery Primary School", 220, 140, "A second primary school, for the homes near the hull."),
+         B("Gallery Secondary School", 260, 160, "A third secondary school, for the homes along the pipe galleries, so every Quarter child has a place (city review)."),
          B("Gallery Clinic", 120, 90, "A neighbourhood clinic and pharmacy."),
          B("Gallery Shops", 180, 110, "Corner shops, a café and a laundrette."),
      ],
@@ -497,6 +506,7 @@ QUARTER["precincts"] = [
      "items": [
          B("Quarter Park", 360, 220, "The Quarter's biggest park, with a lake fed from the Waterworks, under bright work lights.", kind="park"),
          B("Hullside Primary School", 220, 140, "A primary school for the homes near the hull."),
+         B("Hullside Secondary School", 260, 160, "A second secondary school, so every Quarter child has a place (city review)."),
          B("Hullside Shops", 180, 110, "Corner shops and a café."),
      ],
      "fill": HOMES},
@@ -564,7 +574,7 @@ REACTOR["precincts"] = [
      ] + _cores(),
      "fill": []},
     {"id": "P3", "name": "Void Reactor", "bounds": [28.0, 31.0, -5.6059, -3.5], "lanes": "A–E",
-     "role": "The Void Reactor (canon), Void Ore fuel vault and handling",
+     "role": "The Void Reactor (canon), Void Ore fuel, time travel and inter-dimensional travel (canon D15)",
      "intro": "The Void Reactor (canon), which runs on refined Void Ore and carries the ship's everyday power.",
      "streets": [("Void Road", "y", -4.4, 40)],
      "items": [
@@ -574,10 +584,15 @@ REACTOR["precincts"] = [
            cat="utilities"),
          B("Void Reactor Control Room", 180, 120, "Operators running the Void Reactor."),
          B("Fuel Handling Hall", 240, 160, "Where Void Ore fuel is loaded into the reactor by remote handlers.", cat="utilities"),
+         B("Temporal Engine Hall", 400, 260, "The ship's time travel system. " + "%sIt sits beside the Void Reactor, which feeds it. How it "
+           "works is not designed yet; hall name, size and place are proposed." % J, "time travel (canon, errata D15)", cat="utilities"),
+         B("Dimensional Gate Hall", 400, 260, "The ship's inter-dimensional travel system, the way between dimensions. "
+           "%sHow it works is not designed yet; hall name, size and place are proposed." % J, "inter-dimensional travel (canon, errata D15)",
+           cat="utilities"),
      ] + U("Void Reactor"),
      "fill": [yard_fill("Blast Berm", "armoured berm between the reactor halls")]},
     {"id": "P4", "name": "Drive Halls", "bounds": [31.0, 33.1971, -5.6059, -1.0], "lanes": "A–K",
-     "role": "The Dark Matter Drive (canon) and its feeds to the five main engines",
+     "role": "The Dark Matter Drive (canon), engine feeds, teleporting and terraforming (canon D15)",
      "intro": "The Dark Matter Drive (canon) at the stern end, next to the five main engines it drives.",
      "streets": [("Drive Road", "y", -3.2, 40)],
      "items": [
@@ -586,6 +601,12 @@ REACTOR["precincts"] = [
          B("Drive Control Room", 180, 120, "Engineers running the drive and talking to the Bridge's helm."),
          B("Engine Feed Hall", 300, 200, "Where the drive's output is split to the five main engines (3 large, 2 small, canon).", cat="utilities"),
          B("Drive Workshops", 260, 160, "Repairs for drive parts that can be brought out of the hall."),
+         B("Teleport Core Hall", 360, 240, "The heart of the ship's teleporting: the core that powers and keeps in step the teleport pads "
+           "across the ship. %sHow it works is not designed yet; hall name, size and place are proposed." % J,
+           "teleporting (canon, errata D15)", cat="utilities"),
+         B("Terraforming Engine Hall", 400, 260, "The ship's planet terraforming system, used to make a planet fit to live on. "
+           "%sHow it works is not designed yet; hall name, size and place are proposed." % J, "planet terraforming (canon, errata D15)",
+           cat="utilities"),
      ] + U("Drive Halls"),
      "fill": [yard_fill("Blast Berm", "armoured berm between the drive halls")]},
     {"id": "P5", "name": "Reactor Station", "bounds": [31.0, 33.1971, -1.0, 2.0618], "lanes": "L–Q",
@@ -755,49 +776,49 @@ OFFICE = ("Engineers' Offices", "offices for engineers and planners", BLD,
           "Offices in the {p} for the engineers and planners who design changes and keep the records for the plants around them.")
 TRAIN = ("Training Annex", "classrooms and practice rigs", BLD,
          "Classrooms and practice rigs in the {p} where apprentices learn the plant around them.")
-HOMEMIX = [HOMES[1], HOMES[0], HOMES[2], HOMES[1], HOMES[4], HOMES[3]]
+HOMEMIX = [HOMES[1], HOMES[0], HOMES[2], CORNER, HOMES[4], HOMES[3]]
 RIM = [("Rim Garden", "garden on the plaza ring", PARK, "A garden on the Core Plaza ring in the {p}, with seats under the work lights."),
        ("Plaza Pavilion", "kiosks and seating", BLD, "A pavilion in the {p} with kiosks, a café counter and seating.")]
 FILLS = {
     ("Core Plaza", "P1"): RIM, ("Core Plaza", "P2"): RIM, ("Core Plaza", "P3"): RIM, ("Core Plaza", "P4"): RIM,
-    ("Systems Yards", "P1"): [yard_fill("Gate Yard", "parking for crew pods and drone carriers"), CREW, CORNER, OFFICE, PARKF],
+    ("Systems Yards", "P1"): [yard_fill("Gate Yard", "parking for crew pods and drone carriers"), CORNER, OFFICE, PARKF, CREW],
     ("Reactor Halls", "P5"): [yard_fill("Blast Berm", "armoured berm between the stern lock and the plant"), STORE, SHED, OFFICE],
     ("Systems Yards", "P2"): [yard_fill("Plate Yard", "open yard where plates are moved by heavy-lift drones between the halls"), SHED, STORE, OFFICE],
-    ("Systems Yards", "P3"): [yard_fill("Depot Yard", "open yard for crew vehicles and drone carriers"), SHED, OFFICE, CREW],
+    ("Systems Yards", "P3"): [yard_fill("Depot Yard", "open yard for crew vehicles and drone carriers"), SHED, OFFICE, STORE],
     ("Systems Yards", "P4"): [yard_fill("Stores Yard", "open stacking yard for crated spares"), STORE, SHED],
     ("Waterworks", "P1"): [yard_fill("Tank Yard", "open yard of spare settling tanks and pipe stock"),
                            ("Pump House", "pump house", UTIL, "A pump house in the {p} that lifts water between the treatment stages."), SHED, OFFICE],
     ("Waterworks", "P2"): [("Pump House", "pump house", UTIL, "A pump house in the {p} that moves water between the halls."),
                            yard_fill("Membrane Yard", "open yard where membrane racks are cleaned and swapped"), SHED, TRAIN],
     ("Waterworks", "P3"): [("Plant Annex", "more process tanks", BLD, "A smaller plant hall in the {p} with extra process tanks."),
-                           ("Pump House", "pump house", UTIL, "A pump house in the {p} that sends clean water on to the reservoirs."), OFFICE, CREW],
-    ("Waterworks", "P4"): [("Valve House", "valve house", UTIL, "A valve house in the {p} where the main pipes can be shut off zone by zone."), STORE, CREW],
-    ("Waterworks", "P5"): [CREW, CORNER, CREW, PARKF],
+                           ("Pump House", "pump house", UTIL, "A pump house in the {p} that sends clean water on to the reservoirs."), OFFICE, STORE],
+    ("Waterworks", "P4"): [("Valve House", "valve house", UTIL, "A valve house in the {p} where the main pipes can be shut off zone by zone."), STORE, SHED],
+    ("Waterworks", "P5"): [CREW, PARKF, CORNER, OFFICE],
     ("Air Plant", "P1"): [yard_fill("Filter Yard", "open yard where spent filter banks are stacked for cleaning"),
                           ("Duct House", "duct junction", UTIL, "A duct junction house in the {p} where the big air ducts meet and can be closed off."), SHED, OFFICE],
     ("Air Plant", "P2"): [yard_fill("Gas Yard", "open yard of spare gas tanks inside blast walls"),
                           ("Gas Store", "covered gas store", UTIL, "A covered store in the {p} for bottled gases, inside blast walls."), SHED, TRAIN],
     ("Air Plant", "P3"): [("Duct House", "duct junction", UTIL, "A duct junction house in the {p} where the big air ducts meet and can be closed off."),
-                          ("Fan House", "spare fans", UTIL, "A fan house in the {p} with booster fans for the big ducts."), OFFICE, CREW],
-    ("Air Plant", "P4"): [("Fan House", "spare fans", UTIL, "A fan house in the {p} with booster fans for the big ducts."), STORE, CREW],
-    ("Air Plant", "P5"): [CREW, CORNER, CREW, PARKF],
+                          ("Fan House", "spare fans", UTIL, "A fan house in the {p} with booster fans for the big ducts."), OFFICE, SHED],
+    ("Air Plant", "P4"): [("Fan House", "spare fans", UTIL, "A fan house in the {p} with booster fans for the big ducts."), STORE, SHED],
+    ("Air Plant", "P5"): [CREW, CORNER, OFFICE, PARKF],
     ("Grid Control", "P1"): [yard_fill("Emitter Yard", "open yard of spare shield emitters waiting to be fitted"),
                              ("Battery Hall", "battery banks", UTIL, "Battery banks in the {p} that keep the shield generators' controls alive if the ring main drops."), SHED],
     ("Grid Control", "P2"): [SHED, STORE, OFFICE],
     ("Grid Control", "P3"): [yard_fill("Switch Yard", "open yard of spare switchgear and cable drums"),
-                             ("Battery Hall", "battery banks", UTIL, "Battery banks in the {p} that hold 24 hours of power for the zone substations (canon)."), SHED, OFFICE, CREW],
-    ("Grid Control", "P4"): [CREW, CORNER, CREW, PARKF],
+                             ("Battery Hall", "battery banks", UTIL, "Battery banks in the {p} that hold 24 hours of power for the zone substations (canon)."), SHED, OFFICE],
+    ("Grid Control", "P4"): [CREW, PARKF, CORNER, OFFICE],
     ("Engineers' Quarter", "P1"): [CORNER, HOMES[1], HOMES[0], PARKF],
     ("Engineers' Quarter", "P2"): HOMEMIX,
     ("Engineers' Quarter", "P3"): HOMEMIX,
     ("Engineers' Quarter", "P4"): HOMEMIX,
-    ("Reactor Halls", "P1"): [yard_fill("Lock Yard", "open yard for crew carts and drone carriers waiting at the lock"), TRAIN, CREW, OFFICE],
+    ("Reactor Halls", "P1"): [yard_fill("Lock Yard", "open yard for crew carts and drone carriers waiting at the lock"), TRAIN, OFFICE, STORE],
     ("Reactor Halls", "P3"): [yard_fill("Blast Berm", "armoured berm between the reactor halls"), STORE],
     ("Reactor Halls", "P4"): [yard_fill("Blast Berm", "armoured berm between the drive halls"), SHED, STORE],
-    ("Reactor Halls", "P6"): [CREW, SHED, CORNER, CREW, OFFICE, PARKF],
-    ("Reactor Halls", "P7"): HOMEMIX,
-    ("Drift Root", "P1"): [CREW, CORNER, HOMES[1], CREW, PARKF],
-    ("Drift Root", "P2"): [OFFICE, CREW, TRAIN, PARKF],
+    ("Reactor Halls", "P6"): [CREW, SHED, CORNER, OFFICE, PARKF, STORE],
+    ("Reactor Halls", "P7"): [HOMES[1], OFFICE, HOMES[2], SHED, PARKF, CORNER],
+    ("Drift Root", "P1"): [CREW, PARKF, CORNER, OFFICE, SHED],
+    ("Drift Root", "P2"): [OFFICE, TRAIN, PARKF, STORE],
     ("Drift Root", "P3"): [yard_fill("Blast Berm", "armoured berm round the root hall"), SHED, STORE],
 }
 
@@ -828,7 +849,9 @@ def build(D):
         Q = dict(P)
         Q["fill"] = fills
         Q["items"] = [dict(it) for it in P["items"]]
-        spec = {it["name"]: it for it in P["items"]}
+        if not any(it["name"].endswith("Service Shaft") for it in Q["items"]):
+            Q["items"].append(U(P["name"])[1])   # every precinct gets a way down to the service layer (systems audit)
+        spec = {it["name"]: it for it in Q["items"]}
         shape, area, streets, bld = S.lay_out(D, Q)
         for b in bld:
             it = spec.get(b["name"])

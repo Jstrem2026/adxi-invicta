@@ -1,0 +1,4589 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-engineers-quarter-P1-24",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  122.7,
+  261.9
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground floor",
+   "z_m": 0.0,
+   "height_m": 4.5,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Flat floor 1",
+   "z_m": 4.5,
+   "height_m": 3.2,
+   "status": "proposed"
+  },
+  {
+   "id": "L3",
+   "name": "Level 3 · Flat floor 2",
+   "z_m": 7.7,
+   "height_m": 3.2,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Residents' courtyard",
+   "level": "L1",
+   "outline_m": [
+    [
+     85.3,
+     24.0
+    ],
+    [
+     98.7,
+     24.0
+    ],
+    [
+     98.7,
+     237.9
+    ],
+    [
+     24.0,
+     237.9
+    ],
+    [
+     24.0,
+     155.0
+    ],
+    [
+     85.3,
+     155.0
+    ]
+   ],
+   "about": "A shared courtyard garden for the families along the pipe gallery.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     109.2,
+     94.6
+    ],
+    [
+     109.2,
+     13.5
+    ],
+    [
+     74.8,
+     13.5
+    ],
+    [
+     74.8,
+     12.0
+    ],
+    [
+     73.3,
+     12.0
+    ],
+    [
+     73.3,
+     10.5
+    ],
+    [
+     112.2,
+     10.5
+    ],
+    [
+     112.2,
+     94.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     112.2,
+     94.6
+    ],
+    [
+     112.2,
+     214.6
+    ],
+    [
+     109.2,
+     214.6
+    ],
+    [
+     109.2,
+     94.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     112.2,
+     251.4
+    ],
+    [
+     26.0,
+     251.4
+    ],
+    [
+     26.0,
+     248.4
+    ],
+    [
+     109.2,
+     248.4
+    ],
+    [
+     109.2,
+     214.6
+    ],
+    [
+     112.2,
+     214.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     143.9
+    ],
+    [
+     13.6,
+     143.9
+    ],
+    [
+     13.6,
+     144.5
+    ],
+    [
+     13.5,
+     144.5
+    ],
+    [
+     13.5,
+     248.4
+    ],
+    [
+     26.0,
+     248.4
+    ],
+    [
+     26.0,
+     251.4
+    ],
+    [
+     10.5,
+     251.4
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.6,
+     143.9
+    ],
+    [
+     12.0,
+     143.9
+    ],
+    [
+     10.5,
+     143.9
+    ],
+    [
+     10.5,
+     141.5
+    ],
+    [
+     71.8,
+     141.5
+    ],
+    [
+     71.8,
+     85.2
+    ],
+    [
+     74.8,
+     85.2
+    ],
+    [
+     74.8,
+     144.5
+    ],
+    [
+     13.6,
+     144.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     71.8,
+     85.2
+    ],
+    [
+     71.8,
+     12.0
+    ],
+    [
+     74.8,
+     12.0
+    ],
+    [
+     74.8,
+     13.5
+    ],
+    [
+     74.8,
+     85.2
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     109.2,
+     25.3
+    ],
+    [
+     109.2,
+     33.3
+    ],
+    [
+     98.7,
+     33.3
+    ],
+    [
+     98.7,
+     25.3
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     109.2,
+     94.1
+    ],
+    [
+     109.2,
+     102.1
+    ],
+    [
+     98.7,
+     102.1
+    ],
+    [
+     98.7,
+     94.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     109.2,
+     162.9
+    ],
+    [
+     109.2,
+     170.9
+    ],
+    [
+     98.7,
+     170.9
+    ],
+    [
+     98.7,
+     162.9
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     109.2,
+     231.6
+    ],
+    [
+     109.2,
+     239.6
+    ],
+    [
+     98.6,
+     239.6
+    ],
+    [
+     98.6,
+     237.9
+    ],
+    [
+     98.7,
+     237.9
+    ],
+    [
+     98.7,
+     231.6
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     46.6,
+     248.4
+    ],
+    [
+     38.6,
+     248.4
+    ],
+    [
+     38.6,
+     237.9
+    ],
+    [
+     46.6,
+     237.9
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     202.2
+    ],
+    [
+     13.5,
+     194.2
+    ],
+    [
+     24.0,
+     194.2
+    ],
+    [
+     24.0,
+     202.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     35.1,
+     144.5
+    ],
+    [
+     43.1,
+     144.5
+    ],
+    [
+     43.1,
+     155.0
+    ],
+    [
+     35.1,
+     155.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     74.8,
+     125.9
+    ],
+    [
+     74.8,
+     117.9
+    ],
+    [
+     85.3,
+     117.9
+    ],
+    [
+     85.3,
+     125.9
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     74.8,
+     57.1
+    ],
+    [
+     74.8,
+     49.1
+    ],
+    [
+     85.3,
+     49.1
+    ],
+    [
+     85.3,
+     57.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Entrance lobby",
+   "level": "L1",
+   "outline_m": [
+    [
+     66.5,
+     0.0
+    ],
+    [
+     74.2,
+     0.0
+    ],
+    [
+     74.2,
+     10.5
+    ],
+    [
+     71.8,
+     10.5
+    ],
+    [
+     71.8,
+     10.6
+    ],
+    [
+     66.5,
+     10.6
+    ]
+   ],
+   "about": "Post boxes and the lift lobby.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Bike and pram store",
+   "level": "L1",
+   "outline_m": [
+    [
+     74.2,
+     0.0
+    ],
+    [
+     79.9,
+     0.0
+    ],
+    [
+     79.9,
+     10.5
+    ],
+    [
+     74.2,
+     10.5
+    ]
+   ],
+   "about": "Bikes and prams.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Bin store",
+   "level": "L1",
+   "outline_m": [
+    [
+     79.9,
+     0.0
+    ],
+    [
+     83.6,
+     0.0
+    ],
+    [
+     83.6,
+     10.5
+    ],
+    [
+     79.9,
+     10.5
+    ]
+   ],
+   "about": "Rubbish and recycling.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Pipe gallery walkway",
+   "level": "L1",
+   "outline_m": [
+    [
+     83.6,
+     0.0
+    ],
+    [
+     102.6,
+     0.0
+    ],
+    [
+     102.6,
+     10.5
+    ],
+    [
+     83.6,
+     10.5
+    ]
+   ],
+   "about": "A covered walkway along the front of the flats where the water, air and power lines run overhead (canon: housing among the pipe galleries).",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.7,
+     0.0
+    ],
+    [
+     122.7,
+     14.7
+    ],
+    [
+     112.2,
+     14.7
+    ],
+    [
+     112.2,
+     10.5
+    ],
+    [
+     102.6,
+     10.5
+    ],
+    [
+     102.6,
+     0.0
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.7,
+     14.7
+    ],
+    [
+     122.7,
+     39.0
+    ],
+    [
+     112.2,
+     39.0
+    ],
+    [
+     112.2,
+     14.7
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.7,
+     39.0
+    ],
+    [
+     122.7,
+     53.3
+    ],
+    [
+     112.2,
+     53.3
+    ],
+    [
+     112.2,
+     39.0
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.7,
+     53.3
+    ],
+    [
+     122.7,
+     77.5
+    ],
+    [
+     112.2,
+     77.5
+    ],
+    [
+     112.2,
+     53.3
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.7,
+     77.5
+    ],
+    [
+     122.7,
+     101.8
+    ],
+    [
+     112.2,
+     101.8
+    ],
+    [
+     112.2,
+     77.5
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.7,
+     101.8
+    ],
+    [
+     122.7,
+     116.1
+    ],
+    [
+     112.2,
+     116.1
+    ],
+    [
+     112.2,
+     101.8
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.7,
+     116.1
+    ],
+    [
+     122.7,
+     140.4
+    ],
+    [
+     112.2,
+     140.4
+    ],
+    [
+     112.2,
+     116.1
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.7,
+     140.4
+    ],
+    [
+     122.7,
+     164.7
+    ],
+    [
+     112.2,
+     164.7
+    ],
+    [
+     112.2,
+     140.4
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.7,
+     164.7
+    ],
+    [
+     122.7,
+     179.0
+    ],
+    [
+     112.2,
+     179.0
+    ],
+    [
+     112.2,
+     164.7
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.7,
+     179.0
+    ],
+    [
+     122.7,
+     203.3
+    ],
+    [
+     112.2,
+     203.3
+    ],
+    [
+     112.2,
+     179.0
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.7,
+     203.3
+    ],
+    [
+     122.7,
+     227.5
+    ],
+    [
+     112.2,
+     227.5
+    ],
+    [
+     112.2,
+     203.3
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.7,
+     227.5
+    ],
+    [
+     122.7,
+     241.8
+    ],
+    [
+     112.2,
+     241.8
+    ],
+    [
+     112.2,
+     227.5
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.7,
+     261.9
+    ],
+    [
+     108.0,
+     261.9
+    ],
+    [
+     108.0,
+     251.4
+    ],
+    [
+     112.2,
+     251.4
+    ],
+    [
+     112.2,
+     241.8
+    ],
+    [
+     122.7,
+     241.8
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     108.0,
+     261.9
+    ],
+    [
+     83.7,
+     261.9
+    ],
+    [
+     83.7,
+     251.4
+    ],
+    [
+     108.0,
+     251.4
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     83.7,
+     261.9
+    ],
+    [
+     69.4,
+     261.9
+    ],
+    [
+     69.4,
+     251.4
+    ],
+    [
+     83.7,
+     251.4
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     69.4,
+     261.9
+    ],
+    [
+     45.1,
+     261.9
+    ],
+    [
+     45.1,
+     251.4
+    ],
+    [
+     69.4,
+     251.4
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     45.1,
+     261.9
+    ],
+    [
+     20.8,
+     261.9
+    ],
+    [
+     20.8,
+     251.4
+    ],
+    [
+     45.1,
+     251.4
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     20.8,
+     261.9
+    ],
+    [
+     6.6,
+     261.9
+    ],
+    [
+     6.6,
+     251.4
+    ],
+    [
+     10.5,
+     251.4
+    ],
+    [
+     20.8,
+     251.4
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     6.6,
+     251.4
+    ],
+    [
+     6.6,
+     255.3
+    ],
+    [
+     6.6,
+     261.9
+    ],
+    [
+     0.0,
+     261.9
+    ],
+    [
+     0.0,
+     233.7
+    ],
+    [
+     10.5,
+     233.7
+    ],
+    [
+     10.5,
+     251.4
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     233.7
+    ],
+    [
+     0.0,
+     209.4
+    ],
+    [
+     10.5,
+     209.4
+    ],
+    [
+     10.5,
+     233.7
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     209.4
+    ],
+    [
+     0.0,
+     195.1
+    ],
+    [
+     10.5,
+     195.1
+    ],
+    [
+     10.5,
+     209.4
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     195.1
+    ],
+    [
+     0.0,
+     170.8
+    ],
+    [
+     10.5,
+     170.8
+    ],
+    [
+     10.5,
+     195.1
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     170.8
+    ],
+    [
+     0.0,
+     146.5
+    ],
+    [
+     10.5,
+     146.5
+    ],
+    [
+     10.5,
+     170.8
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     131.0
+    ],
+    [
+     9.3,
+     131.0
+    ],
+    [
+     9.3,
+     136.2
+    ],
+    [
+     10.6,
+     136.2
+    ],
+    [
+     10.6,
+     141.5
+    ],
+    [
+     10.5,
+     141.5
+    ],
+    [
+     10.5,
+     146.5
+    ],
+    [
+     0.0,
+     146.5
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     33.5,
+     131.0
+    ],
+    [
+     33.5,
+     141.5
+    ],
+    [
+     10.6,
+     141.5
+    ],
+    [
+     10.6,
+     136.2
+    ],
+    [
+     9.3,
+     136.2
+    ],
+    [
+     9.3,
+     131.0
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     33.5,
+     131.0
+    ],
+    [
+     57.8,
+     131.0
+    ],
+    [
+     57.8,
+     141.5
+    ],
+    [
+     33.5,
+     141.5
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     61.3,
+     131.0
+    ],
+    [
+     61.3,
+     130.7
+    ],
+    [
+     71.8,
+     130.7
+    ],
+    [
+     71.8,
+     141.5
+    ],
+    [
+     57.8,
+     141.5
+    ],
+    [
+     57.8,
+     131.0
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     61.3,
+     130.7
+    ],
+    [
+     61.3,
+     106.4
+    ],
+    [
+     71.8,
+     106.4
+    ],
+    [
+     71.8,
+     130.7
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     61.3,
+     106.4
+    ],
+    [
+     61.3,
+     82.1
+    ],
+    [
+     71.8,
+     82.1
+    ],
+    [
+     71.8,
+     106.4
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     61.3,
+     82.1
+    ],
+    [
+     61.3,
+     67.8
+    ],
+    [
+     71.8,
+     67.8
+    ],
+    [
+     71.8,
+     82.1
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     61.3,
+     67.8
+    ],
+    [
+     61.3,
+     43.5
+    ],
+    [
+     71.8,
+     43.5
+    ],
+    [
+     71.8,
+     67.8
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     61.3,
+     43.5
+    ],
+    [
+     61.3,
+     19.3
+    ],
+    [
+     71.8,
+     19.3
+    ],
+    [
+     71.8,
+     43.5
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     61.3,
+     19.3
+    ],
+    [
+     61.3,
+     5.2
+    ],
+    [
+     66.5,
+     5.2
+    ],
+    [
+     66.5,
+     10.6
+    ],
+    [
+     71.8,
+     10.6
+    ],
+    [
+     71.8,
+     19.3
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     98.7,
+     25.3
+    ],
+    [
+     98.7,
+     24.0
+    ],
+    [
+     85.3,
+     24.0
+    ],
+    [
+     85.3,
+     18.8
+    ],
+    [
+     80.0,
+     18.8
+    ],
+    [
+     80.0,
+     13.5
+    ],
+    [
+     109.2,
+     13.5
+    ],
+    [
+     109.2,
+     25.3
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     109.2,
+     33.3
+    ],
+    [
+     109.2,
+     57.5
+    ],
+    [
+     98.7,
+     57.5
+    ],
+    [
+     98.7,
+     33.3
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     109.2,
+     57.5
+    ],
+    [
+     109.2,
+     71.8
+    ],
+    [
+     98.7,
+     71.8
+    ],
+    [
+     98.7,
+     57.5
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     109.2,
+     71.8
+    ],
+    [
+     109.2,
+     94.1
+    ],
+    [
+     98.7,
+     94.1
+    ],
+    [
+     98.7,
+     71.8
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     109.2,
+     102.1
+    ],
+    [
+     109.2,
+     126.3
+    ],
+    [
+     98.7,
+     126.3
+    ],
+    [
+     98.7,
+     102.1
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     109.2,
+     126.3
+    ],
+    [
+     109.2,
+     140.6
+    ],
+    [
+     98.7,
+     140.6
+    ],
+    [
+     98.7,
+     126.3
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     109.2,
+     140.6
+    ],
+    [
+     109.2,
+     162.9
+    ],
+    [
+     98.7,
+     162.9
+    ],
+    [
+     98.7,
+     140.6
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     109.2,
+     170.9
+    ],
+    [
+     109.2,
+     195.1
+    ],
+    [
+     98.7,
+     195.1
+    ],
+    [
+     98.7,
+     170.9
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     109.2,
+     195.1
+    ],
+    [
+     109.2,
+     209.4
+    ],
+    [
+     98.7,
+     209.4
+    ],
+    [
+     98.7,
+     195.1
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     109.2,
+     209.4
+    ],
+    [
+     109.2,
+     231.6
+    ],
+    [
+     98.7,
+     231.6
+    ],
+    [
+     98.7,
+     209.4
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E064",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     98.6,
+     239.6
+    ],
+    [
+     103.9,
+     239.6
+    ],
+    [
+     109.2,
+     239.6
+    ],
+    [
+     109.2,
+     248.4
+    ],
+    [
+     83.2,
+     248.4
+    ],
+    [
+     83.2,
+     237.9
+    ],
+    [
+     98.6,
+     237.9
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E065",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     83.2,
+     248.4
+    ],
+    [
+     68.9,
+     248.4
+    ],
+    [
+     68.9,
+     237.9
+    ],
+    [
+     83.2,
+     237.9
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E066",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     68.9,
+     248.4
+    ],
+    [
+     46.6,
+     248.4
+    ],
+    [
+     46.6,
+     237.9
+    ],
+    [
+     68.9,
+     237.9
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E067",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     38.6,
+     248.4
+    ],
+    [
+     13.5,
+     248.4
+    ],
+    [
+     13.5,
+     238.8
+    ],
+    [
+     18.8,
+     238.8
+    ],
+    [
+     24.1,
+     238.8
+    ],
+    [
+     24.1,
+     237.9
+    ],
+    [
+     38.6,
+     237.9
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E068",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     238.8
+    ],
+    [
+     13.5,
+     224.5
+    ],
+    [
+     24.0,
+     224.5
+    ],
+    [
+     24.0,
+     237.9
+    ],
+    [
+     24.1,
+     237.9
+    ],
+    [
+     24.1,
+     238.8
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E069",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     224.5
+    ],
+    [
+     13.5,
+     202.2
+    ],
+    [
+     24.0,
+     202.2
+    ],
+    [
+     24.0,
+     224.5
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E070",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     194.2
+    ],
+    [
+     13.5,
+     170.0
+    ],
+    [
+     24.0,
+     170.0
+    ],
+    [
+     24.0,
+     194.2
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E071",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     170.0
+    ],
+    [
+     13.5,
+     155.7
+    ],
+    [
+     24.0,
+     155.7
+    ],
+    [
+     24.0,
+     170.0
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E072",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     144.5
+    ],
+    [
+     35.1,
+     144.5
+    ],
+    [
+     35.1,
+     155.0
+    ],
+    [
+     24.0,
+     155.0
+    ],
+    [
+     24.0,
+     155.7
+    ],
+    [
+     13.5,
+     155.7
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E073",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     43.1,
+     144.5
+    ],
+    [
+     67.3,
+     144.5
+    ],
+    [
+     67.3,
+     155.0
+    ],
+    [
+     43.1,
+     155.0
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E074",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     80.0,
+     144.4
+    ],
+    [
+     80.0,
+     147.1
+    ],
+    [
+     79.0,
+     148.2
+    ],
+    [
+     85.3,
+     148.2
+    ],
+    [
+     85.3,
+     155.0
+    ],
+    [
+     67.3,
+     155.0
+    ],
+    [
+     67.3,
+     144.5
+    ],
+    [
+     74.8,
+     144.5
+    ],
+    [
+     74.8,
+     144.4
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E075",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     74.8,
+     125.9
+    ],
+    [
+     85.3,
+     125.9
+    ],
+    [
+     85.3,
+     148.2
+    ],
+    [
+     79.0,
+     148.2
+    ],
+    [
+     80.0,
+     147.1
+    ],
+    [
+     80.0,
+     144.4
+    ],
+    [
+     74.8,
+     144.4
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E076",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     74.8,
+     117.9
+    ],
+    [
+     74.8,
+     93.7
+    ],
+    [
+     85.3,
+     93.7
+    ],
+    [
+     85.3,
+     117.9
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E077",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     74.8,
+     93.7
+    ],
+    [
+     74.8,
+     79.4
+    ],
+    [
+     85.3,
+     79.4
+    ],
+    [
+     85.3,
+     93.7
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E078",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     74.8,
+     79.4
+    ],
+    [
+     74.8,
+     57.1
+    ],
+    [
+     85.3,
+     57.1
+    ],
+    [
+     85.3,
+     79.4
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E079",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "level": "L1",
+   "outline_m": [
+    [
+     74.8,
+     49.1
+    ],
+    [
+     74.8,
+     18.8
+    ],
+    [
+     85.3,
+     18.8
+    ],
+    [
+     85.3,
+     24.0
+    ],
+    [
+     85.3,
+     49.1
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E080",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     109.2,
+     94.6
+    ],
+    [
+     109.2,
+     13.5
+    ],
+    [
+     74.8,
+     13.5
+    ],
+    [
+     74.8,
+     12.0
+    ],
+    [
+     73.3,
+     12.0
+    ],
+    [
+     73.3,
+     10.5
+    ],
+    [
+     112.2,
+     10.5
+    ],
+    [
+     112.2,
+     94.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E081",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     112.2,
+     94.6
+    ],
+    [
+     112.2,
+     214.6
+    ],
+    [
+     109.2,
+     214.6
+    ],
+    [
+     109.2,
+     94.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E082",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     112.2,
+     251.4
+    ],
+    [
+     26.0,
+     251.4
+    ],
+    [
+     26.0,
+     248.4
+    ],
+    [
+     109.2,
+     248.4
+    ],
+    [
+     109.2,
+     214.6
+    ],
+    [
+     112.2,
+     214.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E083",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     10.5,
+     143.9
+    ],
+    [
+     13.6,
+     143.9
+    ],
+    [
+     13.6,
+     144.5
+    ],
+    [
+     13.5,
+     144.5
+    ],
+    [
+     13.5,
+     248.4
+    ],
+    [
+     26.0,
+     248.4
+    ],
+    [
+     26.0,
+     251.4
+    ],
+    [
+     10.5,
+     251.4
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E084",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.6,
+     143.9
+    ],
+    [
+     12.0,
+     143.9
+    ],
+    [
+     10.5,
+     143.9
+    ],
+    [
+     10.5,
+     141.5
+    ],
+    [
+     71.8,
+     141.5
+    ],
+    [
+     71.8,
+     85.2
+    ],
+    [
+     74.8,
+     85.2
+    ],
+    [
+     74.8,
+     144.5
+    ],
+    [
+     13.6,
+     144.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E085",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     71.8,
+     85.2
+    ],
+    [
+     71.8,
+     12.0
+    ],
+    [
+     74.8,
+     12.0
+    ],
+    [
+     74.8,
+     13.5
+    ],
+    [
+     74.8,
+     85.2
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E086",
+   "type": "room",
+   "name": "Cleaners' room",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     66.5,
+     0.0
+    ],
+    [
+     70.2,
+     0.0
+    ],
+    [
+     70.2,
+     10.6
+    ],
+    [
+     66.5,
+     10.6
+    ]
+   ],
+   "about": "Cleaning machines, supplies and a sink for the building's cleaning crew.",
+   "status": "proposed"
+  },
+  {
+   "id": "E087",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     70.2,
+     0.0
+    ],
+    [
+     94.5,
+     0.0
+    ],
+    [
+     94.5,
+     10.5
+    ],
+    [
+     71.8,
+     10.5
+    ],
+    [
+     71.8,
+     10.6
+    ],
+    [
+     70.2,
+     10.6
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E088",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     122.7,
+     0.0
+    ],
+    [
+     122.7,
+     6.6
+    ],
+    [
+     116.1,
+     6.6
+    ],
+    [
+     112.1,
+     6.6
+    ],
+    [
+     112.1,
+     10.5
+    ],
+    [
+     94.5,
+     10.5
+    ],
+    [
+     94.5,
+     0.0
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E089",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     122.7,
+     6.6
+    ],
+    [
+     122.7,
+     20.9
+    ],
+    [
+     112.2,
+     20.9
+    ],
+    [
+     112.2,
+     10.5
+    ],
+    [
+     112.1,
+     10.5
+    ],
+    [
+     112.1,
+     6.6
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E090",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     122.7,
+     20.9
+    ],
+    [
+     122.7,
+     45.2
+    ],
+    [
+     112.2,
+     45.2
+    ],
+    [
+     112.2,
+     20.9
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E091",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     122.7,
+     45.2
+    ],
+    [
+     122.7,
+     69.5
+    ],
+    [
+     112.2,
+     69.5
+    ],
+    [
+     112.2,
+     45.2
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E092",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     122.7,
+     69.5
+    ],
+    [
+     122.7,
+     83.7
+    ],
+    [
+     112.2,
+     83.7
+    ],
+    [
+     112.2,
+     69.5
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E093",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     122.7,
+     83.7
+    ],
+    [
+     122.7,
+     108.0
+    ],
+    [
+     112.2,
+     108.0
+    ],
+    [
+     112.2,
+     83.7
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E094",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     122.7,
+     108.0
+    ],
+    [
+     122.7,
+     132.3
+    ],
+    [
+     112.2,
+     132.3
+    ],
+    [
+     112.2,
+     108.0
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E095",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     122.7,
+     132.3
+    ],
+    [
+     122.7,
+     146.6
+    ],
+    [
+     112.2,
+     146.6
+    ],
+    [
+     112.2,
+     132.3
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E096",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     122.7,
+     146.6
+    ],
+    [
+     122.7,
+     170.9
+    ],
+    [
+     112.2,
+     170.9
+    ],
+    [
+     112.2,
+     146.6
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E097",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     122.7,
+     170.9
+    ],
+    [
+     122.7,
+     195.2
+    ],
+    [
+     112.2,
+     195.2
+    ],
+    [
+     112.2,
+     170.9
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E098",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     122.7,
+     195.2
+    ],
+    [
+     122.7,
+     209.5
+    ],
+    [
+     112.2,
+     209.5
+    ],
+    [
+     112.2,
+     195.2
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E099",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     122.7,
+     209.5
+    ],
+    [
+     122.7,
+     233.7
+    ],
+    [
+     112.2,
+     233.7
+    ],
+    [
+     112.2,
+     209.5
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E100",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     122.7,
+     233.7
+    ],
+    [
+     122.7,
+     261.9
+    ],
+    [
+     116.1,
+     261.9
+    ],
+    [
+     116.1,
+     255.4
+    ],
+    [
+     116.1,
+     251.4
+    ],
+    [
+     112.2,
+     251.4
+    ],
+    [
+     112.2,
+     233.7
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E101",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     116.1,
+     261.9
+    ],
+    [
+     101.8,
+     261.9
+    ],
+    [
+     101.8,
+     251.4
+    ],
+    [
+     112.2,
+     251.4
+    ],
+    [
+     116.1,
+     251.4
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E102",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     101.8,
+     261.9
+    ],
+    [
+     77.5,
+     261.9
+    ],
+    [
+     77.5,
+     251.4
+    ],
+    [
+     101.8,
+     251.4
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E103",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     77.5,
+     261.9
+    ],
+    [
+     53.2,
+     261.9
+    ],
+    [
+     53.2,
+     251.4
+    ],
+    [
+     77.5,
+     251.4
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E104",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     53.2,
+     261.9
+    ],
+    [
+     38.9,
+     261.9
+    ],
+    [
+     38.9,
+     251.4
+    ],
+    [
+     53.2,
+     251.4
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E105",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     38.9,
+     261.9
+    ],
+    [
+     14.6,
+     261.9
+    ],
+    [
+     14.6,
+     251.4
+    ],
+    [
+     38.9,
+     251.4
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E106",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     261.9
+    ],
+    [
+     0.0,
+     241.8
+    ],
+    [
+     10.5,
+     241.8
+    ],
+    [
+     10.5,
+     251.4
+    ],
+    [
+     14.6,
+     251.4
+    ],
+    [
+     14.6,
+     261.9
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E107",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     241.8
+    ],
+    [
+     0.0,
+     227.5
+    ],
+    [
+     10.5,
+     227.5
+    ],
+    [
+     10.5,
+     241.8
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E108",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     227.5
+    ],
+    [
+     0.0,
+     203.2
+    ],
+    [
+     10.5,
+     203.2
+    ],
+    [
+     10.5,
+     227.5
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E109",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     203.2
+    ],
+    [
+     0.0,
+     178.9
+    ],
+    [
+     10.5,
+     178.9
+    ],
+    [
+     10.5,
+     203.2
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E110",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     178.9
+    ],
+    [
+     0.0,
+     164.6
+    ],
+    [
+     10.5,
+     164.6
+    ],
+    [
+     10.5,
+     178.9
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E111",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     164.6
+    ],
+    [
+     0.0,
+     140.3
+    ],
+    [
+     10.6,
+     140.3
+    ],
+    [
+     10.6,
+     141.5
+    ],
+    [
+     10.5,
+     141.5
+    ],
+    [
+     10.5,
+     164.6
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E112",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     10.6,
+     140.3
+    ],
+    [
+     5.2,
+     140.3
+    ],
+    [
+     0.0,
+     140.3
+    ],
+    [
+     0.0,
+     131.0
+    ],
+    [
+     25.5,
+     131.0
+    ],
+    [
+     25.5,
+     141.5
+    ],
+    [
+     10.6,
+     141.5
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E113",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     25.5,
+     131.0
+    ],
+    [
+     39.7,
+     131.0
+    ],
+    [
+     39.7,
+     141.5
+    ],
+    [
+     25.5,
+     141.5
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E114",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     61.3,
+     130.9
+    ],
+    [
+     64.0,
+     130.9
+    ],
+    [
+     64.0,
+     141.5
+    ],
+    [
+     39.7,
+     141.5
+    ],
+    [
+     39.7,
+     131.0
+    ],
+    [
+     61.3,
+     131.0
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E115",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     71.8,
+     141.5
+    ],
+    [
+     64.0,
+     141.5
+    ],
+    [
+     64.0,
+     136.1
+    ],
+    [
+     64.0,
+     130.9
+    ],
+    [
+     61.3,
+     130.9
+    ],
+    [
+     61.3,
+     114.5
+    ],
+    [
+     71.8,
+     114.5
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E116",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     61.3,
+     114.5
+    ],
+    [
+     61.3,
+     100.2
+    ],
+    [
+     71.8,
+     100.2
+    ],
+    [
+     71.8,
+     114.5
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E117",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     61.3,
+     100.2
+    ],
+    [
+     61.3,
+     75.9
+    ],
+    [
+     71.8,
+     75.9
+    ],
+    [
+     71.8,
+     100.2
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E118",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     61.3,
+     75.9
+    ],
+    [
+     61.3,
+     51.6
+    ],
+    [
+     71.8,
+     51.6
+    ],
+    [
+     71.8,
+     75.9
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E119",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     61.3,
+     51.6
+    ],
+    [
+     61.3,
+     37.3
+    ],
+    [
+     71.8,
+     37.3
+    ],
+    [
+     71.8,
+     51.6
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E120",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     61.3,
+     37.3
+    ],
+    [
+     61.3,
+     5.2
+    ],
+    [
+     66.5,
+     5.2
+    ],
+    [
+     66.5,
+     10.6
+    ],
+    [
+     70.2,
+     10.6
+    ],
+    [
+     71.8,
+     10.6
+    ],
+    [
+     71.8,
+     37.3
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E121",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     98.7,
+     25.3
+    ],
+    [
+     98.7,
+     24.0
+    ],
+    [
+     85.3,
+     24.0
+    ],
+    [
+     85.3,
+     18.8
+    ],
+    [
+     80.0,
+     18.8
+    ],
+    [
+     80.0,
+     13.5
+    ],
+    [
+     109.2,
+     13.5
+    ],
+    [
+     109.2,
+     25.3
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E122",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     109.2,
+     33.3
+    ],
+    [
+     109.2,
+     47.5
+    ],
+    [
+     98.7,
+     47.5
+    ],
+    [
+     98.7,
+     33.3
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E123",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     109.2,
+     47.5
+    ],
+    [
+     109.2,
+     71.8
+    ],
+    [
+     98.7,
+     71.8
+    ],
+    [
+     98.7,
+     47.5
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E124",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     109.2,
+     71.8
+    ],
+    [
+     109.2,
+     94.1
+    ],
+    [
+     98.7,
+     94.1
+    ],
+    [
+     98.7,
+     71.8
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E125",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     109.2,
+     102.1
+    ],
+    [
+     109.2,
+     116.3
+    ],
+    [
+     98.7,
+     116.3
+    ],
+    [
+     98.7,
+     102.1
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E126",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     109.2,
+     116.3
+    ],
+    [
+     109.2,
+     140.6
+    ],
+    [
+     98.7,
+     140.6
+    ],
+    [
+     98.7,
+     116.3
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E127",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     109.2,
+     140.6
+    ],
+    [
+     109.2,
+     162.9
+    ],
+    [
+     98.7,
+     162.9
+    ],
+    [
+     98.7,
+     140.6
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E128",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     109.2,
+     170.9
+    ],
+    [
+     109.2,
+     185.1
+    ],
+    [
+     98.7,
+     185.1
+    ],
+    [
+     98.7,
+     170.9
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E129",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     109.2,
+     185.1
+    ],
+    [
+     109.2,
+     209.4
+    ],
+    [
+     98.7,
+     209.4
+    ],
+    [
+     98.7,
+     185.1
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E130",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     109.2,
+     209.4
+    ],
+    [
+     109.2,
+     231.6
+    ],
+    [
+     98.7,
+     231.6
+    ],
+    [
+     98.7,
+     209.4
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E131",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     98.6,
+     239.6
+    ],
+    [
+     103.9,
+     239.6
+    ],
+    [
+     109.2,
+     239.6
+    ],
+    [
+     109.2,
+     248.4
+    ],
+    [
+     93.2,
+     248.4
+    ],
+    [
+     93.2,
+     237.9
+    ],
+    [
+     98.6,
+     237.9
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E132",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     93.2,
+     248.4
+    ],
+    [
+     68.9,
+     248.4
+    ],
+    [
+     68.9,
+     237.9
+    ],
+    [
+     93.2,
+     237.9
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E133",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     68.9,
+     248.4
+    ],
+    [
+     46.6,
+     248.4
+    ],
+    [
+     46.6,
+     237.9
+    ],
+    [
+     68.9,
+     237.9
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E134",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     38.6,
+     248.4
+    ],
+    [
+     24.4,
+     248.4
+    ],
+    [
+     24.4,
+     237.9
+    ],
+    [
+     38.6,
+     237.9
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E135",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     248.4
+    ],
+    [
+     13.5,
+     224.5
+    ],
+    [
+     24.0,
+     224.5
+    ],
+    [
+     24.0,
+     237.9
+    ],
+    [
+     24.4,
+     237.9
+    ],
+    [
+     24.4,
+     248.4
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E136",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     224.5
+    ],
+    [
+     13.5,
+     202.2
+    ],
+    [
+     24.0,
+     202.2
+    ],
+    [
+     24.0,
+     224.5
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E137",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     194.2
+    ],
+    [
+     13.5,
+     180.0
+    ],
+    [
+     24.0,
+     180.0
+    ],
+    [
+     24.0,
+     194.2
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E138",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     180.0
+    ],
+    [
+     13.5,
+     155.7
+    ],
+    [
+     24.0,
+     155.7
+    ],
+    [
+     24.0,
+     180.0
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E139",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     144.5
+    ],
+    [
+     35.1,
+     144.5
+    ],
+    [
+     35.1,
+     155.0
+    ],
+    [
+     24.0,
+     155.0
+    ],
+    [
+     24.0,
+     155.7
+    ],
+    [
+     13.5,
+     155.7
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E140",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     43.1,
+     144.5
+    ],
+    [
+     57.3,
+     144.5
+    ],
+    [
+     57.3,
+     155.0
+    ],
+    [
+     43.1,
+     155.0
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E141",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     74.7,
+     148.2
+    ],
+    [
+     79.0,
+     148.2
+    ],
+    [
+     85.3,
+     148.2
+    ],
+    [
+     85.3,
+     155.0
+    ],
+    [
+     57.3,
+     155.0
+    ],
+    [
+     57.3,
+     144.5
+    ],
+    [
+     74.7,
+     144.5
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E142",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     74.8,
+     144.5
+    ],
+    [
+     74.8,
+     125.9
+    ],
+    [
+     85.3,
+     125.9
+    ],
+    [
+     85.3,
+     148.2
+    ],
+    [
+     74.7,
+     148.2
+    ],
+    [
+     74.7,
+     144.5
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E143",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     74.8,
+     117.9
+    ],
+    [
+     74.8,
+     103.7
+    ],
+    [
+     85.3,
+     103.7
+    ],
+    [
+     85.3,
+     117.9
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E144",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     74.8,
+     103.7
+    ],
+    [
+     74.8,
+     79.4
+    ],
+    [
+     85.3,
+     79.4
+    ],
+    [
+     85.3,
+     103.7
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E145",
+   "type": "room",
+   "name": "Three-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     74.8,
+     79.4
+    ],
+    [
+     74.8,
+     57.1
+    ],
+    [
+     85.3,
+     57.1
+    ],
+    [
+     85.3,
+     79.4
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  },
+  {
+   "id": "E146",
+   "type": "room",
+   "name": "One-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     74.8,
+     49.1
+    ],
+    [
+     74.8,
+     34.9
+    ],
+    [
+     85.3,
+     34.9
+    ],
+    [
+     85.3,
+     49.1
+    ]
+   ],
+   "about": "A flat for a couple or one person.",
+   "status": "proposed"
+  },
+  {
+   "id": "E147",
+   "type": "room",
+   "name": "Two-bedroom flat",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     74.8,
+     34.9
+    ],
+    [
+     74.8,
+     18.8
+    ],
+    [
+     85.3,
+     18.8
+    ],
+    [
+     85.3,
+     24.0
+    ],
+    [
+     85.3,
+     34.9
+    ]
+   ],
+   "about": "A family flat with a living room, kitchen, bedrooms and bathroom.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

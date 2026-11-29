@@ -1,0 +1,11976 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-engineers-quarter-P1-05",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  145.1,
+  216.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground floor",
+   "z_m": 0.0,
+   "height_m": 4.8,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Office floor",
+   "z_m": 4.8,
+   "height_m": 4.2,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Light court",
+   "level": "L1",
+   "outline_m": [
+    [
+     96.5,
+     24.0
+    ],
+    [
+     121.1,
+     24.0
+    ],
+    [
+     121.1,
+     192.0
+    ],
+    [
+     24.0,
+     192.0
+    ],
+    [
+     24.0,
+     132.0
+    ],
+    [
+     96.5,
+     132.0
+    ]
+   ],
+   "about": "An open court in the middle of the block that brings light and air to the inner rooms.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     83.4
+    ],
+    [
+     131.6,
+     13.5
+    ],
+    [
+     86.0,
+     13.5
+    ],
+    [
+     86.0,
+     12.0
+    ],
+    [
+     84.5,
+     12.0
+    ],
+    [
+     84.5,
+     10.5
+    ],
+    [
+     134.6,
+     10.5
+    ],
+    [
+     134.6,
+     83.4
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     134.6,
+     83.4
+    ],
+    [
+     134.6,
+     203.4
+    ],
+    [
+     131.5,
+     203.4
+    ],
+    [
+     131.5,
+     202.5
+    ],
+    [
+     131.6,
+     202.5
+    ],
+    [
+     131.6,
+     83.4
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.5,
+     203.4
+    ],
+    [
+     132.9,
+     203.4
+    ],
+    [
+     134.6,
+     203.4
+    ],
+    [
+     134.6,
+     205.5
+    ],
+    [
+     13.7,
+     205.5
+    ],
+    [
+     13.7,
+     202.5
+    ],
+    [
+     131.5,
+     202.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     118.5
+    ],
+    [
+     46.3,
+     118.5
+    ],
+    [
+     46.3,
+     121.5
+    ],
+    [
+     13.5,
+     121.5
+    ],
+    [
+     13.5,
+     202.5
+    ],
+    [
+     13.7,
+     202.5
+    ],
+    [
+     13.7,
+     205.5
+    ],
+    [
+     10.5,
+     205.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     83.0,
+     118.5
+    ],
+    [
+     83.0,
+     38.2
+    ],
+    [
+     86.0,
+     38.2
+    ],
+    [
+     86.0,
+     121.5
+    ],
+    [
+     46.3,
+     121.5
+    ],
+    [
+     46.3,
+     118.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     83.0,
+     38.2
+    ],
+    [
+     83.0,
+     12.0
+    ],
+    [
+     86.0,
+     12.0
+    ],
+    [
+     86.0,
+     13.5
+    ],
+    [
+     86.0,
+     38.2
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     121.0,
+     23.4
+    ],
+    [
+     121.0,
+     18.8
+    ],
+    [
+     123.0,
+     18.8
+    ],
+    [
+     123.0,
+     13.5
+    ],
+    [
+     131.6,
+     13.5
+    ],
+    [
+     131.6,
+     23.4
+    ],
+    [
+     126.3,
+     23.4
+    ],
+    [
+     126.3,
+     24.1
+    ],
+    [
+     123.0,
+     24.1
+    ],
+    [
+     123.0,
+     23.4
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     131.6,
+     86.9
+    ],
+    [
+     131.6,
+     94.9
+    ],
+    [
+     121.1,
+     94.9
+    ],
+    [
+     121.1,
+     86.9
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     131.6,
+     158.5
+    ],
+    [
+     131.6,
+     166.5
+    ],
+    [
+     121.1,
+     166.5
+    ],
+    [
+     121.1,
+     158.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     93.6,
+     202.5
+    ],
+    [
+     85.6,
+     202.5
+    ],
+    [
+     85.6,
+     192.0
+    ],
+    [
+     93.6,
+     192.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     192.6
+    ],
+    [
+     18.8,
+     192.6
+    ],
+    [
+     18.8,
+     191.9
+    ],
+    [
+     22.1,
+     191.9
+    ],
+    [
+     22.1,
+     192.6
+    ],
+    [
+     24.1,
+     192.6
+    ],
+    [
+     24.1,
+     197.2
+    ],
+    [
+     22.1,
+     197.2
+    ],
+    [
+     22.1,
+     202.5
+    ],
+    [
+     13.5,
+     202.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     18.8,
+     132.0
+    ],
+    [
+     18.8,
+     129.4
+    ],
+    [
+     19.1,
+     129.1
+    ],
+    [
+     13.5,
+     129.1
+    ],
+    [
+     13.5,
+     121.5
+    ],
+    [
+     24.4,
+     121.5
+    ],
+    [
+     24.4,
+     132.0
+    ],
+    [
+     24.0,
+     132.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     85.9,
+     126.7
+    ],
+    [
+     85.9,
+     122.0
+    ],
+    [
+     88.0,
+     122.0
+    ],
+    [
+     88.0,
+     121.4
+    ],
+    [
+     91.2,
+     121.4
+    ],
+    [
+     91.2,
+     122.0
+    ],
+    [
+     96.5,
+     122.0
+    ],
+    [
+     96.5,
+     132.0
+    ],
+    [
+     88.0,
+     132.0
+    ],
+    [
+     88.0,
+     126.7
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     86.0,
+     58.5
+    ],
+    [
+     86.0,
+     50.5
+    ],
+    [
+     96.5,
+     50.5
+    ],
+    [
+     96.5,
+     58.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "room",
+   "name": "Civic desk",
+   "level": "L1",
+   "outline_m": [
+    [
+     89.2,
+     0.0
+    ],
+    [
+     89.2,
+     10.5
+    ],
+    [
+     83.0,
+     10.5
+    ],
+    [
+     83.0,
+     9.7
+    ],
+    [
+     83.0,
+     5.4
+    ],
+    [
+     77.7,
+     5.4
+    ],
+    [
+     77.7,
+     0.0
+    ]
+   ],
+   "about": "Housing, permits and help for residents.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Public hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     89.2,
+     0.0
+    ],
+    [
+     117.7,
+     0.0
+    ],
+    [
+     117.7,
+     10.5
+    ],
+    [
+     89.2,
+     10.5
+    ]
+   ],
+   "about": "A hall for meetings.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.7,
+     0.0
+    ],
+    [
+     123.5,
+     0.0
+    ],
+    [
+     123.5,
+     10.5
+    ],
+    [
+     117.7,
+     10.5
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     123.5,
+     0.0
+    ],
+    [
+     127.7,
+     0.0
+    ],
+    [
+     127.7,
+     10.5
+    ],
+    [
+     123.5,
+     10.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     127.7,
+     0.0
+    ],
+    [
+     132.0,
+     0.0
+    ],
+    [
+     132.0,
+     10.5
+    ],
+    [
+     127.7,
+     10.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.0,
+     0.0
+    ],
+    [
+     136.3,
+     0.0
+    ],
+    [
+     136.3,
+     10.3
+    ],
+    [
+     134.5,
+     10.3
+    ],
+    [
+     134.5,
+     10.5
+    ],
+    [
+     132.0,
+     10.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     136.3,
+     6.0
+    ],
+    [
+     136.3,
+     5.2
+    ],
+    [
+     136.3,
+     0.0
+    ],
+    [
+     145.1,
+     0.0
+    ],
+    [
+     145.1,
+     6.0
+    ],
+    [
+     138.0,
+     6.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     6.0
+    ],
+    [
+     145.1,
+     10.3
+    ],
+    [
+     136.3,
+     10.3
+    ],
+    [
+     136.3,
+     6.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     10.3
+    ],
+    [
+     145.1,
+     14.6
+    ],
+    [
+     134.6,
+     14.6
+    ],
+    [
+     134.6,
+     10.5
+    ],
+    [
+     134.5,
+     10.5
+    ],
+    [
+     134.5,
+     10.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     14.6
+    ],
+    [
+     145.1,
+     18.9
+    ],
+    [
+     134.6,
+     18.9
+    ],
+    [
+     134.6,
+     14.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     18.9
+    ],
+    [
+     145.1,
+     23.1
+    ],
+    [
+     134.6,
+     23.1
+    ],
+    [
+     134.6,
+     18.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     23.1
+    ],
+    [
+     145.1,
+     27.4
+    ],
+    [
+     134.6,
+     27.4
+    ],
+    [
+     134.6,
+     23.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     27.4
+    ],
+    [
+     145.1,
+     31.7
+    ],
+    [
+     134.6,
+     31.7
+    ],
+    [
+     134.6,
+     27.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     31.7
+    ],
+    [
+     145.1,
+     36.0
+    ],
+    [
+     134.6,
+     36.0
+    ],
+    [
+     134.6,
+     31.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     36.0
+    ],
+    [
+     145.1,
+     40.3
+    ],
+    [
+     134.6,
+     40.3
+    ],
+    [
+     134.6,
+     36.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     40.3
+    ],
+    [
+     145.1,
+     44.6
+    ],
+    [
+     134.6,
+     44.6
+    ],
+    [
+     134.6,
+     40.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     44.6
+    ],
+    [
+     145.1,
+     48.9
+    ],
+    [
+     134.6,
+     48.9
+    ],
+    [
+     134.6,
+     44.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     48.9
+    ],
+    [
+     145.1,
+     53.1
+    ],
+    [
+     134.6,
+     53.1
+    ],
+    [
+     134.6,
+     48.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     53.1
+    ],
+    [
+     145.1,
+     57.4
+    ],
+    [
+     134.6,
+     57.4
+    ],
+    [
+     134.6,
+     53.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     57.4
+    ],
+    [
+     145.1,
+     61.7
+    ],
+    [
+     134.6,
+     61.7
+    ],
+    [
+     134.6,
+     57.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     61.7
+    ],
+    [
+     145.1,
+     66.0
+    ],
+    [
+     134.6,
+     66.0
+    ],
+    [
+     134.6,
+     61.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     66.0
+    ],
+    [
+     145.1,
+     70.3
+    ],
+    [
+     134.6,
+     70.3
+    ],
+    [
+     134.6,
+     66.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     70.3
+    ],
+    [
+     145.1,
+     74.6
+    ],
+    [
+     134.6,
+     74.6
+    ],
+    [
+     134.6,
+     70.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     74.6
+    ],
+    [
+     145.1,
+     78.9
+    ],
+    [
+     134.6,
+     78.9
+    ],
+    [
+     134.6,
+     74.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     78.9
+    ],
+    [
+     145.1,
+     83.1
+    ],
+    [
+     134.6,
+     83.1
+    ],
+    [
+     134.6,
+     78.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     83.1
+    ],
+    [
+     145.1,
+     87.4
+    ],
+    [
+     134.6,
+     87.4
+    ],
+    [
+     134.6,
+     83.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     87.4
+    ],
+    [
+     145.1,
+     91.7
+    ],
+    [
+     134.6,
+     91.7
+    ],
+    [
+     134.6,
+     87.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     91.7
+    ],
+    [
+     145.1,
+     96.0
+    ],
+    [
+     134.6,
+     96.0
+    ],
+    [
+     134.6,
+     91.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     96.0
+    ],
+    [
+     145.1,
+     100.3
+    ],
+    [
+     134.6,
+     100.3
+    ],
+    [
+     134.6,
+     96.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     100.3
+    ],
+    [
+     145.1,
+     104.6
+    ],
+    [
+     134.6,
+     104.6
+    ],
+    [
+     134.6,
+     100.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     104.6
+    ],
+    [
+     145.1,
+     108.9
+    ],
+    [
+     134.6,
+     108.9
+    ],
+    [
+     134.6,
+     104.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     108.9
+    ],
+    [
+     145.1,
+     113.1
+    ],
+    [
+     134.6,
+     113.1
+    ],
+    [
+     134.6,
+     108.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     113.1
+    ],
+    [
+     145.1,
+     117.4
+    ],
+    [
+     134.6,
+     117.4
+    ],
+    [
+     134.6,
+     113.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     117.4
+    ],
+    [
+     145.1,
+     121.7
+    ],
+    [
+     134.6,
+     121.7
+    ],
+    [
+     134.6,
+     117.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     121.7
+    ],
+    [
+     145.1,
+     126.0
+    ],
+    [
+     134.6,
+     126.0
+    ],
+    [
+     134.6,
+     121.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     126.0
+    ],
+    [
+     145.1,
+     130.3
+    ],
+    [
+     134.6,
+     130.3
+    ],
+    [
+     134.6,
+     126.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     130.3
+    ],
+    [
+     145.1,
+     134.6
+    ],
+    [
+     134.6,
+     134.6
+    ],
+    [
+     134.6,
+     130.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     134.6
+    ],
+    [
+     145.1,
+     138.9
+    ],
+    [
+     134.6,
+     138.9
+    ],
+    [
+     134.6,
+     134.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     138.9
+    ],
+    [
+     145.1,
+     143.1
+    ],
+    [
+     134.6,
+     143.1
+    ],
+    [
+     134.6,
+     138.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     143.1
+    ],
+    [
+     145.1,
+     147.4
+    ],
+    [
+     134.6,
+     147.4
+    ],
+    [
+     134.6,
+     143.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     147.4
+    ],
+    [
+     145.1,
+     151.7
+    ],
+    [
+     134.6,
+     151.7
+    ],
+    [
+     134.6,
+     147.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     151.7
+    ],
+    [
+     145.1,
+     156.0
+    ],
+    [
+     134.6,
+     156.0
+    ],
+    [
+     134.6,
+     151.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     156.0
+    ],
+    [
+     145.1,
+     160.3
+    ],
+    [
+     134.6,
+     160.3
+    ],
+    [
+     134.6,
+     156.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     160.3
+    ],
+    [
+     145.1,
+     164.6
+    ],
+    [
+     134.6,
+     164.6
+    ],
+    [
+     134.6,
+     160.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     164.6
+    ],
+    [
+     145.1,
+     168.9
+    ],
+    [
+     134.6,
+     168.9
+    ],
+    [
+     134.6,
+     164.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     168.9
+    ],
+    [
+     145.1,
+     173.1
+    ],
+    [
+     134.6,
+     173.1
+    ],
+    [
+     134.6,
+     168.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     173.1
+    ],
+    [
+     145.1,
+     177.4
+    ],
+    [
+     134.6,
+     177.4
+    ],
+    [
+     134.6,
+     173.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     177.4
+    ],
+    [
+     145.1,
+     181.7
+    ],
+    [
+     134.6,
+     181.7
+    ],
+    [
+     134.6,
+     177.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E064",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     181.7
+    ],
+    [
+     145.1,
+     186.0
+    ],
+    [
+     134.6,
+     186.0
+    ],
+    [
+     134.6,
+     181.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E065",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     186.0
+    ],
+    [
+     145.1,
+     190.3
+    ],
+    [
+     134.6,
+     190.3
+    ],
+    [
+     134.6,
+     186.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E066",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     190.3
+    ],
+    [
+     145.1,
+     194.6
+    ],
+    [
+     134.6,
+     194.6
+    ],
+    [
+     134.6,
+     190.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E067",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     194.6
+    ],
+    [
+     145.1,
+     198.9
+    ],
+    [
+     134.6,
+     198.9
+    ],
+    [
+     134.6,
+     194.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E068",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     198.9
+    ],
+    [
+     145.1,
+     203.1
+    ],
+    [
+     134.6,
+     203.1
+    ],
+    [
+     134.6,
+     198.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E069",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     203.1
+    ],
+    [
+     145.1,
+     207.4
+    ],
+    [
+     134.6,
+     207.4
+    ],
+    [
+     134.6,
+     205.5
+    ],
+    [
+     134.6,
+     203.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E070",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     138.9,
+     207.4
+    ],
+    [
+     139.8,
+     207.4
+    ],
+    [
+     145.1,
+     207.4
+    ],
+    [
+     145.1,
+     216.0
+    ],
+    [
+     138.9,
+     216.0
+    ],
+    [
+     138.9,
+     209.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E071",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     138.9,
+     216.0
+    ],
+    [
+     134.6,
+     216.0
+    ],
+    [
+     134.6,
+     207.4
+    ],
+    [
+     138.9,
+     207.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E072",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     134.6,
+     216.0
+    ],
+    [
+     130.3,
+     216.0
+    ],
+    [
+     130.3,
+     205.5
+    ],
+    [
+     134.6,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E073",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     130.3,
+     216.0
+    ],
+    [
+     126.0,
+     216.0
+    ],
+    [
+     126.0,
+     205.5
+    ],
+    [
+     130.3,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E074",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     126.0,
+     216.0
+    ],
+    [
+     121.7,
+     216.0
+    ],
+    [
+     121.7,
+     205.5
+    ],
+    [
+     126.0,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E075",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     121.7,
+     216.0
+    ],
+    [
+     117.5,
+     216.0
+    ],
+    [
+     117.5,
+     205.5
+    ],
+    [
+     121.7,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E076",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.5,
+     216.0
+    ],
+    [
+     113.2,
+     216.0
+    ],
+    [
+     113.2,
+     205.5
+    ],
+    [
+     117.5,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E077",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     113.2,
+     216.0
+    ],
+    [
+     108.9,
+     216.0
+    ],
+    [
+     108.9,
+     205.5
+    ],
+    [
+     113.2,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E078",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     108.9,
+     216.0
+    ],
+    [
+     104.6,
+     216.0
+    ],
+    [
+     104.6,
+     205.5
+    ],
+    [
+     108.9,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E079",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     104.6,
+     216.0
+    ],
+    [
+     100.3,
+     216.0
+    ],
+    [
+     100.3,
+     205.5
+    ],
+    [
+     104.6,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E080",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     100.3,
+     216.0
+    ],
+    [
+     96.0,
+     216.0
+    ],
+    [
+     96.0,
+     205.5
+    ],
+    [
+     100.3,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E081",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     96.0,
+     216.0
+    ],
+    [
+     91.7,
+     216.0
+    ],
+    [
+     91.7,
+     205.5
+    ],
+    [
+     96.0,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E082",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     91.7,
+     216.0
+    ],
+    [
+     87.5,
+     216.0
+    ],
+    [
+     87.5,
+     205.5
+    ],
+    [
+     91.7,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E083",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     87.5,
+     216.0
+    ],
+    [
+     83.2,
+     216.0
+    ],
+    [
+     83.2,
+     205.5
+    ],
+    [
+     87.5,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E084",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     83.2,
+     216.0
+    ],
+    [
+     78.9,
+     216.0
+    ],
+    [
+     78.9,
+     205.5
+    ],
+    [
+     83.2,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E085",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     78.9,
+     216.0
+    ],
+    [
+     74.6,
+     216.0
+    ],
+    [
+     74.6,
+     205.5
+    ],
+    [
+     78.9,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E086",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     74.6,
+     216.0
+    ],
+    [
+     70.3,
+     216.0
+    ],
+    [
+     70.3,
+     205.5
+    ],
+    [
+     74.6,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E087",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     70.3,
+     216.0
+    ],
+    [
+     66.0,
+     216.0
+    ],
+    [
+     66.0,
+     205.5
+    ],
+    [
+     70.3,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E088",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     66.0,
+     216.0
+    ],
+    [
+     61.7,
+     216.0
+    ],
+    [
+     61.7,
+     205.5
+    ],
+    [
+     66.0,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E089",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     61.7,
+     216.0
+    ],
+    [
+     57.5,
+     216.0
+    ],
+    [
+     57.5,
+     205.5
+    ],
+    [
+     61.7,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E090",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     57.5,
+     216.0
+    ],
+    [
+     53.2,
+     216.0
+    ],
+    [
+     53.2,
+     205.5
+    ],
+    [
+     57.5,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E091",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     53.2,
+     216.0
+    ],
+    [
+     48.9,
+     216.0
+    ],
+    [
+     48.9,
+     205.5
+    ],
+    [
+     53.2,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E092",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     48.9,
+     216.0
+    ],
+    [
+     44.6,
+     216.0
+    ],
+    [
+     44.6,
+     205.5
+    ],
+    [
+     48.9,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E093",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     44.6,
+     216.0
+    ],
+    [
+     40.3,
+     216.0
+    ],
+    [
+     40.3,
+     205.5
+    ],
+    [
+     44.6,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E094",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     40.3,
+     216.0
+    ],
+    [
+     36.0,
+     216.0
+    ],
+    [
+     36.0,
+     205.5
+    ],
+    [
+     40.3,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E095",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     36.0,
+     216.0
+    ],
+    [
+     31.7,
+     216.0
+    ],
+    [
+     31.7,
+     205.5
+    ],
+    [
+     36.0,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E096",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     31.7,
+     216.0
+    ],
+    [
+     27.5,
+     216.0
+    ],
+    [
+     27.5,
+     205.5
+    ],
+    [
+     31.7,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E097",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     27.5,
+     216.0
+    ],
+    [
+     23.2,
+     216.0
+    ],
+    [
+     23.2,
+     205.5
+    ],
+    [
+     27.5,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E098",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     23.2,
+     216.0
+    ],
+    [
+     18.9,
+     216.0
+    ],
+    [
+     18.9,
+     205.5
+    ],
+    [
+     23.2,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E099",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     18.9,
+     216.0
+    ],
+    [
+     14.6,
+     216.0
+    ],
+    [
+     14.6,
+     205.5
+    ],
+    [
+     18.9,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E100",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.6,
+     216.0
+    ],
+    [
+     10.3,
+     216.0
+    ],
+    [
+     10.3,
+     207.2
+    ],
+    [
+     10.6,
+     207.2
+    ],
+    [
+     10.6,
+     205.5
+    ],
+    [
+     14.6,
+     205.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E101",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.3,
+     216.0
+    ],
+    [
+     6.0,
+     216.0
+    ],
+    [
+     6.0,
+     207.2
+    ],
+    [
+     10.3,
+     207.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E102",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     6.0,
+     207.2
+    ],
+    [
+     6.0,
+     208.9
+    ],
+    [
+     6.0,
+     216.0
+    ],
+    [
+     0.0,
+     216.0
+    ],
+    [
+     0.0,
+     207.2
+    ],
+    [
+     5.2,
+     207.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E103",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     207.2
+    ],
+    [
+     0.0,
+     203.0
+    ],
+    [
+     10.5,
+     203.0
+    ],
+    [
+     10.5,
+     205.5
+    ],
+    [
+     10.6,
+     205.5
+    ],
+    [
+     10.6,
+     207.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E104",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     203.0
+    ],
+    [
+     0.0,
+     198.7
+    ],
+    [
+     10.5,
+     198.7
+    ],
+    [
+     10.5,
+     203.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E105",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     198.7
+    ],
+    [
+     0.0,
+     194.4
+    ],
+    [
+     10.5,
+     194.4
+    ],
+    [
+     10.5,
+     198.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E106",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     194.4
+    ],
+    [
+     0.0,
+     190.1
+    ],
+    [
+     10.5,
+     190.1
+    ],
+    [
+     10.5,
+     194.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E107",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     190.1
+    ],
+    [
+     0.0,
+     185.8
+    ],
+    [
+     10.5,
+     185.8
+    ],
+    [
+     10.5,
+     190.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E108",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     185.8
+    ],
+    [
+     0.0,
+     181.5
+    ],
+    [
+     10.5,
+     181.5
+    ],
+    [
+     10.5,
+     185.8
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E109",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     181.5
+    ],
+    [
+     0.0,
+     177.2
+    ],
+    [
+     10.5,
+     177.2
+    ],
+    [
+     10.5,
+     181.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E110",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     177.2
+    ],
+    [
+     0.0,
+     173.0
+    ],
+    [
+     10.5,
+     173.0
+    ],
+    [
+     10.5,
+     177.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E111",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     173.0
+    ],
+    [
+     0.0,
+     168.7
+    ],
+    [
+     10.5,
+     168.7
+    ],
+    [
+     10.5,
+     173.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E112",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     168.7
+    ],
+    [
+     0.0,
+     164.4
+    ],
+    [
+     10.5,
+     164.4
+    ],
+    [
+     10.5,
+     168.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E113",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     164.4
+    ],
+    [
+     0.0,
+     160.1
+    ],
+    [
+     10.5,
+     160.1
+    ],
+    [
+     10.5,
+     164.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E114",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     160.1
+    ],
+    [
+     0.0,
+     155.8
+    ],
+    [
+     10.5,
+     155.8
+    ],
+    [
+     10.5,
+     160.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E115",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     155.8
+    ],
+    [
+     0.0,
+     151.5
+    ],
+    [
+     10.5,
+     151.5
+    ],
+    [
+     10.5,
+     155.8
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E116",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     151.5
+    ],
+    [
+     0.0,
+     147.2
+    ],
+    [
+     10.5,
+     147.2
+    ],
+    [
+     10.5,
+     151.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E117",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     147.2
+    ],
+    [
+     0.0,
+     143.0
+    ],
+    [
+     10.5,
+     143.0
+    ],
+    [
+     10.5,
+     147.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E118",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     143.0
+    ],
+    [
+     0.0,
+     138.7
+    ],
+    [
+     10.5,
+     138.7
+    ],
+    [
+     10.5,
+     143.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E119",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     138.7
+    ],
+    [
+     0.0,
+     134.4
+    ],
+    [
+     10.5,
+     134.4
+    ],
+    [
+     10.5,
+     138.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E120",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     134.4
+    ],
+    [
+     0.0,
+     130.1
+    ],
+    [
+     10.5,
+     130.1
+    ],
+    [
+     10.5,
+     134.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E121",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     130.1
+    ],
+    [
+     0.0,
+     125.8
+    ],
+    [
+     10.5,
+     125.8
+    ],
+    [
+     10.5,
+     130.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E122",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     125.8
+    ],
+    [
+     0.0,
+     121.5
+    ],
+    [
+     10.5,
+     121.5
+    ],
+    [
+     10.5,
+     125.8
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E123",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     121.5
+    ],
+    [
+     0.0,
+     117.2
+    ],
+    [
+     5.5,
+     117.2
+    ],
+    [
+     5.5,
+     118.5
+    ],
+    [
+     9.8,
+     118.5
+    ],
+    [
+     10.5,
+     118.5
+    ],
+    [
+     10.5,
+     121.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E124",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     5.5,
+     117.2
+    ],
+    [
+     5.2,
+     117.2
+    ],
+    [
+     0.0,
+     117.2
+    ],
+    [
+     0.0,
+     108.0
+    ],
+    [
+     5.5,
+     108.0
+    ],
+    [
+     5.5,
+     115.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E125",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     5.5,
+     108.0
+    ],
+    [
+     9.8,
+     108.0
+    ],
+    [
+     9.8,
+     118.5
+    ],
+    [
+     5.5,
+     118.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E126",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     9.8,
+     108.0
+    ],
+    [
+     14.1,
+     108.0
+    ],
+    [
+     14.1,
+     118.5
+    ],
+    [
+     10.5,
+     118.5
+    ],
+    [
+     9.8,
+     118.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E127",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     14.1,
+     108.0
+    ],
+    [
+     18.4,
+     108.0
+    ],
+    [
+     18.4,
+     118.5
+    ],
+    [
+     14.1,
+     118.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E128",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     18.4,
+     108.0
+    ],
+    [
+     22.7,
+     108.0
+    ],
+    [
+     22.7,
+     118.5
+    ],
+    [
+     18.4,
+     118.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E129",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     22.7,
+     108.0
+    ],
+    [
+     27.0,
+     108.0
+    ],
+    [
+     27.0,
+     118.5
+    ],
+    [
+     22.7,
+     118.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E130",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     27.0,
+     108.0
+    ],
+    [
+     31.3,
+     108.0
+    ],
+    [
+     31.3,
+     118.5
+    ],
+    [
+     27.0,
+     118.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E131",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     31.3,
+     108.0
+    ],
+    [
+     35.5,
+     108.0
+    ],
+    [
+     35.5,
+     118.5
+    ],
+    [
+     31.3,
+     118.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E132",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     35.5,
+     108.0
+    ],
+    [
+     39.8,
+     108.0
+    ],
+    [
+     39.8,
+     118.5
+    ],
+    [
+     35.5,
+     118.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E133",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     39.8,
+     108.0
+    ],
+    [
+     44.1,
+     108.0
+    ],
+    [
+     44.1,
+     118.5
+    ],
+    [
+     39.8,
+     118.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E134",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     44.1,
+     108.0
+    ],
+    [
+     48.4,
+     108.0
+    ],
+    [
+     48.4,
+     118.5
+    ],
+    [
+     44.1,
+     118.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E135",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     48.4,
+     108.0
+    ],
+    [
+     52.7,
+     108.0
+    ],
+    [
+     52.7,
+     118.5
+    ],
+    [
+     48.4,
+     118.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E136",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     52.7,
+     108.0
+    ],
+    [
+     57.0,
+     108.0
+    ],
+    [
+     57.0,
+     118.5
+    ],
+    [
+     52.7,
+     118.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E137",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     57.0,
+     108.0
+    ],
+    [
+     61.3,
+     108.0
+    ],
+    [
+     61.3,
+     118.5
+    ],
+    [
+     57.0,
+     118.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E138",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     61.3,
+     108.0
+    ],
+    [
+     65.5,
+     108.0
+    ],
+    [
+     65.5,
+     118.5
+    ],
+    [
+     61.3,
+     118.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E139",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     65.5,
+     108.0
+    ],
+    [
+     69.8,
+     108.0
+    ],
+    [
+     69.8,
+     118.5
+    ],
+    [
+     65.5,
+     118.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E140",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     69.8,
+     118.5
+    ],
+    [
+     69.8,
+     108.0
+    ],
+    [
+     72.4,
+     108.0
+    ],
+    [
+     72.4,
+     108.3
+    ],
+    [
+     74.1,
+     108.3
+    ],
+    [
+     74.1,
+     118.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E141",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     74.1,
+     112.6
+    ],
+    [
+     75.8,
+     112.6
+    ],
+    [
+     83.0,
+     112.6
+    ],
+    [
+     83.0,
+     118.5
+    ],
+    [
+     74.1,
+     118.5
+    ],
+    [
+     74.1,
+     113.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E142",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     83.0,
+     108.3
+    ],
+    [
+     83.0,
+     112.6
+    ],
+    [
+     74.1,
+     112.6
+    ],
+    [
+     74.1,
+     108.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E143",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     108.0
+    ],
+    [
+     72.5,
+     104.0
+    ],
+    [
+     83.0,
+     104.0
+    ],
+    [
+     83.0,
+     108.3
+    ],
+    [
+     72.4,
+     108.3
+    ],
+    [
+     72.4,
+     108.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E144",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     104.0
+    ],
+    [
+     72.5,
+     99.7
+    ],
+    [
+     83.0,
+     99.7
+    ],
+    [
+     83.0,
+     104.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E145",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     99.7
+    ],
+    [
+     72.5,
+     95.4
+    ],
+    [
+     83.0,
+     95.4
+    ],
+    [
+     83.0,
+     99.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E146",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     95.4
+    ],
+    [
+     72.5,
+     91.2
+    ],
+    [
+     83.0,
+     91.2
+    ],
+    [
+     83.0,
+     95.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E147",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     91.2
+    ],
+    [
+     72.5,
+     86.9
+    ],
+    [
+     83.0,
+     86.9
+    ],
+    [
+     83.0,
+     91.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E148",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     86.9
+    ],
+    [
+     72.5,
+     82.6
+    ],
+    [
+     83.0,
+     82.6
+    ],
+    [
+     83.0,
+     86.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E149",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     82.6
+    ],
+    [
+     72.5,
+     78.3
+    ],
+    [
+     83.0,
+     78.3
+    ],
+    [
+     83.0,
+     82.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E150",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     78.3
+    ],
+    [
+     72.5,
+     74.0
+    ],
+    [
+     83.0,
+     74.0
+    ],
+    [
+     83.0,
+     78.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E151",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     74.0
+    ],
+    [
+     72.5,
+     69.7
+    ],
+    [
+     83.0,
+     69.7
+    ],
+    [
+     83.0,
+     74.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E152",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     69.7
+    ],
+    [
+     72.5,
+     65.4
+    ],
+    [
+     83.0,
+     65.4
+    ],
+    [
+     83.0,
+     69.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E153",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     65.4
+    ],
+    [
+     72.5,
+     61.2
+    ],
+    [
+     83.0,
+     61.2
+    ],
+    [
+     83.0,
+     65.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E154",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     61.2
+    ],
+    [
+     72.5,
+     56.9
+    ],
+    [
+     83.0,
+     56.9
+    ],
+    [
+     83.0,
+     61.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E155",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     56.9
+    ],
+    [
+     72.5,
+     52.6
+    ],
+    [
+     83.0,
+     52.6
+    ],
+    [
+     83.0,
+     56.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E156",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     52.6
+    ],
+    [
+     72.5,
+     48.3
+    ],
+    [
+     83.0,
+     48.3
+    ],
+    [
+     83.0,
+     52.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E157",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     48.3
+    ],
+    [
+     72.5,
+     44.0
+    ],
+    [
+     83.0,
+     44.0
+    ],
+    [
+     83.0,
+     48.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E158",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     44.0
+    ],
+    [
+     72.5,
+     39.7
+    ],
+    [
+     83.0,
+     39.7
+    ],
+    [
+     83.0,
+     44.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E159",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     39.7
+    ],
+    [
+     72.5,
+     35.4
+    ],
+    [
+     83.0,
+     35.4
+    ],
+    [
+     83.0,
+     39.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E160",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     35.4
+    ],
+    [
+     72.5,
+     31.2
+    ],
+    [
+     83.0,
+     31.2
+    ],
+    [
+     83.0,
+     35.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E161",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     31.2
+    ],
+    [
+     72.5,
+     26.9
+    ],
+    [
+     83.0,
+     26.9
+    ],
+    [
+     83.0,
+     31.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E162",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     26.9
+    ],
+    [
+     72.5,
+     22.6
+    ],
+    [
+     83.0,
+     22.6
+    ],
+    [
+     83.0,
+     26.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E163",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     22.6
+    ],
+    [
+     72.5,
+     18.3
+    ],
+    [
+     83.0,
+     18.3
+    ],
+    [
+     83.0,
+     22.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E164",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     18.3
+    ],
+    [
+     72.5,
+     14.0
+    ],
+    [
+     83.0,
+     14.0
+    ],
+    [
+     83.0,
+     18.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E165",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     14.0
+    ],
+    [
+     72.5,
+     9.7
+    ],
+    [
+     83.0,
+     9.7
+    ],
+    [
+     83.0,
+     10.5
+    ],
+    [
+     83.0,
+     14.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E166",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.5,
+     9.7
+    ],
+    [
+     72.5,
+     5.4
+    ],
+    [
+     83.0,
+     5.4
+    ],
+    [
+     83.0,
+     9.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E167",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     91.2,
+     13.5
+    ],
+    [
+     95.5,
+     13.5
+    ],
+    [
+     95.5,
+     24.1
+    ],
+    [
+     91.2,
+     24.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E168",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     95.5,
+     13.5
+    ],
+    [
+     99.8,
+     13.5
+    ],
+    [
+     99.8,
+     24.0
+    ],
+    [
+     96.5,
+     24.0
+    ],
+    [
+     96.5,
+     24.1
+    ],
+    [
+     95.5,
+     24.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E169",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     99.8,
+     13.5
+    ],
+    [
+     104.1,
+     13.5
+    ],
+    [
+     104.1,
+     24.0
+    ],
+    [
+     99.8,
+     24.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E170",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     104.1,
+     13.5
+    ],
+    [
+     108.4,
+     13.5
+    ],
+    [
+     108.4,
+     24.0
+    ],
+    [
+     104.1,
+     24.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E171",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     108.4,
+     13.5
+    ],
+    [
+     112.7,
+     13.5
+    ],
+    [
+     112.7,
+     24.0
+    ],
+    [
+     108.4,
+     24.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E172",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     112.7,
+     13.5
+    ],
+    [
+     117.0,
+     13.5
+    ],
+    [
+     117.0,
+     24.0
+    ],
+    [
+     112.7,
+     24.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E173",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     117.0,
+     13.5
+    ],
+    [
+     123.0,
+     13.5
+    ],
+    [
+     123.0,
+     18.8
+    ],
+    [
+     121.0,
+     18.8
+    ],
+    [
+     121.0,
+     23.4
+    ],
+    [
+     121.0,
+     24.0
+    ],
+    [
+     117.0,
+     24.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E174",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     121.1,
+     24.0
+    ],
+    [
+     121.0,
+     24.0
+    ],
+    [
+     121.0,
+     23.4
+    ],
+    [
+     123.0,
+     23.4
+    ],
+    [
+     123.0,
+     24.1
+    ],
+    [
+     126.3,
+     24.1
+    ],
+    [
+     126.3,
+     23.4
+    ],
+    [
+     131.6,
+     23.4
+    ],
+    [
+     131.6,
+     27.7
+    ],
+    [
+     121.1,
+     27.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E175",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     27.7
+    ],
+    [
+     131.6,
+     32.0
+    ],
+    [
+     121.1,
+     32.0
+    ],
+    [
+     121.1,
+     27.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E176",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     32.0
+    ],
+    [
+     131.6,
+     36.3
+    ],
+    [
+     121.1,
+     36.3
+    ],
+    [
+     121.1,
+     32.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E177",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     36.3
+    ],
+    [
+     131.6,
+     40.6
+    ],
+    [
+     121.1,
+     40.6
+    ],
+    [
+     121.1,
+     36.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E178",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     40.6
+    ],
+    [
+     131.6,
+     44.8
+    ],
+    [
+     121.1,
+     44.8
+    ],
+    [
+     121.1,
+     40.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E179",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     44.8
+    ],
+    [
+     131.6,
+     49.1
+    ],
+    [
+     121.1,
+     49.1
+    ],
+    [
+     121.1,
+     44.8
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E180",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     49.1
+    ],
+    [
+     131.6,
+     53.4
+    ],
+    [
+     121.1,
+     53.4
+    ],
+    [
+     121.1,
+     49.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E181",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     53.4
+    ],
+    [
+     131.6,
+     57.7
+    ],
+    [
+     121.1,
+     57.7
+    ],
+    [
+     121.1,
+     53.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E182",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     57.7
+    ],
+    [
+     131.6,
+     62.0
+    ],
+    [
+     121.1,
+     62.0
+    ],
+    [
+     121.1,
+     57.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E183",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     62.0
+    ],
+    [
+     131.6,
+     66.3
+    ],
+    [
+     121.1,
+     66.3
+    ],
+    [
+     121.1,
+     62.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E184",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     66.3
+    ],
+    [
+     131.6,
+     70.6
+    ],
+    [
+     121.1,
+     70.6
+    ],
+    [
+     121.1,
+     66.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E185",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     70.6
+    ],
+    [
+     131.6,
+     74.8
+    ],
+    [
+     121.1,
+     74.8
+    ],
+    [
+     121.1,
+     70.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E186",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     74.8
+    ],
+    [
+     131.6,
+     79.1
+    ],
+    [
+     121.1,
+     79.1
+    ],
+    [
+     121.1,
+     74.8
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E187",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     79.1
+    ],
+    [
+     131.6,
+     83.4
+    ],
+    [
+     121.1,
+     83.4
+    ],
+    [
+     121.1,
+     79.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E188",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     83.4
+    ],
+    [
+     131.6,
+     86.9
+    ],
+    [
+     121.1,
+     86.9
+    ],
+    [
+     121.1,
+     83.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E189",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     94.9
+    ],
+    [
+     131.6,
+     99.2
+    ],
+    [
+     121.1,
+     99.2
+    ],
+    [
+     121.1,
+     94.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E190",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     99.2
+    ],
+    [
+     131.6,
+     103.5
+    ],
+    [
+     121.1,
+     103.5
+    ],
+    [
+     121.1,
+     99.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E191",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     103.5
+    ],
+    [
+     131.6,
+     107.8
+    ],
+    [
+     121.1,
+     107.8
+    ],
+    [
+     121.1,
+     103.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E192",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     107.8
+    ],
+    [
+     131.6,
+     112.1
+    ],
+    [
+     121.1,
+     112.1
+    ],
+    [
+     121.1,
+     107.8
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E193",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     112.1
+    ],
+    [
+     131.6,
+     116.4
+    ],
+    [
+     121.1,
+     116.4
+    ],
+    [
+     121.1,
+     112.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E194",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     116.4
+    ],
+    [
+     131.6,
+     120.7
+    ],
+    [
+     121.1,
+     120.7
+    ],
+    [
+     121.1,
+     116.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E195",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     120.7
+    ],
+    [
+     131.6,
+     124.9
+    ],
+    [
+     121.1,
+     124.9
+    ],
+    [
+     121.1,
+     120.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E196",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     124.9
+    ],
+    [
+     131.6,
+     129.2
+    ],
+    [
+     121.1,
+     129.2
+    ],
+    [
+     121.1,
+     124.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E197",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     129.2
+    ],
+    [
+     131.6,
+     133.5
+    ],
+    [
+     121.1,
+     133.5
+    ],
+    [
+     121.1,
+     129.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E198",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     133.5
+    ],
+    [
+     131.6,
+     137.8
+    ],
+    [
+     121.1,
+     137.8
+    ],
+    [
+     121.1,
+     133.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E199",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     137.8
+    ],
+    [
+     131.6,
+     142.1
+    ],
+    [
+     121.1,
+     142.1
+    ],
+    [
+     121.1,
+     137.8
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E200",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     142.1
+    ],
+    [
+     131.6,
+     146.4
+    ],
+    [
+     121.1,
+     146.4
+    ],
+    [
+     121.1,
+     142.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E201",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     146.4
+    ],
+    [
+     131.6,
+     150.7
+    ],
+    [
+     121.1,
+     150.7
+    ],
+    [
+     121.1,
+     146.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E202",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     150.7
+    ],
+    [
+     131.6,
+     154.9
+    ],
+    [
+     121.1,
+     154.9
+    ],
+    [
+     121.1,
+     150.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E203",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     154.9
+    ],
+    [
+     131.6,
+     158.5
+    ],
+    [
+     121.1,
+     158.5
+    ],
+    [
+     121.1,
+     154.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E204",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     166.5
+    ],
+    [
+     131.6,
+     170.7
+    ],
+    [
+     121.1,
+     170.7
+    ],
+    [
+     121.1,
+     166.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E205",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     170.7
+    ],
+    [
+     131.6,
+     175.0
+    ],
+    [
+     121.1,
+     175.0
+    ],
+    [
+     121.1,
+     170.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E206",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     175.0
+    ],
+    [
+     131.6,
+     179.3
+    ],
+    [
+     121.1,
+     179.3
+    ],
+    [
+     121.1,
+     175.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E207",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     179.3
+    ],
+    [
+     131.6,
+     183.6
+    ],
+    [
+     121.1,
+     183.6
+    ],
+    [
+     121.1,
+     179.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E208",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     183.6
+    ],
+    [
+     131.6,
+     187.9
+    ],
+    [
+     121.1,
+     187.9
+    ],
+    [
+     121.1,
+     183.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E209",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     187.9
+    ],
+    [
+     131.6,
+     192.2
+    ],
+    [
+     121.0,
+     192.2
+    ],
+    [
+     121.0,
+     192.0
+    ],
+    [
+     121.1,
+     192.0
+    ],
+    [
+     121.1,
+     187.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E210",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.6,
+     192.2
+    ],
+    [
+     131.6,
+     196.5
+    ],
+    [
+     122.9,
+     196.5
+    ],
+    [
+     122.9,
+     192.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E211",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.9,
+     196.5
+    ],
+    [
+     124.5,
+     196.5
+    ],
+    [
+     131.6,
+     196.5
+    ],
+    [
+     131.6,
+     202.5
+    ],
+    [
+     122.9,
+     202.5
+    ],
+    [
+     122.9,
+     197.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E212",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     118.6,
+     202.5
+    ],
+    [
+     118.6,
+     192.0
+    ],
+    [
+     121.0,
+     192.0
+    ],
+    [
+     121.0,
+     192.2
+    ],
+    [
+     122.9,
+     192.2
+    ],
+    [
+     122.9,
+     202.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E213",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     118.6,
+     202.5
+    ],
+    [
+     114.3,
+     202.5
+    ],
+    [
+     114.3,
+     192.0
+    ],
+    [
+     118.6,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E214",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     114.3,
+     202.5
+    ],
+    [
+     110.0,
+     202.5
+    ],
+    [
+     110.0,
+     192.0
+    ],
+    [
+     114.3,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E215",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     110.0,
+     202.5
+    ],
+    [
+     105.7,
+     202.5
+    ],
+    [
+     105.7,
+     192.0
+    ],
+    [
+     110.0,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E216",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     105.7,
+     202.5
+    ],
+    [
+     101.4,
+     202.5
+    ],
+    [
+     101.4,
+     192.0
+    ],
+    [
+     105.7,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E217",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     101.4,
+     202.5
+    ],
+    [
+     97.1,
+     202.5
+    ],
+    [
+     97.1,
+     192.0
+    ],
+    [
+     101.4,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E218",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     97.1,
+     202.5
+    ],
+    [
+     93.6,
+     202.5
+    ],
+    [
+     93.6,
+     192.0
+    ],
+    [
+     97.1,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E219",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     85.6,
+     202.5
+    ],
+    [
+     81.3,
+     202.5
+    ],
+    [
+     81.3,
+     192.0
+    ],
+    [
+     85.6,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E220",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     81.3,
+     202.5
+    ],
+    [
+     77.0,
+     202.5
+    ],
+    [
+     77.0,
+     192.0
+    ],
+    [
+     81.3,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E221",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     77.0,
+     202.5
+    ],
+    [
+     72.8,
+     202.5
+    ],
+    [
+     72.8,
+     192.0
+    ],
+    [
+     77.0,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E222",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.8,
+     202.5
+    ],
+    [
+     68.5,
+     202.5
+    ],
+    [
+     68.5,
+     192.0
+    ],
+    [
+     72.8,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E223",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     68.5,
+     202.5
+    ],
+    [
+     64.2,
+     202.5
+    ],
+    [
+     64.2,
+     192.0
+    ],
+    [
+     68.5,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E224",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     64.2,
+     202.5
+    ],
+    [
+     59.9,
+     202.5
+    ],
+    [
+     59.9,
+     192.0
+    ],
+    [
+     64.2,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E225",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     59.9,
+     202.5
+    ],
+    [
+     55.6,
+     202.5
+    ],
+    [
+     55.6,
+     192.0
+    ],
+    [
+     59.9,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E226",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     55.6,
+     202.5
+    ],
+    [
+     51.3,
+     202.5
+    ],
+    [
+     51.3,
+     192.0
+    ],
+    [
+     55.6,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E227",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     51.3,
+     202.5
+    ],
+    [
+     47.0,
+     202.5
+    ],
+    [
+     47.0,
+     192.0
+    ],
+    [
+     51.3,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E228",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     47.0,
+     202.5
+    ],
+    [
+     42.8,
+     202.5
+    ],
+    [
+     42.8,
+     192.0
+    ],
+    [
+     47.0,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E229",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     42.8,
+     202.5
+    ],
+    [
+     38.5,
+     202.5
+    ],
+    [
+     38.5,
+     192.0
+    ],
+    [
+     42.8,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E230",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     38.5,
+     202.5
+    ],
+    [
+     34.2,
+     202.5
+    ],
+    [
+     34.2,
+     192.0
+    ],
+    [
+     38.5,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E231",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     34.2,
+     202.5
+    ],
+    [
+     29.9,
+     202.5
+    ],
+    [
+     29.9,
+     192.0
+    ],
+    [
+     34.2,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E232",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     29.9,
+     202.5
+    ],
+    [
+     25.6,
+     202.5
+    ],
+    [
+     25.6,
+     192.0
+    ],
+    [
+     29.9,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E233",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     25.6,
+     202.5
+    ],
+    [
+     22.1,
+     202.5
+    ],
+    [
+     22.1,
+     197.2
+    ],
+    [
+     24.1,
+     197.2
+    ],
+    [
+     24.1,
+     192.6
+    ],
+    [
+     22.1,
+     192.6
+    ],
+    [
+     22.1,
+     191.9
+    ],
+    [
+     24.0,
+     191.9
+    ],
+    [
+     24.0,
+     192.0
+    ],
+    [
+     25.6,
+     192.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E234",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     188.3
+    ],
+    [
+     24.0,
+     188.3
+    ],
+    [
+     24.0,
+     191.9
+    ],
+    [
+     22.1,
+     191.9
+    ],
+    [
+     18.8,
+     191.9
+    ],
+    [
+     18.8,
+     192.6
+    ],
+    [
+     13.5,
+     192.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E235",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     188.3
+    ],
+    [
+     13.5,
+     184.0
+    ],
+    [
+     24.0,
+     184.0
+    ],
+    [
+     24.0,
+     188.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E236",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     184.0
+    ],
+    [
+     13.5,
+     179.7
+    ],
+    [
+     24.0,
+     179.7
+    ],
+    [
+     24.0,
+     184.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E237",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     179.7
+    ],
+    [
+     13.5,
+     175.4
+    ],
+    [
+     24.0,
+     175.4
+    ],
+    [
+     24.0,
+     179.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E238",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     175.4
+    ],
+    [
+     13.5,
+     171.2
+    ],
+    [
+     24.0,
+     171.2
+    ],
+    [
+     24.0,
+     175.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E239",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     171.2
+    ],
+    [
+     13.5,
+     166.9
+    ],
+    [
+     24.0,
+     166.9
+    ],
+    [
+     24.0,
+     171.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E240",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     166.9
+    ],
+    [
+     13.5,
+     162.6
+    ],
+    [
+     24.0,
+     162.6
+    ],
+    [
+     24.0,
+     166.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E241",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     162.6
+    ],
+    [
+     13.5,
+     158.3
+    ],
+    [
+     24.0,
+     158.3
+    ],
+    [
+     24.0,
+     162.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E242",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     158.3
+    ],
+    [
+     13.5,
+     154.0
+    ],
+    [
+     24.0,
+     154.0
+    ],
+    [
+     24.0,
+     158.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E243",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     154.0
+    ],
+    [
+     13.5,
+     149.7
+    ],
+    [
+     24.0,
+     149.7
+    ],
+    [
+     24.0,
+     154.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E244",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     149.7
+    ],
+    [
+     13.5,
+     145.4
+    ],
+    [
+     24.0,
+     145.4
+    ],
+    [
+     24.0,
+     149.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E245",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     145.4
+    ],
+    [
+     13.5,
+     141.2
+    ],
+    [
+     24.0,
+     141.2
+    ],
+    [
+     24.0,
+     145.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E246",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     141.2
+    ],
+    [
+     13.5,
+     136.9
+    ],
+    [
+     24.0,
+     136.9
+    ],
+    [
+     24.0,
+     141.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E247",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     136.9
+    ],
+    [
+     13.5,
+     132.6
+    ],
+    [
+     24.0,
+     132.6
+    ],
+    [
+     24.0,
+     136.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E248",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     132.6
+    ],
+    [
+     13.5,
+     129.1
+    ],
+    [
+     19.1,
+     129.1
+    ],
+    [
+     18.8,
+     129.4
+    ],
+    [
+     18.8,
+     132.0
+    ],
+    [
+     24.0,
+     132.0
+    ],
+    [
+     24.0,
+     132.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E249",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.4,
+     121.5
+    ],
+    [
+     28.7,
+     121.5
+    ],
+    [
+     28.7,
+     132.0
+    ],
+    [
+     24.4,
+     132.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E250",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     28.7,
+     121.5
+    ],
+    [
+     33.0,
+     121.5
+    ],
+    [
+     33.0,
+     132.0
+    ],
+    [
+     28.7,
+     132.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E251",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     33.0,
+     121.5
+    ],
+    [
+     37.3,
+     121.5
+    ],
+    [
+     37.3,
+     132.0
+    ],
+    [
+     33.0,
+     132.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E252",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     37.3,
+     121.5
+    ],
+    [
+     41.6,
+     121.5
+    ],
+    [
+     41.6,
+     132.0
+    ],
+    [
+     37.3,
+     132.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E253",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     41.6,
+     121.5
+    ],
+    [
+     45.9,
+     121.5
+    ],
+    [
+     45.9,
+     132.0
+    ],
+    [
+     41.6,
+     132.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E254",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     45.9,
+     121.5
+    ],
+    [
+     50.2,
+     121.5
+    ],
+    [
+     50.2,
+     132.0
+    ],
+    [
+     45.9,
+     132.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E255",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     50.2,
+     121.5
+    ],
+    [
+     54.4,
+     121.5
+    ],
+    [
+     54.4,
+     132.0
+    ],
+    [
+     50.2,
+     132.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E256",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     54.4,
+     121.5
+    ],
+    [
+     58.7,
+     121.5
+    ],
+    [
+     58.7,
+     132.0
+    ],
+    [
+     54.4,
+     132.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E257",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     58.7,
+     121.5
+    ],
+    [
+     63.0,
+     121.5
+    ],
+    [
+     63.0,
+     132.0
+    ],
+    [
+     58.7,
+     132.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E258",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     63.0,
+     121.5
+    ],
+    [
+     67.3,
+     121.5
+    ],
+    [
+     67.3,
+     132.0
+    ],
+    [
+     63.0,
+     132.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E259",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     67.3,
+     121.5
+    ],
+    [
+     71.6,
+     121.5
+    ],
+    [
+     71.6,
+     132.0
+    ],
+    [
+     67.3,
+     132.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E260",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     71.6,
+     121.5
+    ],
+    [
+     75.9,
+     121.5
+    ],
+    [
+     75.9,
+     132.0
+    ],
+    [
+     71.6,
+     132.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E261",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     75.9,
+     121.5
+    ],
+    [
+     80.2,
+     121.5
+    ],
+    [
+     80.2,
+     132.0
+    ],
+    [
+     75.9,
+     132.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E262",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     80.2,
+     121.5
+    ],
+    [
+     84.4,
+     121.5
+    ],
+    [
+     84.4,
+     132.0
+    ],
+    [
+     80.2,
+     132.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E263",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     121.4
+    ],
+    [
+     88.0,
+     121.4
+    ],
+    [
+     88.0,
+     122.0
+    ],
+    [
+     85.9,
+     122.0
+    ],
+    [
+     85.9,
+     126.7
+    ],
+    [
+     88.0,
+     126.7
+    ],
+    [
+     88.0,
+     132.0
+    ],
+    [
+     84.4,
+     132.0
+    ],
+    [
+     84.4,
+     121.5
+    ],
+    [
+     86.0,
+     121.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E264",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     117.8
+    ],
+    [
+     96.5,
+     117.8
+    ],
+    [
+     96.5,
+     122.0
+    ],
+    [
+     91.2,
+     122.0
+    ],
+    [
+     91.2,
+     121.4
+    ],
+    [
+     88.0,
+     121.4
+    ],
+    [
+     86.0,
+     121.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E265",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     117.8
+    ],
+    [
+     86.0,
+     113.5
+    ],
+    [
+     96.5,
+     113.5
+    ],
+    [
+     96.5,
+     117.8
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E266",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     113.5
+    ],
+    [
+     86.0,
+     109.2
+    ],
+    [
+     96.5,
+     109.2
+    ],
+    [
+     96.5,
+     113.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E267",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     109.2
+    ],
+    [
+     86.0,
+     104.9
+    ],
+    [
+     96.5,
+     104.9
+    ],
+    [
+     96.5,
+     109.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E268",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     104.9
+    ],
+    [
+     86.0,
+     100.6
+    ],
+    [
+     96.5,
+     100.6
+    ],
+    [
+     96.5,
+     104.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E269",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     100.6
+    ],
+    [
+     86.0,
+     96.3
+    ],
+    [
+     96.5,
+     96.3
+    ],
+    [
+     96.5,
+     100.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E270",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     96.3
+    ],
+    [
+     86.0,
+     92.0
+    ],
+    [
+     96.5,
+     92.0
+    ],
+    [
+     96.5,
+     96.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E271",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     92.0
+    ],
+    [
+     86.0,
+     87.8
+    ],
+    [
+     96.5,
+     87.8
+    ],
+    [
+     96.5,
+     92.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E272",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     87.8
+    ],
+    [
+     86.0,
+     83.5
+    ],
+    [
+     96.5,
+     83.5
+    ],
+    [
+     96.5,
+     87.8
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E273",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     83.5
+    ],
+    [
+     86.0,
+     79.2
+    ],
+    [
+     96.5,
+     79.2
+    ],
+    [
+     96.5,
+     83.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E274",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     79.2
+    ],
+    [
+     86.0,
+     74.9
+    ],
+    [
+     96.5,
+     74.9
+    ],
+    [
+     96.5,
+     79.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E275",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     74.9
+    ],
+    [
+     86.0,
+     70.6
+    ],
+    [
+     96.5,
+     70.6
+    ],
+    [
+     96.5,
+     74.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E276",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     70.6
+    ],
+    [
+     86.0,
+     66.3
+    ],
+    [
+     96.5,
+     66.3
+    ],
+    [
+     96.5,
+     70.6
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E277",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     66.3
+    ],
+    [
+     86.0,
+     62.0
+    ],
+    [
+     96.5,
+     62.0
+    ],
+    [
+     96.5,
+     66.3
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E278",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     62.0
+    ],
+    [
+     86.0,
+     58.5
+    ],
+    [
+     96.5,
+     58.5
+    ],
+    [
+     96.5,
+     62.0
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E279",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     50.5
+    ],
+    [
+     86.0,
+     46.2
+    ],
+    [
+     96.5,
+     46.2
+    ],
+    [
+     96.5,
+     50.5
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E280",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     46.2
+    ],
+    [
+     86.0,
+     41.9
+    ],
+    [
+     96.5,
+     41.9
+    ],
+    [
+     96.5,
+     46.2
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E281",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     41.9
+    ],
+    [
+     86.0,
+     37.7
+    ],
+    [
+     96.5,
+     37.7
+    ],
+    [
+     96.5,
+     41.9
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E282",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     37.7
+    ],
+    [
+     86.0,
+     33.4
+    ],
+    [
+     96.5,
+     33.4
+    ],
+    [
+     96.5,
+     37.7
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E283",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     33.4
+    ],
+    [
+     86.0,
+     29.1
+    ],
+    [
+     96.5,
+     29.1
+    ],
+    [
+     96.5,
+     33.4
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E284",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     29.1
+    ],
+    [
+     86.0,
+     24.8
+    ],
+    [
+     96.5,
+     24.8
+    ],
+    [
+     96.5,
+     29.1
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E285",
+   "type": "room",
+   "name": "Interview room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.0,
+     24.8
+    ],
+    [
+     86.0,
+     18.8
+    ],
+    [
+     91.2,
+     18.8
+    ],
+    [
+     91.2,
+     24.1
+    ],
+    [
+     95.5,
+     24.1
+    ],
+    [
+     96.5,
+     24.1
+    ],
+    [
+     96.5,
+     24.8
+    ]
+   ],
+   "about": "Private interviews.",
+   "status": "proposed"
+  },
+  {
+   "id": "E286",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     83.4
+    ],
+    [
+     131.6,
+     13.5
+    ],
+    [
+     86.0,
+     13.5
+    ],
+    [
+     86.0,
+     12.0
+    ],
+    [
+     84.5,
+     12.0
+    ],
+    [
+     84.5,
+     10.5
+    ],
+    [
+     134.6,
+     10.5
+    ],
+    [
+     134.6,
+     83.4
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E287",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     134.6,
+     83.4
+    ],
+    [
+     134.6,
+     203.4
+    ],
+    [
+     131.5,
+     203.4
+    ],
+    [
+     131.5,
+     202.5
+    ],
+    [
+     131.6,
+     202.5
+    ],
+    [
+     131.6,
+     83.4
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E288",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.5,
+     203.4
+    ],
+    [
+     132.9,
+     203.4
+    ],
+    [
+     134.6,
+     203.4
+    ],
+    [
+     134.6,
+     205.5
+    ],
+    [
+     13.7,
+     205.5
+    ],
+    [
+     13.7,
+     202.5
+    ],
+    [
+     131.5,
+     202.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E289",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     10.5,
+     118.5
+    ],
+    [
+     46.3,
+     118.5
+    ],
+    [
+     46.3,
+     121.5
+    ],
+    [
+     13.5,
+     121.5
+    ],
+    [
+     13.5,
+     202.5
+    ],
+    [
+     13.7,
+     202.5
+    ],
+    [
+     13.7,
+     205.5
+    ],
+    [
+     10.5,
+     205.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E290",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     83.0,
+     118.5
+    ],
+    [
+     83.0,
+     38.2
+    ],
+    [
+     86.0,
+     38.2
+    ],
+    [
+     86.0,
+     121.5
+    ],
+    [
+     46.3,
+     121.5
+    ],
+    [
+     46.3,
+     118.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E291",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     83.0,
+     38.2
+    ],
+    [
+     83.0,
+     12.0
+    ],
+    [
+     86.0,
+     12.0
+    ],
+    [
+     86.0,
+     13.5
+    ],
+    [
+     86.0,
+     38.2
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E292",
+   "type": "room",
+   "name": "Tea point",
+   "level": "L2",
+   "outline_m": [
+    [
+     77.7,
+     0.0
+    ],
+    [
+     81.4,
+     0.0
+    ],
+    [
+     81.4,
+     10.6
+    ],
+    [
+     77.7,
+     10.6
+    ]
+   ],
+   "about": "A small kitchen with a sink, fridge and drinks machine for staff on this floor.",
+   "status": "proposed"
+  },
+  {
+   "id": "E293",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "level": "L2",
+   "outline_m": [
+    [
+     81.4,
+     0.0
+    ],
+    [
+     88.1,
+     0.0
+    ],
+    [
+     88.1,
+     10.5
+    ],
+    [
+     83.0,
+     10.5
+    ],
+    [
+     83.0,
+     10.6
+    ],
+    [
+     81.4,
+     10.6
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E294",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     88.1,
+     0.0
+    ],
+    [
+     96.7,
+     0.0
+    ],
+    [
+     96.7,
+     10.5
+    ],
+    [
+     88.1,
+     10.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E295",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     96.7,
+     0.0
+    ],
+    [
+     105.2,
+     0.0
+    ],
+    [
+     105.2,
+     10.5
+    ],
+    [
+     96.7,
+     10.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E296",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     105.2,
+     0.0
+    ],
+    [
+     113.8,
+     0.0
+    ],
+    [
+     113.8,
+     10.5
+    ],
+    [
+     105.2,
+     10.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E297",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     113.8,
+     0.0
+    ],
+    [
+     122.4,
+     0.0
+    ],
+    [
+     122.4,
+     10.5
+    ],
+    [
+     113.8,
+     10.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E298",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     122.4,
+     0.0
+    ],
+    [
+     130.9,
+     0.0
+    ],
+    [
+     130.9,
+     10.5
+    ],
+    [
+     122.4,
+     10.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E299",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     130.9,
+     0.0
+    ],
+    [
+     139.5,
+     0.0
+    ],
+    [
+     139.5,
+     10.6
+    ],
+    [
+     134.6,
+     10.6
+    ],
+    [
+     134.6,
+     10.5
+    ],
+    [
+     130.9,
+     10.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E300",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     139.5,
+     10.6
+    ],
+    [
+     139.5,
+     7.6
+    ],
+    [
+     139.5,
+     0.0
+    ],
+    [
+     145.1,
+     0.0
+    ],
+    [
+     145.1,
+     13.5
+    ],
+    [
+     134.6,
+     13.5
+    ],
+    [
+     134.6,
+     10.6
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E301",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     13.5
+    ],
+    [
+     145.1,
+     22.1
+    ],
+    [
+     134.6,
+     22.1
+    ],
+    [
+     134.6,
+     13.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E302",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     22.1
+    ],
+    [
+     145.1,
+     30.6
+    ],
+    [
+     134.6,
+     30.6
+    ],
+    [
+     134.6,
+     22.1
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E303",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     30.6
+    ],
+    [
+     145.1,
+     39.2
+    ],
+    [
+     134.6,
+     39.2
+    ],
+    [
+     134.6,
+     30.6
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E304",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     39.2
+    ],
+    [
+     145.1,
+     47.8
+    ],
+    [
+     134.6,
+     47.8
+    ],
+    [
+     134.6,
+     39.2
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E305",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     47.8
+    ],
+    [
+     145.1,
+     56.3
+    ],
+    [
+     134.6,
+     56.3
+    ],
+    [
+     134.6,
+     47.8
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E306",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     56.3
+    ],
+    [
+     145.1,
+     64.9
+    ],
+    [
+     134.6,
+     64.9
+    ],
+    [
+     134.6,
+     56.3
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E307",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     64.9
+    ],
+    [
+     145.1,
+     73.5
+    ],
+    [
+     134.6,
+     73.5
+    ],
+    [
+     134.6,
+     64.9
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E308",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     73.5
+    ],
+    [
+     145.1,
+     82.1
+    ],
+    [
+     134.6,
+     82.1
+    ],
+    [
+     134.6,
+     73.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E309",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     82.1
+    ],
+    [
+     145.1,
+     90.6
+    ],
+    [
+     134.6,
+     90.6
+    ],
+    [
+     134.6,
+     82.1
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E310",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     90.6
+    ],
+    [
+     145.1,
+     99.2
+    ],
+    [
+     134.6,
+     99.2
+    ],
+    [
+     134.6,
+     90.6
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E311",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     99.2
+    ],
+    [
+     145.1,
+     107.8
+    ],
+    [
+     134.6,
+     107.8
+    ],
+    [
+     134.6,
+     99.2
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E312",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     107.8
+    ],
+    [
+     145.1,
+     116.3
+    ],
+    [
+     134.6,
+     116.3
+    ],
+    [
+     134.6,
+     107.8
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E313",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     116.3
+    ],
+    [
+     145.1,
+     124.9
+    ],
+    [
+     134.6,
+     124.9
+    ],
+    [
+     134.6,
+     116.3
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E314",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     124.9
+    ],
+    [
+     145.1,
+     133.5
+    ],
+    [
+     134.6,
+     133.5
+    ],
+    [
+     134.6,
+     124.9
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E315",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     133.5
+    ],
+    [
+     145.1,
+     142.1
+    ],
+    [
+     134.6,
+     142.1
+    ],
+    [
+     134.6,
+     133.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E316",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     142.1
+    ],
+    [
+     145.1,
+     150.6
+    ],
+    [
+     134.6,
+     150.6
+    ],
+    [
+     134.6,
+     142.1
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E317",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     150.6
+    ],
+    [
+     145.1,
+     159.2
+    ],
+    [
+     134.6,
+     159.2
+    ],
+    [
+     134.6,
+     150.6
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E318",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     159.2
+    ],
+    [
+     145.1,
+     167.8
+    ],
+    [
+     134.6,
+     167.8
+    ],
+    [
+     134.6,
+     159.2
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E319",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     167.8
+    ],
+    [
+     145.1,
+     176.3
+    ],
+    [
+     134.6,
+     176.3
+    ],
+    [
+     134.6,
+     167.8
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E320",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     176.3
+    ],
+    [
+     145.1,
+     184.9
+    ],
+    [
+     134.6,
+     184.9
+    ],
+    [
+     134.6,
+     176.3
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E321",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     184.9
+    ],
+    [
+     145.1,
+     193.5
+    ],
+    [
+     134.6,
+     193.5
+    ],
+    [
+     134.6,
+     184.9
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E322",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     193.5
+    ],
+    [
+     145.1,
+     202.1
+    ],
+    [
+     134.6,
+     202.1
+    ],
+    [
+     134.6,
+     193.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E323",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     145.1,
+     202.1
+    ],
+    [
+     145.1,
+     210.6
+    ],
+    [
+     134.5,
+     210.6
+    ],
+    [
+     134.5,
+     205.5
+    ],
+    [
+     134.6,
+     205.5
+    ],
+    [
+     134.6,
+     202.1
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E324",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     134.5,
+     210.6
+    ],
+    [
+     137.3,
+     210.6
+    ],
+    [
+     145.1,
+     210.6
+    ],
+    [
+     145.1,
+     216.0
+    ],
+    [
+     131.4,
+     216.0
+    ],
+    [
+     131.4,
+     205.5
+    ],
+    [
+     134.5,
+     205.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E325",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.4,
+     216.0
+    ],
+    [
+     122.8,
+     216.0
+    ],
+    [
+     122.8,
+     205.5
+    ],
+    [
+     131.4,
+     205.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E326",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     122.8,
+     216.0
+    ],
+    [
+     114.3,
+     216.0
+    ],
+    [
+     114.3,
+     205.5
+    ],
+    [
+     122.8,
+     205.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E327",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     114.3,
+     216.0
+    ],
+    [
+     105.7,
+     216.0
+    ],
+    [
+     105.7,
+     205.5
+    ],
+    [
+     114.3,
+     205.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E328",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     105.7,
+     216.0
+    ],
+    [
+     97.1,
+     216.0
+    ],
+    [
+     97.1,
+     205.5
+    ],
+    [
+     105.7,
+     205.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E329",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     97.1,
+     216.0
+    ],
+    [
+     88.5,
+     216.0
+    ],
+    [
+     88.5,
+     205.5
+    ],
+    [
+     97.1,
+     205.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E330",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     88.5,
+     216.0
+    ],
+    [
+     80.0,
+     216.0
+    ],
+    [
+     80.0,
+     205.5
+    ],
+    [
+     88.5,
+     205.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E331",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     80.0,
+     216.0
+    ],
+    [
+     71.4,
+     216.0
+    ],
+    [
+     71.4,
+     205.5
+    ],
+    [
+     80.0,
+     205.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E332",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     71.4,
+     216.0
+    ],
+    [
+     62.8,
+     216.0
+    ],
+    [
+     62.8,
+     205.5
+    ],
+    [
+     71.4,
+     205.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E333",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     62.8,
+     216.0
+    ],
+    [
+     54.3,
+     216.0
+    ],
+    [
+     54.3,
+     205.5
+    ],
+    [
+     62.8,
+     205.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E334",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     54.3,
+     216.0
+    ],
+    [
+     45.7,
+     216.0
+    ],
+    [
+     45.7,
+     205.5
+    ],
+    [
+     54.3,
+     205.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E335",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     45.7,
+     216.0
+    ],
+    [
+     37.1,
+     216.0
+    ],
+    [
+     37.1,
+     205.5
+    ],
+    [
+     45.7,
+     205.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E336",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     37.1,
+     216.0
+    ],
+    [
+     28.5,
+     216.0
+    ],
+    [
+     28.5,
+     205.5
+    ],
+    [
+     37.1,
+     205.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E337",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     28.5,
+     216.0
+    ],
+    [
+     20.0,
+     216.0
+    ],
+    [
+     20.0,
+     205.5
+    ],
+    [
+     28.5,
+     205.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E338",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     20.0,
+     216.0
+    ],
+    [
+     11.4,
+     216.0
+    ],
+    [
+     11.4,
+     205.5
+    ],
+    [
+     20.0,
+     205.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E339",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     11.4,
+     216.0
+    ],
+    [
+     0.0,
+     216.0
+    ],
+    [
+     0.0,
+     208.3
+    ],
+    [
+     5.5,
+     208.3
+    ],
+    [
+     10.6,
+     208.3
+    ],
+    [
+     10.6,
+     205.5
+    ],
+    [
+     11.4,
+     205.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E340",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     208.3
+    ],
+    [
+     0.0,
+     199.8
+    ],
+    [
+     10.5,
+     199.8
+    ],
+    [
+     10.5,
+     205.5
+    ],
+    [
+     10.6,
+     205.5
+    ],
+    [
+     10.6,
+     208.3
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E341",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     199.8
+    ],
+    [
+     0.0,
+     191.2
+    ],
+    [
+     10.5,
+     191.2
+    ],
+    [
+     10.5,
+     199.8
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E342",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     191.2
+    ],
+    [
+     0.0,
+     182.6
+    ],
+    [
+     10.5,
+     182.6
+    ],
+    [
+     10.5,
+     191.2
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E343",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     182.6
+    ],
+    [
+     0.0,
+     174.0
+    ],
+    [
+     10.5,
+     174.0
+    ],
+    [
+     10.5,
+     182.6
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E344",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     174.0
+    ],
+    [
+     0.0,
+     165.5
+    ],
+    [
+     10.5,
+     165.5
+    ],
+    [
+     10.5,
+     174.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E345",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     165.5
+    ],
+    [
+     0.0,
+     156.9
+    ],
+    [
+     10.5,
+     156.9
+    ],
+    [
+     10.5,
+     165.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E346",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     156.9
+    ],
+    [
+     0.0,
+     148.3
+    ],
+    [
+     10.5,
+     148.3
+    ],
+    [
+     10.5,
+     156.9
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E347",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     148.3
+    ],
+    [
+     0.0,
+     139.8
+    ],
+    [
+     10.5,
+     139.8
+    ],
+    [
+     10.5,
+     148.3
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E348",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     139.8
+    ],
+    [
+     0.0,
+     131.2
+    ],
+    [
+     10.5,
+     131.2
+    ],
+    [
+     10.5,
+     139.8
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E349",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     131.2
+    ],
+    [
+     0.0,
+     122.6
+    ],
+    [
+     10.5,
+     122.6
+    ],
+    [
+     10.5,
+     131.2
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E350",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     122.6
+    ],
+    [
+     0.0,
+     114.0
+    ],
+    [
+     10.6,
+     114.0
+    ],
+    [
+     10.6,
+     118.5
+    ],
+    [
+     10.5,
+     118.5
+    ],
+    [
+     10.5,
+     122.6
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E351",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     10.6,
+     114.0
+    ],
+    [
+     7.1,
+     114.0
+    ],
+    [
+     0.0,
+     114.0
+    ],
+    [
+     0.0,
+     108.0
+    ],
+    [
+     13.0,
+     108.0
+    ],
+    [
+     13.0,
+     118.5
+    ],
+    [
+     10.6,
+     118.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E352",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.0,
+     108.0
+    ],
+    [
+     21.6,
+     108.0
+    ],
+    [
+     21.6,
+     118.5
+    ],
+    [
+     13.0,
+     118.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E353",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     21.6,
+     108.0
+    ],
+    [
+     30.2,
+     108.0
+    ],
+    [
+     30.2,
+     118.5
+    ],
+    [
+     21.6,
+     118.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E354",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     30.2,
+     108.0
+    ],
+    [
+     38.7,
+     108.0
+    ],
+    [
+     38.7,
+     118.5
+    ],
+    [
+     30.2,
+     118.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E355",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     38.7,
+     108.0
+    ],
+    [
+     47.3,
+     108.0
+    ],
+    [
+     47.3,
+     118.5
+    ],
+    [
+     38.7,
+     118.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E356",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     47.3,
+     108.0
+    ],
+    [
+     55.9,
+     108.0
+    ],
+    [
+     55.9,
+     118.5
+    ],
+    [
+     47.3,
+     118.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E357",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     55.9,
+     108.0
+    ],
+    [
+     64.5,
+     108.0
+    ],
+    [
+     64.5,
+     118.5
+    ],
+    [
+     55.9,
+     118.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E358",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.5,
+     107.9
+    ],
+    [
+     73.0,
+     107.9
+    ],
+    [
+     73.0,
+     118.5
+    ],
+    [
+     64.5,
+     118.5
+    ],
+    [
+     64.5,
+     108.0
+    ],
+    [
+     72.5,
+     108.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E359",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     73.0,
+     109.4
+    ],
+    [
+     77.7,
+     109.4
+    ],
+    [
+     83.0,
+     109.4
+    ],
+    [
+     83.0,
+     118.5
+    ],
+    [
+     73.0,
+     118.5
+    ],
+    [
+     73.0,
+     113.2
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E360",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     83.0,
+     100.8
+    ],
+    [
+     83.0,
+     109.4
+    ],
+    [
+     73.0,
+     109.4
+    ],
+    [
+     73.0,
+     107.9
+    ],
+    [
+     72.5,
+     107.9
+    ],
+    [
+     72.5,
+     100.8
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E361",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.5,
+     100.8
+    ],
+    [
+     72.5,
+     92.3
+    ],
+    [
+     83.0,
+     92.3
+    ],
+    [
+     83.0,
+     100.8
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E362",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.5,
+     92.3
+    ],
+    [
+     72.5,
+     83.7
+    ],
+    [
+     83.0,
+     83.7
+    ],
+    [
+     83.0,
+     92.3
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E363",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.5,
+     83.7
+    ],
+    [
+     72.5,
+     75.1
+    ],
+    [
+     83.0,
+     75.1
+    ],
+    [
+     83.0,
+     83.7
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E364",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.5,
+     75.1
+    ],
+    [
+     72.5,
+     66.5
+    ],
+    [
+     83.0,
+     66.5
+    ],
+    [
+     83.0,
+     75.1
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E365",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.5,
+     66.5
+    ],
+    [
+     72.5,
+     58.0
+    ],
+    [
+     83.0,
+     58.0
+    ],
+    [
+     83.0,
+     66.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E366",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.5,
+     58.0
+    ],
+    [
+     72.5,
+     49.4
+    ],
+    [
+     83.0,
+     49.4
+    ],
+    [
+     83.0,
+     58.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E367",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.5,
+     49.4
+    ],
+    [
+     72.5,
+     40.8
+    ],
+    [
+     83.0,
+     40.8
+    ],
+    [
+     83.0,
+     49.4
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E368",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.5,
+     40.8
+    ],
+    [
+     72.5,
+     32.3
+    ],
+    [
+     83.0,
+     32.3
+    ],
+    [
+     83.0,
+     40.8
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E369",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.5,
+     32.3
+    ],
+    [
+     72.5,
+     23.7
+    ],
+    [
+     83.0,
+     23.7
+    ],
+    [
+     83.0,
+     32.3
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E370",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.5,
+     23.7
+    ],
+    [
+     72.5,
+     15.1
+    ],
+    [
+     83.0,
+     15.1
+    ],
+    [
+     83.0,
+     23.7
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E371",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.5,
+     15.1
+    ],
+    [
+     72.5,
+     5.2
+    ],
+    [
+     77.7,
+     5.2
+    ],
+    [
+     77.7,
+     10.6
+    ],
+    [
+     81.4,
+     10.6
+    ],
+    [
+     83.0,
+     10.6
+    ],
+    [
+     83.0,
+     15.1
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E372",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     99.8,
+     13.5
+    ],
+    [
+     99.8,
+     24.0
+    ],
+    [
+     96.5,
+     24.0
+    ],
+    [
+     96.5,
+     18.8
+    ],
+    [
+     91.2,
+     18.8
+    ],
+    [
+     91.2,
+     13.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E373",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     99.8,
+     13.5
+    ],
+    [
+     108.4,
+     13.5
+    ],
+    [
+     108.4,
+     24.0
+    ],
+    [
+     99.8,
+     24.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E374",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     108.4,
+     13.5
+    ],
+    [
+     117.0,
+     13.5
+    ],
+    [
+     117.0,
+     24.0
+    ],
+    [
+     108.4,
+     24.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E375",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.0,
+     13.5
+    ],
+    [
+     123.0,
+     13.5
+    ],
+    [
+     123.0,
+     18.8
+    ],
+    [
+     121.0,
+     18.8
+    ],
+    [
+     121.0,
+     23.4
+    ],
+    [
+     123.0,
+     23.4
+    ],
+    [
+     123.0,
+     24.1
+    ],
+    [
+     121.1,
+     24.1
+    ],
+    [
+     121.1,
+     24.0
+    ],
+    [
+     117.0,
+     24.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E376",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     32.0
+    ],
+    [
+     121.1,
+     32.0
+    ],
+    [
+     121.1,
+     24.1
+    ],
+    [
+     123.0,
+     24.1
+    ],
+    [
+     126.3,
+     24.1
+    ],
+    [
+     126.3,
+     23.4
+    ],
+    [
+     131.6,
+     23.4
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E377",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     32.0
+    ],
+    [
+     131.6,
+     40.6
+    ],
+    [
+     121.1,
+     40.6
+    ],
+    [
+     121.1,
+     32.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E378",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     40.6
+    ],
+    [
+     131.6,
+     49.1
+    ],
+    [
+     121.1,
+     49.1
+    ],
+    [
+     121.1,
+     40.6
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E379",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     49.1
+    ],
+    [
+     131.6,
+     57.7
+    ],
+    [
+     121.1,
+     57.7
+    ],
+    [
+     121.1,
+     49.1
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E380",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     57.7
+    ],
+    [
+     131.6,
+     66.3
+    ],
+    [
+     121.1,
+     66.3
+    ],
+    [
+     121.1,
+     57.7
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E381",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     66.3
+    ],
+    [
+     131.6,
+     74.8
+    ],
+    [
+     121.1,
+     74.8
+    ],
+    [
+     121.1,
+     66.3
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E382",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     74.8
+    ],
+    [
+     131.6,
+     86.9
+    ],
+    [
+     121.1,
+     86.9
+    ],
+    [
+     121.1,
+     74.8
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E383",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     94.9
+    ],
+    [
+     131.6,
+     103.5
+    ],
+    [
+     121.1,
+     103.5
+    ],
+    [
+     121.1,
+     94.9
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E384",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     103.5
+    ],
+    [
+     131.6,
+     112.1
+    ],
+    [
+     121.1,
+     112.1
+    ],
+    [
+     121.1,
+     103.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E385",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     112.1
+    ],
+    [
+     131.6,
+     120.7
+    ],
+    [
+     121.1,
+     120.7
+    ],
+    [
+     121.1,
+     112.1
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E386",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     120.7
+    ],
+    [
+     131.6,
+     129.2
+    ],
+    [
+     121.1,
+     129.2
+    ],
+    [
+     121.1,
+     120.7
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E387",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     129.2
+    ],
+    [
+     131.6,
+     137.8
+    ],
+    [
+     121.1,
+     137.8
+    ],
+    [
+     121.1,
+     129.2
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E388",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     137.8
+    ],
+    [
+     131.6,
+     146.4
+    ],
+    [
+     121.1,
+     146.4
+    ],
+    [
+     121.1,
+     137.8
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E389",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     146.4
+    ],
+    [
+     131.6,
+     158.5
+    ],
+    [
+     121.1,
+     158.5
+    ],
+    [
+     121.1,
+     146.4
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E390",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     166.5
+    ],
+    [
+     131.6,
+     175.0
+    ],
+    [
+     121.1,
+     175.0
+    ],
+    [
+     121.1,
+     166.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E391",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     175.0
+    ],
+    [
+     131.6,
+     183.6
+    ],
+    [
+     121.1,
+     183.6
+    ],
+    [
+     121.1,
+     175.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E392",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.6,
+     183.6
+    ],
+    [
+     131.6,
+     192.2
+    ],
+    [
+     121.0,
+     192.2
+    ],
+    [
+     121.0,
+     192.0
+    ],
+    [
+     121.1,
+     192.0
+    ],
+    [
+     121.1,
+     183.6
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E393",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     122.9,
+     192.2
+    ],
+    [
+     126.3,
+     192.2
+    ],
+    [
+     131.6,
+     192.2
+    ],
+    [
+     131.6,
+     202.5
+    ],
+    [
+     122.9,
+     202.5
+    ],
+    [
+     122.9,
+     197.2
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E394",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     114.3,
+     202.5
+    ],
+    [
+     114.3,
+     192.0
+    ],
+    [
+     121.0,
+     192.0
+    ],
+    [
+     121.0,
+     192.2
+    ],
+    [
+     122.9,
+     192.2
+    ],
+    [
+     122.9,
+     202.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E395",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     114.3,
+     202.5
+    ],
+    [
+     105.7,
+     202.5
+    ],
+    [
+     105.7,
+     192.0
+    ],
+    [
+     114.3,
+     192.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E396",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     105.7,
+     202.5
+    ],
+    [
+     93.6,
+     202.5
+    ],
+    [
+     93.6,
+     192.0
+    ],
+    [
+     105.7,
+     192.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E397",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     85.6,
+     202.5
+    ],
+    [
+     77.0,
+     202.5
+    ],
+    [
+     77.0,
+     192.0
+    ],
+    [
+     85.6,
+     192.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E398",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     77.0,
+     202.5
+    ],
+    [
+     68.5,
+     202.5
+    ],
+    [
+     68.5,
+     192.0
+    ],
+    [
+     77.0,
+     192.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E399",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     68.5,
+     202.5
+    ],
+    [
+     59.9,
+     202.5
+    ],
+    [
+     59.9,
+     192.0
+    ],
+    [
+     68.5,
+     192.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E400",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     59.9,
+     202.5
+    ],
+    [
+     51.3,
+     202.5
+    ],
+    [
+     51.3,
+     192.0
+    ],
+    [
+     59.9,
+     192.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E401",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     51.3,
+     202.5
+    ],
+    [
+     42.8,
+     202.5
+    ],
+    [
+     42.8,
+     192.0
+    ],
+    [
+     51.3,
+     192.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E402",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     42.8,
+     202.5
+    ],
+    [
+     34.2,
+     202.5
+    ],
+    [
+     34.2,
+     192.0
+    ],
+    [
+     42.8,
+     192.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E403",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     34.2,
+     202.5
+    ],
+    [
+     22.1,
+     202.5
+    ],
+    [
+     22.1,
+     197.2
+    ],
+    [
+     24.1,
+     197.2
+    ],
+    [
+     24.1,
+     192.6
+    ],
+    [
+     24.1,
+     192.0
+    ],
+    [
+     34.2,
+     192.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E404",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.0,
+     192.0
+    ],
+    [
+     24.1,
+     192.0
+    ],
+    [
+     24.1,
+     192.6
+    ],
+    [
+     22.1,
+     192.6
+    ],
+    [
+     22.1,
+     191.9
+    ],
+    [
+     18.8,
+     191.9
+    ],
+    [
+     18.8,
+     192.6
+    ],
+    [
+     13.5,
+     192.6
+    ],
+    [
+     13.5,
+     184.0
+    ],
+    [
+     24.0,
+     184.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E405",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     184.0
+    ],
+    [
+     13.5,
+     175.4
+    ],
+    [
+     24.0,
+     175.4
+    ],
+    [
+     24.0,
+     184.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E406",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     175.4
+    ],
+    [
+     13.5,
+     166.9
+    ],
+    [
+     24.0,
+     166.9
+    ],
+    [
+     24.0,
+     175.4
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E407",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     166.9
+    ],
+    [
+     13.5,
+     158.3
+    ],
+    [
+     24.0,
+     158.3
+    ],
+    [
+     24.0,
+     166.9
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E408",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     158.3
+    ],
+    [
+     13.5,
+     149.7
+    ],
+    [
+     24.0,
+     149.7
+    ],
+    [
+     24.0,
+     158.3
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E409",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     149.7
+    ],
+    [
+     13.5,
+     141.2
+    ],
+    [
+     24.0,
+     141.2
+    ],
+    [
+     24.0,
+     149.7
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E410",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     141.2
+    ],
+    [
+     13.5,
+     129.1
+    ],
+    [
+     19.1,
+     129.1
+    ],
+    [
+     18.8,
+     129.4
+    ],
+    [
+     18.8,
+     132.0
+    ],
+    [
+     24.0,
+     132.0
+    ],
+    [
+     24.0,
+     141.2
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E411",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.4,
+     121.5
+    ],
+    [
+     33.0,
+     121.5
+    ],
+    [
+     33.0,
+     132.0
+    ],
+    [
+     24.4,
+     132.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E412",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     33.0,
+     121.5
+    ],
+    [
+     41.6,
+     121.5
+    ],
+    [
+     41.6,
+     132.0
+    ],
+    [
+     33.0,
+     132.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E413",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     41.6,
+     121.5
+    ],
+    [
+     50.2,
+     121.5
+    ],
+    [
+     50.2,
+     132.0
+    ],
+    [
+     41.6,
+     132.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E414",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     50.2,
+     121.5
+    ],
+    [
+     58.7,
+     121.5
+    ],
+    [
+     58.7,
+     132.0
+    ],
+    [
+     50.2,
+     132.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E415",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     58.7,
+     121.5
+    ],
+    [
+     67.3,
+     121.5
+    ],
+    [
+     67.3,
+     132.0
+    ],
+    [
+     58.7,
+     132.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E416",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     67.3,
+     121.5
+    ],
+    [
+     75.9,
+     121.5
+    ],
+    [
+     75.9,
+     132.0
+    ],
+    [
+     67.3,
+     132.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E417",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     85.9,
+     126.7
+    ],
+    [
+     88.0,
+     126.7
+    ],
+    [
+     88.0,
+     132.0
+    ],
+    [
+     75.9,
+     132.0
+    ],
+    [
+     75.9,
+     121.5
+    ],
+    [
+     85.9,
+     121.5
+    ],
+    [
+     85.9,
+     122.0
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E418",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     86.0,
+     113.5
+    ],
+    [
+     96.5,
+     113.5
+    ],
+    [
+     96.5,
+     122.0
+    ],
+    [
+     91.2,
+     122.0
+    ],
+    [
+     91.2,
+     121.4
+    ],
+    [
+     88.0,
+     121.4
+    ],
+    [
+     88.0,
+     122.0
+    ],
+    [
+     85.9,
+     122.0
+    ],
+    [
+     85.9,
+     121.5
+    ],
+    [
+     86.0,
+     121.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E419",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     86.0,
+     113.5
+    ],
+    [
+     86.0,
+     104.9
+    ],
+    [
+     96.5,
+     104.9
+    ],
+    [
+     96.5,
+     113.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E420",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     86.0,
+     104.9
+    ],
+    [
+     86.0,
+     96.3
+    ],
+    [
+     96.5,
+     96.3
+    ],
+    [
+     96.5,
+     104.9
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E421",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     86.0,
+     96.3
+    ],
+    [
+     86.0,
+     87.8
+    ],
+    [
+     96.5,
+     87.8
+    ],
+    [
+     96.5,
+     96.3
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E422",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     86.0,
+     87.8
+    ],
+    [
+     86.0,
+     79.2
+    ],
+    [
+     96.5,
+     79.2
+    ],
+    [
+     96.5,
+     87.8
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E423",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     86.0,
+     79.2
+    ],
+    [
+     86.0,
+     70.6
+    ],
+    [
+     96.5,
+     70.6
+    ],
+    [
+     96.5,
+     79.2
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E424",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     86.0,
+     70.6
+    ],
+    [
+     86.0,
+     58.5
+    ],
+    [
+     96.5,
+     58.5
+    ],
+    [
+     96.5,
+     70.6
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E425",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     86.0,
+     50.5
+    ],
+    [
+     86.0,
+     41.9
+    ],
+    [
+     96.5,
+     41.9
+    ],
+    [
+     96.5,
+     50.5
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E426",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     86.0,
+     41.9
+    ],
+    [
+     86.0,
+     33.4
+    ],
+    [
+     96.5,
+     33.4
+    ],
+    [
+     96.5,
+     41.9
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E427",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     86.0,
+     33.4
+    ],
+    [
+     86.0,
+     24.8
+    ],
+    [
+     96.5,
+     24.8
+    ],
+    [
+     96.5,
+     33.4
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E428",
+   "type": "room",
+   "name": "Office",
+   "level": "L2",
+   "outline_m": [
+    [
+     86.0,
+     24.8
+    ],
+    [
+     86.0,
+     18.8
+    ],
+    [
+     96.5,
+     18.8
+    ],
+    [
+     96.5,
+     24.0
+    ],
+    [
+     96.5,
+     24.8
+    ]
+   ],
+   "about": "City staff.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

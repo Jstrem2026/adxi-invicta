@@ -1,0 +1,131 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-air-plant-P2-13",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  382.2,
+  239.9
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground",
+   "z_m": 0.0,
+   "height_m": 4.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Stacking area",
+   "level": "L1",
+   "outline_m": [
+    [
+     254.8,
+     239.9
+    ],
+    [
+     0.0,
+     239.9
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     254.8,
+     0.0
+    ]
+   ],
+   "about": "Open ground where spare gas tanks are stacked in marked rows.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Yard office",
+   "level": "L1",
+   "outline_m": [
+    [
+     44.0,
+     134.5
+    ],
+    [
+     44.0,
+     126.5
+    ],
+    [
+     56.0,
+     126.5
+    ],
+    [
+     56.0,
+     134.5
+    ]
+   ],
+   "about": "The yard foreman's hut.",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Crane lane",
+   "level": "L1",
+   "outline_m": [
+    [
+     318.5,
+     239.9
+    ],
+    [
+     254.8,
+     239.9
+    ],
+    [
+     254.8,
+     0.0
+    ],
+    [
+     318.5,
+     0.0
+    ]
+   ],
+   "about": "A lane for mobile cranes and heavy-lift drones.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Access lane",
+   "level": "L1",
+   "outline_m": [
+    [
+     382.2,
+     239.9
+    ],
+    [
+     318.5,
+     239.9
+    ],
+    [
+     318.5,
+     0.0
+    ],
+    [
+     382.2,
+     0.0
+    ]
+   ],
+   "about": "The lane in from the street.",
+   "outdoor": true,
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

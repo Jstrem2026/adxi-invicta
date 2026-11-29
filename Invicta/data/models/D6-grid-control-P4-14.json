@@ -1,0 +1,9610 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-grid-control-P4-14",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  690.0,
+  640.0
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground floor",
+   "z_m": 0.0,
+   "height_m": 4.8,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Office floor 1",
+   "z_m": 4.8,
+   "height_m": 4.2,
+   "status": "proposed"
+  },
+  {
+   "id": "L3",
+   "name": "Level 3 · Office floor 2",
+   "z_m": 9.0,
+   "height_m": 4.2,
+   "status": "proposed"
+  },
+  {
+   "id": "L4",
+   "name": "Level 4 · Office floor 3",
+   "z_m": 13.2,
+   "height_m": 4.2,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Light court",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     24.0
+    ],
+    [
+     666.0,
+     24.0
+    ],
+    [
+     666.0,
+     168.0
+    ],
+    [
+     321.0,
+     168.0
+    ],
+    [
+     321.0,
+     472.0
+    ],
+    [
+     666.0,
+     472.0
+    ],
+    [
+     666.0,
+     616.0
+    ],
+    [
+     24.0,
+     616.0
+    ]
+   ],
+   "about": "An open court in the middle of the block that brings light and air to the inner rooms.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.0,
+     10.5
+    ],
+    [
+     132.0,
+     13.5
+    ],
+    [
+     13.6,
+     13.5
+    ],
+    [
+     13.6,
+     12.0
+    ],
+    [
+     12.0,
+     12.0
+    ],
+    [
+     12.0,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.0,
+     10.5
+    ],
+    [
+     252.0,
+     10.5
+    ],
+    [
+     252.0,
+     13.5
+    ],
+    [
+     132.0,
+     13.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     252.0,
+     10.5
+    ],
+    [
+     372.0,
+     10.5
+    ],
+    [
+     372.0,
+     13.5
+    ],
+    [
+     252.0,
+     13.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     372.0,
+     10.5
+    ],
+    [
+     492.0,
+     10.5
+    ],
+    [
+     492.0,
+     13.5
+    ],
+    [
+     372.0,
+     13.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     492.0,
+     10.5
+    ],
+    [
+     612.0,
+     10.5
+    ],
+    [
+     612.0,
+     13.5
+    ],
+    [
+     492.0,
+     13.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     679.5,
+     10.5
+    ],
+    [
+     679.5,
+     66.0
+    ],
+    [
+     676.5,
+     66.0
+    ],
+    [
+     676.5,
+     13.5
+    ],
+    [
+     612.0,
+     13.5
+    ],
+    [
+     612.0,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     679.5,
+     181.5
+    ],
+    [
+     672.0,
+     181.5
+    ],
+    [
+     672.0,
+     178.5
+    ],
+    [
+     676.5,
+     178.5
+    ],
+    [
+     676.5,
+     66.0
+    ],
+    [
+     679.5,
+     66.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     672.0,
+     181.5
+    ],
+    [
+     552.0,
+     181.5
+    ],
+    [
+     552.0,
+     178.5
+    ],
+    [
+     672.0,
+     178.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     552.0,
+     181.5
+    ],
+    [
+     432.0,
+     181.5
+    ],
+    [
+     432.0,
+     178.5
+    ],
+    [
+     552.0,
+     178.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     334.5,
+     181.5
+    ],
+    [
+     334.5,
+     201.0
+    ],
+    [
+     331.5,
+     201.0
+    ],
+    [
+     331.5,
+     178.5
+    ],
+    [
+     432.0,
+     178.5
+    ],
+    [
+     432.0,
+     181.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     334.5,
+     201.0
+    ],
+    [
+     334.5,
+     321.0
+    ],
+    [
+     331.5,
+     321.0
+    ],
+    [
+     331.5,
+     201.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     334.5,
+     321.0
+    ],
+    [
+     334.5,
+     441.0
+    ],
+    [
+     331.5,
+     441.0
+    ],
+    [
+     331.5,
+     321.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     334.5,
+     458.5
+    ],
+    [
+     434.0,
+     458.5
+    ],
+    [
+     434.0,
+     461.5
+    ],
+    [
+     331.5,
+     461.5
+    ],
+    [
+     331.5,
+     441.0
+    ],
+    [
+     334.5,
+     441.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     434.0,
+     458.5
+    ],
+    [
+     554.0,
+     458.5
+    ],
+    [
+     554.0,
+     461.5
+    ],
+    [
+     434.0,
+     461.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     554.0,
+     458.5
+    ],
+    [
+     674.0,
+     458.5
+    ],
+    [
+     674.0,
+     461.5
+    ],
+    [
+     554.0,
+     461.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     679.5,
+     458.5
+    ],
+    [
+     679.5,
+     576.0
+    ],
+    [
+     676.5,
+     576.0
+    ],
+    [
+     676.5,
+     461.5
+    ],
+    [
+     674.0,
+     461.5
+    ],
+    [
+     674.0,
+     458.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     679.5,
+     629.5
+    ],
+    [
+     610.0,
+     629.5
+    ],
+    [
+     610.0,
+     626.5
+    ],
+    [
+     676.5,
+     626.5
+    ],
+    [
+     676.5,
+     576.0
+    ],
+    [
+     679.5,
+     576.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     610.0,
+     629.5
+    ],
+    [
+     490.0,
+     629.5
+    ],
+    [
+     490.0,
+     626.5
+    ],
+    [
+     610.0,
+     626.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     490.0,
+     629.5
+    ],
+    [
+     370.0,
+     629.5
+    ],
+    [
+     370.0,
+     626.5
+    ],
+    [
+     490.0,
+     626.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     370.0,
+     629.5
+    ],
+    [
+     250.0,
+     629.5
+    ],
+    [
+     250.0,
+     626.5
+    ],
+    [
+     370.0,
+     626.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     250.0,
+     629.5
+    ],
+    [
+     130.0,
+     629.5
+    ],
+    [
+     130.0,
+     626.5
+    ],
+    [
+     250.0,
+     626.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     629.5
+    ],
+    [
+     10.5,
+     626.0
+    ],
+    [
+     13.5,
+     626.0
+    ],
+    [
+     13.5,
+     626.5
+    ],
+    [
+     130.0,
+     626.5
+    ],
+    [
+     130.0,
+     629.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     626.0
+    ],
+    [
+     10.5,
+     506.0
+    ],
+    [
+     13.5,
+     506.0
+    ],
+    [
+     13.5,
+     626.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     506.0
+    ],
+    [
+     10.5,
+     386.0
+    ],
+    [
+     13.5,
+     386.0
+    ],
+    [
+     13.5,
+     506.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     386.0
+    ],
+    [
+     10.5,
+     266.0
+    ],
+    [
+     13.5,
+     266.0
+    ],
+    [
+     13.5,
+     386.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     266.0
+    ],
+    [
+     10.5,
+     146.0
+    ],
+    [
+     13.5,
+     146.0
+    ],
+    [
+     13.5,
+     266.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     146.0
+    ],
+    [
+     10.5,
+     26.0
+    ],
+    [
+     13.5,
+     26.0
+    ],
+    [
+     13.5,
+     146.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     26.0
+    ],
+    [
+     10.5,
+     12.0
+    ],
+    [
+     13.6,
+     12.0
+    ],
+    [
+     13.6,
+     13.5
+    ],
+    [
+     13.5,
+     13.5
+    ],
+    [
+     13.5,
+     26.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     49.5,
+     13.5
+    ],
+    [
+     57.5,
+     13.5
+    ],
+    [
+     57.5,
+     24.0
+    ],
+    [
+     49.5,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     119.1,
+     13.5
+    ],
+    [
+     127.1,
+     13.5
+    ],
+    [
+     127.1,
+     24.0
+    ],
+    [
+     119.1,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     188.7,
+     13.5
+    ],
+    [
+     196.7,
+     13.5
+    ],
+    [
+     196.7,
+     24.0
+    ],
+    [
+     188.7,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     258.2,
+     13.5
+    ],
+    [
+     266.2,
+     13.5
+    ],
+    [
+     266.2,
+     24.0
+    ],
+    [
+     258.2,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     327.8,
+     13.5
+    ],
+    [
+     335.8,
+     13.5
+    ],
+    [
+     335.8,
+     24.0
+    ],
+    [
+     327.8,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     397.4,
+     13.5
+    ],
+    [
+     405.4,
+     13.5
+    ],
+    [
+     405.4,
+     24.0
+    ],
+    [
+     397.4,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     466.9,
+     13.5
+    ],
+    [
+     474.9,
+     13.5
+    ],
+    [
+     474.9,
+     24.0
+    ],
+    [
+     466.9,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     536.5,
+     13.5
+    ],
+    [
+     544.5,
+     13.5
+    ],
+    [
+     544.5,
+     24.0
+    ],
+    [
+     536.5,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     606.1,
+     13.5
+    ],
+    [
+     614.1,
+     13.5
+    ],
+    [
+     614.1,
+     24.0
+    ],
+    [
+     606.1,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     676.5,
+     23.1
+    ],
+    [
+     676.5,
+     31.1
+    ],
+    [
+     666.0,
+     31.1
+    ],
+    [
+     666.0,
+     24.0
+    ],
+    [
+     665.9,
+     24.0
+    ],
+    [
+     665.9,
+     23.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     676.5,
+     92.7
+    ],
+    [
+     676.5,
+     100.7
+    ],
+    [
+     666.0,
+     100.7
+    ],
+    [
+     666.0,
+     92.7
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     676.5,
+     162.3
+    ],
+    [
+     676.5,
+     170.3
+    ],
+    [
+     665.9,
+     170.3
+    ],
+    [
+     665.9,
+     168.0
+    ],
+    [
+     666.0,
+     168.0
+    ],
+    [
+     666.0,
+     162.3
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     612.7,
+     178.5
+    ],
+    [
+     604.7,
+     178.5
+    ],
+    [
+     604.7,
+     168.0
+    ],
+    [
+     612.7,
+     168.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     543.1,
+     178.5
+    ],
+    [
+     535.1,
+     178.5
+    ],
+    [
+     535.1,
+     168.0
+    ],
+    [
+     543.1,
+     168.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     473.6,
+     178.5
+    ],
+    [
+     465.6,
+     178.5
+    ],
+    [
+     465.6,
+     168.0
+    ],
+    [
+     473.6,
+     168.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     404.0,
+     178.5
+    ],
+    [
+     396.0,
+     178.5
+    ],
+    [
+     396.0,
+     168.0
+    ],
+    [
+     404.0,
+     168.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     331.5,
+     178.5
+    ],
+    [
+     326.4,
+     178.5
+    ],
+    [
+     326.4,
+     168.0
+    ],
+    [
+     334.4,
+     168.0
+    ],
+    [
+     334.4,
+     178.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     331.5,
+     234.6
+    ],
+    [
+     331.5,
+     242.6
+    ],
+    [
+     321.0,
+     242.6
+    ],
+    [
+     321.0,
+     234.6
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     331.5,
+     304.2
+    ],
+    [
+     331.5,
+     312.2
+    ],
+    [
+     321.0,
+     312.2
+    ],
+    [
+     321.0,
+     304.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     331.5,
+     373.8
+    ],
+    [
+     331.5,
+     381.8
+    ],
+    [
+     321.0,
+     381.8
+    ],
+    [
+     321.0,
+     373.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     331.5,
+     443.3
+    ],
+    [
+     331.5,
+     451.3
+    ],
+    [
+     321.0,
+     451.3
+    ],
+    [
+     321.0,
+     443.3
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     372.4,
+     461.5
+    ],
+    [
+     380.4,
+     461.5
+    ],
+    [
+     380.4,
+     472.0
+    ],
+    [
+     372.4,
+     472.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E052",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     442.0,
+     461.5
+    ],
+    [
+     450.0,
+     461.5
+    ],
+    [
+     450.0,
+     472.0
+    ],
+    [
+     442.0,
+     472.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     511.5,
+     461.5
+    ],
+    [
+     519.5,
+     461.5
+    ],
+    [
+     519.5,
+     472.0
+    ],
+    [
+     511.5,
+     472.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     581.1,
+     461.5
+    ],
+    [
+     589.1,
+     461.5
+    ],
+    [
+     589.1,
+     472.0
+    ],
+    [
+     581.1,
+     472.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     650.7,
+     461.5
+    ],
+    [
+     658.7,
+     461.5
+    ],
+    [
+     658.7,
+     472.0
+    ],
+    [
+     650.7,
+     472.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     676.5,
+     515.7
+    ],
+    [
+     676.5,
+     523.7
+    ],
+    [
+     666.0,
+     523.7
+    ],
+    [
+     666.0,
+     515.7
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     676.5,
+     585.3
+    ],
+    [
+     676.5,
+     593.3
+    ],
+    [
+     666.0,
+     593.3
+    ],
+    [
+     666.0,
+     585.3
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E058",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     637.6,
+     626.5
+    ],
+    [
+     629.6,
+     626.5
+    ],
+    [
+     629.6,
+     616.0
+    ],
+    [
+     637.6,
+     616.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E059",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     568.1,
+     626.5
+    ],
+    [
+     560.1,
+     626.5
+    ],
+    [
+     560.1,
+     616.0
+    ],
+    [
+     568.1,
+     616.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E060",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     498.5,
+     626.5
+    ],
+    [
+     490.5,
+     626.5
+    ],
+    [
+     490.5,
+     616.0
+    ],
+    [
+     498.5,
+     616.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E061",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     428.9,
+     626.5
+    ],
+    [
+     420.9,
+     626.5
+    ],
+    [
+     420.9,
+     616.0
+    ],
+    [
+     428.9,
+     616.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E062",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     359.4,
+     626.5
+    ],
+    [
+     351.4,
+     626.5
+    ],
+    [
+     351.4,
+     616.0
+    ],
+    [
+     359.4,
+     616.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E063",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     289.8,
+     626.5
+    ],
+    [
+     281.8,
+     626.5
+    ],
+    [
+     281.8,
+     616.0
+    ],
+    [
+     289.8,
+     616.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E064",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     220.2,
+     626.5
+    ],
+    [
+     212.2,
+     626.5
+    ],
+    [
+     212.2,
+     616.0
+    ],
+    [
+     220.2,
+     616.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E065",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     150.7,
+     626.5
+    ],
+    [
+     142.7,
+     626.5
+    ],
+    [
+     142.7,
+     616.0
+    ],
+    [
+     150.7,
+     616.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E066",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     81.1,
+     626.5
+    ],
+    [
+     73.1,
+     626.5
+    ],
+    [
+     73.1,
+     616.0
+    ],
+    [
+     81.1,
+     616.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E067",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     614.1
+    ],
+    [
+     13.5,
+     606.1
+    ],
+    [
+     24.0,
+     606.1
+    ],
+    [
+     24.0,
+     614.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E068",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     544.5
+    ],
+    [
+     13.5,
+     536.5
+    ],
+    [
+     24.0,
+     536.5
+    ],
+    [
+     24.0,
+     544.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E069",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     474.9
+    ],
+    [
+     13.5,
+     466.9
+    ],
+    [
+     24.0,
+     466.9
+    ],
+    [
+     24.0,
+     474.9
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E070",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     405.4
+    ],
+    [
+     13.5,
+     397.4
+    ],
+    [
+     24.0,
+     397.4
+    ],
+    [
+     24.0,
+     405.4
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E071",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     335.8
+    ],
+    [
+     13.5,
+     327.8
+    ],
+    [
+     24.0,
+     327.8
+    ],
+    [
+     24.0,
+     335.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E072",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     266.2
+    ],
+    [
+     13.5,
+     258.2
+    ],
+    [
+     24.0,
+     258.2
+    ],
+    [
+     24.0,
+     266.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E073",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     196.7
+    ],
+    [
+     13.5,
+     188.7
+    ],
+    [
+     24.0,
+     188.7
+    ],
+    [
+     24.0,
+     196.7
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E074",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     127.1
+    ],
+    [
+     13.5,
+     119.1
+    ],
+    [
+     24.0,
+     119.1
+    ],
+    [
+     24.0,
+     127.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E075",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     57.5
+    ],
+    [
+     13.5,
+     49.5
+    ],
+    [
+     24.0,
+     49.5
+    ],
+    [
+     24.0,
+     57.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E076",
+   "type": "room",
+   "name": "Reception",
+   "level": "L1",
+   "outline_m": [
+    [
+     5.2,
+     0.0
+    ],
+    [
+     20.5,
+     0.0
+    ],
+    [
+     20.5,
+     10.5
+    ],
+    [
+     10.5,
+     10.5
+    ],
+    [
+     10.5,
+     10.6
+    ],
+    [
+     5.2,
+     10.6
+    ]
+   ],
+   "about": "The front desk where visitors sign in, get a pass and are met.",
+   "status": "proposed"
+  },
+  {
+   "id": "E077",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     20.5,
+     0.0
+    ],
+    [
+     26.2,
+     0.0
+    ],
+    [
+     26.2,
+     10.5
+    ],
+    [
+     20.5,
+     10.5
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E078",
+   "type": "room",
+   "name": "Meeting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     26.2,
+     0.0
+    ],
+    [
+     30.0,
+     0.0
+    ],
+    [
+     30.0,
+     10.5
+    ],
+    [
+     26.2,
+     10.5
+    ]
+   ],
+   "about": "Bookable meeting room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E079",
+   "type": "room",
+   "name": "Meeting room",
+   "level": "L1",
+   "outline_m": [
+    [
+     30.0,
+     0.0
+    ],
+    [
+     33.8,
+     0.0
+    ],
+    [
+     33.8,
+     10.5
+    ],
+    [
+     30.0,
+     10.5
+    ]
+   ],
+   "about": "Bookable meeting room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E080",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     33.8,
+     0.0
+    ],
+    [
+     91.0,
+     0.0
+    ],
+    [
+     91.0,
+     10.5
+    ],
+    [
+     33.8,
+     10.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E081",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     91.0,
+     0.0
+    ],
+    [
+     148.1,
+     0.0
+    ],
+    [
+     148.1,
+     10.5
+    ],
+    [
+     91.0,
+     10.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E082",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     148.1,
+     0.0
+    ],
+    [
+     205.2,
+     0.0
+    ],
+    [
+     205.2,
+     10.5
+    ],
+    [
+     148.1,
+     10.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E083",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     205.2,
+     0.0
+    ],
+    [
+     262.4,
+     0.0
+    ],
+    [
+     262.4,
+     10.5
+    ],
+    [
+     205.2,
+     10.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E084",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     262.4,
+     0.0
+    ],
+    [
+     319.5,
+     0.0
+    ],
+    [
+     319.5,
+     10.5
+    ],
+    [
+     262.4,
+     10.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E085",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     319.5,
+     0.0
+    ],
+    [
+     376.7,
+     0.0
+    ],
+    [
+     376.7,
+     10.5
+    ],
+    [
+     319.5,
+     10.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E086",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     376.7,
+     0.0
+    ],
+    [
+     433.8,
+     0.0
+    ],
+    [
+     433.8,
+     10.5
+    ],
+    [
+     376.7,
+     10.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E087",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     433.8,
+     0.0
+    ],
+    [
+     491.0,
+     0.0
+    ],
+    [
+     491.0,
+     10.5
+    ],
+    [
+     433.8,
+     10.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E088",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     491.0,
+     0.0
+    ],
+    [
+     548.1,
+     0.0
+    ],
+    [
+     548.1,
+     10.5
+    ],
+    [
+     491.0,
+     10.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E089",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     548.1,
+     0.0
+    ],
+    [
+     605.3,
+     0.0
+    ],
+    [
+     605.3,
+     10.5
+    ],
+    [
+     548.1,
+     10.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E090",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     605.3,
+     0.0
+    ],
+    [
+     662.4,
+     0.0
+    ],
+    [
+     662.4,
+     10.5
+    ],
+    [
+     605.3,
+     10.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E091",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     690.0,
+     0.0
+    ],
+    [
+     690.0,
+     40.0
+    ],
+    [
+     679.5,
+     40.0
+    ],
+    [
+     679.5,
+     10.5
+    ],
+    [
+     662.4,
+     10.5
+    ],
+    [
+     662.4,
+     0.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E092",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     690.0,
+     40.0
+    ],
+    [
+     690.0,
+     97.2
+    ],
+    [
+     679.5,
+     97.2
+    ],
+    [
+     679.5,
+     40.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E093",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     690.0,
+     97.2
+    ],
+    [
+     690.0,
+     154.3
+    ],
+    [
+     679.5,
+     154.3
+    ],
+    [
+     679.5,
+     97.2
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E094",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     690.0,
+     192.0
+    ],
+    [
+     660.0,
+     192.0
+    ],
+    [
+     660.0,
+     181.5
+    ],
+    [
+     679.5,
+     181.5
+    ],
+    [
+     679.5,
+     154.3
+    ],
+    [
+     690.0,
+     154.3
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E095",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     660.0,
+     192.0
+    ],
+    [
+     602.9,
+     192.0
+    ],
+    [
+     602.9,
+     181.5
+    ],
+    [
+     660.0,
+     181.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E096",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     602.9,
+     192.0
+    ],
+    [
+     545.7,
+     192.0
+    ],
+    [
+     545.7,
+     181.5
+    ],
+    [
+     602.9,
+     181.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E097",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     545.7,
+     192.0
+    ],
+    [
+     488.6,
+     192.0
+    ],
+    [
+     488.6,
+     181.5
+    ],
+    [
+     545.7,
+     181.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E098",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     488.6,
+     192.0
+    ],
+    [
+     431.5,
+     192.0
+    ],
+    [
+     431.5,
+     181.5
+    ],
+    [
+     488.6,
+     181.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E099",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     431.5,
+     192.0
+    ],
+    [
+     374.3,
+     192.0
+    ],
+    [
+     374.3,
+     181.5
+    ],
+    [
+     431.5,
+     181.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E100",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     345.0,
+     192.0
+    ],
+    [
+     345.0,
+     209.3
+    ],
+    [
+     334.5,
+     209.3
+    ],
+    [
+     334.5,
+     181.5
+    ],
+    [
+     374.3,
+     181.5
+    ],
+    [
+     374.3,
+     192.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E101",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     345.0,
+     209.3
+    ],
+    [
+     345.0,
+     266.5
+    ],
+    [
+     334.5,
+     266.5
+    ],
+    [
+     334.5,
+     209.3
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E102",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     345.0,
+     266.5
+    ],
+    [
+     345.0,
+     323.6
+    ],
+    [
+     334.5,
+     323.6
+    ],
+    [
+     334.5,
+     266.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E103",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     345.0,
+     323.6
+    ],
+    [
+     345.0,
+     380.8
+    ],
+    [
+     334.5,
+     380.8
+    ],
+    [
+     334.5,
+     323.6
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E104",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     345.0,
+     380.8
+    ],
+    [
+     345.0,
+     437.9
+    ],
+    [
+     334.5,
+     437.9
+    ],
+    [
+     334.5,
+     380.8
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E105",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     345.0,
+     448.0
+    ],
+    [
+     381.5,
+     448.0
+    ],
+    [
+     381.5,
+     458.5
+    ],
+    [
+     334.5,
+     458.5
+    ],
+    [
+     334.5,
+     437.9
+    ],
+    [
+     345.0,
+     437.9
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E106",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     381.5,
+     448.0
+    ],
+    [
+     438.7,
+     448.0
+    ],
+    [
+     438.7,
+     458.5
+    ],
+    [
+     381.5,
+     458.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E107",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     438.7,
+     448.0
+    ],
+    [
+     495.8,
+     448.0
+    ],
+    [
+     495.8,
+     458.5
+    ],
+    [
+     438.7,
+     458.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E108",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     495.8,
+     448.0
+    ],
+    [
+     553.0,
+     448.0
+    ],
+    [
+     553.0,
+     458.5
+    ],
+    [
+     495.8,
+     458.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E109",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     553.0,
+     448.0
+    ],
+    [
+     610.1,
+     448.0
+    ],
+    [
+     610.1,
+     458.5
+    ],
+    [
+     553.0,
+     458.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E110",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     610.1,
+     448.0
+    ],
+    [
+     667.3,
+     448.0
+    ],
+    [
+     667.3,
+     458.5
+    ],
+    [
+     610.1,
+     458.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E111",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     690.0,
+     448.0
+    ],
+    [
+     690.0,
+     492.9
+    ],
+    [
+     679.5,
+     492.9
+    ],
+    [
+     679.5,
+     458.5
+    ],
+    [
+     667.3,
+     458.5
+    ],
+    [
+     667.3,
+     448.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E112",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     690.0,
+     492.9
+    ],
+    [
+     690.0,
+     550.0
+    ],
+    [
+     679.5,
+     550.0
+    ],
+    [
+     679.5,
+     492.9
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E113",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     690.0,
+     550.0
+    ],
+    [
+     690.0,
+     607.2
+    ],
+    [
+     679.5,
+     607.2
+    ],
+    [
+     679.5,
+     550.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E114",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     690.0,
+     640.0
+    ],
+    [
+     655.2,
+     640.0
+    ],
+    [
+     655.2,
+     629.5
+    ],
+    [
+     679.5,
+     629.5
+    ],
+    [
+     679.5,
+     607.2
+    ],
+    [
+     690.0,
+     607.2
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E115",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     655.2,
+     640.0
+    ],
+    [
+     598.0,
+     640.0
+    ],
+    [
+     598.0,
+     629.5
+    ],
+    [
+     655.2,
+     629.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E116",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     598.0,
+     640.0
+    ],
+    [
+     540.9,
+     640.0
+    ],
+    [
+     540.9,
+     629.5
+    ],
+    [
+     598.0,
+     629.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E117",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     540.9,
+     640.0
+    ],
+    [
+     483.7,
+     640.0
+    ],
+    [
+     483.7,
+     629.5
+    ],
+    [
+     540.9,
+     629.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E118",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     483.7,
+     640.0
+    ],
+    [
+     426.6,
+     640.0
+    ],
+    [
+     426.6,
+     629.5
+    ],
+    [
+     483.7,
+     629.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E119",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     426.6,
+     640.0
+    ],
+    [
+     369.5,
+     640.0
+    ],
+    [
+     369.5,
+     629.5
+    ],
+    [
+     426.6,
+     629.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E120",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     369.5,
+     640.0
+    ],
+    [
+     312.3,
+     640.0
+    ],
+    [
+     312.3,
+     629.5
+    ],
+    [
+     369.5,
+     629.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E121",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     312.3,
+     640.0
+    ],
+    [
+     255.2,
+     640.0
+    ],
+    [
+     255.2,
+     629.5
+    ],
+    [
+     312.3,
+     629.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E122",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     255.2,
+     640.0
+    ],
+    [
+     198.0,
+     640.0
+    ],
+    [
+     198.0,
+     629.5
+    ],
+    [
+     255.2,
+     629.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E123",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     198.0,
+     640.0
+    ],
+    [
+     140.9,
+     640.0
+    ],
+    [
+     140.9,
+     629.5
+    ],
+    [
+     198.0,
+     629.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E124",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     140.9,
+     640.0
+    ],
+    [
+     83.7,
+     640.0
+    ],
+    [
+     83.7,
+     629.5
+    ],
+    [
+     140.9,
+     629.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E125",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     83.7,
+     640.0
+    ],
+    [
+     26.6,
+     640.0
+    ],
+    [
+     26.6,
+     629.5
+    ],
+    [
+     83.7,
+     629.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E126",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     640.0
+    ],
+    [
+     0.0,
+     599.0
+    ],
+    [
+     10.5,
+     599.0
+    ],
+    [
+     10.5,
+     629.5
+    ],
+    [
+     26.6,
+     629.5
+    ],
+    [
+     26.6,
+     640.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E127",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     599.0
+    ],
+    [
+     0.0,
+     541.8
+    ],
+    [
+     10.5,
+     541.8
+    ],
+    [
+     10.5,
+     599.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E128",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     541.8
+    ],
+    [
+     0.0,
+     484.7
+    ],
+    [
+     10.5,
+     484.7
+    ],
+    [
+     10.5,
+     541.8
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E129",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     484.7
+    ],
+    [
+     0.0,
+     427.5
+    ],
+    [
+     10.5,
+     427.5
+    ],
+    [
+     10.5,
+     484.7
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E130",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     427.5
+    ],
+    [
+     0.0,
+     370.4
+    ],
+    [
+     10.5,
+     370.4
+    ],
+    [
+     10.5,
+     427.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E131",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     370.4
+    ],
+    [
+     0.0,
+     313.2
+    ],
+    [
+     10.5,
+     313.2
+    ],
+    [
+     10.5,
+     370.4
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E132",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     313.2
+    ],
+    [
+     0.0,
+     256.1
+    ],
+    [
+     10.5,
+     256.1
+    ],
+    [
+     10.5,
+     313.2
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E133",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     256.1
+    ],
+    [
+     0.0,
+     199.0
+    ],
+    [
+     10.5,
+     199.0
+    ],
+    [
+     10.5,
+     256.1
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E134",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     199.0
+    ],
+    [
+     0.0,
+     141.8
+    ],
+    [
+     10.5,
+     141.8
+    ],
+    [
+     10.5,
+     199.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E135",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     141.8
+    ],
+    [
+     0.0,
+     84.7
+    ],
+    [
+     10.5,
+     84.7
+    ],
+    [
+     10.5,
+     141.8
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E136",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     84.7
+    ],
+    [
+     0.0,
+     5.2
+    ],
+    [
+     5.2,
+     5.2
+    ],
+    [
+     5.2,
+     10.6
+    ],
+    [
+     10.5,
+     10.6
+    ],
+    [
+     10.5,
+     84.7
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E137",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     18.8,
+     13.5
+    ],
+    [
+     49.5,
+     13.5
+    ],
+    [
+     49.5,
+     24.0
+    ],
+    [
+     24.0,
+     24.0
+    ],
+    [
+     24.0,
+     24.1
+    ],
+    [
+     18.8,
+     24.1
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E138",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     57.5,
+     13.5
+    ],
+    [
+     119.1,
+     13.5
+    ],
+    [
+     119.1,
+     24.0
+    ],
+    [
+     57.5,
+     24.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E139",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     127.1,
+     13.5
+    ],
+    [
+     188.7,
+     13.5
+    ],
+    [
+     188.7,
+     24.0
+    ],
+    [
+     127.1,
+     24.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E140",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     196.7,
+     13.5
+    ],
+    [
+     258.2,
+     13.5
+    ],
+    [
+     258.2,
+     24.0
+    ],
+    [
+     196.7,
+     24.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E141",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     266.2,
+     13.5
+    ],
+    [
+     327.8,
+     13.5
+    ],
+    [
+     327.8,
+     24.0
+    ],
+    [
+     266.2,
+     24.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E142",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     335.8,
+     13.5
+    ],
+    [
+     397.4,
+     13.5
+    ],
+    [
+     397.4,
+     24.0
+    ],
+    [
+     335.8,
+     24.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E143",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     405.4,
+     13.5
+    ],
+    [
+     466.9,
+     13.5
+    ],
+    [
+     466.9,
+     24.0
+    ],
+    [
+     405.4,
+     24.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E144",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     474.9,
+     13.5
+    ],
+    [
+     536.5,
+     13.5
+    ],
+    [
+     536.5,
+     24.0
+    ],
+    [
+     474.9,
+     24.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E145",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     544.5,
+     13.5
+    ],
+    [
+     606.1,
+     13.5
+    ],
+    [
+     606.1,
+     24.0
+    ],
+    [
+     544.5,
+     24.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E146",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     676.5,
+     13.5
+    ],
+    [
+     676.5,
+     23.1
+    ],
+    [
+     671.2,
+     23.1
+    ],
+    [
+     665.9,
+     23.1
+    ],
+    [
+     665.9,
+     24.0
+    ],
+    [
+     614.1,
+     24.0
+    ],
+    [
+     614.1,
+     13.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E147",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     676.5,
+     31.1
+    ],
+    [
+     676.5,
+     92.7
+    ],
+    [
+     666.0,
+     92.7
+    ],
+    [
+     666.0,
+     31.1
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E148",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     676.5,
+     100.7
+    ],
+    [
+     676.5,
+     162.3
+    ],
+    [
+     666.0,
+     162.3
+    ],
+    [
+     666.0,
+     100.7
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E149",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     665.9,
+     170.3
+    ],
+    [
+     671.2,
+     170.3
+    ],
+    [
+     676.5,
+     170.3
+    ],
+    [
+     676.5,
+     178.5
+    ],
+    [
+     612.7,
+     178.5
+    ],
+    [
+     612.7,
+     168.0
+    ],
+    [
+     665.9,
+     168.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E150",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     604.7,
+     178.5
+    ],
+    [
+     543.1,
+     178.5
+    ],
+    [
+     543.1,
+     168.0
+    ],
+    [
+     604.7,
+     168.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E151",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     535.1,
+     178.5
+    ],
+    [
+     473.6,
+     178.5
+    ],
+    [
+     473.6,
+     168.0
+    ],
+    [
+     535.1,
+     168.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E152",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     465.6,
+     178.5
+    ],
+    [
+     404.0,
+     178.5
+    ],
+    [
+     404.0,
+     168.0
+    ],
+    [
+     465.6,
+     168.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E153",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     396.0,
+     178.5
+    ],
+    [
+     334.4,
+     178.5
+    ],
+    [
+     334.4,
+     168.0
+    ],
+    [
+     396.0,
+     168.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E154",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     321.0,
+     234.6
+    ],
+    [
+     321.0,
+     168.0
+    ],
+    [
+     326.4,
+     168.0
+    ],
+    [
+     326.4,
+     175.7
+    ],
+    [
+     326.4,
+     178.5
+    ],
+    [
+     331.5,
+     178.5
+    ],
+    [
+     331.5,
+     234.6
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E155",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     331.5,
+     242.6
+    ],
+    [
+     331.5,
+     304.2
+    ],
+    [
+     321.0,
+     304.2
+    ],
+    [
+     321.0,
+     242.6
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E156",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     331.5,
+     312.2
+    ],
+    [
+     331.5,
+     373.8
+    ],
+    [
+     321.0,
+     373.8
+    ],
+    [
+     321.0,
+     312.2
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E157",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     331.5,
+     381.8
+    ],
+    [
+     331.5,
+     443.3
+    ],
+    [
+     321.0,
+     443.3
+    ],
+    [
+     321.0,
+     381.8
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E158",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     331.5,
+     461.5
+    ],
+    [
+     372.4,
+     461.5
+    ],
+    [
+     372.4,
+     472.0
+    ],
+    [
+     321.0,
+     472.0
+    ],
+    [
+     321.0,
+     451.3
+    ],
+    [
+     331.5,
+     451.3
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E159",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     380.4,
+     461.5
+    ],
+    [
+     442.0,
+     461.5
+    ],
+    [
+     442.0,
+     472.0
+    ],
+    [
+     380.4,
+     472.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E160",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     450.0,
+     461.5
+    ],
+    [
+     511.5,
+     461.5
+    ],
+    [
+     511.5,
+     472.0
+    ],
+    [
+     450.0,
+     472.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E161",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     519.5,
+     461.5
+    ],
+    [
+     581.1,
+     461.5
+    ],
+    [
+     581.1,
+     472.0
+    ],
+    [
+     519.5,
+     472.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E162",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     589.1,
+     461.5
+    ],
+    [
+     650.7,
+     461.5
+    ],
+    [
+     650.7,
+     472.0
+    ],
+    [
+     589.1,
+     472.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E163",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     676.5,
+     461.5
+    ],
+    [
+     676.5,
+     515.7
+    ],
+    [
+     666.0,
+     515.7
+    ],
+    [
+     666.0,
+     472.0
+    ],
+    [
+     658.7,
+     472.0
+    ],
+    [
+     658.7,
+     461.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E164",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     676.5,
+     523.7
+    ],
+    [
+     676.5,
+     585.3
+    ],
+    [
+     666.0,
+     585.3
+    ],
+    [
+     666.0,
+     523.7
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E165",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     676.5,
+     626.5
+    ],
+    [
+     637.6,
+     626.5
+    ],
+    [
+     637.6,
+     616.0
+    ],
+    [
+     666.0,
+     616.0
+    ],
+    [
+     666.0,
+     593.3
+    ],
+    [
+     676.5,
+     593.3
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E166",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     629.6,
+     626.5
+    ],
+    [
+     568.1,
+     626.5
+    ],
+    [
+     568.1,
+     616.0
+    ],
+    [
+     629.6,
+     616.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E167",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     560.1,
+     626.5
+    ],
+    [
+     498.5,
+     626.5
+    ],
+    [
+     498.5,
+     616.0
+    ],
+    [
+     560.1,
+     616.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E168",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     490.5,
+     626.5
+    ],
+    [
+     428.9,
+     626.5
+    ],
+    [
+     428.9,
+     616.0
+    ],
+    [
+     490.5,
+     616.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E169",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     420.9,
+     626.5
+    ],
+    [
+     359.4,
+     626.5
+    ],
+    [
+     359.4,
+     616.0
+    ],
+    [
+     420.9,
+     616.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E170",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     351.4,
+     626.5
+    ],
+    [
+     289.8,
+     626.5
+    ],
+    [
+     289.8,
+     616.0
+    ],
+    [
+     351.4,
+     616.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E171",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     281.8,
+     626.5
+    ],
+    [
+     220.2,
+     626.5
+    ],
+    [
+     220.2,
+     616.0
+    ],
+    [
+     281.8,
+     616.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E172",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     212.2,
+     626.5
+    ],
+    [
+     150.7,
+     626.5
+    ],
+    [
+     150.7,
+     616.0
+    ],
+    [
+     212.2,
+     616.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E173",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     142.7,
+     626.5
+    ],
+    [
+     81.1,
+     626.5
+    ],
+    [
+     81.1,
+     616.0
+    ],
+    [
+     142.7,
+     616.0
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E174",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     626.5
+    ],
+    [
+     13.5,
+     614.1
+    ],
+    [
+     24.0,
+     614.1
+    ],
+    [
+     24.0,
+     616.0
+    ],
+    [
+     73.1,
+     616.0
+    ],
+    [
+     73.1,
+     626.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E175",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     606.1
+    ],
+    [
+     13.5,
+     544.5
+    ],
+    [
+     24.0,
+     544.5
+    ],
+    [
+     24.0,
+     606.1
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E176",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     536.5
+    ],
+    [
+     13.5,
+     474.9
+    ],
+    [
+     24.0,
+     474.9
+    ],
+    [
+     24.0,
+     536.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E177",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     466.9
+    ],
+    [
+     13.5,
+     405.4
+    ],
+    [
+     24.0,
+     405.4
+    ],
+    [
+     24.0,
+     466.9
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E178",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     397.4
+    ],
+    [
+     13.5,
+     335.8
+    ],
+    [
+     24.0,
+     335.8
+    ],
+    [
+     24.0,
+     397.4
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E179",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     327.8
+    ],
+    [
+     13.5,
+     266.2
+    ],
+    [
+     24.0,
+     266.2
+    ],
+    [
+     24.0,
+     327.8
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E180",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     258.2
+    ],
+    [
+     13.5,
+     196.7
+    ],
+    [
+     24.0,
+     196.7
+    ],
+    [
+     24.0,
+     258.2
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E181",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     188.7
+    ],
+    [
+     13.5,
+     127.1
+    ],
+    [
+     24.0,
+     127.1
+    ],
+    [
+     24.0,
+     188.7
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E182",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     119.1
+    ],
+    [
+     13.5,
+     57.5
+    ],
+    [
+     24.0,
+     57.5
+    ],
+    [
+     24.0,
+     119.1
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E183",
+   "type": "room",
+   "name": "Open-plan office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     49.5
+    ],
+    [
+     13.5,
+     18.8
+    ],
+    [
+     18.8,
+     18.8
+    ],
+    [
+     18.8,
+     24.1
+    ],
+    [
+     24.0,
+     24.1
+    ],
+    [
+     24.0,
+     49.5
+    ]
+   ],
+   "about": "Engineers, planners and draughtsmen who design changes to the plants and keep their records.",
+   "status": "proposed"
+  },
+  {
+   "id": "E184",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     132.0,
+     10.5
+    ],
+    [
+     132.0,
+     13.5
+    ],
+    [
+     13.6,
+     13.5
+    ],
+    [
+     13.6,
+     12.0
+    ],
+    [
+     12.0,
+     12.0
+    ],
+    [
+     12.0,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E185",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     132.0,
+     10.5
+    ],
+    [
+     252.0,
+     10.5
+    ],
+    [
+     252.0,
+     13.5
+    ],
+    [
+     132.0,
+     13.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E186",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     252.0,
+     10.5
+    ],
+    [
+     372.0,
+     10.5
+    ],
+    [
+     372.0,
+     13.5
+    ],
+    [
+     252.0,
+     13.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E187",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     372.0,
+     10.5
+    ],
+    [
+     492.0,
+     10.5
+    ],
+    [
+     492.0,
+     13.5
+    ],
+    [
+     372.0,
+     13.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E188",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     492.0,
+     10.5
+    ],
+    [
+     612.0,
+     10.5
+    ],
+    [
+     612.0,
+     13.5
+    ],
+    [
+     492.0,
+     13.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E189",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     679.5,
+     10.5
+    ],
+    [
+     679.5,
+     66.0
+    ],
+    [
+     676.5,
+     66.0
+    ],
+    [
+     676.5,
+     13.5
+    ],
+    [
+     612.0,
+     13.5
+    ],
+    [
+     612.0,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E190",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     679.5,
+     181.5
+    ],
+    [
+     672.0,
+     181.5
+    ],
+    [
+     672.0,
+     178.5
+    ],
+    [
+     676.5,
+     178.5
+    ],
+    [
+     676.5,
+     66.0
+    ],
+    [
+     679.5,
+     66.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E191",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     672.0,
+     181.5
+    ],
+    [
+     552.0,
+     181.5
+    ],
+    [
+     552.0,
+     178.5
+    ],
+    [
+     672.0,
+     178.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E192",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     552.0,
+     181.5
+    ],
+    [
+     432.0,
+     181.5
+    ],
+    [
+     432.0,
+     178.5
+    ],
+    [
+     552.0,
+     178.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E193",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     334.5,
+     181.5
+    ],
+    [
+     334.5,
+     201.0
+    ],
+    [
+     331.5,
+     201.0
+    ],
+    [
+     331.5,
+     178.5
+    ],
+    [
+     432.0,
+     178.5
+    ],
+    [
+     432.0,
+     181.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E194",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     334.5,
+     201.0
+    ],
+    [
+     334.5,
+     321.0
+    ],
+    [
+     331.5,
+     321.0
+    ],
+    [
+     331.5,
+     201.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E195",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     334.5,
+     321.0
+    ],
+    [
+     334.5,
+     441.0
+    ],
+    [
+     331.5,
+     441.0
+    ],
+    [
+     331.5,
+     321.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E196",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     334.5,
+     458.5
+    ],
+    [
+     434.0,
+     458.5
+    ],
+    [
+     434.0,
+     461.5
+    ],
+    [
+     331.5,
+     461.5
+    ],
+    [
+     331.5,
+     441.0
+    ],
+    [
+     334.5,
+     441.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E197",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     434.0,
+     458.5
+    ],
+    [
+     554.0,
+     458.5
+    ],
+    [
+     554.0,
+     461.5
+    ],
+    [
+     434.0,
+     461.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E198",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     554.0,
+     458.5
+    ],
+    [
+     674.0,
+     458.5
+    ],
+    [
+     674.0,
+     461.5
+    ],
+    [
+     554.0,
+     461.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E199",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     679.5,
+     458.5
+    ],
+    [
+     679.5,
+     576.0
+    ],
+    [
+     676.5,
+     576.0
+    ],
+    [
+     676.5,
+     461.5
+    ],
+    [
+     674.0,
+     461.5
+    ],
+    [
+     674.0,
+     458.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E200",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     679.5,
+     629.5
+    ],
+    [
+     610.0,
+     629.5
+    ],
+    [
+     610.0,
+     626.5
+    ],
+    [
+     676.5,
+     626.5
+    ],
+    [
+     676.5,
+     576.0
+    ],
+    [
+     679.5,
+     576.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E201",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     610.0,
+     629.5
+    ],
+    [
+     490.0,
+     629.5
+    ],
+    [
+     490.0,
+     626.5
+    ],
+    [
+     610.0,
+     626.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E202",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     490.0,
+     629.5
+    ],
+    [
+     370.0,
+     629.5
+    ],
+    [
+     370.0,
+     626.5
+    ],
+    [
+     490.0,
+     626.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E203",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     370.0,
+     629.5
+    ],
+    [
+     250.0,
+     629.5
+    ],
+    [
+     250.0,
+     626.5
+    ],
+    [
+     370.0,
+     626.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E204",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     250.0,
+     629.5
+    ],
+    [
+     130.0,
+     629.5
+    ],
+    [
+     130.0,
+     626.5
+    ],
+    [
+     250.0,
+     626.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E205",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     10.5,
+     629.5
+    ],
+    [
+     10.5,
+     626.0
+    ],
+    [
+     13.5,
+     626.0
+    ],
+    [
+     13.5,
+     626.5
+    ],
+    [
+     130.0,
+     626.5
+    ],
+    [
+     130.0,
+     629.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E206",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     10.5,
+     626.0
+    ],
+    [
+     10.5,
+     506.0
+    ],
+    [
+     13.5,
+     506.0
+    ],
+    [
+     13.5,
+     626.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E207",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     10.5,
+     506.0
+    ],
+    [
+     10.5,
+     386.0
+    ],
+    [
+     13.5,
+     386.0
+    ],
+    [
+     13.5,
+     506.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E208",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     10.5,
+     386.0
+    ],
+    [
+     10.5,
+     266.0
+    ],
+    [
+     13.5,
+     266.0
+    ],
+    [
+     13.5,
+     386.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E209",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     10.5,
+     266.0
+    ],
+    [
+     10.5,
+     146.0
+    ],
+    [
+     13.5,
+     146.0
+    ],
+    [
+     13.5,
+     266.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E210",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     10.5,
+     146.0
+    ],
+    [
+     10.5,
+     26.0
+    ],
+    [
+     13.5,
+     26.0
+    ],
+    [
+     13.5,
+     146.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E211",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     10.5,
+     26.0
+    ],
+    [
+     10.5,
+     12.0
+    ],
+    [
+     13.6,
+     12.0
+    ],
+    [
+     13.6,
+     13.5
+    ],
+    [
+     13.5,
+     13.5
+    ],
+    [
+     13.5,
+     26.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E212",
+   "type": "room",
+   "name": "Tea point",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     5.2,
+     0.0
+    ],
+    [
+     8.9,
+     0.0
+    ],
+    [
+     8.9,
+     10.6
+    ],
+    [
+     5.2,
+     10.6
+    ]
+   ],
+   "about": "A small kitchen with a sink, fridge and drinks machine for staff on this floor.",
+   "status": "proposed"
+  },
+  {
+   "id": "E213",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     8.9,
+     0.0
+    ],
+    [
+     15.6,
+     0.0
+    ],
+    [
+     15.6,
+     10.5
+    ],
+    [
+     10.5,
+     10.5
+    ],
+    [
+     10.5,
+     10.6
+    ],
+    [
+     8.9,
+     10.6
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E214",
+   "type": "room",
+   "name": "Comms room",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     15.6,
+     0.0
+    ],
+    [
+     19.3,
+     0.0
+    ],
+    [
+     19.3,
+     10.5
+    ],
+    [
+     15.6,
+     10.5
+    ]
+   ],
+   "about": "Network switches and the building's data and radio links.",
+   "status": "proposed"
+  },
+  {
+   "id": "E215",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     19.3,
+     0.0
+    ],
+    [
+     76.4,
+     0.0
+    ],
+    [
+     76.4,
+     10.5
+    ],
+    [
+     19.3,
+     10.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E216",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     76.4,
+     0.0
+    ],
+    [
+     133.6,
+     0.0
+    ],
+    [
+     133.6,
+     10.5
+    ],
+    [
+     76.4,
+     10.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E217",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     133.6,
+     0.0
+    ],
+    [
+     190.7,
+     0.0
+    ],
+    [
+     190.7,
+     10.5
+    ],
+    [
+     133.6,
+     10.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E218",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     190.7,
+     0.0
+    ],
+    [
+     247.8,
+     0.0
+    ],
+    [
+     247.8,
+     10.5
+    ],
+    [
+     190.7,
+     10.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E219",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     247.8,
+     0.0
+    ],
+    [
+     305.0,
+     0.0
+    ],
+    [
+     305.0,
+     10.5
+    ],
+    [
+     247.8,
+     10.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E220",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     305.0,
+     0.0
+    ],
+    [
+     362.1,
+     0.0
+    ],
+    [
+     362.1,
+     10.5
+    ],
+    [
+     305.0,
+     10.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E221",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     362.1,
+     0.0
+    ],
+    [
+     419.3,
+     0.0
+    ],
+    [
+     419.3,
+     10.5
+    ],
+    [
+     362.1,
+     10.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E222",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     419.3,
+     0.0
+    ],
+    [
+     476.4,
+     0.0
+    ],
+    [
+     476.4,
+     10.5
+    ],
+    [
+     419.3,
+     10.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E223",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     476.4,
+     0.0
+    ],
+    [
+     533.6,
+     0.0
+    ],
+    [
+     533.6,
+     10.5
+    ],
+    [
+     476.4,
+     10.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E224",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     533.6,
+     0.0
+    ],
+    [
+     590.7,
+     0.0
+    ],
+    [
+     590.7,
+     10.5
+    ],
+    [
+     533.6,
+     10.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E225",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     590.7,
+     0.0
+    ],
+    [
+     647.8,
+     0.0
+    ],
+    [
+     647.8,
+     10.5
+    ],
+    [
+     590.7,
+     10.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E226",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     690.0,
+     0.0
+    ],
+    [
+     690.0,
+     25.5
+    ],
+    [
+     679.5,
+     25.5
+    ],
+    [
+     679.5,
+     10.5
+    ],
+    [
+     647.8,
+     10.5
+    ],
+    [
+     647.8,
+     0.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E227",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     690.0,
+     25.5
+    ],
+    [
+     690.0,
+     82.6
+    ],
+    [
+     679.5,
+     82.6
+    ],
+    [
+     679.5,
+     25.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E228",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     690.0,
+     82.6
+    ],
+    [
+     690.0,
+     139.8
+    ],
+    [
+     679.5,
+     139.8
+    ],
+    [
+     679.5,
+     82.6
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E229",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     690.0,
+     192.0
+    ],
+    [
+     674.6,
+     192.0
+    ],
+    [
+     674.6,
+     181.5
+    ],
+    [
+     679.5,
+     181.5
+    ],
+    [
+     679.5,
+     139.8
+    ],
+    [
+     690.0,
+     139.8
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E230",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     674.6,
+     192.0
+    ],
+    [
+     617.4,
+     192.0
+    ],
+    [
+     617.4,
+     181.5
+    ],
+    [
+     674.6,
+     181.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E231",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     617.4,
+     192.0
+    ],
+    [
+     560.3,
+     192.0
+    ],
+    [
+     560.3,
+     181.5
+    ],
+    [
+     617.4,
+     181.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E232",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     560.3,
+     192.0
+    ],
+    [
+     503.2,
+     192.0
+    ],
+    [
+     503.2,
+     181.5
+    ],
+    [
+     560.3,
+     181.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E233",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     503.2,
+     192.0
+    ],
+    [
+     446.0,
+     192.0
+    ],
+    [
+     446.0,
+     181.5
+    ],
+    [
+     503.2,
+     181.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E234",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     446.0,
+     192.0
+    ],
+    [
+     388.9,
+     192.0
+    ],
+    [
+     388.9,
+     181.5
+    ],
+    [
+     446.0,
+     181.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E235",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     345.0,
+     192.0
+    ],
+    [
+     345.0,
+     194.8
+    ],
+    [
+     334.5,
+     194.8
+    ],
+    [
+     334.5,
+     181.5
+    ],
+    [
+     388.9,
+     181.5
+    ],
+    [
+     388.9,
+     192.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E236",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     345.0,
+     194.8
+    ],
+    [
+     345.0,
+     251.9
+    ],
+    [
+     334.5,
+     251.9
+    ],
+    [
+     334.5,
+     194.8
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E237",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     345.0,
+     251.9
+    ],
+    [
+     345.0,
+     309.1
+    ],
+    [
+     334.5,
+     309.1
+    ],
+    [
+     334.5,
+     251.9
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E238",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     345.0,
+     309.1
+    ],
+    [
+     345.0,
+     366.2
+    ],
+    [
+     334.5,
+     366.2
+    ],
+    [
+     334.5,
+     309.1
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E239",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     345.0,
+     366.2
+    ],
+    [
+     345.0,
+     423.3
+    ],
+    [
+     334.5,
+     423.3
+    ],
+    [
+     334.5,
+     366.2
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E240",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     345.0,
+     448.0
+    ],
+    [
+     367.0,
+     448.0
+    ],
+    [
+     367.0,
+     458.5
+    ],
+    [
+     334.5,
+     458.5
+    ],
+    [
+     334.5,
+     423.3
+    ],
+    [
+     345.0,
+     423.3
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E241",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     367.0,
+     448.0
+    ],
+    [
+     424.1,
+     448.0
+    ],
+    [
+     424.1,
+     458.5
+    ],
+    [
+     367.0,
+     458.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E242",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     424.1,
+     448.0
+    ],
+    [
+     481.3,
+     448.0
+    ],
+    [
+     481.3,
+     458.5
+    ],
+    [
+     424.1,
+     458.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E243",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     481.3,
+     448.0
+    ],
+    [
+     538.4,
+     448.0
+    ],
+    [
+     538.4,
+     458.5
+    ],
+    [
+     481.3,
+     458.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E244",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     538.4,
+     448.0
+    ],
+    [
+     595.6,
+     448.0
+    ],
+    [
+     595.6,
+     458.5
+    ],
+    [
+     538.4,
+     458.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E245",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     595.6,
+     448.0
+    ],
+    [
+     652.7,
+     448.0
+    ],
+    [
+     652.7,
+     458.5
+    ],
+    [
+     595.6,
+     458.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E246",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     690.0,
+     448.0
+    ],
+    [
+     690.0,
+     478.3
+    ],
+    [
+     679.5,
+     478.3
+    ],
+    [
+     679.5,
+     458.5
+    ],
+    [
+     652.7,
+     458.5
+    ],
+    [
+     652.7,
+     448.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E247",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     690.0,
+     478.3
+    ],
+    [
+     690.0,
+     535.5
+    ],
+    [
+     679.5,
+     535.5
+    ],
+    [
+     679.5,
+     478.3
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E248",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     690.0,
+     535.5
+    ],
+    [
+     690.0,
+     592.6
+    ],
+    [
+     679.5,
+     592.6
+    ],
+    [
+     679.5,
+     535.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E249",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     690.0,
+     640.0
+    ],
+    [
+     669.7,
+     640.0
+    ],
+    [
+     669.7,
+     629.5
+    ],
+    [
+     679.5,
+     629.5
+    ],
+    [
+     679.5,
+     592.6
+    ],
+    [
+     690.0,
+     592.6
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E250",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     669.7,
+     640.0
+    ],
+    [
+     612.6,
+     640.0
+    ],
+    [
+     612.6,
+     629.5
+    ],
+    [
+     669.7,
+     629.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E251",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     612.6,
+     640.0
+    ],
+    [
+     555.4,
+     640.0
+    ],
+    [
+     555.4,
+     629.5
+    ],
+    [
+     612.6,
+     629.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E252",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     555.4,
+     640.0
+    ],
+    [
+     498.3,
+     640.0
+    ],
+    [
+     498.3,
+     629.5
+    ],
+    [
+     555.4,
+     629.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E253",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     498.3,
+     640.0
+    ],
+    [
+     441.2,
+     640.0
+    ],
+    [
+     441.2,
+     629.5
+    ],
+    [
+     498.3,
+     629.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E254",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     441.2,
+     640.0
+    ],
+    [
+     384.0,
+     640.0
+    ],
+    [
+     384.0,
+     629.5
+    ],
+    [
+     441.2,
+     629.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E255",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     384.0,
+     640.0
+    ],
+    [
+     326.9,
+     640.0
+    ],
+    [
+     326.9,
+     629.5
+    ],
+    [
+     384.0,
+     629.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E256",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     326.9,
+     640.0
+    ],
+    [
+     269.7,
+     640.0
+    ],
+    [
+     269.7,
+     629.5
+    ],
+    [
+     326.9,
+     629.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E257",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     269.7,
+     640.0
+    ],
+    [
+     212.6,
+     640.0
+    ],
+    [
+     212.6,
+     629.5
+    ],
+    [
+     269.7,
+     629.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E258",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     212.6,
+     640.0
+    ],
+    [
+     155.4,
+     640.0
+    ],
+    [
+     155.4,
+     629.5
+    ],
+    [
+     212.6,
+     629.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E259",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     155.4,
+     640.0
+    ],
+    [
+     98.3,
+     640.0
+    ],
+    [
+     98.3,
+     629.5
+    ],
+    [
+     155.4,
+     629.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E260",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     98.3,
+     640.0
+    ],
+    [
+     41.2,
+     640.0
+    ],
+    [
+     41.2,
+     629.5
+    ],
+    [
+     98.3,
+     629.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E261",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     640.0
+    ],
+    [
+     0.0,
+     613.5
+    ],
+    [
+     10.5,
+     613.5
+    ],
+    [
+     10.5,
+     629.5
+    ],
+    [
+     41.2,
+     629.5
+    ],
+    [
+     41.2,
+     640.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E262",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     613.5
+    ],
+    [
+     0.0,
+     556.4
+    ],
+    [
+     10.5,
+     556.4
+    ],
+    [
+     10.5,
+     613.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E263",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     556.4
+    ],
+    [
+     0.0,
+     499.2
+    ],
+    [
+     10.5,
+     499.2
+    ],
+    [
+     10.5,
+     556.4
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E264",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     499.2
+    ],
+    [
+     0.0,
+     442.1
+    ],
+    [
+     10.5,
+     442.1
+    ],
+    [
+     10.5,
+     499.2
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E265",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     442.1
+    ],
+    [
+     0.0,
+     384.9
+    ],
+    [
+     10.5,
+     384.9
+    ],
+    [
+     10.5,
+     442.1
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E266",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     384.9
+    ],
+    [
+     0.0,
+     327.8
+    ],
+    [
+     10.5,
+     327.8
+    ],
+    [
+     10.5,
+     384.9
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E267",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     327.8
+    ],
+    [
+     0.0,
+     270.7
+    ],
+    [
+     10.5,
+     270.7
+    ],
+    [
+     10.5,
+     327.8
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E268",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     270.7
+    ],
+    [
+     0.0,
+     213.5
+    ],
+    [
+     10.5,
+     213.5
+    ],
+    [
+     10.5,
+     270.7
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E269",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     213.5
+    ],
+    [
+     0.0,
+     156.4
+    ],
+    [
+     10.5,
+     156.4
+    ],
+    [
+     10.5,
+     213.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E270",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     156.4
+    ],
+    [
+     0.0,
+     99.2
+    ],
+    [
+     10.5,
+     99.2
+    ],
+    [
+     10.5,
+     156.4
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E271",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     99.2
+    ],
+    [
+     0.0,
+     42.1
+    ],
+    [
+     10.5,
+     42.1
+    ],
+    [
+     10.5,
+     99.2
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E272",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     42.1
+    ],
+    [
+     0.0,
+     5.2
+    ],
+    [
+     5.2,
+     5.2
+    ],
+    [
+     5.2,
+     10.6
+    ],
+    [
+     8.9,
+     10.6
+    ],
+    [
+     10.5,
+     10.6
+    ],
+    [
+     10.5,
+     42.1
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E273",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     18.8,
+     13.5
+    ],
+    [
+     49.5,
+     13.5
+    ],
+    [
+     49.5,
+     24.0
+    ],
+    [
+     24.0,
+     24.0
+    ],
+    [
+     24.0,
+     24.1
+    ],
+    [
+     18.8,
+     24.1
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E274",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     57.5,
+     13.5
+    ],
+    [
+     119.1,
+     13.5
+    ],
+    [
+     119.1,
+     24.0
+    ],
+    [
+     57.5,
+     24.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E275",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     127.1,
+     13.5
+    ],
+    [
+     188.7,
+     13.5
+    ],
+    [
+     188.7,
+     24.0
+    ],
+    [
+     127.1,
+     24.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E276",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     196.7,
+     13.5
+    ],
+    [
+     258.2,
+     13.5
+    ],
+    [
+     258.2,
+     24.0
+    ],
+    [
+     196.7,
+     24.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E277",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     266.2,
+     13.5
+    ],
+    [
+     327.8,
+     13.5
+    ],
+    [
+     327.8,
+     24.0
+    ],
+    [
+     266.2,
+     24.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E278",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     335.8,
+     13.5
+    ],
+    [
+     397.4,
+     13.5
+    ],
+    [
+     397.4,
+     24.0
+    ],
+    [
+     335.8,
+     24.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E279",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     405.4,
+     13.5
+    ],
+    [
+     466.9,
+     13.5
+    ],
+    [
+     466.9,
+     24.0
+    ],
+    [
+     405.4,
+     24.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E280",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     474.9,
+     13.5
+    ],
+    [
+     536.5,
+     13.5
+    ],
+    [
+     536.5,
+     24.0
+    ],
+    [
+     474.9,
+     24.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E281",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     544.5,
+     13.5
+    ],
+    [
+     606.1,
+     13.5
+    ],
+    [
+     606.1,
+     24.0
+    ],
+    [
+     544.5,
+     24.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E282",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     676.5,
+     13.5
+    ],
+    [
+     676.5,
+     23.1
+    ],
+    [
+     671.2,
+     23.1
+    ],
+    [
+     665.9,
+     23.1
+    ],
+    [
+     665.9,
+     24.0
+    ],
+    [
+     614.1,
+     24.0
+    ],
+    [
+     614.1,
+     13.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E283",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     676.5,
+     31.1
+    ],
+    [
+     676.5,
+     92.7
+    ],
+    [
+     666.0,
+     92.7
+    ],
+    [
+     666.0,
+     31.1
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E284",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     676.5,
+     100.7
+    ],
+    [
+     676.5,
+     162.3
+    ],
+    [
+     666.0,
+     162.3
+    ],
+    [
+     666.0,
+     100.7
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E285",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     665.9,
+     170.3
+    ],
+    [
+     671.2,
+     170.3
+    ],
+    [
+     676.5,
+     170.3
+    ],
+    [
+     676.5,
+     178.5
+    ],
+    [
+     612.7,
+     178.5
+    ],
+    [
+     612.7,
+     168.0
+    ],
+    [
+     665.9,
+     168.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E286",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     604.7,
+     178.5
+    ],
+    [
+     543.1,
+     178.5
+    ],
+    [
+     543.1,
+     168.0
+    ],
+    [
+     604.7,
+     168.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E287",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     535.1,
+     178.5
+    ],
+    [
+     473.6,
+     178.5
+    ],
+    [
+     473.6,
+     168.0
+    ],
+    [
+     535.1,
+     168.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E288",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     465.6,
+     178.5
+    ],
+    [
+     404.0,
+     178.5
+    ],
+    [
+     404.0,
+     168.0
+    ],
+    [
+     465.6,
+     168.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E289",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     396.0,
+     178.5
+    ],
+    [
+     334.4,
+     178.5
+    ],
+    [
+     334.4,
+     168.0
+    ],
+    [
+     396.0,
+     168.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E290",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     321.0,
+     234.6
+    ],
+    [
+     321.0,
+     168.0
+    ],
+    [
+     326.4,
+     168.0
+    ],
+    [
+     326.4,
+     175.7
+    ],
+    [
+     326.4,
+     178.5
+    ],
+    [
+     331.5,
+     178.5
+    ],
+    [
+     331.5,
+     234.6
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E291",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     331.5,
+     242.6
+    ],
+    [
+     331.5,
+     304.2
+    ],
+    [
+     321.0,
+     304.2
+    ],
+    [
+     321.0,
+     242.6
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E292",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     331.5,
+     312.2
+    ],
+    [
+     331.5,
+     373.8
+    ],
+    [
+     321.0,
+     373.8
+    ],
+    [
+     321.0,
+     312.2
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E293",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     331.5,
+     381.8
+    ],
+    [
+     331.5,
+     443.3
+    ],
+    [
+     321.0,
+     443.3
+    ],
+    [
+     321.0,
+     381.8
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E294",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     331.5,
+     461.5
+    ],
+    [
+     372.4,
+     461.5
+    ],
+    [
+     372.4,
+     472.0
+    ],
+    [
+     321.0,
+     472.0
+    ],
+    [
+     321.0,
+     451.3
+    ],
+    [
+     331.5,
+     451.3
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E295",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     380.4,
+     461.5
+    ],
+    [
+     442.0,
+     461.5
+    ],
+    [
+     442.0,
+     472.0
+    ],
+    [
+     380.4,
+     472.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E296",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     450.0,
+     461.5
+    ],
+    [
+     511.5,
+     461.5
+    ],
+    [
+     511.5,
+     472.0
+    ],
+    [
+     450.0,
+     472.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E297",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     519.5,
+     461.5
+    ],
+    [
+     581.1,
+     461.5
+    ],
+    [
+     581.1,
+     472.0
+    ],
+    [
+     519.5,
+     472.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E298",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     589.1,
+     461.5
+    ],
+    [
+     650.7,
+     461.5
+    ],
+    [
+     650.7,
+     472.0
+    ],
+    [
+     589.1,
+     472.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E299",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     676.5,
+     461.5
+    ],
+    [
+     676.5,
+     515.7
+    ],
+    [
+     666.0,
+     515.7
+    ],
+    [
+     666.0,
+     472.0
+    ],
+    [
+     658.7,
+     472.0
+    ],
+    [
+     658.7,
+     461.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E300",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     676.5,
+     523.7
+    ],
+    [
+     676.5,
+     585.3
+    ],
+    [
+     666.0,
+     585.3
+    ],
+    [
+     666.0,
+     523.7
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E301",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     676.5,
+     626.5
+    ],
+    [
+     637.6,
+     626.5
+    ],
+    [
+     637.6,
+     616.0
+    ],
+    [
+     666.0,
+     616.0
+    ],
+    [
+     666.0,
+     593.3
+    ],
+    [
+     676.5,
+     593.3
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E302",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     629.6,
+     626.5
+    ],
+    [
+     568.1,
+     626.5
+    ],
+    [
+     568.1,
+     616.0
+    ],
+    [
+     629.6,
+     616.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E303",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     560.1,
+     626.5
+    ],
+    [
+     498.5,
+     626.5
+    ],
+    [
+     498.5,
+     616.0
+    ],
+    [
+     560.1,
+     616.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E304",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     490.5,
+     626.5
+    ],
+    [
+     428.9,
+     626.5
+    ],
+    [
+     428.9,
+     616.0
+    ],
+    [
+     490.5,
+     616.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E305",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     420.9,
+     626.5
+    ],
+    [
+     359.4,
+     626.5
+    ],
+    [
+     359.4,
+     616.0
+    ],
+    [
+     420.9,
+     616.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E306",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     351.4,
+     626.5
+    ],
+    [
+     289.8,
+     626.5
+    ],
+    [
+     289.8,
+     616.0
+    ],
+    [
+     351.4,
+     616.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E307",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     281.8,
+     626.5
+    ],
+    [
+     220.2,
+     626.5
+    ],
+    [
+     220.2,
+     616.0
+    ],
+    [
+     281.8,
+     616.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E308",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     212.2,
+     626.5
+    ],
+    [
+     150.7,
+     626.5
+    ],
+    [
+     150.7,
+     616.0
+    ],
+    [
+     212.2,
+     616.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E309",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     142.7,
+     626.5
+    ],
+    [
+     81.1,
+     626.5
+    ],
+    [
+     81.1,
+     616.0
+    ],
+    [
+     142.7,
+     616.0
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E310",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     626.5
+    ],
+    [
+     13.5,
+     614.1
+    ],
+    [
+     24.0,
+     614.1
+    ],
+    [
+     24.0,
+     616.0
+    ],
+    [
+     73.1,
+     616.0
+    ],
+    [
+     73.1,
+     626.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E311",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     606.1
+    ],
+    [
+     13.5,
+     544.5
+    ],
+    [
+     24.0,
+     544.5
+    ],
+    [
+     24.0,
+     606.1
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E312",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     536.5
+    ],
+    [
+     13.5,
+     474.9
+    ],
+    [
+     24.0,
+     474.9
+    ],
+    [
+     24.0,
+     536.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E313",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     466.9
+    ],
+    [
+     13.5,
+     405.4
+    ],
+    [
+     24.0,
+     405.4
+    ],
+    [
+     24.0,
+     466.9
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E314",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     397.4
+    ],
+    [
+     13.5,
+     335.8
+    ],
+    [
+     24.0,
+     335.8
+    ],
+    [
+     24.0,
+     397.4
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E315",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     327.8
+    ],
+    [
+     13.5,
+     266.2
+    ],
+    [
+     24.0,
+     266.2
+    ],
+    [
+     24.0,
+     327.8
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E316",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     258.2
+    ],
+    [
+     13.5,
+     196.7
+    ],
+    [
+     24.0,
+     196.7
+    ],
+    [
+     24.0,
+     258.2
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E317",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     188.7
+    ],
+    [
+     13.5,
+     127.1
+    ],
+    [
+     24.0,
+     127.1
+    ],
+    [
+     24.0,
+     188.7
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E318",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     119.1
+    ],
+    [
+     13.5,
+     57.5
+    ],
+    [
+     24.0,
+     57.5
+    ],
+    [
+     24.0,
+     119.1
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  },
+  {
+   "id": "E319",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     49.5
+    ],
+    [
+     13.5,
+     18.8
+    ],
+    [
+     18.8,
+     18.8
+    ],
+    [
+     18.8,
+     24.1
+    ],
+    [
+     24.0,
+     24.1
+    ],
+    [
+     24.0,
+     49.5
+    ]
+   ],
+   "about": "Engineers and planners.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

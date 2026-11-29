@@ -1,0 +1,7668 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-reactor-halls-P3-03",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  185.1,
+  135.2
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground floor",
+   "z_m": 0.0,
+   "height_m": 4.8,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Office floor 1",
+   "z_m": 4.8,
+   "height_m": 4.2,
+   "status": "proposed"
+  },
+  {
+   "id": "L3",
+   "name": "Level 3 · Office floor 2",
+   "z_m": 9.0,
+   "height_m": 4.2,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Light court",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     24.0
+    ],
+    [
+     161.1,
+     24.0
+    ],
+    [
+     161.1,
+     98.3
+    ],
+    [
+     133.4,
+     106.3
+    ],
+    [
+     112.9,
+     109.9
+    ],
+    [
+     92.6,
+     111.2
+    ],
+    [
+     72.2,
+     109.9
+    ],
+    [
+     51.7,
+     106.3
+    ],
+    [
+     24.0,
+     98.3
+    ]
+   ],
+   "about": "An open court in the middle of the block that brings light and air to the inner rooms.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.0,
+     10.5
+    ],
+    [
+     132.0,
+     13.5
+    ],
+    [
+     13.6,
+     13.5
+    ],
+    [
+     13.6,
+     12.0
+    ],
+    [
+     12.0,
+     12.0
+    ],
+    [
+     12.0,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     174.6,
+     10.5
+    ],
+    [
+     174.6,
+     90.9
+    ],
+    [
+     171.6,
+     90.9
+    ],
+    [
+     171.6,
+     13.5
+    ],
+    [
+     132.0,
+     13.5
+    ],
+    [
+     132.0,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     71.5,
+     120.4
+    ],
+    [
+     92.6,
+     121.7
+    ],
+    [
+     96.2,
+     121.48
+    ],
+    [
+     96.2,
+     121.5
+    ],
+    [
+     104.2,
+     121.0
+    ],
+    [
+     114.1,
+     120.4
+    ],
+    [
+     135.7,
+     116.5
+    ],
+    [
+     171.6,
+     106.2
+    ],
+    [
+     171.6,
+     90.9
+    ],
+    [
+     174.6,
+     90.9
+    ],
+    [
+     174.6,
+     108.4
+    ],
+    [
+     136.4,
+     119.5
+    ],
+    [
+     114.5,
+     123.4
+    ],
+    [
+     92.6,
+     124.7
+    ],
+    [
+     71.3,
+     123.4
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     48.6
+    ],
+    [
+     13.5,
+     106.2
+    ],
+    [
+     29.11,
+     110.68
+    ],
+    [
+     29.1,
+     110.7
+    ],
+    [
+     36.8,
+     112.9
+    ],
+    [
+     36.8,
+     112.89
+    ],
+    [
+     49.4,
+     116.5
+    ],
+    [
+     71.0,
+     120.4
+    ],
+    [
+     71.5,
+     120.4
+    ],
+    [
+     71.3,
+     123.4
+    ],
+    [
+     70.6,
+     123.4
+    ],
+    [
+     48.7,
+     119.5
+    ],
+    [
+     10.5,
+     108.4
+    ],
+    [
+     10.5,
+     48.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     48.6
+    ],
+    [
+     10.5,
+     12.0
+    ],
+    [
+     13.6,
+     12.0
+    ],
+    [
+     13.6,
+     13.5
+    ],
+    [
+     13.5,
+     13.5
+    ],
+    [
+     13.5,
+     48.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     48.0,
+     13.5
+    ],
+    [
+     56.0,
+     13.5
+    ],
+    [
+     56.0,
+     24.0
+    ],
+    [
+     48.0,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     114.5,
+     13.5
+    ],
+    [
+     122.5,
+     13.5
+    ],
+    [
+     122.5,
+     24.0
+    ],
+    [
+     114.5,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     171.6,
+     33.4
+    ],
+    [
+     171.6,
+     41.4
+    ],
+    [
+     161.1,
+     41.4
+    ],
+    [
+     161.1,
+     33.4
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     164.9,
+     97.1
+    ],
+    [
+     165.6,
+     99.7
+    ],
+    [
+     165.4,
+     99.9
+    ],
+    [
+     171.6,
+     99.9
+    ],
+    [
+     171.6,
+     106.2
+    ],
+    [
+     162.4,
+     108.8
+    ],
+    [
+     159.4,
+     98.7
+    ],
+    [
+     161.1,
+     98.3
+    ],
+    [
+     161.1,
+     98.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     104.2,
+     121.0
+    ],
+    [
+     96.2,
+     121.5
+    ],
+    [
+     95.5,
+     111.0
+    ],
+    [
+     103.5,
+     110.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     36.8,
+     112.9
+    ],
+    [
+     29.1,
+     110.7
+    ],
+    [
+     32.0,
+     100.6
+    ],
+    [
+     39.7,
+     102.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     56.0
+    ],
+    [
+     13.5,
+     48.0
+    ],
+    [
+     24.0,
+     48.0
+    ],
+    [
+     24.0,
+     56.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "room",
+   "name": "Control room",
+   "level": "L1",
+   "outline_m": [
+    [
+     30.0,
+     0.0
+    ],
+    [
+     30.0,
+     10.5
+    ],
+    [
+     10.6,
+     10.5
+    ],
+    [
+     10.6,
+     5.2
+    ],
+    [
+     5.2,
+     5.2
+    ],
+    [
+     5.2,
+     0.0
+    ]
+   ],
+   "about": "A wall of screens showing void reactor plant; operators run it round the clock in three shifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "room",
+   "name": "Shift supervisor's office",
+   "level": "L1",
+   "outline_m": [
+    [
+     30.0,
+     0.0
+    ],
+    [
+     33.7,
+     0.0
+    ],
+    [
+     33.7,
+     10.5
+    ],
+    [
+     30.0,
+     10.5
+    ]
+   ],
+   "about": "The shift supervisor who signs off every change to void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "room",
+   "name": "Alarm and incident room",
+   "level": "L1",
+   "outline_m": [
+    [
+     33.7,
+     0.0
+    ],
+    [
+     39.4,
+     0.0
+    ],
+    [
+     39.4,
+     10.5
+    ],
+    [
+     33.7,
+     10.5
+    ]
+   ],
+   "about": "Where an incident team gathers when an alarm goes off.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Reception",
+   "level": "L1",
+   "outline_m": [
+    [
+     39.4,
+     0.0
+    ],
+    [
+     54.6,
+     0.0
+    ],
+    [
+     54.6,
+     10.5
+    ],
+    [
+     39.4,
+     10.5
+    ]
+   ],
+   "about": "The front desk where visitors sign in, get a pass and are met.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     54.6,
+     0.0
+    ],
+    [
+     60.4,
+     0.0
+    ],
+    [
+     60.4,
+     10.5
+    ],
+    [
+     54.6,
+     10.5
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "First-aid room",
+   "level": "L1",
+   "outline_m": [
+    [
+     60.4,
+     0.0
+    ],
+    [
+     64.0,
+     0.0
+    ],
+    [
+     64.0,
+     10.5
+    ],
+    [
+     60.4,
+     10.5
+    ]
+   ],
+   "about": "A couch, first-aid kit and defibrillator for anyone taken ill.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Emergency post drone bay",
+   "level": "L1",
+   "outline_m": [
+    [
+     64.0,
+     0.0
+    ],
+    [
+     72.6,
+     0.0
+    ],
+    [
+     72.6,
+     10.5
+    ],
+    [
+     64.0,
+     10.5
+    ]
+   ],
+   "about": "Fire-and-rescue and medical responder drones on chargers under a roof hatch, with a rescue cart, breathing sets and a trauma kit; they launch in seconds and fly straight to a call anywhere in the halls around.",
+   "status": "proposed",
+   "was": "Engineers' office",
+   "planner": "city review, 29 Nov 2026"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Emergency post crew room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.6,
+     0.0
+    ],
+    [
+     81.2,
+     0.0
+    ],
+    [
+     81.2,
+     10.5
+    ],
+    [
+     72.6,
+     10.5
+    ]
+   ],
+   "about": "The emergency post's fire and paramedic crew wait, rest and keep their kit here, sent out by the deck's Rescue Coordination Centre.",
+   "status": "proposed",
+   "was": "Engineers' office",
+   "planner": "city review, 29 Nov 2026"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     81.2,
+     0.0
+    ],
+    [
+     89.7,
+     0.0
+    ],
+    [
+     89.7,
+     10.5
+    ],
+    [
+     81.2,
+     10.5
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     89.7,
+     0.0
+    ],
+    [
+     98.3,
+     0.0
+    ],
+    [
+     98.3,
+     10.5
+    ],
+    [
+     89.7,
+     10.5
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     98.3,
+     0.0
+    ],
+    [
+     106.9,
+     0.0
+    ],
+    [
+     106.9,
+     10.5
+    ],
+    [
+     98.3,
+     10.5
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     106.9,
+     0.0
+    ],
+    [
+     115.5,
+     0.0
+    ],
+    [
+     115.5,
+     10.5
+    ],
+    [
+     106.9,
+     10.5
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     115.5,
+     0.0
+    ],
+    [
+     124.0,
+     0.0
+    ],
+    [
+     124.0,
+     10.5
+    ],
+    [
+     115.5,
+     10.5
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     124.0,
+     0.0
+    ],
+    [
+     132.6,
+     0.0
+    ],
+    [
+     132.6,
+     10.5
+    ],
+    [
+     124.0,
+     10.5
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.6,
+     0.0
+    ],
+    [
+     141.2,
+     0.0
+    ],
+    [
+     141.2,
+     10.5
+    ],
+    [
+     132.6,
+     10.5
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     141.2,
+     0.0
+    ],
+    [
+     149.7,
+     0.0
+    ],
+    [
+     149.7,
+     10.5
+    ],
+    [
+     141.2,
+     10.5
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     149.7,
+     0.0
+    ],
+    [
+     158.3,
+     0.0
+    ],
+    [
+     158.3,
+     10.5
+    ],
+    [
+     149.7,
+     10.5
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     158.3,
+     0.0
+    ],
+    [
+     166.9,
+     0.0
+    ],
+    [
+     166.9,
+     10.5
+    ],
+    [
+     158.3,
+     10.5
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     166.9,
+     0.0
+    ],
+    [
+     175.5,
+     0.0
+    ],
+    [
+     175.5,
+     10.6
+    ],
+    [
+     174.6,
+     10.6
+    ],
+    [
+     174.6,
+     10.5
+    ],
+    [
+     166.9,
+     10.5
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     175.5,
+     9.4
+    ],
+    [
+     175.5,
+     5.2
+    ],
+    [
+     175.5,
+     0.0
+    ],
+    [
+     185.1,
+     0.0
+    ],
+    [
+     185.1,
+     9.4
+    ],
+    [
+     179.8,
+     9.4
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     185.1,
+     18.0
+    ],
+    [
+     174.6,
+     18.0
+    ],
+    [
+     174.6,
+     10.6
+    ],
+    [
+     175.5,
+     10.6
+    ],
+    [
+     175.5,
+     9.4
+    ],
+    [
+     185.1,
+     9.4
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     185.1,
+     18.0
+    ],
+    [
+     185.1,
+     26.6
+    ],
+    [
+     174.6,
+     26.6
+    ],
+    [
+     174.6,
+     18.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     185.1,
+     26.6
+    ],
+    [
+     185.1,
+     35.1
+    ],
+    [
+     174.6,
+     35.1
+    ],
+    [
+     174.6,
+     26.6
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     185.1,
+     35.1
+    ],
+    [
+     185.1,
+     43.7
+    ],
+    [
+     174.6,
+     43.7
+    ],
+    [
+     174.6,
+     35.1
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     185.1,
+     43.7
+    ],
+    [
+     185.1,
+     52.3
+    ],
+    [
+     174.6,
+     52.3
+    ],
+    [
+     174.6,
+     43.7
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     185.1,
+     52.3
+    ],
+    [
+     185.1,
+     60.9
+    ],
+    [
+     174.6,
+     60.9
+    ],
+    [
+     174.6,
+     52.3
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     185.1,
+     60.9
+    ],
+    [
+     185.1,
+     69.4
+    ],
+    [
+     174.6,
+     69.4
+    ],
+    [
+     174.6,
+     60.9
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     185.1,
+     69.4
+    ],
+    [
+     185.1,
+     78.0
+    ],
+    [
+     174.6,
+     78.0
+    ],
+    [
+     174.6,
+     69.4
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     185.1,
+     78.0
+    ],
+    [
+     185.1,
+     86.6
+    ],
+    [
+     174.6,
+     86.6
+    ],
+    [
+     174.6,
+     78.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     185.1,
+     86.6
+    ],
+    [
+     185.1,
+     95.1
+    ],
+    [
+     174.6,
+     95.1
+    ],
+    [
+     174.6,
+     86.6
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     185.1,
+     95.1
+    ],
+    [
+     185.1,
+     103.7
+    ],
+    [
+     174.6,
+     103.7
+    ],
+    [
+     174.6,
+     95.1
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     185.1,
+     112.3
+    ],
+    [
+     174.5,
+     112.3
+    ],
+    [
+     174.5,
+     108.43
+    ],
+    [
+     174.6,
+     108.4
+    ],
+    [
+     174.6,
+     103.7
+    ],
+    [
+     185.1,
+     103.7
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     174.5,
+     112.3
+    ],
+    [
+     177.3,
+     112.3
+    ],
+    [
+     185.1,
+     112.3
+    ],
+    [
+     185.1,
+     116.3
+    ],
+    [
+     173.1,
+     119.8
+    ],
+    [
+     170.2,
+     109.7
+    ],
+    [
+     174.5,
+     108.43
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     173.1,
+     119.8
+    ],
+    [
+     164.9,
+     122.1
+    ],
+    [
+     162.0,
+     112.1
+    ],
+    [
+     170.2,
+     109.7
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     164.9,
+     122.1
+    ],
+    [
+     156.7,
+     124.5
+    ],
+    [
+     153.81,
+     114.44
+    ],
+    [
+     158.16,
+     113.18
+    ],
+    [
+     162.0,
+     112.1
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     156.7,
+     124.5
+    ],
+    [
+     148.4,
+     126.9
+    ],
+    [
+     145.51,
+     116.85
+    ],
+    [
+     153.81,
+     114.44
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     148.4,
+     126.9
+    ],
+    [
+     140.2,
+     129.3
+    ],
+    [
+     137.31,
+     119.24
+    ],
+    [
+     145.51,
+     116.85
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     138.8,
+     129.7
+    ],
+    [
+     131.3,
+     131.0
+    ],
+    [
+     129.41,
+     120.75
+    ],
+    [
+     136.4,
+     119.5
+    ],
+    [
+     137.31,
+     119.24
+    ],
+    [
+     140.2,
+     129.3
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     129.41,
+     120.74
+    ],
+    [
+     131.3,
+     131.0
+    ],
+    [
+     122.8,
+     132.5
+    ],
+    [
+     121.01,
+     122.24
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     115.7,
+     133.8
+    ],
+    [
+     113.8,
+     133.9
+    ],
+    [
+     113.11,
+     123.48
+    ],
+    [
+     114.5,
+     123.4
+    ],
+    [
+     121.01,
+     122.24
+    ],
+    [
+     122.8,
+     132.5
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     105.2,
+     134.4
+    ],
+    [
+     104.6,
+     124.0
+    ],
+    [
+     105.7,
+     123.92
+    ],
+    [
+     113.11,
+     123.48
+    ],
+    [
+     113.8,
+     133.9
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     105.2,
+     134.4
+    ],
+    [
+     96.6,
+     135.0
+    ],
+    [
+     96.0,
+     124.5
+    ],
+    [
+     104.6,
+     124.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     92.6,
+     135.2
+    ],
+    [
+     87.5,
+     134.9
+    ],
+    [
+     88.1,
+     124.43
+    ],
+    [
+     92.6,
+     124.7
+    ],
+    [
+     96.0,
+     124.5
+    ],
+    [
+     96.6,
+     135.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     87.5,
+     134.9
+    ],
+    [
+     78.9,
+     134.4
+    ],
+    [
+     79.5,
+     123.9
+    ],
+    [
+     88.1,
+     124.43
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     79.29,
+     123.89
+    ],
+    [
+     79.5,
+     123.9
+    ],
+    [
+     78.9,
+     134.4
+    ],
+    [
+     71.1,
+     133.95
+    ],
+    [
+     70.3,
+     133.88
+    ],
+    [
+     71.0,
+     123.4
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     63.09,
+     122.06
+    ],
+    [
+     70.6,
+     123.4
+    ],
+    [
+     71.0,
+     123.4
+    ],
+    [
+     70.3,
+     133.88
+    ],
+    [
+     69.4,
+     133.8
+    ],
+    [
+     61.3,
+     132.4
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     61.3,
+     132.4
+    ],
+    [
+     52.9,
+     130.9
+    ],
+    [
+     54.69,
+     120.57
+    ],
+    [
+     63.09,
+     122.06
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     52.9,
+     130.9
+    ],
+    [
+     46.3,
+     129.7
+    ],
+    [
+     43.9,
+     129.0
+    ],
+    [
+     46.79,
+     118.94
+    ],
+    [
+     48.7,
+     119.5
+    ],
+    [
+     54.69,
+     120.57
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     43.9,
+     129.0
+    ],
+    [
+     35.7,
+     126.6
+    ],
+    [
+     38.58,
+     116.56
+    ],
+    [
+     46.79,
+     118.94
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     27.5,
+     124.2
+    ],
+    [
+     30.4,
+     114.2
+    ],
+    [
+     32.14,
+     114.69
+    ],
+    [
+     38.58,
+     116.56
+    ],
+    [
+     35.7,
+     126.6
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E064",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     27.5,
+     124.2
+    ],
+    [
+     19.2,
+     121.9
+    ],
+    [
+     22.1,
+     111.8
+    ],
+    [
+     30.4,
+     114.2
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E065",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     19.2,
+     121.9
+    ],
+    [
+     11.0,
+     119.5
+    ],
+    [
+     13.9,
+     109.4
+    ],
+    [
+     22.1,
+     111.8
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E066",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     11.0,
+     119.5
+    ],
+    [
+     0.0,
+     116.3
+    ],
+    [
+     0.0,
+     111.3
+    ],
+    [
+     7.1,
+     111.3
+    ],
+    [
+     10.6,
+     111.3
+    ],
+    [
+     10.6,
+     108.43
+    ],
+    [
+     13.9,
+     109.4
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E067",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     111.3
+    ],
+    [
+     0.0,
+     102.7
+    ],
+    [
+     10.5,
+     102.7
+    ],
+    [
+     10.5,
+     108.4
+    ],
+    [
+     10.6,
+     108.43
+    ],
+    [
+     10.6,
+     111.3
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E068",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     102.7
+    ],
+    [
+     0.0,
+     94.1
+    ],
+    [
+     10.5,
+     94.1
+    ],
+    [
+     10.5,
+     102.7
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E069",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     94.1
+    ],
+    [
+     0.0,
+     85.6
+    ],
+    [
+     10.5,
+     85.6
+    ],
+    [
+     10.5,
+     94.1
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E070",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     85.6
+    ],
+    [
+     0.0,
+     77.0
+    ],
+    [
+     10.5,
+     77.0
+    ],
+    [
+     10.5,
+     85.6
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E071",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     77.0
+    ],
+    [
+     0.0,
+     68.4
+    ],
+    [
+     10.5,
+     68.4
+    ],
+    [
+     10.5,
+     77.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E072",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     68.4
+    ],
+    [
+     0.0,
+     59.8
+    ],
+    [
+     10.5,
+     59.8
+    ],
+    [
+     10.5,
+     68.4
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E073",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     59.8
+    ],
+    [
+     0.0,
+     51.3
+    ],
+    [
+     10.5,
+     51.3
+    ],
+    [
+     10.5,
+     59.8
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E074",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     51.3
+    ],
+    [
+     0.0,
+     42.7
+    ],
+    [
+     10.5,
+     42.7
+    ],
+    [
+     10.5,
+     51.3
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E075",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     42.7
+    ],
+    [
+     0.0,
+     34.1
+    ],
+    [
+     10.5,
+     34.1
+    ],
+    [
+     10.5,
+     42.7
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E076",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     34.1
+    ],
+    [
+     0.0,
+     25.6
+    ],
+    [
+     10.5,
+     25.6
+    ],
+    [
+     10.5,
+     34.1
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E077",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     25.6
+    ],
+    [
+     0.0,
+     17.0
+    ],
+    [
+     10.5,
+     17.0
+    ],
+    [
+     10.5,
+     25.6
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E078",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     17.0
+    ],
+    [
+     0.0,
+     5.2
+    ],
+    [
+     10.6,
+     5.2
+    ],
+    [
+     10.6,
+     10.5
+    ],
+    [
+     10.5,
+     10.5
+    ],
+    [
+     10.5,
+     17.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E079",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     18.8,
+     13.5
+    ],
+    [
+     27.3,
+     13.5
+    ],
+    [
+     27.3,
+     24.0
+    ],
+    [
+     24.0,
+     24.0
+    ],
+    [
+     24.0,
+     24.1
+    ],
+    [
+     18.8,
+     24.1
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E080",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     27.3,
+     13.5
+    ],
+    [
+     35.9,
+     13.5
+    ],
+    [
+     35.9,
+     24.0
+    ],
+    [
+     27.3,
+     24.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E081",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     35.9,
+     13.5
+    ],
+    [
+     48.0,
+     13.5
+    ],
+    [
+     48.0,
+     24.0
+    ],
+    [
+     35.9,
+     24.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E082",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     56.0,
+     13.5
+    ],
+    [
+     64.6,
+     13.5
+    ],
+    [
+     64.6,
+     24.0
+    ],
+    [
+     56.0,
+     24.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E083",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     64.6,
+     13.5
+    ],
+    [
+     73.1,
+     13.5
+    ],
+    [
+     73.1,
+     24.0
+    ],
+    [
+     64.6,
+     24.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E084",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     73.1,
+     13.5
+    ],
+    [
+     81.7,
+     13.5
+    ],
+    [
+     81.7,
+     24.0
+    ],
+    [
+     73.1,
+     24.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E085",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     81.7,
+     13.5
+    ],
+    [
+     90.3,
+     13.5
+    ],
+    [
+     90.3,
+     24.0
+    ],
+    [
+     81.7,
+     24.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E086",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     90.3,
+     13.5
+    ],
+    [
+     98.9,
+     13.5
+    ],
+    [
+     98.9,
+     24.0
+    ],
+    [
+     90.3,
+     24.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E087",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     98.9,
+     13.5
+    ],
+    [
+     107.4,
+     13.5
+    ],
+    [
+     107.4,
+     24.0
+    ],
+    [
+     98.9,
+     24.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E088",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     107.4,
+     13.5
+    ],
+    [
+     114.5,
+     13.5
+    ],
+    [
+     114.5,
+     24.0
+    ],
+    [
+     107.4,
+     24.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E089",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.5,
+     13.5
+    ],
+    [
+     131.1,
+     13.5
+    ],
+    [
+     131.1,
+     24.0
+    ],
+    [
+     122.5,
+     24.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E090",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.1,
+     13.5
+    ],
+    [
+     139.6,
+     13.5
+    ],
+    [
+     139.6,
+     24.0
+    ],
+    [
+     131.1,
+     24.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E091",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     139.6,
+     13.5
+    ],
+    [
+     148.2,
+     13.5
+    ],
+    [
+     148.2,
+     24.0
+    ],
+    [
+     139.6,
+     24.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E092",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     148.2,
+     13.5
+    ],
+    [
+     156.8,
+     13.5
+    ],
+    [
+     156.8,
+     24.0
+    ],
+    [
+     148.2,
+     24.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E093",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     156.8,
+     13.5
+    ],
+    [
+     165.3,
+     13.5
+    ],
+    [
+     165.3,
+     24.1
+    ],
+    [
+     161.1,
+     24.1
+    ],
+    [
+     161.1,
+     24.0
+    ],
+    [
+     156.8,
+     24.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E094",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     165.3,
+     24.1
+    ],
+    [
+     165.3,
+     20.4
+    ],
+    [
+     165.3,
+     13.5
+    ],
+    [
+     171.6,
+     13.5
+    ],
+    [
+     171.6,
+     26.3
+    ],
+    [
+     161.1,
+     26.3
+    ],
+    [
+     161.1,
+     24.1
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E095",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     171.6,
+     26.3
+    ],
+    [
+     171.6,
+     33.4
+    ],
+    [
+     161.1,
+     33.4
+    ],
+    [
+     161.1,
+     26.3
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E096",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     171.6,
+     41.4
+    ],
+    [
+     171.6,
+     50.0
+    ],
+    [
+     161.1,
+     50.0
+    ],
+    [
+     161.1,
+     41.4
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E097",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     171.6,
+     50.0
+    ],
+    [
+     171.6,
+     58.5
+    ],
+    [
+     161.1,
+     58.5
+    ],
+    [
+     161.1,
+     50.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E098",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     171.6,
+     58.5
+    ],
+    [
+     171.6,
+     67.1
+    ],
+    [
+     161.1,
+     67.1
+    ],
+    [
+     161.1,
+     58.5
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E099",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     171.6,
+     67.1
+    ],
+    [
+     171.6,
+     75.7
+    ],
+    [
+     161.1,
+     75.7
+    ],
+    [
+     161.1,
+     67.1
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E100",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     171.6,
+     75.7
+    ],
+    [
+     171.6,
+     84.2
+    ],
+    [
+     161.1,
+     84.2
+    ],
+    [
+     161.1,
+     75.7
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E101",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     171.6,
+     84.2
+    ],
+    [
+     171.6,
+     92.8
+    ],
+    [
+     161.1,
+     92.8
+    ],
+    [
+     161.1,
+     84.2
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E102",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     171.6,
+     92.8
+    ],
+    [
+     171.6,
+     99.9
+    ],
+    [
+     165.4,
+     99.9
+    ],
+    [
+     165.6,
+     99.7
+    ],
+    [
+     164.9,
+     97.1
+    ],
+    [
+     161.1,
+     98.2
+    ],
+    [
+     161.1,
+     92.8
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E103",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     162.4,
+     108.8
+    ],
+    [
+     154.1,
+     111.2
+    ],
+    [
+     151.2,
+     101.1
+    ],
+    [
+     159.4,
+     98.7
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E104",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     151.2,
+     101.1
+    ],
+    [
+     154.1,
+     111.2
+    ],
+    [
+     150.48,
+     112.26
+    ],
+    [
+     145.89,
+     113.58
+    ],
+    [
+     143.0,
+     103.5
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E105",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     137.68,
+     115.93
+    ],
+    [
+     134.7,
+     105.9
+    ],
+    [
+     143.0,
+     103.5
+    ],
+    [
+     145.89,
+     113.58
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E106",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     133.4,
+     106.3
+    ],
+    [
+     134.7,
+     105.9
+    ],
+    [
+     137.68,
+     115.93
+    ],
+    [
+     135.7,
+     116.5
+    ],
+    [
+     128.69,
+     117.76
+    ],
+    [
+     126.9,
+     107.4
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E107",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     120.3,
+     119.28
+    ],
+    [
+     118.4,
+     108.9
+    ],
+    [
+     126.9,
+     107.4
+    ],
+    [
+     128.69,
+     117.76
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E108",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     112.9,
+     109.9
+    ],
+    [
+     118.4,
+     108.9
+    ],
+    [
+     120.3,
+     119.28
+    ],
+    [
+     114.1,
+     120.4
+    ],
+    [
+     111.2,
+     120.5
+    ],
+    [
+     110.6,
+     110.1
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E109",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     111.2,
+     120.5
+    ],
+    [
+     104.2,
+     121.0
+    ],
+    [
+     103.5,
+     110.5
+    ],
+    [
+     110.6,
+     110.1
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E110",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     92.6,
+     111.2
+    ],
+    [
+     95.5,
+     111.0
+    ],
+    [
+     96.2,
+     121.48
+    ],
+    [
+     92.6,
+     121.7
+    ],
+    [
+     87.0,
+     121.3
+    ],
+    [
+     87.6,
+     110.9
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E111",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     87.0,
+     121.3
+    ],
+    [
+     78.4,
+     120.8
+    ],
+    [
+     79.1,
+     110.3
+    ],
+    [
+     87.6,
+     110.9
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E112",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     79.1,
+     110.3
+    ],
+    [
+     78.4,
+     120.8
+    ],
+    [
+     75.08,
+     120.62
+    ],
+    [
+     71.5,
+     120.4
+    ],
+    [
+     71.0,
+     120.4
+    ],
+    [
+     69.3,
+     120.09
+    ],
+    [
+     71.1,
+     109.7
+    ],
+    [
+     72.2,
+     109.9
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E113",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     60.81,
+     118.56
+    ],
+    [
+     62.7,
+     108.2
+    ],
+    [
+     71.1,
+     109.7
+    ],
+    [
+     69.3,
+     120.09
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E114",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     54.2,
+     106.7
+    ],
+    [
+     62.7,
+     108.2
+    ],
+    [
+     60.81,
+     118.56
+    ],
+    [
+     52.41,
+     117.04
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E115",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     51.7,
+     106.3
+    ],
+    [
+     54.2,
+     106.7
+    ],
+    [
+     52.41,
+     117.04
+    ],
+    [
+     49.4,
+     116.5
+    ],
+    [
+     43.62,
+     114.84
+    ],
+    [
+     46.5,
+     104.8
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E116",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     39.7,
+     102.8
+    ],
+    [
+     46.5,
+     104.8
+    ],
+    [
+     43.62,
+     114.84
+    ],
+    [
+     36.8,
+     112.89
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E117",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     98.3
+    ],
+    [
+     32.0,
+     100.6
+    ],
+    [
+     29.11,
+     110.68
+    ],
+    [
+     25.08,
+     109.52
+    ],
+    [
+     20.9,
+     108.3
+    ],
+    [
+     23.8,
+     98.1
+    ],
+    [
+     24.0,
+     98.2
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E118",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     106.2
+    ],
+    [
+     13.5,
+     97.3
+    ],
+    [
+     20.2,
+     97.3
+    ],
+    [
+     21.0,
+     97.3
+    ],
+    [
+     24.0,
+     97.3
+    ],
+    [
+     24.0,
+     98.2
+    ],
+    [
+     23.8,
+     98.1
+    ],
+    [
+     22.63,
+     102.2
+    ],
+    [
+     22.6,
+     102.2
+    ],
+    [
+     20.9,
+     108.3
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E119",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     97.3
+    ],
+    [
+     13.5,
+     88.8
+    ],
+    [
+     24.0,
+     88.8
+    ],
+    [
+     24.0,
+     97.3
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E120",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     88.8
+    ],
+    [
+     13.5,
+     80.2
+    ],
+    [
+     24.0,
+     80.2
+    ],
+    [
+     24.0,
+     88.8
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E121",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     80.2
+    ],
+    [
+     13.5,
+     71.6
+    ],
+    [
+     24.0,
+     71.6
+    ],
+    [
+     24.0,
+     80.2
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E122",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     71.6
+    ],
+    [
+     13.5,
+     63.1
+    ],
+    [
+     24.0,
+     63.1
+    ],
+    [
+     24.0,
+     71.6
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E123",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     63.1
+    ],
+    [
+     13.5,
+     56.0
+    ],
+    [
+     24.0,
+     56.0
+    ],
+    [
+     24.0,
+     63.1
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E124",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     48.0
+    ],
+    [
+     13.5,
+     39.4
+    ],
+    [
+     24.0,
+     39.4
+    ],
+    [
+     24.0,
+     48.0
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E125",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     39.4
+    ],
+    [
+     13.5,
+     30.9
+    ],
+    [
+     24.0,
+     30.9
+    ],
+    [
+     24.0,
+     39.4
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E126",
+   "type": "room",
+   "name": "Engineers' office",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     30.9
+    ],
+    [
+     13.5,
+     18.8
+    ],
+    [
+     18.8,
+     18.8
+    ],
+    [
+     18.8,
+     24.1
+    ],
+    [
+     24.0,
+     24.1
+    ],
+    [
+     24.0,
+     30.9
+    ]
+   ],
+   "about": "Engineers who plan work on void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E127",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     132.0,
+     10.5
+    ],
+    [
+     132.0,
+     13.5
+    ],
+    [
+     13.6,
+     13.5
+    ],
+    [
+     13.6,
+     12.0
+    ],
+    [
+     12.0,
+     12.0
+    ],
+    [
+     12.0,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E128",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     174.6,
+     10.5
+    ],
+    [
+     174.6,
+     90.9
+    ],
+    [
+     171.6,
+     90.9
+    ],
+    [
+     171.6,
+     13.5
+    ],
+    [
+     132.0,
+     13.5
+    ],
+    [
+     132.0,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E129",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     71.5,
+     120.4
+    ],
+    [
+     92.6,
+     121.7
+    ],
+    [
+     96.2,
+     121.48
+    ],
+    [
+     96.2,
+     121.5
+    ],
+    [
+     104.2,
+     121.0
+    ],
+    [
+     114.1,
+     120.4
+    ],
+    [
+     135.7,
+     116.5
+    ],
+    [
+     171.6,
+     106.2
+    ],
+    [
+     171.6,
+     90.9
+    ],
+    [
+     174.6,
+     90.9
+    ],
+    [
+     174.6,
+     108.4
+    ],
+    [
+     136.4,
+     119.5
+    ],
+    [
+     114.5,
+     123.4
+    ],
+    [
+     92.6,
+     124.7
+    ],
+    [
+     71.3,
+     123.4
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E130",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     48.6
+    ],
+    [
+     13.5,
+     106.2
+    ],
+    [
+     29.11,
+     110.68
+    ],
+    [
+     29.1,
+     110.7
+    ],
+    [
+     36.8,
+     112.9
+    ],
+    [
+     36.8,
+     112.89
+    ],
+    [
+     49.4,
+     116.5
+    ],
+    [
+     71.0,
+     120.4
+    ],
+    [
+     71.5,
+     120.4
+    ],
+    [
+     71.3,
+     123.4
+    ],
+    [
+     70.6,
+     123.4
+    ],
+    [
+     48.7,
+     119.5
+    ],
+    [
+     10.5,
+     108.4
+    ],
+    [
+     10.5,
+     48.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E131",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     10.5,
+     48.6
+    ],
+    [
+     10.5,
+     12.0
+    ],
+    [
+     13.6,
+     12.0
+    ],
+    [
+     13.6,
+     13.5
+    ],
+    [
+     13.5,
+     13.5
+    ],
+    [
+     13.5,
+     48.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E132",
+   "type": "room",
+   "name": "Records room",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     10.5,
+     10.6
+    ],
+    [
+     5.2,
+     10.6
+    ],
+    [
+     5.2,
+     9.2
+    ],
+    [
+     10.6,
+     9.2
+    ],
+    [
+     10.6,
+     5.2
+    ],
+    [
+     5.2,
+     5.2
+    ],
+    [
+     5.2,
+     0.0
+    ],
+    [
+     11.0,
+     0.0
+    ],
+    [
+     11.0,
+     10.5
+    ],
+    [
+     10.5,
+     10.5
+    ]
+   ],
+   "about": "Logs and drawings for void reactor plant.",
+   "status": "proposed"
+  },
+  {
+   "id": "E133",
+   "type": "room",
+   "name": "Training room",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     11.0,
+     0.0
+    ],
+    [
+     18.6,
+     0.0
+    ],
+    [
+     18.6,
+     10.5
+    ],
+    [
+     11.0,
+     10.5
+    ]
+   ],
+   "about": "Operators practise on a copy of the control desks.",
+   "status": "proposed"
+  },
+  {
+   "id": "E134",
+   "type": "room",
+   "name": "Tea point",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     18.6,
+     0.0
+    ],
+    [
+     22.3,
+     0.0
+    ],
+    [
+     22.3,
+     10.5
+    ],
+    [
+     18.6,
+     10.5
+    ]
+   ],
+   "about": "A small kitchen with a sink, fridge and drinks machine for staff on this floor.",
+   "status": "proposed"
+  },
+  {
+   "id": "E135",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     22.3,
+     0.0
+    ],
+    [
+     28.9,
+     0.0
+    ],
+    [
+     28.9,
+     10.5
+    ],
+    [
+     22.3,
+     10.5
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E136",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     28.9,
+     0.0
+    ],
+    [
+     37.5,
+     0.0
+    ],
+    [
+     37.5,
+     10.5
+    ],
+    [
+     28.9,
+     10.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E137",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     37.5,
+     0.0
+    ],
+    [
+     46.1,
+     0.0
+    ],
+    [
+     46.1,
+     10.5
+    ],
+    [
+     37.5,
+     10.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E138",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     46.1,
+     0.0
+    ],
+    [
+     54.6,
+     0.0
+    ],
+    [
+     54.6,
+     10.5
+    ],
+    [
+     46.1,
+     10.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E139",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     54.6,
+     0.0
+    ],
+    [
+     63.2,
+     0.0
+    ],
+    [
+     63.2,
+     10.5
+    ],
+    [
+     54.6,
+     10.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E140",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     63.2,
+     0.0
+    ],
+    [
+     71.8,
+     0.0
+    ],
+    [
+     71.8,
+     10.5
+    ],
+    [
+     63.2,
+     10.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E141",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     71.8,
+     0.0
+    ],
+    [
+     80.4,
+     0.0
+    ],
+    [
+     80.4,
+     10.5
+    ],
+    [
+     71.8,
+     10.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E142",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     80.4,
+     0.0
+    ],
+    [
+     88.9,
+     0.0
+    ],
+    [
+     88.9,
+     10.5
+    ],
+    [
+     80.4,
+     10.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E143",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     88.9,
+     0.0
+    ],
+    [
+     97.5,
+     0.0
+    ],
+    [
+     97.5,
+     10.5
+    ],
+    [
+     88.9,
+     10.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E144",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     97.5,
+     0.0
+    ],
+    [
+     106.1,
+     0.0
+    ],
+    [
+     106.1,
+     10.5
+    ],
+    [
+     97.5,
+     10.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E145",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     106.1,
+     0.0
+    ],
+    [
+     114.6,
+     0.0
+    ],
+    [
+     114.6,
+     10.5
+    ],
+    [
+     106.1,
+     10.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E146",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     114.6,
+     0.0
+    ],
+    [
+     123.2,
+     0.0
+    ],
+    [
+     123.2,
+     10.5
+    ],
+    [
+     114.6,
+     10.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E147",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     123.2,
+     0.0
+    ],
+    [
+     131.8,
+     0.0
+    ],
+    [
+     131.8,
+     10.5
+    ],
+    [
+     123.2,
+     10.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E148",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     131.8,
+     0.0
+    ],
+    [
+     140.4,
+     0.0
+    ],
+    [
+     140.4,
+     10.5
+    ],
+    [
+     131.8,
+     10.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E149",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     140.4,
+     0.0
+    ],
+    [
+     148.9,
+     0.0
+    ],
+    [
+     148.9,
+     10.5
+    ],
+    [
+     140.4,
+     10.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E150",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     148.9,
+     0.0
+    ],
+    [
+     157.5,
+     0.0
+    ],
+    [
+     157.5,
+     10.5
+    ],
+    [
+     148.9,
+     10.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E151",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     157.5,
+     0.0
+    ],
+    [
+     166.1,
+     0.0
+    ],
+    [
+     166.1,
+     10.5
+    ],
+    [
+     157.5,
+     10.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E152",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     166.1,
+     0.0
+    ],
+    [
+     174.6,
+     0.0
+    ],
+    [
+     174.6,
+     10.5
+    ],
+    [
+     166.1,
+     10.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E153",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     174.6,
+     8.6
+    ],
+    [
+     174.6,
+     5.2
+    ],
+    [
+     174.6,
+     0.0
+    ],
+    [
+     185.1,
+     0.0
+    ],
+    [
+     185.1,
+     8.6
+    ],
+    [
+     179.8,
+     8.6
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E154",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     185.1,
+     17.2
+    ],
+    [
+     174.6,
+     17.2
+    ],
+    [
+     174.6,
+     10.5
+    ],
+    [
+     174.6,
+     8.6
+    ],
+    [
+     185.1,
+     8.6
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E155",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     185.1,
+     17.2
+    ],
+    [
+     185.1,
+     25.8
+    ],
+    [
+     174.6,
+     25.8
+    ],
+    [
+     174.6,
+     17.2
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E156",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     185.1,
+     25.8
+    ],
+    [
+     185.1,
+     34.3
+    ],
+    [
+     174.6,
+     34.3
+    ],
+    [
+     174.6,
+     25.8
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E157",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     185.1,
+     34.3
+    ],
+    [
+     185.1,
+     42.9
+    ],
+    [
+     174.6,
+     42.9
+    ],
+    [
+     174.6,
+     34.3
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E158",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     185.1,
+     42.9
+    ],
+    [
+     185.1,
+     51.5
+    ],
+    [
+     174.6,
+     51.5
+    ],
+    [
+     174.6,
+     42.9
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E159",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     185.1,
+     51.5
+    ],
+    [
+     185.1,
+     60.0
+    ],
+    [
+     174.6,
+     60.0
+    ],
+    [
+     174.6,
+     51.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E160",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     185.1,
+     60.0
+    ],
+    [
+     185.1,
+     68.6
+    ],
+    [
+     174.6,
+     68.6
+    ],
+    [
+     174.6,
+     60.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E161",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     185.1,
+     68.6
+    ],
+    [
+     185.1,
+     77.2
+    ],
+    [
+     174.6,
+     77.2
+    ],
+    [
+     174.6,
+     68.6
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E162",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     185.1,
+     77.2
+    ],
+    [
+     185.1,
+     85.8
+    ],
+    [
+     174.6,
+     85.8
+    ],
+    [
+     174.6,
+     77.2
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E163",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     185.1,
+     85.8
+    ],
+    [
+     185.1,
+     94.3
+    ],
+    [
+     174.6,
+     94.3
+    ],
+    [
+     174.6,
+     85.8
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E164",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     185.1,
+     94.3
+    ],
+    [
+     185.1,
+     102.9
+    ],
+    [
+     174.6,
+     102.9
+    ],
+    [
+     174.6,
+     94.3
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E165",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     185.1,
+     111.5
+    ],
+    [
+     174.5,
+     111.5
+    ],
+    [
+     174.5,
+     108.43
+    ],
+    [
+     174.6,
+     108.4
+    ],
+    [
+     174.6,
+     102.9
+    ],
+    [
+     185.1,
+     102.9
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E166",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     174.5,
+     111.5
+    ],
+    [
+     177.9,
+     111.5
+    ],
+    [
+     185.1,
+     111.5
+    ],
+    [
+     185.1,
+     116.3
+    ],
+    [
+     173.9,
+     119.5
+    ],
+    [
+     171.01,
+     109.44
+    ],
+    [
+     174.5,
+     108.43
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E167",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     173.9,
+     119.5
+    ],
+    [
+     165.7,
+     121.9
+    ],
+    [
+     162.81,
+     111.83
+    ],
+    [
+     171.01,
+     109.44
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E168",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     165.7,
+     121.9
+    ],
+    [
+     157.5,
+     124.3
+    ],
+    [
+     154.51,
+     114.24
+    ],
+    [
+     162.81,
+     111.83
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E169",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     154.51,
+     114.24
+    ],
+    [
+     157.5,
+     124.3
+    ],
+    [
+     149.2,
+     126.7
+    ],
+    [
+     146.31,
+     116.62
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E170",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     149.2,
+     126.7
+    ],
+    [
+     141.0,
+     129.1
+    ],
+    [
+     138.1,
+     119.01
+    ],
+    [
+     146.31,
+     116.62
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E171",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     138.8,
+     129.7
+    ],
+    [
+     132.1,
+     130.9
+    ],
+    [
+     130.2,
+     120.6
+    ],
+    [
+     136.4,
+     119.5
+    ],
+    [
+     138.1,
+     119.01
+    ],
+    [
+     141.0,
+     129.1
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E172",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     132.1,
+     130.9
+    ],
+    [
+     123.6,
+     132.4
+    ],
+    [
+     121.8,
+     122.1
+    ],
+    [
+     130.2,
+     120.6
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E173",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     114.5,
+     123.4
+    ],
+    [
+     121.8,
+     122.1
+    ],
+    [
+     123.6,
+     132.4
+    ],
+    [
+     115.7,
+     133.8
+    ],
+    [
+     114.6,
+     133.89
+    ],
+    [
+     113.9,
+     123.44
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E174",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     114.42,
+     133.91
+    ],
+    [
+     106.0,
+     134.4
+    ],
+    [
+     105.4,
+     123.94
+    ],
+    [
+     113.9,
+     123.44
+    ],
+    [
+     114.46,
+     131.8
+    ],
+    [
+     114.6,
+     133.89
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E175",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     106.0,
+     134.4
+    ],
+    [
+     97.5,
+     134.9
+    ],
+    [
+     96.8,
+     124.45
+    ],
+    [
+     105.4,
+     123.94
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E176",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     88.3,
+     134.9
+    ],
+    [
+     88.9,
+     124.5
+    ],
+    [
+     92.6,
+     124.7
+    ],
+    [
+     96.8,
+     124.45
+    ],
+    [
+     97.5,
+     134.9
+    ],
+    [
+     92.6,
+     135.2
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E177",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     88.9,
+     124.5
+    ],
+    [
+     88.3,
+     134.9
+    ],
+    [
+     79.7,
+     134.4
+    ],
+    [
+     80.3,
+     123.95
+    ],
+    [
+     85.99,
+     124.3
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E178",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     79.7,
+     134.4
+    ],
+    [
+     71.2,
+     133.9
+    ],
+    [
+     71.8,
+     123.43
+    ],
+    [
+     80.3,
+     123.95
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E179",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     63.9,
+     122.21
+    ],
+    [
+     70.6,
+     123.4
+    ],
+    [
+     71.3,
+     123.4
+    ],
+    [
+     71.8,
+     123.43
+    ],
+    [
+     71.2,
+     133.9
+    ],
+    [
+     69.4,
+     133.8
+    ],
+    [
+     62.1,
+     132.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E180",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     62.1,
+     132.5
+    ],
+    [
+     53.7,
+     131.0
+    ],
+    [
+     55.5,
+     120.71
+    ],
+    [
+     63.9,
+     122.21
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E181",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     44.7,
+     129.2
+    ],
+    [
+     47.6,
+     119.2
+    ],
+    [
+     48.7,
+     119.5
+    ],
+    [
+     55.5,
+     120.71
+    ],
+    [
+     53.7,
+     131.0
+    ],
+    [
+     46.3,
+     129.7
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E182",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     44.7,
+     129.2
+    ],
+    [
+     36.5,
+     126.9
+    ],
+    [
+     39.4,
+     116.8
+    ],
+    [
+     47.6,
+     119.2
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E183",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     36.5,
+     126.9
+    ],
+    [
+     28.2,
+     124.5
+    ],
+    [
+     31.2,
+     114.41
+    ],
+    [
+     38.28,
+     116.47
+    ],
+    [
+     39.4,
+     116.8
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E184",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     28.2,
+     124.5
+    ],
+    [
+     20.0,
+     122.1
+    ],
+    [
+     22.9,
+     112.0
+    ],
+    [
+     31.2,
+     114.41
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E185",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     20.0,
+     122.1
+    ],
+    [
+     11.8,
+     119.7
+    ],
+    [
+     14.69,
+     109.62
+    ],
+    [
+     22.9,
+     112.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E186",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     11.8,
+     119.7
+    ],
+    [
+     0.0,
+     116.3
+    ],
+    [
+     0.0,
+     112.1
+    ],
+    [
+     7.7,
+     112.1
+    ],
+    [
+     10.6,
+     112.1
+    ],
+    [
+     10.6,
+     108.43
+    ],
+    [
+     14.69,
+     109.62
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E187",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     112.1
+    ],
+    [
+     0.0,
+     103.5
+    ],
+    [
+     10.5,
+     103.5
+    ],
+    [
+     10.5,
+     108.4
+    ],
+    [
+     10.6,
+     108.43
+    ],
+    [
+     10.6,
+     112.1
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E188",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     103.5
+    ],
+    [
+     0.0,
+     95.0
+    ],
+    [
+     10.5,
+     95.0
+    ],
+    [
+     10.5,
+     103.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E189",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     95.0
+    ],
+    [
+     0.0,
+     86.4
+    ],
+    [
+     10.5,
+     86.4
+    ],
+    [
+     10.5,
+     95.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E190",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     86.4
+    ],
+    [
+     0.0,
+     77.8
+    ],
+    [
+     10.5,
+     77.8
+    ],
+    [
+     10.5,
+     86.4
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E191",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     77.8
+    ],
+    [
+     0.0,
+     69.2
+    ],
+    [
+     10.5,
+     69.2
+    ],
+    [
+     10.5,
+     77.8
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E192",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     69.2
+    ],
+    [
+     0.0,
+     60.7
+    ],
+    [
+     10.5,
+     60.7
+    ],
+    [
+     10.5,
+     69.2
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E193",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     60.7
+    ],
+    [
+     0.0,
+     52.1
+    ],
+    [
+     10.5,
+     52.1
+    ],
+    [
+     10.5,
+     60.7
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E194",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     52.1
+    ],
+    [
+     0.0,
+     43.5
+    ],
+    [
+     10.5,
+     43.5
+    ],
+    [
+     10.5,
+     52.1
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E195",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     43.5
+    ],
+    [
+     0.0,
+     35.0
+    ],
+    [
+     10.5,
+     35.0
+    ],
+    [
+     10.5,
+     43.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E196",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     35.0
+    ],
+    [
+     0.0,
+     26.4
+    ],
+    [
+     10.5,
+     26.4
+    ],
+    [
+     10.5,
+     35.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E197",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     26.4
+    ],
+    [
+     0.0,
+     17.8
+    ],
+    [
+     10.5,
+     17.8
+    ],
+    [
+     10.5,
+     26.4
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E198",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     17.8
+    ],
+    [
+     0.0,
+     9.2
+    ],
+    [
+     5.2,
+     9.2
+    ],
+    [
+     5.2,
+     10.6
+    ],
+    [
+     10.5,
+     10.6
+    ],
+    [
+     10.5,
+     17.8
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E199",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     9.2
+    ],
+    [
+     0.0,
+     5.2
+    ],
+    [
+     10.6,
+     5.2
+    ],
+    [
+     10.6,
+     9.2
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E200",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     18.8,
+     13.5
+    ],
+    [
+     27.3,
+     13.5
+    ],
+    [
+     27.3,
+     24.0
+    ],
+    [
+     24.0,
+     24.0
+    ],
+    [
+     24.0,
+     24.1
+    ],
+    [
+     18.8,
+     24.1
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E201",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     27.3,
+     13.5
+    ],
+    [
+     35.9,
+     13.5
+    ],
+    [
+     35.9,
+     24.0
+    ],
+    [
+     27.3,
+     24.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E202",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     35.9,
+     13.5
+    ],
+    [
+     48.0,
+     13.5
+    ],
+    [
+     48.0,
+     24.0
+    ],
+    [
+     35.9,
+     24.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E203",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     56.0,
+     13.5
+    ],
+    [
+     64.6,
+     13.5
+    ],
+    [
+     64.6,
+     24.0
+    ],
+    [
+     56.0,
+     24.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E204",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     64.6,
+     13.5
+    ],
+    [
+     73.1,
+     13.5
+    ],
+    [
+     73.1,
+     24.0
+    ],
+    [
+     64.6,
+     24.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E205",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     73.1,
+     13.5
+    ],
+    [
+     81.7,
+     13.5
+    ],
+    [
+     81.7,
+     24.0
+    ],
+    [
+     73.1,
+     24.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E206",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     81.7,
+     13.5
+    ],
+    [
+     90.3,
+     13.5
+    ],
+    [
+     90.3,
+     24.0
+    ],
+    [
+     81.7,
+     24.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E207",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     90.3,
+     13.5
+    ],
+    [
+     98.9,
+     13.5
+    ],
+    [
+     98.9,
+     24.0
+    ],
+    [
+     90.3,
+     24.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E208",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     98.9,
+     13.5
+    ],
+    [
+     107.4,
+     13.5
+    ],
+    [
+     107.4,
+     24.0
+    ],
+    [
+     98.9,
+     24.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E209",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     107.4,
+     13.5
+    ],
+    [
+     114.5,
+     13.5
+    ],
+    [
+     114.5,
+     24.0
+    ],
+    [
+     107.4,
+     24.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E210",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     122.5,
+     13.5
+    ],
+    [
+     131.1,
+     13.5
+    ],
+    [
+     131.1,
+     24.0
+    ],
+    [
+     122.5,
+     24.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E211",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     131.1,
+     13.5
+    ],
+    [
+     139.6,
+     13.5
+    ],
+    [
+     139.6,
+     24.0
+    ],
+    [
+     131.1,
+     24.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E212",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     139.6,
+     13.5
+    ],
+    [
+     148.2,
+     13.5
+    ],
+    [
+     148.2,
+     24.0
+    ],
+    [
+     139.6,
+     24.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E213",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     148.2,
+     13.5
+    ],
+    [
+     156.8,
+     13.5
+    ],
+    [
+     156.8,
+     24.0
+    ],
+    [
+     148.2,
+     24.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E214",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     156.8,
+     13.5
+    ],
+    [
+     165.3,
+     13.5
+    ],
+    [
+     165.3,
+     24.1
+    ],
+    [
+     161.1,
+     24.1
+    ],
+    [
+     161.1,
+     24.0
+    ],
+    [
+     156.8,
+     24.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E215",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     165.3,
+     24.1
+    ],
+    [
+     165.3,
+     20.4
+    ],
+    [
+     165.3,
+     13.5
+    ],
+    [
+     171.6,
+     13.5
+    ],
+    [
+     171.6,
+     26.3
+    ],
+    [
+     161.1,
+     26.3
+    ],
+    [
+     161.1,
+     24.1
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E216",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     171.6,
+     26.3
+    ],
+    [
+     171.6,
+     33.4
+    ],
+    [
+     161.1,
+     33.4
+    ],
+    [
+     161.1,
+     26.3
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E217",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     171.6,
+     41.4
+    ],
+    [
+     171.6,
+     50.0
+    ],
+    [
+     161.1,
+     50.0
+    ],
+    [
+     161.1,
+     41.4
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E218",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     171.6,
+     50.0
+    ],
+    [
+     171.6,
+     58.5
+    ],
+    [
+     161.1,
+     58.5
+    ],
+    [
+     161.1,
+     50.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E219",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     171.6,
+     58.5
+    ],
+    [
+     171.6,
+     67.1
+    ],
+    [
+     161.1,
+     67.1
+    ],
+    [
+     161.1,
+     58.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E220",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     171.6,
+     67.1
+    ],
+    [
+     171.6,
+     75.7
+    ],
+    [
+     161.1,
+     75.7
+    ],
+    [
+     161.1,
+     67.1
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E221",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     171.6,
+     75.7
+    ],
+    [
+     171.6,
+     84.2
+    ],
+    [
+     161.1,
+     84.2
+    ],
+    [
+     161.1,
+     75.7
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E222",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     171.6,
+     84.2
+    ],
+    [
+     171.6,
+     92.8
+    ],
+    [
+     161.1,
+     92.8
+    ],
+    [
+     161.1,
+     84.2
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E223",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     171.6,
+     92.8
+    ],
+    [
+     171.6,
+     99.9
+    ],
+    [
+     165.4,
+     99.9
+    ],
+    [
+     165.6,
+     99.7
+    ],
+    [
+     164.9,
+     97.1
+    ],
+    [
+     161.1,
+     98.2
+    ],
+    [
+     161.1,
+     92.8
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E224",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     162.4,
+     108.8
+    ],
+    [
+     154.1,
+     111.2
+    ],
+    [
+     151.2,
+     101.1
+    ],
+    [
+     159.4,
+     98.7
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E225",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     151.2,
+     101.1
+    ],
+    [
+     154.1,
+     111.2
+    ],
+    [
+     150.48,
+     112.26
+    ],
+    [
+     145.89,
+     113.58
+    ],
+    [
+     143.0,
+     103.5
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E226",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     137.68,
+     115.93
+    ],
+    [
+     134.7,
+     105.9
+    ],
+    [
+     143.0,
+     103.5
+    ],
+    [
+     145.89,
+     113.58
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E227",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     133.4,
+     106.3
+    ],
+    [
+     134.7,
+     105.9
+    ],
+    [
+     137.68,
+     115.93
+    ],
+    [
+     135.7,
+     116.5
+    ],
+    [
+     128.69,
+     117.76
+    ],
+    [
+     126.9,
+     107.4
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E228",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     120.3,
+     119.28
+    ],
+    [
+     118.4,
+     108.9
+    ],
+    [
+     126.9,
+     107.4
+    ],
+    [
+     128.69,
+     117.76
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E229",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     112.9,
+     109.9
+    ],
+    [
+     118.4,
+     108.9
+    ],
+    [
+     120.3,
+     119.28
+    ],
+    [
+     114.1,
+     120.4
+    ],
+    [
+     111.2,
+     120.5
+    ],
+    [
+     110.6,
+     110.1
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E230",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     111.2,
+     120.5
+    ],
+    [
+     104.2,
+     121.0
+    ],
+    [
+     103.5,
+     110.5
+    ],
+    [
+     110.6,
+     110.1
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E231",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     92.6,
+     111.2
+    ],
+    [
+     95.5,
+     111.0
+    ],
+    [
+     96.2,
+     121.48
+    ],
+    [
+     92.6,
+     121.7
+    ],
+    [
+     87.0,
+     121.3
+    ],
+    [
+     87.6,
+     110.9
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E232",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     87.0,
+     121.3
+    ],
+    [
+     78.4,
+     120.8
+    ],
+    [
+     79.1,
+     110.3
+    ],
+    [
+     87.6,
+     110.9
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E233",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     79.1,
+     110.3
+    ],
+    [
+     78.4,
+     120.8
+    ],
+    [
+     75.08,
+     120.62
+    ],
+    [
+     71.5,
+     120.4
+    ],
+    [
+     71.0,
+     120.4
+    ],
+    [
+     69.3,
+     120.09
+    ],
+    [
+     71.1,
+     109.7
+    ],
+    [
+     72.2,
+     109.9
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E234",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     60.81,
+     118.56
+    ],
+    [
+     62.7,
+     108.2
+    ],
+    [
+     71.1,
+     109.7
+    ],
+    [
+     69.3,
+     120.09
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E235",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     54.2,
+     106.7
+    ],
+    [
+     62.7,
+     108.2
+    ],
+    [
+     60.81,
+     118.56
+    ],
+    [
+     52.41,
+     117.04
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E236",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     51.7,
+     106.3
+    ],
+    [
+     54.2,
+     106.7
+    ],
+    [
+     52.41,
+     117.04
+    ],
+    [
+     49.4,
+     116.5
+    ],
+    [
+     43.62,
+     114.84
+    ],
+    [
+     46.5,
+     104.8
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E237",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     39.7,
+     102.8
+    ],
+    [
+     46.5,
+     104.8
+    ],
+    [
+     43.62,
+     114.84
+    ],
+    [
+     36.8,
+     112.89
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E238",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     24.0,
+     98.3
+    ],
+    [
+     32.0,
+     100.6
+    ],
+    [
+     29.11,
+     110.68
+    ],
+    [
+     25.08,
+     109.52
+    ],
+    [
+     20.9,
+     108.3
+    ],
+    [
+     23.8,
+     98.1
+    ],
+    [
+     24.0,
+     98.2
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E239",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     106.2
+    ],
+    [
+     13.5,
+     97.3
+    ],
+    [
+     20.2,
+     97.3
+    ],
+    [
+     21.0,
+     97.3
+    ],
+    [
+     24.0,
+     97.3
+    ],
+    [
+     24.0,
+     98.2
+    ],
+    [
+     23.8,
+     98.1
+    ],
+    [
+     22.63,
+     102.2
+    ],
+    [
+     22.6,
+     102.2
+    ],
+    [
+     20.9,
+     108.3
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E240",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     97.3
+    ],
+    [
+     13.5,
+     88.8
+    ],
+    [
+     24.0,
+     88.8
+    ],
+    [
+     24.0,
+     97.3
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E241",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     88.8
+    ],
+    [
+     13.5,
+     80.2
+    ],
+    [
+     24.0,
+     80.2
+    ],
+    [
+     24.0,
+     88.8
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E242",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     80.2
+    ],
+    [
+     13.5,
+     71.6
+    ],
+    [
+     24.0,
+     71.6
+    ],
+    [
+     24.0,
+     80.2
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E243",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     71.6
+    ],
+    [
+     13.5,
+     63.1
+    ],
+    [
+     24.0,
+     63.1
+    ],
+    [
+     24.0,
+     71.6
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E244",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     63.1
+    ],
+    [
+     13.5,
+     56.0
+    ],
+    [
+     24.0,
+     56.0
+    ],
+    [
+     24.0,
+     63.1
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E245",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     48.0
+    ],
+    [
+     13.5,
+     39.4
+    ],
+    [
+     24.0,
+     39.4
+    ],
+    [
+     24.0,
+     48.0
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E246",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     39.4
+    ],
+    [
+     13.5,
+     30.9
+    ],
+    [
+     24.0,
+     30.9
+    ],
+    [
+     24.0,
+     39.4
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  },
+  {
+   "id": "E247",
+   "type": "room",
+   "name": "Office",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     30.9
+    ],
+    [
+     13.5,
+     18.8
+    ],
+    [
+     18.8,
+     18.8
+    ],
+    [
+     18.8,
+     24.1
+    ],
+    [
+     24.0,
+     24.1
+    ],
+    [
+     24.0,
+     30.9
+    ]
+   ],
+   "about": "Offices for planners and engineers.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-29"
+}

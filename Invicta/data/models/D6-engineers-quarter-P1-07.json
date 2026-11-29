@@ -1,0 +1,5869 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-engineers-quarter-P1-07",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  217.9,
+  95.8
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground floor",
+   "z_m": 0.0,
+   "height_m": 4.8,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Upper floor",
+   "z_m": 4.8,
+   "height_m": 4.2,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Vehicle yard",
+   "level": "L1",
+   "outline_m": [
+    [
+     193.9,
+     24.0
+    ],
+    [
+     193.9,
+     71.8
+    ],
+    [
+     24.0,
+     71.8
+    ],
+    [
+     24.0,
+     24.0
+    ]
+   ],
+   "about": "Patrol cars park here.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     157.7,
+     82.3
+    ],
+    [
+     204.4,
+     82.3
+    ],
+    [
+     204.4,
+     13.6
+    ],
+    [
+     205.9,
+     13.6
+    ],
+    [
+     205.9,
+     12.0
+    ],
+    [
+     207.4,
+     12.0
+    ],
+    [
+     207.4,
+     85.3
+    ],
+    [
+     157.7,
+     85.3
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     157.7,
+     85.3
+    ],
+    [
+     37.7,
+     85.3
+    ],
+    [
+     37.7,
+     82.3
+    ],
+    [
+     157.7,
+     82.3
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     10.5
+    ],
+    [
+     34.5,
+     10.5
+    ],
+    [
+     34.5,
+     13.5
+    ],
+    [
+     13.5,
+     13.5
+    ],
+    [
+     13.5,
+     82.3
+    ],
+    [
+     37.7,
+     82.3
+    ],
+    [
+     37.7,
+     85.3
+    ],
+    [
+     10.5,
+     85.3
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     34.5,
+     10.5
+    ],
+    [
+     154.5,
+     10.5
+    ],
+    [
+     154.5,
+     13.5
+    ],
+    [
+     34.5,
+     13.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     154.5,
+     10.5
+    ],
+    [
+     205.9,
+     10.5
+    ],
+    [
+     205.9,
+     13.6
+    ],
+    [
+     204.4,
+     13.6
+    ],
+    [
+     204.4,
+     13.5
+    ],
+    [
+     154.5,
+     13.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     204.4,
+     48.9
+    ],
+    [
+     204.4,
+     56.9
+    ],
+    [
+     193.9,
+     56.9
+    ],
+    [
+     193.9,
+     48.9
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     159.2,
+     82.3
+    ],
+    [
+     151.2,
+     82.3
+    ],
+    [
+     151.2,
+     71.8
+    ],
+    [
+     159.2,
+     71.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     91.0,
+     82.3
+    ],
+    [
+     83.0,
+     82.3
+    ],
+    [
+     83.0,
+     71.8
+    ],
+    [
+     91.0,
+     71.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     73.1
+    ],
+    [
+     18.8,
+     73.1
+    ],
+    [
+     18.8,
+     71.8
+    ],
+    [
+     22.8,
+     71.8
+    ],
+    [
+     22.8,
+     73.1
+    ],
+    [
+     24.1,
+     73.1
+    ],
+    [
+     24.1,
+     77.1
+    ],
+    [
+     22.8,
+     77.1
+    ],
+    [
+     22.8,
+     82.3
+    ],
+    [
+     13.5,
+     82.3
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     24.6,
+     13.5
+    ],
+    [
+     32.6,
+     13.5
+    ],
+    [
+     32.6,
+     24.0
+    ],
+    [
+     24.6,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     92.9,
+     13.5
+    ],
+    [
+     100.9,
+     13.5
+    ],
+    [
+     100.9,
+     24.0
+    ],
+    [
+     92.9,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     161.1,
+     13.5
+    ],
+    [
+     169.1,
+     13.5
+    ],
+    [
+     169.1,
+     24.0
+    ],
+    [
+     161.1,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "room",
+   "name": "Front counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     217.9,
+     5.2
+    ],
+    [
+     217.9,
+     11.0
+    ],
+    [
+     207.4,
+     11.0
+    ],
+    [
+     207.4,
+     10.5
+    ],
+    [
+     207.4,
+     5.2
+    ]
+   ],
+   "about": "The public report crimes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "room",
+   "name": "Custody suite",
+   "level": "L1",
+   "outline_m": [
+    [
+     217.9,
+     11.0
+    ],
+    [
+     217.9,
+     25.2
+    ],
+    [
+     207.4,
+     25.2
+    ],
+    [
+     207.4,
+     11.0
+    ]
+   ],
+   "about": "Cells and interview rooms.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "room",
+   "name": "Control room",
+   "level": "L1",
+   "outline_m": [
+    [
+     217.9,
+     25.2
+    ],
+    [
+     217.9,
+     31.0
+    ],
+    [
+     207.4,
+     31.0
+    ],
+    [
+     207.4,
+     25.2
+    ]
+   ],
+   "about": "Cameras.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Locker room",
+   "level": "L1",
+   "outline_m": [
+    [
+     217.9,
+     31.0
+    ],
+    [
+     217.9,
+     39.5
+    ],
+    [
+     207.4,
+     39.5
+    ],
+    [
+     207.4,
+     31.0
+    ]
+   ],
+   "about": "Lockers and changing benches for staff arriving for their shift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     217.9,
+     39.5
+    ],
+    [
+     217.9,
+     45.2
+    ],
+    [
+     207.4,
+     45.2
+    ],
+    [
+     207.4,
+     39.5
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     217.9,
+     45.2
+    ],
+    [
+     217.9,
+     59.5
+    ],
+    [
+     207.4,
+     59.5
+    ],
+    [
+     207.4,
+     45.2
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     217.9,
+     59.5
+    ],
+    [
+     217.9,
+     73.8
+    ],
+    [
+     207.4,
+     73.8
+    ],
+    [
+     207.4,
+     59.5
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     217.9,
+     73.8
+    ],
+    [
+     217.9,
+     88.1
+    ],
+    [
+     207.4,
+     88.1
+    ],
+    [
+     207.4,
+     85.3
+    ],
+    [
+     207.4,
+     73.8
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     207.4,
+     88.1
+    ],
+    [
+     212.4,
+     88.1
+    ],
+    [
+     217.9,
+     88.1
+    ],
+    [
+     217.9,
+     95.8
+    ],
+    [
+     200.8,
+     95.8
+    ],
+    [
+     200.8,
+     85.3
+    ],
+    [
+     207.4,
+     85.3
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     200.8,
+     95.8
+    ],
+    [
+     186.5,
+     95.8
+    ],
+    [
+     186.5,
+     85.3
+    ],
+    [
+     200.8,
+     85.3
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.5,
+     95.8
+    ],
+    [
+     172.2,
+     95.8
+    ],
+    [
+     172.2,
+     85.3
+    ],
+    [
+     186.5,
+     85.3
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     172.2,
+     95.8
+    ],
+    [
+     158.0,
+     95.8
+    ],
+    [
+     158.0,
+     85.3
+    ],
+    [
+     172.2,
+     85.3
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     158.0,
+     95.8
+    ],
+    [
+     143.7,
+     95.8
+    ],
+    [
+     143.7,
+     85.3
+    ],
+    [
+     158.0,
+     85.3
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     143.7,
+     95.8
+    ],
+    [
+     129.4,
+     95.8
+    ],
+    [
+     129.4,
+     85.3
+    ],
+    [
+     143.7,
+     85.3
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     129.4,
+     95.8
+    ],
+    [
+     115.1,
+     95.8
+    ],
+    [
+     115.1,
+     85.3
+    ],
+    [
+     129.4,
+     85.3
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     115.1,
+     95.8
+    ],
+    [
+     100.8,
+     95.8
+    ],
+    [
+     100.8,
+     85.3
+    ],
+    [
+     115.1,
+     85.3
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     100.8,
+     95.8
+    ],
+    [
+     86.5,
+     95.8
+    ],
+    [
+     86.5,
+     85.3
+    ],
+    [
+     100.8,
+     85.3
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.5,
+     95.8
+    ],
+    [
+     72.2,
+     95.8
+    ],
+    [
+     72.2,
+     85.3
+    ],
+    [
+     86.5,
+     85.3
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.2,
+     95.8
+    ],
+    [
+     58.0,
+     95.8
+    ],
+    [
+     58.0,
+     85.3
+    ],
+    [
+     72.2,
+     85.3
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     58.0,
+     95.8
+    ],
+    [
+     43.7,
+     95.8
+    ],
+    [
+     43.7,
+     85.3
+    ],
+    [
+     58.0,
+     85.3
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     43.7,
+     95.8
+    ],
+    [
+     29.4,
+     95.8
+    ],
+    [
+     29.4,
+     85.3
+    ],
+    [
+     43.7,
+     85.3
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     29.4,
+     95.8
+    ],
+    [
+     15.1,
+     95.8
+    ],
+    [
+     15.1,
+     85.3
+    ],
+    [
+     29.4,
+     85.3
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     15.1,
+     95.8
+    ],
+    [
+     0.0,
+     95.8
+    ],
+    [
+     0.0,
+     86.1
+    ],
+    [
+     5.2,
+     86.1
+    ],
+    [
+     10.6,
+     86.1
+    ],
+    [
+     10.6,
+     85.3
+    ],
+    [
+     15.1,
+     85.3
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     86.1
+    ],
+    [
+     0.0,
+     71.8
+    ],
+    [
+     10.5,
+     71.8
+    ],
+    [
+     10.5,
+     85.3
+    ],
+    [
+     10.6,
+     85.3
+    ],
+    [
+     10.6,
+     86.1
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     71.8
+    ],
+    [
+     0.0,
+     57.5
+    ],
+    [
+     10.5,
+     57.5
+    ],
+    [
+     10.5,
+     71.8
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     57.5
+    ],
+    [
+     0.0,
+     43.3
+    ],
+    [
+     10.5,
+     43.3
+    ],
+    [
+     10.5,
+     57.5
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     43.3
+    ],
+    [
+     0.0,
+     29.0
+    ],
+    [
+     10.5,
+     29.0
+    ],
+    [
+     10.5,
+     43.3
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     14.7
+    ],
+    [
+     10.5,
+     14.7
+    ],
+    [
+     10.5,
+     29.0
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     10.1,
+     0.0
+    ],
+    [
+     10.1,
+     5.2
+    ],
+    [
+     10.1,
+     10.6
+    ],
+    [
+     10.5,
+     10.6
+    ],
+    [
+     10.5,
+     14.7
+    ],
+    [
+     0.0,
+     14.7
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.1,
+     0.0
+    ],
+    [
+     24.4,
+     0.0
+    ],
+    [
+     24.4,
+     10.5
+    ],
+    [
+     10.5,
+     10.5
+    ],
+    [
+     10.5,
+     10.6
+    ],
+    [
+     10.1,
+     10.6
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.4,
+     0.0
+    ],
+    [
+     38.7,
+     0.0
+    ],
+    [
+     38.7,
+     10.5
+    ],
+    [
+     24.4,
+     10.5
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     38.7,
+     0.0
+    ],
+    [
+     53.0,
+     0.0
+    ],
+    [
+     53.0,
+     10.5
+    ],
+    [
+     38.7,
+     10.5
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     53.0,
+     0.0
+    ],
+    [
+     67.2,
+     0.0
+    ],
+    [
+     67.2,
+     10.5
+    ],
+    [
+     53.0,
+     10.5
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     67.2,
+     0.0
+    ],
+    [
+     81.5,
+     0.0
+    ],
+    [
+     81.5,
+     10.5
+    ],
+    [
+     67.2,
+     10.5
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     81.5,
+     0.0
+    ],
+    [
+     95.8,
+     0.0
+    ],
+    [
+     95.8,
+     10.5
+    ],
+    [
+     81.5,
+     10.5
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     95.8,
+     0.0
+    ],
+    [
+     110.1,
+     0.0
+    ],
+    [
+     110.1,
+     10.5
+    ],
+    [
+     95.8,
+     10.5
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     110.1,
+     0.0
+    ],
+    [
+     124.4,
+     0.0
+    ],
+    [
+     124.4,
+     10.5
+    ],
+    [
+     110.1,
+     10.5
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     124.4,
+     0.0
+    ],
+    [
+     138.7,
+     0.0
+    ],
+    [
+     138.7,
+     10.5
+    ],
+    [
+     124.4,
+     10.5
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     138.7,
+     0.0
+    ],
+    [
+     153.0,
+     0.0
+    ],
+    [
+     153.0,
+     10.5
+    ],
+    [
+     138.7,
+     10.5
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     153.0,
+     0.0
+    ],
+    [
+     167.2,
+     0.0
+    ],
+    [
+     167.2,
+     10.5
+    ],
+    [
+     153.0,
+     10.5
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     167.2,
+     0.0
+    ],
+    [
+     181.5,
+     0.0
+    ],
+    [
+     181.5,
+     10.5
+    ],
+    [
+     167.2,
+     10.5
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     181.5,
+     0.0
+    ],
+    [
+     195.8,
+     0.0
+    ],
+    [
+     195.8,
+     10.5
+    ],
+    [
+     181.5,
+     10.5
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     195.8,
+     0.0
+    ],
+    [
+     212.7,
+     0.0
+    ],
+    [
+     212.7,
+     5.2
+    ],
+    [
+     207.4,
+     5.2
+    ],
+    [
+     207.4,
+     10.5
+    ],
+    [
+     195.8,
+     10.5
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     204.4,
+     18.8
+    ],
+    [
+     204.4,
+     33.0
+    ],
+    [
+     193.9,
+     33.0
+    ],
+    [
+     193.9,
+     24.0
+    ],
+    [
+     193.9,
+     18.8
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     204.4,
+     33.0
+    ],
+    [
+     204.4,
+     48.9
+    ],
+    [
+     193.9,
+     48.9
+    ],
+    [
+     193.9,
+     33.0
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     204.4,
+     56.9
+    ],
+    [
+     204.4,
+     71.1
+    ],
+    [
+     193.9,
+     71.1
+    ],
+    [
+     193.9,
+     56.9
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     204.4,
+     82.3
+    ],
+    [
+     190.8,
+     82.3
+    ],
+    [
+     190.8,
+     71.8
+    ],
+    [
+     193.9,
+     71.8
+    ],
+    [
+     193.9,
+     71.1
+    ],
+    [
+     204.4,
+     71.1
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     190.8,
+     82.3
+    ],
+    [
+     176.5,
+     82.3
+    ],
+    [
+     176.5,
+     71.8
+    ],
+    [
+     190.8,
+     71.8
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     176.5,
+     82.3
+    ],
+    [
+     159.2,
+     82.3
+    ],
+    [
+     159.2,
+     71.8
+    ],
+    [
+     176.5,
+     71.8
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     151.2,
+     82.3
+    ],
+    [
+     136.9,
+     82.3
+    ],
+    [
+     136.9,
+     71.8
+    ],
+    [
+     151.2,
+     71.8
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E064",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     136.9,
+     82.3
+    ],
+    [
+     122.6,
+     82.3
+    ],
+    [
+     122.6,
+     71.8
+    ],
+    [
+     136.9,
+     71.8
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E065",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.6,
+     82.3
+    ],
+    [
+     108.3,
+     82.3
+    ],
+    [
+     108.3,
+     71.8
+    ],
+    [
+     122.6,
+     71.8
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E066",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     108.3,
+     82.3
+    ],
+    [
+     91.0,
+     82.3
+    ],
+    [
+     91.0,
+     71.8
+    ],
+    [
+     108.3,
+     71.8
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E067",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     83.0,
+     82.3
+    ],
+    [
+     68.7,
+     82.3
+    ],
+    [
+     68.7,
+     71.8
+    ],
+    [
+     83.0,
+     71.8
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E068",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     68.7,
+     82.3
+    ],
+    [
+     54.4,
+     82.3
+    ],
+    [
+     54.4,
+     71.8
+    ],
+    [
+     68.7,
+     71.8
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E069",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     54.4,
+     82.3
+    ],
+    [
+     40.1,
+     82.3
+    ],
+    [
+     40.1,
+     71.8
+    ],
+    [
+     54.4,
+     71.8
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E070",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     40.1,
+     82.3
+    ],
+    [
+     22.8,
+     82.3
+    ],
+    [
+     22.8,
+     77.1
+    ],
+    [
+     24.1,
+     77.1
+    ],
+    [
+     24.1,
+     73.1
+    ],
+    [
+     24.1,
+     71.8
+    ],
+    [
+     40.1,
+     71.8
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E071",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     71.8
+    ],
+    [
+     24.1,
+     71.8
+    ],
+    [
+     24.1,
+     73.1
+    ],
+    [
+     22.8,
+     73.1
+    ],
+    [
+     22.8,
+     71.8
+    ],
+    [
+     18.8,
+     71.8
+    ],
+    [
+     18.8,
+     73.1
+    ],
+    [
+     13.5,
+     73.1
+    ],
+    [
+     13.5,
+     58.8
+    ],
+    [
+     24.0,
+     58.8
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E072",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     58.8
+    ],
+    [
+     13.5,
+     44.5
+    ],
+    [
+     24.0,
+     44.5
+    ],
+    [
+     24.0,
+     58.8
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E073",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     44.5
+    ],
+    [
+     13.5,
+     30.2
+    ],
+    [
+     24.0,
+     30.2
+    ],
+    [
+     24.0,
+     44.5
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E074",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     13.5
+    ],
+    [
+     24.6,
+     13.5
+    ],
+    [
+     24.6,
+     24.0
+    ],
+    [
+     24.0,
+     24.0
+    ],
+    [
+     24.0,
+     30.2
+    ],
+    [
+     13.5,
+     30.2
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E075",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     32.6,
+     13.5
+    ],
+    [
+     46.9,
+     13.5
+    ],
+    [
+     46.9,
+     24.0
+    ],
+    [
+     32.6,
+     24.0
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E076",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     46.9,
+     13.5
+    ],
+    [
+     61.2,
+     13.5
+    ],
+    [
+     61.2,
+     24.0
+    ],
+    [
+     46.9,
+     24.0
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E077",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     61.2,
+     13.5
+    ],
+    [
+     75.5,
+     13.5
+    ],
+    [
+     75.5,
+     24.0
+    ],
+    [
+     61.2,
+     24.0
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E078",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     75.5,
+     13.5
+    ],
+    [
+     92.9,
+     13.5
+    ],
+    [
+     92.9,
+     24.0
+    ],
+    [
+     75.5,
+     24.0
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E079",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     100.9,
+     13.5
+    ],
+    [
+     115.1,
+     13.5
+    ],
+    [
+     115.1,
+     24.0
+    ],
+    [
+     100.9,
+     24.0
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E080",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     115.1,
+     13.5
+    ],
+    [
+     129.4,
+     13.5
+    ],
+    [
+     129.4,
+     24.0
+    ],
+    [
+     115.1,
+     24.0
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E081",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     129.4,
+     13.5
+    ],
+    [
+     143.7,
+     13.5
+    ],
+    [
+     143.7,
+     24.0
+    ],
+    [
+     129.4,
+     24.0
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E082",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     143.7,
+     13.5
+    ],
+    [
+     161.1,
+     13.5
+    ],
+    [
+     161.1,
+     24.0
+    ],
+    [
+     143.7,
+     24.0
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E083",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     169.1,
+     13.5
+    ],
+    [
+     183.3,
+     13.5
+    ],
+    [
+     183.3,
+     24.0
+    ],
+    [
+     169.1,
+     24.0
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E084",
+   "type": "room",
+   "name": "Patrol room",
+   "level": "L1",
+   "outline_m": [
+    [
+     183.3,
+     13.5
+    ],
+    [
+     199.2,
+     13.5
+    ],
+    [
+     199.2,
+     18.8
+    ],
+    [
+     193.9,
+     18.8
+    ],
+    [
+     193.9,
+     24.0
+    ],
+    [
+     183.3,
+     24.0
+    ]
+   ],
+   "about": "Officers prepare for patrol.",
+   "status": "proposed"
+  },
+  {
+   "id": "E085",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     157.7,
+     82.3
+    ],
+    [
+     204.4,
+     82.3
+    ],
+    [
+     204.4,
+     13.6
+    ],
+    [
+     205.9,
+     13.6
+    ],
+    [
+     205.9,
+     12.0
+    ],
+    [
+     207.4,
+     12.0
+    ],
+    [
+     207.4,
+     85.3
+    ],
+    [
+     157.7,
+     85.3
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E086",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     157.7,
+     85.3
+    ],
+    [
+     37.7,
+     85.3
+    ],
+    [
+     37.7,
+     82.3
+    ],
+    [
+     157.7,
+     82.3
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E087",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     10.5,
+     10.5
+    ],
+    [
+     34.5,
+     10.5
+    ],
+    [
+     34.5,
+     13.5
+    ],
+    [
+     13.5,
+     13.5
+    ],
+    [
+     13.5,
+     82.3
+    ],
+    [
+     37.7,
+     82.3
+    ],
+    [
+     37.7,
+     85.3
+    ],
+    [
+     10.5,
+     85.3
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E088",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     34.5,
+     10.5
+    ],
+    [
+     154.5,
+     10.5
+    ],
+    [
+     154.5,
+     13.5
+    ],
+    [
+     34.5,
+     13.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E089",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     154.5,
+     10.5
+    ],
+    [
+     205.9,
+     10.5
+    ],
+    [
+     205.9,
+     13.6
+    ],
+    [
+     204.4,
+     13.6
+    ],
+    [
+     204.4,
+     13.5
+    ],
+    [
+     154.5,
+     13.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E090",
+   "type": "room",
+   "name": "Neighbourhood team office",
+   "level": "L2",
+   "outline_m": [
+    [
+     217.9,
+     5.2
+    ],
+    [
+     217.9,
+     12.9
+    ],
+    [
+     207.4,
+     12.9
+    ],
+    [
+     207.4,
+     10.5
+    ],
+    [
+     207.4,
+     5.2
+    ]
+   ],
+   "about": "Officers who know the Quarter's streets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E091",
+   "type": "room",
+   "name": "Tea point",
+   "level": "L2",
+   "outline_m": [
+    [
+     217.9,
+     12.9
+    ],
+    [
+     217.9,
+     16.5
+    ],
+    [
+     207.4,
+     16.5
+    ],
+    [
+     207.4,
+     12.9
+    ]
+   ],
+   "about": "A small kitchen with a sink, fridge and drinks machine for staff on this floor.",
+   "status": "proposed"
+  },
+  {
+   "id": "E092",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "level": "L2",
+   "outline_m": [
+    [
+     217.9,
+     16.5
+    ],
+    [
+     217.9,
+     23.2
+    ],
+    [
+     207.4,
+     23.2
+    ],
+    [
+     207.4,
+     16.5
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E093",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     217.9,
+     23.2
+    ],
+    [
+     217.9,
+     31.8
+    ],
+    [
+     207.4,
+     31.8
+    ],
+    [
+     207.4,
+     23.2
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E094",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     217.9,
+     31.8
+    ],
+    [
+     217.9,
+     40.4
+    ],
+    [
+     207.4,
+     40.4
+    ],
+    [
+     207.4,
+     31.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E095",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     217.9,
+     40.4
+    ],
+    [
+     217.9,
+     48.9
+    ],
+    [
+     207.4,
+     48.9
+    ],
+    [
+     207.4,
+     40.4
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E096",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     217.9,
+     48.9
+    ],
+    [
+     217.9,
+     57.5
+    ],
+    [
+     207.4,
+     57.5
+    ],
+    [
+     207.4,
+     48.9
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E097",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     217.9,
+     57.5
+    ],
+    [
+     217.9,
+     66.1
+    ],
+    [
+     207.4,
+     66.1
+    ],
+    [
+     207.4,
+     57.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E098",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     217.9,
+     66.1
+    ],
+    [
+     217.9,
+     74.6
+    ],
+    [
+     207.4,
+     74.6
+    ],
+    [
+     207.4,
+     66.1
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E099",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     217.9,
+     74.6
+    ],
+    [
+     217.9,
+     83.2
+    ],
+    [
+     207.4,
+     83.2
+    ],
+    [
+     207.4,
+     74.6
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E100",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     217.9,
+     83.2
+    ],
+    [
+     217.9,
+     95.8
+    ],
+    [
+     211.4,
+     95.8
+    ],
+    [
+     211.4,
+     89.1
+    ],
+    [
+     211.4,
+     85.3
+    ],
+    [
+     207.4,
+     85.3
+    ],
+    [
+     207.4,
+     83.2
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E101",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     211.4,
+     95.8
+    ],
+    [
+     202.8,
+     95.8
+    ],
+    [
+     202.8,
+     85.3
+    ],
+    [
+     207.4,
+     85.3
+    ],
+    [
+     211.4,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E102",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     202.8,
+     95.8
+    ],
+    [
+     194.3,
+     95.8
+    ],
+    [
+     194.3,
+     85.3
+    ],
+    [
+     202.8,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E103",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     194.3,
+     95.8
+    ],
+    [
+     185.7,
+     95.8
+    ],
+    [
+     185.7,
+     85.3
+    ],
+    [
+     194.3,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E104",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     185.7,
+     95.8
+    ],
+    [
+     177.1,
+     95.8
+    ],
+    [
+     177.1,
+     85.3
+    ],
+    [
+     185.7,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E105",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     177.1,
+     95.8
+    ],
+    [
+     168.6,
+     95.8
+    ],
+    [
+     168.6,
+     85.3
+    ],
+    [
+     177.1,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E106",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     168.6,
+     95.8
+    ],
+    [
+     160.0,
+     95.8
+    ],
+    [
+     160.0,
+     85.3
+    ],
+    [
+     168.6,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E107",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     160.0,
+     95.8
+    ],
+    [
+     151.4,
+     95.8
+    ],
+    [
+     151.4,
+     85.3
+    ],
+    [
+     160.0,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E108",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     151.4,
+     95.8
+    ],
+    [
+     142.8,
+     95.8
+    ],
+    [
+     142.8,
+     85.3
+    ],
+    [
+     151.4,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E109",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     142.8,
+     95.8
+    ],
+    [
+     134.3,
+     95.8
+    ],
+    [
+     134.3,
+     85.3
+    ],
+    [
+     142.8,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E110",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     134.3,
+     95.8
+    ],
+    [
+     125.7,
+     95.8
+    ],
+    [
+     125.7,
+     85.3
+    ],
+    [
+     134.3,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E111",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     125.7,
+     95.8
+    ],
+    [
+     117.1,
+     95.8
+    ],
+    [
+     117.1,
+     85.3
+    ],
+    [
+     125.7,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E112",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     117.1,
+     95.8
+    ],
+    [
+     108.6,
+     95.8
+    ],
+    [
+     108.6,
+     85.3
+    ],
+    [
+     117.1,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E113",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     108.6,
+     95.8
+    ],
+    [
+     100.0,
+     95.8
+    ],
+    [
+     100.0,
+     85.3
+    ],
+    [
+     108.6,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E114",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     100.0,
+     95.8
+    ],
+    [
+     91.4,
+     95.8
+    ],
+    [
+     91.4,
+     85.3
+    ],
+    [
+     100.0,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E115",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     91.4,
+     95.8
+    ],
+    [
+     82.8,
+     95.8
+    ],
+    [
+     82.8,
+     85.3
+    ],
+    [
+     91.4,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E116",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     82.8,
+     95.8
+    ],
+    [
+     74.3,
+     95.8
+    ],
+    [
+     74.3,
+     85.3
+    ],
+    [
+     82.8,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E117",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     74.3,
+     95.8
+    ],
+    [
+     65.7,
+     95.8
+    ],
+    [
+     65.7,
+     85.3
+    ],
+    [
+     74.3,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E118",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     65.7,
+     95.8
+    ],
+    [
+     57.1,
+     95.8
+    ],
+    [
+     57.1,
+     85.3
+    ],
+    [
+     65.7,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E119",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     57.1,
+     95.8
+    ],
+    [
+     48.6,
+     95.8
+    ],
+    [
+     48.6,
+     85.3
+    ],
+    [
+     57.1,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E120",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     48.6,
+     95.8
+    ],
+    [
+     40.0,
+     95.8
+    ],
+    [
+     40.0,
+     85.3
+    ],
+    [
+     48.6,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E121",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     40.0,
+     95.8
+    ],
+    [
+     31.4,
+     95.8
+    ],
+    [
+     31.4,
+     85.3
+    ],
+    [
+     40.0,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E122",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     31.4,
+     95.8
+    ],
+    [
+     22.8,
+     95.8
+    ],
+    [
+     22.8,
+     85.3
+    ],
+    [
+     31.4,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E123",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     22.8,
+     95.8
+    ],
+    [
+     14.3,
+     95.8
+    ],
+    [
+     14.3,
+     85.3
+    ],
+    [
+     22.8,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E124",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     14.3,
+     95.8
+    ],
+    [
+     5.7,
+     95.8
+    ],
+    [
+     5.7,
+     85.3
+    ],
+    [
+     10.5,
+     85.3
+    ],
+    [
+     14.3,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E125",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     5.7,
+     85.3
+    ],
+    [
+     5.7,
+     88.4
+    ],
+    [
+     5.7,
+     95.8
+    ],
+    [
+     0.0,
+     95.8
+    ],
+    [
+     0.0,
+     82.4
+    ],
+    [
+     10.5,
+     82.4
+    ],
+    [
+     10.5,
+     85.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E126",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     82.4
+    ],
+    [
+     0.0,
+     73.9
+    ],
+    [
+     10.5,
+     73.9
+    ],
+    [
+     10.5,
+     82.4
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E127",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     73.9
+    ],
+    [
+     0.0,
+     65.3
+    ],
+    [
+     10.5,
+     65.3
+    ],
+    [
+     10.5,
+     73.9
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E128",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     65.3
+    ],
+    [
+     0.0,
+     56.7
+    ],
+    [
+     10.5,
+     56.7
+    ],
+    [
+     10.5,
+     65.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E129",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     56.7
+    ],
+    [
+     0.0,
+     48.1
+    ],
+    [
+     10.5,
+     48.1
+    ],
+    [
+     10.5,
+     56.7
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E130",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     48.1
+    ],
+    [
+     0.0,
+     39.6
+    ],
+    [
+     10.5,
+     39.6
+    ],
+    [
+     10.5,
+     48.1
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E131",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     39.6
+    ],
+    [
+     0.0,
+     31.0
+    ],
+    [
+     10.5,
+     31.0
+    ],
+    [
+     10.5,
+     39.6
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E132",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     31.0
+    ],
+    [
+     0.0,
+     22.4
+    ],
+    [
+     10.5,
+     22.4
+    ],
+    [
+     10.5,
+     31.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E133",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     22.4
+    ],
+    [
+     0.0,
+     13.9
+    ],
+    [
+     10.5,
+     13.9
+    ],
+    [
+     10.5,
+     22.4
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E134",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     13.9
+    ],
+    [
+     0.0,
+     5.3
+    ],
+    [
+     10.6,
+     5.3
+    ],
+    [
+     10.6,
+     10.5
+    ],
+    [
+     10.5,
+     10.5
+    ],
+    [
+     10.5,
+     13.9
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E135",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     10.6,
+     5.3
+    ],
+    [
+     7.9,
+     5.3
+    ],
+    [
+     0.0,
+     5.3
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     13.8,
+     0.0
+    ],
+    [
+     13.8,
+     10.5
+    ],
+    [
+     10.6,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E136",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.8,
+     0.0
+    ],
+    [
+     22.4,
+     0.0
+    ],
+    [
+     22.4,
+     10.5
+    ],
+    [
+     13.8,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E137",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     22.4,
+     0.0
+    ],
+    [
+     30.9,
+     0.0
+    ],
+    [
+     30.9,
+     10.5
+    ],
+    [
+     22.4,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E138",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     30.9,
+     0.0
+    ],
+    [
+     39.5,
+     0.0
+    ],
+    [
+     39.5,
+     10.5
+    ],
+    [
+     30.9,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E139",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     39.5,
+     0.0
+    ],
+    [
+     48.1,
+     0.0
+    ],
+    [
+     48.1,
+     10.5
+    ],
+    [
+     39.5,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E140",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     48.1,
+     0.0
+    ],
+    [
+     56.6,
+     0.0
+    ],
+    [
+     56.6,
+     10.5
+    ],
+    [
+     48.1,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E141",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     56.6,
+     0.0
+    ],
+    [
+     65.2,
+     0.0
+    ],
+    [
+     65.2,
+     10.5
+    ],
+    [
+     56.6,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E142",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     65.2,
+     0.0
+    ],
+    [
+     73.8,
+     0.0
+    ],
+    [
+     73.8,
+     10.5
+    ],
+    [
+     65.2,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E143",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     73.8,
+     0.0
+    ],
+    [
+     82.4,
+     0.0
+    ],
+    [
+     82.4,
+     10.5
+    ],
+    [
+     73.8,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E144",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     82.4,
+     0.0
+    ],
+    [
+     90.9,
+     0.0
+    ],
+    [
+     90.9,
+     10.5
+    ],
+    [
+     82.4,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E145",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     90.9,
+     0.0
+    ],
+    [
+     99.5,
+     0.0
+    ],
+    [
+     99.5,
+     10.5
+    ],
+    [
+     90.9,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E146",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     99.5,
+     0.0
+    ],
+    [
+     108.1,
+     0.0
+    ],
+    [
+     108.1,
+     10.5
+    ],
+    [
+     99.5,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E147",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     108.1,
+     0.0
+    ],
+    [
+     116.6,
+     0.0
+    ],
+    [
+     116.6,
+     10.5
+    ],
+    [
+     108.1,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E148",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     116.6,
+     0.0
+    ],
+    [
+     125.2,
+     0.0
+    ],
+    [
+     125.2,
+     10.5
+    ],
+    [
+     116.6,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E149",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     125.2,
+     0.0
+    ],
+    [
+     133.8,
+     0.0
+    ],
+    [
+     133.8,
+     10.5
+    ],
+    [
+     125.2,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E150",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     133.8,
+     0.0
+    ],
+    [
+     142.4,
+     0.0
+    ],
+    [
+     142.4,
+     10.5
+    ],
+    [
+     133.8,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E151",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     142.4,
+     0.0
+    ],
+    [
+     150.9,
+     0.0
+    ],
+    [
+     150.9,
+     10.5
+    ],
+    [
+     142.4,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E152",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     150.9,
+     0.0
+    ],
+    [
+     159.5,
+     0.0
+    ],
+    [
+     159.5,
+     10.5
+    ],
+    [
+     150.9,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E153",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     159.5,
+     0.0
+    ],
+    [
+     168.1,
+     0.0
+    ],
+    [
+     168.1,
+     10.5
+    ],
+    [
+     159.5,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E154",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     168.1,
+     0.0
+    ],
+    [
+     176.6,
+     0.0
+    ],
+    [
+     176.6,
+     10.5
+    ],
+    [
+     168.1,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E155",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     176.6,
+     0.0
+    ],
+    [
+     185.2,
+     0.0
+    ],
+    [
+     185.2,
+     10.5
+    ],
+    [
+     176.6,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E156",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     185.2,
+     0.0
+    ],
+    [
+     193.8,
+     0.0
+    ],
+    [
+     193.8,
+     10.5
+    ],
+    [
+     185.2,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E157",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     193.8,
+     0.0
+    ],
+    [
+     202.4,
+     0.0
+    ],
+    [
+     202.4,
+     10.5
+    ],
+    [
+     193.8,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E158",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     202.4,
+     0.0
+    ],
+    [
+     212.7,
+     0.0
+    ],
+    [
+     212.7,
+     5.2
+    ],
+    [
+     207.4,
+     5.2
+    ],
+    [
+     207.4,
+     10.5
+    ],
+    [
+     202.4,
+     10.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E159",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     193.9,
+     24.0
+    ],
+    [
+     193.9,
+     18.8
+    ],
+    [
+     194.8,
+     18.8
+    ],
+    [
+     194.8,
+     24.1
+    ],
+    [
+     199.2,
+     24.1
+    ],
+    [
+     199.2,
+     18.8
+    ],
+    [
+     204.4,
+     18.8
+    ],
+    [
+     204.4,
+     27.3
+    ],
+    [
+     193.9,
+     27.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E160",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     204.4,
+     27.3
+    ],
+    [
+     204.4,
+     35.9
+    ],
+    [
+     193.9,
+     35.9
+    ],
+    [
+     193.9,
+     27.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E161",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     204.4,
+     35.9
+    ],
+    [
+     204.4,
+     44.5
+    ],
+    [
+     193.9,
+     44.5
+    ],
+    [
+     193.9,
+     35.9
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E162",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     204.4,
+     44.5
+    ],
+    [
+     204.4,
+     48.9
+    ],
+    [
+     193.9,
+     48.9
+    ],
+    [
+     193.9,
+     44.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E163",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     204.4,
+     56.9
+    ],
+    [
+     204.4,
+     65.4
+    ],
+    [
+     193.9,
+     65.4
+    ],
+    [
+     193.9,
+     56.9
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E164",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     204.4,
+     65.4
+    ],
+    [
+     204.4,
+     74.0
+    ],
+    [
+     193.9,
+     74.0
+    ],
+    [
+     193.9,
+     71.8
+    ],
+    [
+     193.9,
+     65.4
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E165",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     193.9,
+     74.0
+    ],
+    [
+     199.2,
+     74.0
+    ],
+    [
+     204.4,
+     74.0
+    ],
+    [
+     204.4,
+     82.3
+    ],
+    [
+     193.6,
+     82.3
+    ],
+    [
+     193.6,
+     71.8
+    ],
+    [
+     193.9,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E166",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     193.6,
+     82.3
+    ],
+    [
+     185.1,
+     82.3
+    ],
+    [
+     185.1,
+     71.8
+    ],
+    [
+     193.6,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E167",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     185.1,
+     82.3
+    ],
+    [
+     176.5,
+     82.3
+    ],
+    [
+     176.5,
+     71.8
+    ],
+    [
+     185.1,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E168",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     176.5,
+     82.3
+    ],
+    [
+     167.9,
+     82.3
+    ],
+    [
+     167.9,
+     71.8
+    ],
+    [
+     176.5,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E169",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     167.9,
+     82.3
+    ],
+    [
+     159.4,
+     82.3
+    ],
+    [
+     159.4,
+     71.8
+    ],
+    [
+     167.9,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E170",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     151.2,
+     82.3
+    ],
+    [
+     142.6,
+     82.3
+    ],
+    [
+     142.6,
+     71.8
+    ],
+    [
+     151.2,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E171",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     142.6,
+     82.3
+    ],
+    [
+     134.0,
+     82.3
+    ],
+    [
+     134.0,
+     71.8
+    ],
+    [
+     142.6,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E172",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     134.0,
+     82.3
+    ],
+    [
+     125.4,
+     82.3
+    ],
+    [
+     125.4,
+     71.8
+    ],
+    [
+     134.0,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E173",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     125.4,
+     82.3
+    ],
+    [
+     116.9,
+     82.3
+    ],
+    [
+     116.9,
+     71.8
+    ],
+    [
+     125.4,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E174",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     116.9,
+     82.3
+    ],
+    [
+     108.3,
+     82.3
+    ],
+    [
+     108.3,
+     71.8
+    ],
+    [
+     116.9,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E175",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     108.3,
+     82.3
+    ],
+    [
+     99.7,
+     82.3
+    ],
+    [
+     99.7,
+     71.8
+    ],
+    [
+     108.3,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E176",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     99.7,
+     82.3
+    ],
+    [
+     91.2,
+     82.3
+    ],
+    [
+     91.2,
+     71.8
+    ],
+    [
+     99.7,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E177",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     83.0,
+     82.3
+    ],
+    [
+     74.4,
+     82.3
+    ],
+    [
+     74.4,
+     71.8
+    ],
+    [
+     83.0,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E178",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     74.4,
+     82.3
+    ],
+    [
+     65.8,
+     82.3
+    ],
+    [
+     65.8,
+     71.8
+    ],
+    [
+     74.4,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E179",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     65.8,
+     82.3
+    ],
+    [
+     57.2,
+     82.3
+    ],
+    [
+     57.2,
+     71.8
+    ],
+    [
+     65.8,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E180",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     57.2,
+     82.3
+    ],
+    [
+     48.7,
+     82.3
+    ],
+    [
+     48.7,
+     71.8
+    ],
+    [
+     57.2,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E181",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     48.7,
+     82.3
+    ],
+    [
+     40.1,
+     82.3
+    ],
+    [
+     40.1,
+     71.8
+    ],
+    [
+     48.7,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E182",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     40.1,
+     82.3
+    ],
+    [
+     31.5,
+     82.3
+    ],
+    [
+     31.5,
+     71.8
+    ],
+    [
+     40.1,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E183",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     31.5,
+     82.3
+    ],
+    [
+     22.9,
+     82.3
+    ],
+    [
+     22.9,
+     77.1
+    ],
+    [
+     24.1,
+     77.1
+    ],
+    [
+     24.1,
+     73.1
+    ],
+    [
+     22.9,
+     73.1
+    ],
+    [
+     22.9,
+     71.8
+    ],
+    [
+     24.0,
+     71.8
+    ],
+    [
+     31.5,
+     71.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E184",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     64.5
+    ],
+    [
+     24.0,
+     64.5
+    ],
+    [
+     24.0,
+     71.8
+    ],
+    [
+     22.9,
+     71.8
+    ],
+    [
+     22.9,
+     73.1
+    ],
+    [
+     22.8,
+     73.1
+    ],
+    [
+     22.8,
+     71.8
+    ],
+    [
+     18.8,
+     71.8
+    ],
+    [
+     18.8,
+     73.1
+    ],
+    [
+     13.5,
+     73.1
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E185",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     64.5
+    ],
+    [
+     13.5,
+     55.9
+    ],
+    [
+     24.0,
+     55.9
+    ],
+    [
+     24.0,
+     64.5
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E186",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     55.9
+    ],
+    [
+     13.5,
+     47.3
+    ],
+    [
+     24.0,
+     47.3
+    ],
+    [
+     24.0,
+     55.9
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E187",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     47.3
+    ],
+    [
+     13.5,
+     38.8
+    ],
+    [
+     24.0,
+     38.8
+    ],
+    [
+     24.0,
+     47.3
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E188",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     38.8
+    ],
+    [
+     13.5,
+     30.2
+    ],
+    [
+     24.0,
+     30.2
+    ],
+    [
+     24.0,
+     38.8
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E189",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     30.2
+    ],
+    [
+     13.5,
+     21.6
+    ],
+    [
+     24.1,
+     21.6
+    ],
+    [
+     24.1,
+     24.0
+    ],
+    [
+     24.0,
+     24.0
+    ],
+    [
+     24.0,
+     30.2
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E190",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.1,
+     21.6
+    ],
+    [
+     18.8,
+     21.6
+    ],
+    [
+     13.5,
+     21.6
+    ],
+    [
+     13.5,
+     13.5
+    ],
+    [
+     24.4,
+     13.5
+    ],
+    [
+     24.4,
+     24.0
+    ],
+    [
+     24.1,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E191",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     32.6,
+     13.5
+    ],
+    [
+     41.2,
+     13.5
+    ],
+    [
+     41.2,
+     24.0
+    ],
+    [
+     32.6,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E192",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     41.2,
+     13.5
+    ],
+    [
+     49.8,
+     13.5
+    ],
+    [
+     49.8,
+     24.0
+    ],
+    [
+     41.2,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E193",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     49.8,
+     13.5
+    ],
+    [
+     58.4,
+     13.5
+    ],
+    [
+     58.4,
+     24.0
+    ],
+    [
+     49.8,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E194",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     58.4,
+     13.5
+    ],
+    [
+     66.9,
+     13.5
+    ],
+    [
+     66.9,
+     24.0
+    ],
+    [
+     58.4,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E195",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     66.9,
+     13.5
+    ],
+    [
+     75.5,
+     13.5
+    ],
+    [
+     75.5,
+     24.0
+    ],
+    [
+     66.9,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E196",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     75.5,
+     13.5
+    ],
+    [
+     84.1,
+     13.5
+    ],
+    [
+     84.1,
+     24.0
+    ],
+    [
+     75.5,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E197",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     84.1,
+     13.5
+    ],
+    [
+     92.6,
+     13.5
+    ],
+    [
+     92.6,
+     24.0
+    ],
+    [
+     84.1,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E198",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     100.9,
+     13.5
+    ],
+    [
+     109.4,
+     13.5
+    ],
+    [
+     109.4,
+     24.0
+    ],
+    [
+     100.9,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E199",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     109.4,
+     13.5
+    ],
+    [
+     118.0,
+     13.5
+    ],
+    [
+     118.0,
+     24.0
+    ],
+    [
+     109.4,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E200",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     118.0,
+     13.5
+    ],
+    [
+     126.6,
+     13.5
+    ],
+    [
+     126.6,
+     24.0
+    ],
+    [
+     118.0,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E201",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     126.6,
+     13.5
+    ],
+    [
+     135.1,
+     13.5
+    ],
+    [
+     135.1,
+     24.0
+    ],
+    [
+     126.6,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E202",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     135.1,
+     13.5
+    ],
+    [
+     143.7,
+     13.5
+    ],
+    [
+     143.7,
+     24.0
+    ],
+    [
+     135.1,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E203",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     143.7,
+     13.5
+    ],
+    [
+     152.3,
+     13.5
+    ],
+    [
+     152.3,
+     24.0
+    ],
+    [
+     143.7,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E204",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     152.3,
+     13.5
+    ],
+    [
+     160.8,
+     13.5
+    ],
+    [
+     160.8,
+     24.0
+    ],
+    [
+     152.3,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E205",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     169.1,
+     13.5
+    ],
+    [
+     177.6,
+     13.5
+    ],
+    [
+     177.6,
+     24.0
+    ],
+    [
+     169.1,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E206",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     177.6,
+     13.5
+    ],
+    [
+     186.2,
+     13.5
+    ],
+    [
+     186.2,
+     24.0
+    ],
+    [
+     177.6,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E207",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     186.2,
+     13.5
+    ],
+    [
+     194.8,
+     13.5
+    ],
+    [
+     194.8,
+     18.8
+    ],
+    [
+     193.9,
+     18.8
+    ],
+    [
+     193.9,
+     24.0
+    ],
+    [
+     186.2,
+     24.0
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  },
+  {
+   "id": "E208",
+   "type": "room",
+   "name": "Offices",
+   "level": "L2",
+   "outline_m": [
+    [
+     194.8,
+     13.5
+    ],
+    [
+     199.2,
+     13.5
+    ],
+    [
+     199.2,
+     24.1
+    ],
+    [
+     194.8,
+     24.1
+    ]
+   ],
+   "about": "Offices.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

@@ -67,7 +67,7 @@ def review(n):
                     "children": round(T["residents"] * S["under_five_share"] * S["childcare_take_up"])},
         "hospital": {"beds": beds, "need": round(T["peak_occupants"] * S["hospital_beds_per_1000"] / 1000)},
         "open_yards": sum(1 for x in D.buildings if C.is_open_yard(x) and x.get("rooms")),
-        "drone_depot": any(x["name"] == "Aerion Drone Depot" for x in D.buildings),
+        "drone_depot": any(x["name"] == "%s Drone Depot" % D.deck.get("name") for x in D.buildings),
         "residents_beds": residents,
         "buildings": len(D.buildings),
     }
@@ -85,11 +85,12 @@ def report(R, D):
     a("")
     a("Made by `Invicta/tools/city_review.py` on %s from the deck's design data, the systems layers (`Invicta/data/systems/D%d.json`) "
       "and the thresholds in `Invicta/data/standards.json` (`systems` > `city`). It asks one question: does %s work like a real "
-      "city, once you add the technology the Invicta has? The systems audit (`Game/Docs/Aerion_Systems_Audit.md`) covers beds, "
+      "city, once you add the technology the Invicta has? The systems audit (`Game/Docs/%s_Systems_Audit.md`) covers beds, "
       "power, air, water and the homes' walk test; this review adds work, emergencies, transit, services and supply." % (
-          datetime.date.today().isoformat(), R["deck"], city))
+          datetime.date.today().isoformat(), R["deck"], city, city))
     a("")
-    a("**Target (Jordan, 28 Nov 2026):** %s residents plus about %s daily arrivals, %s at peak. Canon F2: the people are players and the "
+    who = "Jordan, 28 Nov 2026" if R["deck"] == 5 else (T.get("decided") or "").split(" (")[0]
+    a("**Target (" + who + "):** %s residents plus about %s daily arrivals, %s at peak. Canon F2: the people are players and the "
       "nine city assistants, so these numbers are the capacity the city is built for." % (n0(T["residents"]), n0(T["daily_transients"]), n0(T["peak_occupants"])))
     a("")
     a("## Summary")
@@ -106,14 +107,18 @@ def report(R, D):
         round(S["school_age_share"] * 100), S["pupils_per_classroom"], n0(sc["children"]), n0(sc["seats"]), n0(sc["classrooms"]), ok(sc["seats"] >= sc["children"])))
     a("| Day nursery places (half of the %d%% under five) | %s | %s in %s rooms | %s |" % (
         round(S["under_five_share"] * 100), n0(nu["children"]), n0(nu["places"]), n0(nu["rooms"]), ok(nu["places"] >= nu["children"])))
-    a("| Deck drone depot with repair bay beside the Atrium Plaza (canon Sheet S5) | 1 | %s | %s |" % ("1" if R["drone_depot"] else "0", ok(R["drone_depot"])))
+    a("| Deck drone depot with repair bay beside the %s (canon Sheet S%d) | 1 | %s | %s |" % (
+        "Atrium Plaza" if R["deck"] == 5 else "Core Plaza", R["deck"], "1" if R["drone_depot"] else "0", ok(R["drone_depot"])))
     a("| Pod stops: 1 per 500 × 500 m block pair (canon errata D11) | %d built cells | %d have a stop in or within 820 ft (250 m) | %s |" % (
         pd["cells"], pd["with_stop"], ok(pd["with_stop"] == pd["cells"])))
     a("")
     a("The pod-stop line is reported, not forced: errata D11 was written before the deck was laid out, and most cells without a stop "
-      "are inside the rack halls, repair yards and freight sheds, where crews ride the hall's own carriers and walk to the stop at its "
+      "are inside the " + ("rack halls, repair yards and freight sheds" if R["deck"] == 5 else "plant halls, works yards and stores") + ", where crews ride the hall's own carriers and walk to the stop at its "
       "door. The working test is the one above it: every workplace door has a pod stop within a 5-minute walk.")
     a("")
+    if R["deck"] != 5:
+        L += story_other(R, D)
+        return "\n".join(L) + "\n"
     a("## 1. A day in %s" % city)
     a("")
     a("- **Residents (%s).** They live mostly in the Pilots' Quarter at the stern (Port Homes, Starboard Homes, Flight School halls, "
@@ -216,6 +221,89 @@ def report(R, D):
         a("- " + t)
     a("")
     return "\n".join(L) + "\n"
+
+
+# What each Deck 6 district does for the whole ship (canon Sheet S6 roles, errata D15: Machina is the engineering heart of the ship).
+ROLES = {6: [
+    ("Systems Yards", "builds, tests and rebuilds the gravity plates for every deck, sends maintenance crews and drones ship-wide, and keeps the strategic spares (canon Q128)"),
+    ("Waterworks", "takes in used water from every deck, cleans it and pumps clean water back to every deck"),
+    ("Air Plant", "scrubs the air returned from every deck, makes oxygen and keeps the climate"),
+    ("Grid Control", "runs the Aegis Lattice generators and the ship's ring main, and controls power for every deck"),
+    ("Reactor Halls", "the Hex and its six fusion cores, the Void Reactor and the Dark Matter Drive; and the halls for time travel, inter-dimensional travel, teleporting and planet terraforming (canon D15)"),
+    ("Drift Root", "the base of the Drift Engine, which takes the ship between star systems, and the navigators who plot each jump"),
+    ("Engineers' Quarter", "homes, schools, the hospital and the town centre for the crews who run it all"),
+    ("Core Plaza", "the Governor's Hall, the engineers' guild, the Spine Bus control and the Machina Drone Depot round the Spine Atrium"),
+]}
+
+
+def story_other(R, D):
+    """Sections 1 to 5 for a deck other than Deck 5, worked out from its data."""
+    import collections
+    T = R["target"]
+    w, rp, sc, nu, ho = R["work"], R["response"], R["schools"], R["nursery"], R["hospital"]
+    city = R["name"]
+    L = []
+    a = L.append
+    res = collections.Counter()
+    for x in D.buildings:
+        if x.get("residents"):
+            res[x["district"]] += x["residents"]
+    tot = sum(res.values()) or 1
+    added = collections.Counter()
+    for x in D.buildings:
+        if x["b"].get("planner") == "city review, 29 Nov 2026":
+            added["pod stops" if "Pod Stop" in x["name"] else "emergency posts" if "Emergency Post" in x["name"] else "other"] += 1
+    a("## 1. A day in %s" % city)
+    a("")
+    a("- **Residents (%s target, beds for %s).** %s" % (n0(T["residents"]), n0(sum(res.values())), "; ".join(
+        "%s %d%%" % (k, round(100 * v / tot)) for k, v in res.most_common()) + " of the beds. Every home building has a grocer, café, "
+        "pharmacy, pod stop, clinic, school, park, civic desk, fire post and police post within a 5 or 10 minute walk (systems audit section 4)."))
+    a("- **Daily visitors (%s).** Engineers and fitters from other decks, by the Keelway and the Spine Atrium." % n0(T["daily_transients"]))
+    if R["deck"] in ROLES:
+        a("- **What %s does for the whole ship.**" % city)
+        for nm, what in ROLES[R["deck"]]:
+            a("  - %s: %s." % (nm, what))
+    a("")
+    a("## 2. What the review added")
+    a("")
+    a("- **Getting to work, food and first aid.** %d workplace pod stops, each with a covered platform, a drone-stocked food kiosk and a "
+      "first aid point; where a precinct had no land left, a stop, crew canteen and first-aid room went into a hall's own ground floor." % added["pod stops"])
+    a("- **Fires and casualties.** %d emergency posts (a fire appliance, paramedics and fire-and-rescue and medical responder drones); in "
+      "packed precincts a support room became an in-hall emergency post." % added["emergency posts"])
+    a("- **Day nurseries.** Nursery rooms in spare ground-floor flats of the biggest home buildings (%s rooms in all)." % n0(nu["rooms"]))
+    a("")
+    a("Everything added is **proposed** and tagged `city review, 29 Nov 2026`; nothing canon was moved.")
+    a("")
+    a("## 3. Checks")
+    a("")
+    a("| Need | Real city | %s | |" % city)
+    a("|---|---|---|---|")
+    rows = [
+        ("Health", "clinics near home, a hospital, an ER", "%d clinics, first aid and emergency posts; %s hospital beds" % (rp["medical_sites"], n0(ho["beds"])), ho["beds"] >= ho["need"]),
+        ("Fire and rescue", "a station within a 4-minute run", "%d fire stations, posts and emergency posts" % rp["fire_sites"], not rp["fire"]),
+        ("Schools", "a primary and secondary school near home", "%s classrooms, %s places for %s children" % (n0(sc["classrooms"]), n0(sc["seats"]), n0(sc["children"])), sc["seats"] >= sc["children"]),
+        ("Childcare", "day nurseries near home", "%s places for %s children" % (n0(nu["places"]), n0(nu["children"])), nu["places"] >= nu["children"]),
+        ("Transit", "metro and buses within a 5-minute walk", "Keelway and cross-line stops (canon), pods from every stop", not w["missing"]["transit"]),
+        ("Deliveries", "vans and lorries", "Hauler drones from the %s Drone Depot" % city, R["drone_depot"]),
+    ]
+    for nm, real, here, good in rows:
+        a("| %s | %s | %s | %s |" % (nm, real, here, ok(good)))
+    a("")
+    a("## 4. Still open")
+    a("")
+    left = []
+    if w["fails"]:
+        left.append("Workplaces still missing a need within 1,312 ft (400 m): %d (%s)." % (len(w["fails"]), ", ".join(sorted({r["name"] for r in w["fails"]})[:12])))
+    if rp["fails"]:
+        left.append("Buildings still out of fire or medical reach: %d (%s)." % (len(rp["fails"]), ", ".join(sorted({r["name"] for r in rp["fails"]})[:12])))
+    if w["inside_hazard"]:
+        left.append("%d workplaces stand inside fenced work areas with no street door; their crews use the stop and canteen at the area's gate." % w["inside_hazard"])
+    left.append("The reach distances (fire 1 mi (1.6 km), medical 1.55 mi (2.5 km)) are the city planner's assumptions; they are not canon.")
+    left.append("Pod stop density (errata D11) is reported above; whether every 500 × 500 m block pair inside the plant halls needs its own stop is Jordan's call.")
+    for t in left:
+        a("- " + t)
+    a("")
+    return L
 
 
 def main():

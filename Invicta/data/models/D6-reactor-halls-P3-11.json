@@ -1,0 +1,78 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-reactor-halls-P3-11",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  159.6,
+  472.4
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground",
+   "z_m": 0.0,
+   "height_m": 4.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Armoured berm",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     159.6,
+     0.0
+    ],
+    [
+     159.6,
+     377.9
+    ],
+    [
+     0.0,
+     377.9
+    ]
+   ],
+   "about": "An armoured berm that keeps a failure in one hall from reaching the next.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "zone",
+   "name": "Patrol path",
+   "level": "L1",
+   "outline_m": [
+    [
+     159.6,
+     377.9
+    ],
+    [
+     159.6,
+     472.4
+    ],
+    [
+     0.0,
+     472.4
+    ],
+    [
+     0.0,
+     377.9
+    ]
+   ],
+   "about": "A path along the top for inspections.",
+   "outdoor": true,
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

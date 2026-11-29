@@ -1,0 +1,3884 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-engineers-quarter-P1-09",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  207.4,
+  99.1
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground floor",
+   "z_m": 0.0,
+   "height_m": 5.0,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Upper floor",
+   "z_m": 5.0,
+   "height_m": 4.2,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Light court",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     33.8
+    ],
+    [
+     55.4,
+     27.8
+    ],
+    [
+     79.6,
+     25.0
+    ],
+    [
+     103.7,
+     24.0
+    ],
+    [
+     127.4,
+     25.0
+    ],
+    [
+     177.4,
+     32.3
+    ],
+    [
+     183.4,
+     33.5
+    ],
+    [
+     183.4,
+     75.1
+    ],
+    [
+     24.0,
+     75.1
+    ]
+   ],
+   "about": "An open court in the middle of the block that brings light and air to the inner rooms.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     131.2,
+     11.9
+    ],
+    [
+     130.8,
+     14.9
+    ],
+    [
+     128.3,
+     14.6
+    ],
+    [
+     125.0,
+     14.4
+    ],
+    [
+     125.0,
+     14.45
+    ],
+    [
+     103.7,
+     13.5
+    ],
+    [
+     78.8,
+     14.6
+    ],
+    [
+     58.41,
+     16.97
+    ],
+    [
+     58.4,
+     16.9
+    ],
+    [
+     53.8,
+     17.5
+    ],
+    [
+     13.6,
+     25.08
+    ],
+    [
+     13.6,
+     23.8
+    ],
+    [
+     11.98,
+     23.8
+    ],
+    [
+     11.7,
+     22.4
+    ],
+    [
+     53.4,
+     14.5
+    ],
+    [
+     78.5,
+     11.6
+    ],
+    [
+     103.7,
+     10.5
+    ],
+    [
+     128.6,
+     11.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     196.9,
+     22.5
+    ],
+    [
+     196.9,
+     78.5
+    ],
+    [
+     193.9,
+     78.5
+    ],
+    [
+     193.9,
+     24.9
+    ],
+    [
+     179.2,
+     21.9
+    ],
+    [
+     130.8,
+     14.9
+    ],
+    [
+     131.2,
+     11.9
+    ],
+    [
+     179.7,
+     18.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     196.9,
+     88.6
+    ],
+    [
+     84.0,
+     88.6
+    ],
+    [
+     84.0,
+     85.6
+    ],
+    [
+     193.9,
+     85.6
+    ],
+    [
+     193.9,
+     78.5
+    ],
+    [
+     196.9,
+     78.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     88.6
+    ],
+    [
+     10.5,
+     39.1
+    ],
+    [
+     13.5,
+     39.1
+    ],
+    [
+     13.5,
+     85.6
+    ],
+    [
+     84.0,
+     85.6
+    ],
+    [
+     84.0,
+     88.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     39.1
+    ],
+    [
+     10.5,
+     23.8
+    ],
+    [
+     13.6,
+     23.8
+    ],
+    [
+     13.6,
+     25.1
+    ],
+    [
+     13.5,
+     25.1
+    ],
+    [
+     13.5,
+     39.1
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     53.8,
+     17.5
+    ],
+    [
+     58.4,
+     16.9
+    ],
+    [
+     59.6,
+     27.4
+    ],
+    [
+     55.4,
+     27.8
+    ],
+    [
+     52.1,
+     28.5
+    ],
+    [
+     50.2,
+     18.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     128.3,
+     14.6
+    ],
+    [
+     133.5,
+     15.3
+    ],
+    [
+     132.0,
+     25.7
+    ],
+    [
+     127.4,
+     25.0
+    ],
+    [
+     124.5,
+     24.9
+    ],
+    [
+     125.0,
+     14.4
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     193.9,
+     38.5
+    ],
+    [
+     193.9,
+     46.5
+    ],
+    [
+     183.4,
+     46.5
+    ],
+    [
+     183.4,
+     38.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     156.6,
+     85.6
+    ],
+    [
+     148.6,
+     85.6
+    ],
+    [
+     148.6,
+     75.1
+    ],
+    [
+     156.6,
+     75.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     82.7,
+     85.6
+    ],
+    [
+     74.7,
+     85.6
+    ],
+    [
+     74.7,
+     75.1
+    ],
+    [
+     82.7,
+     75.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     70.4
+    ],
+    [
+     13.5,
+     62.4
+    ],
+    [
+     24.0,
+     62.4
+    ],
+    [
+     24.0,
+     70.4
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "room",
+   "name": "Lending desk",
+   "level": "L1",
+   "outline_m": [
+    [
+     4.3,
+     13.1
+    ],
+    [
+     9.9,
+     12.0
+    ],
+    [
+     11.8,
+     22.3
+    ],
+    [
+     10.5,
+     22.6
+    ],
+    [
+     10.5,
+     22.7
+    ],
+    [
+     6.2,
+     23.5
+    ]
+   ],
+   "about": "Borrow and return books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "room",
+   "name": "Children's library",
+   "level": "L1",
+   "outline_m": [
+    [
+     9.9,
+     12.0
+    ],
+    [
+     28.6,
+     8.5
+    ],
+    [
+     30.6,
+     18.8
+    ],
+    [
+     11.8,
+     22.3
+    ]
+   ],
+   "about": "Picture books and story time.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "room",
+   "name": "Makers' space",
+   "level": "L1",
+   "outline_m": [
+    [
+     28.6,
+     8.5
+    ],
+    [
+     47.3,
+     4.9
+    ],
+    [
+     49.3,
+     15.28
+    ],
+    [
+     39.11,
+     17.21
+    ],
+    [
+     30.6,
+     18.8
+    ]
+   ],
+   "about": "3D printers, tools and electronics benches anyone can use.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     51.8,
+     4.1
+    ],
+    [
+     53.3,
+     3.9
+    ],
+    [
+     54.5,
+     14.37
+    ],
+    [
+     53.4,
+     14.5
+    ],
+    [
+     49.3,
+     15.28
+    ],
+    [
+     47.3,
+     4.9
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     76.0,
+     1.3
+    ],
+    [
+     77.2,
+     11.7
+    ],
+    [
+     63.01,
+     13.39
+    ],
+    [
+     54.5,
+     14.37
+    ],
+    [
+     53.3,
+     3.9
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     77.7,
+     1.1
+    ],
+    [
+     99.2,
+     0.2
+    ],
+    [
+     99.7,
+     10.67
+    ],
+    [
+     78.5,
+     11.6
+    ],
+    [
+     77.2,
+     11.7
+    ],
+    [
+     76.0,
+     1.3
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     122.5,
+     0.8
+    ],
+    [
+     122.1,
+     11.3
+    ],
+    [
+     103.7,
+     10.5
+    ],
+    [
+     99.7,
+     10.67
+    ],
+    [
+     99.2,
+     0.2
+    ],
+    [
+     103.7,
+     0.0
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     129.6,
+     1.1
+    ],
+    [
+     145.7,
+     3.4
+    ],
+    [
+     144.2,
+     13.78
+    ],
+    [
+     131.2,
+     11.9
+    ],
+    [
+     128.6,
+     11.6
+    ],
+    [
+     122.1,
+     11.3
+    ],
+    [
+     122.5,
+     0.8
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.7,
+     3.4
+    ],
+    [
+     168.4,
+     6.7
+    ],
+    [
+     166.91,
+     17.05
+    ],
+    [
+     144.2,
+     13.78
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     181.5,
+     8.6
+    ],
+    [
+     191.2,
+     10.6
+    ],
+    [
+     189.11,
+     20.87
+    ],
+    [
+     179.7,
+     18.9
+    ],
+    [
+     166.91,
+     17.05
+    ],
+    [
+     168.4,
+     6.7
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     207.4,
+     13.9
+    ],
+    [
+     207.4,
+     28.8
+    ],
+    [
+     196.9,
+     28.8
+    ],
+    [
+     196.9,
+     22.5
+    ],
+    [
+     189.11,
+     20.87
+    ],
+    [
+     191.2,
+     10.6
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     207.4,
+     28.8
+    ],
+    [
+     207.4,
+     51.6
+    ],
+    [
+     196.9,
+     51.6
+    ],
+    [
+     196.9,
+     28.8
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     207.4,
+     51.6
+    ],
+    [
+     207.4,
+     74.5
+    ],
+    [
+     196.9,
+     74.5
+    ],
+    [
+     196.9,
+     51.6
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     207.4,
+     74.5
+    ],
+    [
+     207.4,
+     99.1
+    ],
+    [
+     198.7,
+     99.1
+    ],
+    [
+     198.7,
+     93.8
+    ],
+    [
+     198.7,
+     88.5
+    ],
+    [
+     196.9,
+     88.5
+    ],
+    [
+     196.9,
+     74.5
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     198.7,
+     99.1
+    ],
+    [
+     175.8,
+     99.1
+    ],
+    [
+     175.8,
+     88.6
+    ],
+    [
+     196.9,
+     88.6
+    ],
+    [
+     196.9,
+     88.5
+    ],
+    [
+     198.7,
+     88.5
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     175.8,
+     99.1
+    ],
+    [
+     152.9,
+     99.1
+    ],
+    [
+     152.9,
+     88.6
+    ],
+    [
+     175.8,
+     88.6
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     152.9,
+     99.1
+    ],
+    [
+     130.1,
+     99.1
+    ],
+    [
+     130.1,
+     88.6
+    ],
+    [
+     152.9,
+     88.6
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     130.1,
+     99.1
+    ],
+    [
+     107.2,
+     99.1
+    ],
+    [
+     107.2,
+     88.6
+    ],
+    [
+     130.1,
+     88.6
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     107.2,
+     99.1
+    ],
+    [
+     84.4,
+     99.1
+    ],
+    [
+     84.4,
+     88.6
+    ],
+    [
+     107.2,
+     88.6
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     84.4,
+     99.1
+    ],
+    [
+     61.5,
+     99.1
+    ],
+    [
+     61.5,
+     88.6
+    ],
+    [
+     84.4,
+     88.6
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     61.5,
+     99.1
+    ],
+    [
+     38.7,
+     99.1
+    ],
+    [
+     38.7,
+     88.6
+    ],
+    [
+     61.5,
+     88.6
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     38.7,
+     99.1
+    ],
+    [
+     15.8,
+     99.1
+    ],
+    [
+     15.8,
+     88.6
+    ],
+    [
+     38.7,
+     88.6
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     99.1
+    ],
+    [
+     0.0,
+     81.5
+    ],
+    [
+     10.5,
+     81.5
+    ],
+    [
+     10.5,
+     88.6
+    ],
+    [
+     15.8,
+     88.6
+    ],
+    [
+     15.8,
+     99.1
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     81.5
+    ],
+    [
+     0.0,
+     58.7
+    ],
+    [
+     10.5,
+     58.7
+    ],
+    [
+     10.5,
+     81.5
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     58.7
+    ],
+    [
+     0.0,
+     35.8
+    ],
+    [
+     10.5,
+     35.8
+    ],
+    [
+     10.5,
+     58.7
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     35.8
+    ],
+    [
+     0.0,
+     18.2
+    ],
+    [
+     5.23,
+     18.2
+    ],
+    [
+     6.2,
+     23.5
+    ],
+    [
+     10.5,
+     22.7
+    ],
+    [
+     10.5,
+     35.8
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     17.8,
+     24.3
+    ],
+    [
+     50.2,
+     18.2
+    ],
+    [
+     52.1,
+     28.5
+    ],
+    [
+     24.0,
+     33.8
+    ],
+    [
+     19.7,
+     34.6
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     79.6,
+     25.0
+    ],
+    [
+     59.6,
+     27.4
+    ],
+    [
+     58.41,
+     16.97
+    ],
+    [
+     78.8,
+     14.6
+    ],
+    [
+     81.5,
+     14.48
+    ],
+    [
+     82.0,
+     24.9
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     103.7,
+     24.0
+    ],
+    [
+     82.0,
+     24.9
+    ],
+    [
+     81.5,
+     14.48
+    ],
+    [
+     103.7,
+     13.5
+    ],
+    [
+     104.8,
+     13.6
+    ],
+    [
+     104.4,
+     24.1
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     104.4,
+     24.1
+    ],
+    [
+     104.8,
+     13.6
+    ],
+    [
+     114.99,
+     14.0
+    ],
+    [
+     125.0,
+     14.45
+    ],
+    [
+     124.5,
+     24.9
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     133.5,
+     15.3
+    ],
+    [
+     156.1,
+     18.6
+    ],
+    [
+     154.6,
+     29.0
+    ],
+    [
+     132.0,
+     25.7
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     154.6,
+     29.0
+    ],
+    [
+     156.1,
+     18.6
+    ],
+    [
+     169.58,
+     20.51
+    ],
+    [
+     178.7,
+     21.83
+    ],
+    [
+     177.2,
+     32.2
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     177.4,
+     32.3
+    ],
+    [
+     177.2,
+     32.2
+    ],
+    [
+     178.7,
+     21.83
+    ],
+    [
+     179.2,
+     21.9
+    ],
+    [
+     193.9,
+     24.9
+    ],
+    [
+     193.9,
+     38.5
+    ],
+    [
+     183.4,
+     38.5
+    ],
+    [
+     183.4,
+     33.5
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     193.9,
+     46.5
+    ],
+    [
+     193.9,
+     69.3
+    ],
+    [
+     183.4,
+     69.3
+    ],
+    [
+     183.4,
+     46.5
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     193.9,
+     85.6
+    ],
+    [
+     176.8,
+     85.6
+    ],
+    [
+     176.8,
+     75.1
+    ],
+    [
+     183.4,
+     75.1
+    ],
+    [
+     183.4,
+     69.3
+    ],
+    [
+     193.9,
+     69.3
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     176.8,
+     85.6
+    ],
+    [
+     156.6,
+     85.6
+    ],
+    [
+     156.6,
+     75.1
+    ],
+    [
+     176.8,
+     75.1
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     148.6,
+     85.6
+    ],
+    [
+     125.7,
+     85.6
+    ],
+    [
+     125.7,
+     75.1
+    ],
+    [
+     148.6,
+     75.1
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     125.7,
+     85.6
+    ],
+    [
+     102.9,
+     85.6
+    ],
+    [
+     102.9,
+     75.1
+    ],
+    [
+     125.7,
+     75.1
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     102.9,
+     85.6
+    ],
+    [
+     82.7,
+     85.6
+    ],
+    [
+     82.7,
+     75.1
+    ],
+    [
+     102.9,
+     75.1
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     74.7,
+     85.6
+    ],
+    [
+     51.8,
+     85.6
+    ],
+    [
+     51.8,
+     75.1
+    ],
+    [
+     74.7,
+     75.1
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     51.8,
+     85.6
+    ],
+    [
+     29.0,
+     85.6
+    ],
+    [
+     29.0,
+     75.1
+    ],
+    [
+     51.8,
+     75.1
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     85.6
+    ],
+    [
+     13.5,
+     70.4
+    ],
+    [
+     24.0,
+     70.4
+    ],
+    [
+     24.0,
+     75.1
+    ],
+    [
+     29.0,
+     75.1
+    ],
+    [
+     29.0,
+     85.6
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Reading room",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     62.4
+    ],
+    [
+     13.5,
+     29.4
+    ],
+    [
+     18.74,
+     29.4
+    ],
+    [
+     19.7,
+     34.6
+    ],
+    [
+     24.0,
+     33.8
+    ],
+    [
+     24.0,
+     62.4
+    ]
+   ],
+   "about": "Tables and armchairs.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.2,
+     11.9
+    ],
+    [
+     130.8,
+     14.9
+    ],
+    [
+     128.3,
+     14.6
+    ],
+    [
+     125.0,
+     14.4
+    ],
+    [
+     125.0,
+     14.45
+    ],
+    [
+     103.7,
+     13.5
+    ],
+    [
+     78.8,
+     14.6
+    ],
+    [
+     58.41,
+     16.97
+    ],
+    [
+     58.4,
+     16.9
+    ],
+    [
+     53.8,
+     17.5
+    ],
+    [
+     13.6,
+     25.08
+    ],
+    [
+     13.6,
+     23.8
+    ],
+    [
+     11.98,
+     23.8
+    ],
+    [
+     11.7,
+     22.4
+    ],
+    [
+     53.4,
+     14.5
+    ],
+    [
+     78.5,
+     11.6
+    ],
+    [
+     103.7,
+     10.5
+    ],
+    [
+     128.6,
+     11.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     196.9,
+     22.5
+    ],
+    [
+     196.9,
+     78.5
+    ],
+    [
+     193.9,
+     78.5
+    ],
+    [
+     193.9,
+     24.9
+    ],
+    [
+     179.2,
+     21.9
+    ],
+    [
+     130.8,
+     14.9
+    ],
+    [
+     131.2,
+     11.9
+    ],
+    [
+     179.7,
+     18.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E058",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     196.9,
+     88.6
+    ],
+    [
+     84.0,
+     88.6
+    ],
+    [
+     84.0,
+     85.6
+    ],
+    [
+     193.9,
+     85.6
+    ],
+    [
+     193.9,
+     78.5
+    ],
+    [
+     196.9,
+     78.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E059",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     10.5,
+     88.6
+    ],
+    [
+     10.5,
+     39.1
+    ],
+    [
+     13.5,
+     39.1
+    ],
+    [
+     13.5,
+     85.6
+    ],
+    [
+     84.0,
+     85.6
+    ],
+    [
+     84.0,
+     88.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E060",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     10.5,
+     39.1
+    ],
+    [
+     10.5,
+     23.8
+    ],
+    [
+     13.6,
+     23.8
+    ],
+    [
+     13.6,
+     25.1
+    ],
+    [
+     13.5,
+     25.1
+    ],
+    [
+     13.5,
+     39.1
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Study hall",
+   "level": "L2",
+   "outline_m": [
+    [
+     4.3,
+     13.1
+    ],
+    [
+     23.0,
+     9.6
+    ],
+    [
+     24.9,
+     19.9
+    ],
+    [
+     24.53,
+     19.97
+    ],
+    [
+     10.6,
+     22.58
+    ],
+    [
+     10.6,
+     18.2
+    ],
+    [
+     5.23,
+     18.2
+    ]
+   ],
+   "about": "Quiet study.",
+   "status": "proposed"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L2",
+   "outline_m": [
+    [
+     28.6,
+     8.5
+    ],
+    [
+     30.6,
+     18.8
+    ],
+    [
+     25.1,
+     19.86
+    ],
+    [
+     24.9,
+     19.9
+    ],
+    [
+     23.0,
+     9.6
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     28.6,
+     8.5
+    ],
+    [
+     34.2,
+     7.4
+    ],
+    [
+     36.2,
+     17.7
+    ],
+    [
+     30.6,
+     18.8
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E064",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     51.8,
+     4.1
+    ],
+    [
+     57.1,
+     3.5
+    ],
+    [
+     58.3,
+     13.9
+    ],
+    [
+     53.4,
+     14.5
+    ],
+    [
+     36.2,
+     17.7
+    ],
+    [
+     34.2,
+     7.4
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E065",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     57.1,
+     3.5
+    ],
+    [
+     62.8,
+     2.8
+    ],
+    [
+     64.0,
+     13.28
+    ],
+    [
+     61.6,
+     13.55
+    ],
+    [
+     58.3,
+     13.9
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E066",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     85.9,
+     0.8
+    ],
+    [
+     86.4,
+     11.2
+    ],
+    [
+     78.5,
+     11.6
+    ],
+    [
+     64.0,
+     13.28
+    ],
+    [
+     62.8,
+     2.8
+    ],
+    [
+     77.7,
+     1.1
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E067",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     85.9,
+     0.8
+    ],
+    [
+     91.6,
+     0.5
+    ],
+    [
+     92.1,
+     11.0
+    ],
+    [
+     86.4,
+     11.2
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E068",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     91.6,
+     0.5
+    ],
+    [
+     103.7,
+     0.0
+    ],
+    [
+     114.9,
+     0.5
+    ],
+    [
+     114.5,
+     10.98
+    ],
+    [
+     103.7,
+     10.5
+    ],
+    [
+     92.1,
+     11.0
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E069",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     120.6,
+     0.7
+    ],
+    [
+     120.2,
+     11.2
+    ],
+    [
+     117.02,
+     11.09
+    ],
+    [
+     114.5,
+     10.98
+    ],
+    [
+     114.9,
+     0.5
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E070",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     120.6,
+     0.7
+    ],
+    [
+     129.6,
+     1.1
+    ],
+    [
+     143.8,
+     3.2
+    ],
+    [
+     142.31,
+     13.5
+    ],
+    [
+     131.2,
+     11.9
+    ],
+    [
+     128.6,
+     11.6
+    ],
+    [
+     120.2,
+     11.2
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E071",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     143.8,
+     3.2
+    ],
+    [
+     149.5,
+     4.0
+    ],
+    [
+     148.01,
+     14.33
+    ],
+    [
+     142.31,
+     13.5
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E072",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     148.01,
+     14.33
+    ],
+    [
+     149.5,
+     4.0
+    ],
+    [
+     172.1,
+     7.2
+    ],
+    [
+     170.6,
+     17.59
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E073",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     172.1,
+     7.2
+    ],
+    [
+     177.8,
+     8.1
+    ],
+    [
+     176.31,
+     18.41
+    ],
+    [
+     170.6,
+     17.59
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E074",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     198.7,
+     21.2
+    ],
+    [
+     198.4,
+     22.8
+    ],
+    [
+     196.9,
+     22.5
+    ],
+    [
+     179.7,
+     18.9
+    ],
+    [
+     176.31,
+     18.41
+    ],
+    [
+     177.8,
+     8.1
+    ],
+    [
+     181.5,
+     8.6
+    ],
+    [
+     200.5,
+     12.5
+    ],
+    [
+     199.3,
+     18.2
+    ],
+    [
+     196.8,
+     18.2
+    ],
+    [
+     196.8,
+     21.2
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E075",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     201.1,
+     23.4
+    ],
+    [
+     198.4,
+     22.8
+    ],
+    [
+     198.7,
+     21.2
+    ],
+    [
+     196.8,
+     21.2
+    ],
+    [
+     196.8,
+     18.2
+    ],
+    [
+     199.3,
+     18.2
+    ],
+    [
+     200.5,
+     12.5
+    ],
+    [
+     207.4,
+     13.9
+    ],
+    [
+     207.4,
+     21.2
+    ],
+    [
+     201.5,
+     21.2
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E076",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     207.4,
+     21.2
+    ],
+    [
+     207.4,
+     44.0
+    ],
+    [
+     196.9,
+     44.0
+    ],
+    [
+     196.9,
+     22.5
+    ],
+    [
+     198.4,
+     22.8
+    ],
+    [
+     201.1,
+     23.4
+    ],
+    [
+     201.5,
+     21.2
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E077",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     207.4,
+     44.0
+    ],
+    [
+     207.4,
+     49.7
+    ],
+    [
+     196.9,
+     49.7
+    ],
+    [
+     196.9,
+     44.0
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E078",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     207.4,
+     49.7
+    ],
+    [
+     207.4,
+     72.6
+    ],
+    [
+     196.9,
+     72.6
+    ],
+    [
+     196.9,
+     49.7
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E079",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     207.4,
+     72.6
+    ],
+    [
+     207.4,
+     78.3
+    ],
+    [
+     196.9,
+     78.3
+    ],
+    [
+     196.9,
+     72.6
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E080",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     207.4,
+     99.1
+    ],
+    [
+     194.8,
+     99.1
+    ],
+    [
+     194.8,
+     88.6
+    ],
+    [
+     196.9,
+     88.6
+    ],
+    [
+     196.9,
+     78.3
+    ],
+    [
+     207.4,
+     78.3
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E081",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     194.8,
+     99.1
+    ],
+    [
+     189.1,
+     99.1
+    ],
+    [
+     189.1,
+     88.6
+    ],
+    [
+     194.8,
+     88.6
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E082",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     189.1,
+     99.1
+    ],
+    [
+     166.3,
+     99.1
+    ],
+    [
+     166.3,
+     88.6
+    ],
+    [
+     189.1,
+     88.6
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E083",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     166.3,
+     99.1
+    ],
+    [
+     160.6,
+     99.1
+    ],
+    [
+     160.6,
+     88.6
+    ],
+    [
+     166.3,
+     88.6
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E084",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     160.6,
+     99.1
+    ],
+    [
+     137.7,
+     99.1
+    ],
+    [
+     137.7,
+     88.6
+    ],
+    [
+     160.6,
+     88.6
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E085",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     137.7,
+     99.1
+    ],
+    [
+     132.0,
+     99.1
+    ],
+    [
+     132.0,
+     88.6
+    ],
+    [
+     137.7,
+     88.6
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E086",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     132.0,
+     99.1
+    ],
+    [
+     109.1,
+     99.1
+    ],
+    [
+     109.1,
+     88.6
+    ],
+    [
+     132.0,
+     88.6
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E087",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     109.1,
+     99.1
+    ],
+    [
+     103.4,
+     99.1
+    ],
+    [
+     103.4,
+     88.6
+    ],
+    [
+     109.1,
+     88.6
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E088",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     103.4,
+     99.1
+    ],
+    [
+     80.6,
+     99.1
+    ],
+    [
+     80.6,
+     88.6
+    ],
+    [
+     103.4,
+     88.6
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E089",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     80.6,
+     99.1
+    ],
+    [
+     74.8,
+     99.1
+    ],
+    [
+     74.8,
+     88.6
+    ],
+    [
+     80.6,
+     88.6
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E090",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     74.8,
+     99.1
+    ],
+    [
+     52.0,
+     99.1
+    ],
+    [
+     52.0,
+     88.6
+    ],
+    [
+     74.8,
+     88.6
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E091",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     52.0,
+     99.1
+    ],
+    [
+     46.3,
+     99.1
+    ],
+    [
+     46.3,
+     88.6
+    ],
+    [
+     52.0,
+     88.6
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E092",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     46.3,
+     99.1
+    ],
+    [
+     23.4,
+     99.1
+    ],
+    [
+     23.4,
+     88.6
+    ],
+    [
+     46.3,
+     88.6
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E093",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     23.4,
+     99.1
+    ],
+    [
+     17.7,
+     99.1
+    ],
+    [
+     17.7,
+     88.6
+    ],
+    [
+     23.4,
+     88.6
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E094",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     99.1
+    ],
+    [
+     0.0,
+     83.4
+    ],
+    [
+     10.5,
+     83.4
+    ],
+    [
+     10.5,
+     88.6
+    ],
+    [
+     17.7,
+     88.6
+    ],
+    [
+     17.7,
+     99.1
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E095",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     83.4
+    ],
+    [
+     0.0,
+     77.7
+    ],
+    [
+     10.5,
+     77.7
+    ],
+    [
+     10.5,
+     83.4
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E096",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     77.7
+    ],
+    [
+     0.0,
+     54.9
+    ],
+    [
+     10.5,
+     54.9
+    ],
+    [
+     10.5,
+     77.7
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E097",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     54.9
+    ],
+    [
+     0.0,
+     49.2
+    ],
+    [
+     10.5,
+     49.2
+    ],
+    [
+     10.5,
+     54.9
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E098",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     49.2
+    ],
+    [
+     0.0,
+     26.3
+    ],
+    [
+     10.5,
+     26.3
+    ],
+    [
+     10.5,
+     49.2
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E099",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     26.3
+    ],
+    [
+     0.0,
+     18.2
+    ],
+    [
+     10.6,
+     18.2
+    ],
+    [
+     10.6,
+     22.6
+    ],
+    [
+     10.5,
+     22.6
+    ],
+    [
+     10.5,
+     26.3
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E100",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     40.21,
+     20.06
+    ],
+    [
+     42.2,
+     30.3
+    ],
+    [
+     24.1,
+     33.78
+    ],
+    [
+     24.1,
+     29.4
+    ],
+    [
+     18.74,
+     29.4
+    ],
+    [
+     17.8,
+     24.3
+    ],
+    [
+     21.52,
+     23.59
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E101",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     52.1,
+     28.5
+    ],
+    [
+     42.2,
+     30.3
+    ],
+    [
+     40.21,
+     20.06
+    ],
+    [
+     47.72,
+     18.65
+    ],
+    [
+     50.2,
+     18.2
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E102",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     79.6,
+     25.0
+    ],
+    [
+     59.6,
+     27.4
+    ],
+    [
+     58.41,
+     16.97
+    ],
+    [
+     78.8,
+     14.6
+    ],
+    [
+     81.5,
+     14.48
+    ],
+    [
+     82.0,
+     24.9
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E103",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     87.7,
+     24.7
+    ],
+    [
+     82.0,
+     24.9
+    ],
+    [
+     81.5,
+     14.48
+    ],
+    [
+     87.2,
+     14.23
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E104",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     103.7,
+     24.0
+    ],
+    [
+     87.7,
+     24.7
+    ],
+    [
+     87.2,
+     14.23
+    ],
+    [
+     103.7,
+     13.5
+    ],
+    [
+     110.5,
+     13.8
+    ],
+    [
+     110.1,
+     24.3
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E105",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     124.5,
+     24.9
+    ],
+    [
+     110.1,
+     24.3
+    ],
+    [
+     110.5,
+     13.8
+    ],
+    [
+     125.0,
+     14.45
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E106",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     133.5,
+     15.3
+    ],
+    [
+     156.1,
+     18.6
+    ],
+    [
+     154.6,
+     29.0
+    ],
+    [
+     132.0,
+     25.7
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E107",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     156.1,
+     18.6
+    ],
+    [
+     161.7,
+     19.4
+    ],
+    [
+     160.2,
+     29.8
+    ],
+    [
+     154.6,
+     29.0
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E108",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     160.2,
+     29.8
+    ],
+    [
+     161.7,
+     19.4
+    ],
+    [
+     179.2,
+     21.9
+    ],
+    [
+     184.6,
+     23.0
+    ],
+    [
+     182.5,
+     33.3
+    ],
+    [
+     177.4,
+     32.3
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E109",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     183.4,
+     33.5
+    ],
+    [
+     182.5,
+     33.3
+    ],
+    [
+     184.6,
+     23.0
+    ],
+    [
+     193.9,
+     24.9
+    ],
+    [
+     193.9,
+     38.5
+    ],
+    [
+     183.4,
+     38.5
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E110",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     193.9,
+     46.5
+    ],
+    [
+     193.9,
+     69.3
+    ],
+    [
+     183.4,
+     69.3
+    ],
+    [
+     183.4,
+     46.5
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E111",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     193.9,
+     69.3
+    ],
+    [
+     193.9,
+     75.1
+    ],
+    [
+     183.4,
+     75.1
+    ],
+    [
+     183.4,
+     69.3
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E112",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     183.4,
+     75.1
+    ],
+    [
+     188.6,
+     75.1
+    ],
+    [
+     193.9,
+     75.1
+    ],
+    [
+     193.9,
+     85.6
+    ],
+    [
+     171.1,
+     85.6
+    ],
+    [
+     171.1,
+     75.1
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E113",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     171.1,
+     85.6
+    ],
+    [
+     156.6,
+     85.6
+    ],
+    [
+     156.6,
+     75.1
+    ],
+    [
+     171.1,
+     75.1
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E114",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     148.6,
+     85.6
+    ],
+    [
+     125.7,
+     85.6
+    ],
+    [
+     125.7,
+     75.1
+    ],
+    [
+     148.6,
+     75.1
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E115",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     125.7,
+     85.6
+    ],
+    [
+     120.0,
+     85.6
+    ],
+    [
+     120.0,
+     75.1
+    ],
+    [
+     125.7,
+     75.1
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E116",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     120.0,
+     85.6
+    ],
+    [
+     97.2,
+     85.6
+    ],
+    [
+     97.2,
+     75.1
+    ],
+    [
+     120.0,
+     75.1
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E117",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     97.2,
+     85.6
+    ],
+    [
+     82.7,
+     85.6
+    ],
+    [
+     82.7,
+     75.1
+    ],
+    [
+     97.2,
+     75.1
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E118",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     74.7,
+     85.6
+    ],
+    [
+     51.8,
+     85.6
+    ],
+    [
+     51.8,
+     75.1
+    ],
+    [
+     74.7,
+     75.1
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E119",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     51.8,
+     85.6
+    ],
+    [
+     46.1,
+     85.6
+    ],
+    [
+     46.1,
+     75.1
+    ],
+    [
+     51.8,
+     75.1
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E120",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     46.1,
+     85.6
+    ],
+    [
+     23.3,
+     85.6
+    ],
+    [
+     23.3,
+     80.3
+    ],
+    [
+     24.1,
+     80.3
+    ],
+    [
+     24.1,
+     75.1
+    ],
+    [
+     46.1,
+     75.1
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E121",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     24.1,
+     75.1
+    ],
+    [
+     24.1,
+     80.3
+    ],
+    [
+     23.3,
+     80.3
+    ],
+    [
+     23.3,
+     85.6
+    ],
+    [
+     13.5,
+     85.6
+    ],
+    [
+     13.5,
+     70.4
+    ],
+    [
+     24.0,
+     70.4
+    ],
+    [
+     24.0,
+     75.1
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  },
+  {
+   "id": "E122",
+   "type": "room",
+   "name": "Book stacks",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     62.4
+    ],
+    [
+     13.5,
+     39.5
+    ],
+    [
+     24.0,
+     39.5
+    ],
+    [
+     24.0,
+     62.4
+    ]
+   ],
+   "about": "Shelves of books.",
+   "status": "proposed"
+  },
+  {
+   "id": "E123",
+   "type": "room",
+   "name": "Study room",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     39.5
+    ],
+    [
+     13.5,
+     29.4
+    ],
+    [
+     24.1,
+     29.4
+    ],
+    [
+     24.1,
+     33.8
+    ],
+    [
+     24.0,
+     33.8
+    ],
+    [
+     24.0,
+     39.5
+    ]
+   ],
+   "about": "A bookable room for one or two.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

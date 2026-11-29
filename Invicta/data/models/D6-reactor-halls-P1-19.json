@@ -1,0 +1,7153 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-reactor-halls-P1-19",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  337.6,
+  202.2
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Workshop floor",
+   "z_m": 0.0,
+   "height_m": 6.0,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Classroom floor 1",
+   "z_m": 6.0,
+   "height_m": 4.2,
+   "status": "proposed"
+  },
+  {
+   "id": "L3",
+   "name": "Level 3 · Classroom floor 2",
+   "z_m": 10.2,
+   "height_m": 4.2,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Light court",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     24.0
+    ],
+    [
+     313.6,
+     24.0
+    ],
+    [
+     313.6,
+     154.9
+    ],
+    [
+     248.7,
+     170.3
+    ],
+    [
+     208.7,
+     176.2
+    ],
+    [
+     168.8,
+     178.2
+    ],
+    [
+     128.9,
+     176.2
+    ],
+    [
+     88.9,
+     170.3
+    ],
+    [
+     24.0,
+     154.9
+    ]
+   ],
+   "about": "An open court in the middle of the block that brings light and air to the inner rooms.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.0,
+     10.5
+    ],
+    [
+     132.0,
+     13.5
+    ],
+    [
+     13.6,
+     13.5
+    ],
+    [
+     13.6,
+     12.0
+    ],
+    [
+     12.0,
+     12.0
+    ],
+    [
+     12.0,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.0,
+     10.5
+    ],
+    [
+     252.0,
+     10.5
+    ],
+    [
+     252.0,
+     13.5
+    ],
+    [
+     132.0,
+     13.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     327.1,
+     10.5
+    ],
+    [
+     327.1,
+     58.4
+    ],
+    [
+     324.1,
+     58.4
+    ],
+    [
+     324.1,
+     13.5
+    ],
+    [
+     252.0,
+     13.5
+    ],
+    [
+     252.0,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     312.3,
+     169.1
+    ],
+    [
+     311.6,
+     166.2
+    ],
+    [
+     313.79,
+     165.67
+    ],
+    [
+     313.8,
+     165.7
+    ],
+    [
+     324.1,
+     163.2
+    ],
+    [
+     324.1,
+     157.5
+    ],
+    [
+     324.1,
+     58.4
+    ],
+    [
+     327.1,
+     58.4
+    ],
+    [
+     327.1,
+     165.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     194.1,
+     187.4
+    ],
+    [
+     209.7,
+     186.6
+    ],
+    [
+     246.99,
+     181.14
+    ],
+    [
+     247.0,
+     181.2
+    ],
+    [
+     250.7,
+     180.6
+    ],
+    [
+     311.6,
+     166.2
+    ],
+    [
+     312.3,
+     169.1
+    ],
+    [
+     251.2,
+     183.6
+    ],
+    [
+     210.0,
+     189.6
+    ],
+    [
+     194.2,
+     190.4
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     75.3,
+     177.9
+    ],
+    [
+     86.9,
+     180.6
+    ],
+    [
+     109.91,
+     183.97
+    ],
+    [
+     109.9,
+     184.0
+    ],
+    [
+     117.9,
+     185.2
+    ],
+    [
+     117.91,
+     185.14
+    ],
+    [
+     127.9,
+     186.6
+    ],
+    [
+     168.8,
+     188.7
+    ],
+    [
+     178.8,
+     188.19
+    ],
+    [
+     178.8,
+     188.2
+    ],
+    [
+     186.8,
+     187.8
+    ],
+    [
+     186.8,
+     187.78
+    ],
+    [
+     194.1,
+     187.4
+    ],
+    [
+     194.2,
+     190.4
+    ],
+    [
+     168.8,
+     191.7
+    ],
+    [
+     127.6,
+     189.6
+    ],
+    [
+     86.4,
+     183.6
+    ],
+    [
+     74.6,
+     180.8
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     109.1
+    ],
+    [
+     13.5,
+     163.2
+    ],
+    [
+     42.81,
+     170.17
+    ],
+    [
+     42.8,
+     170.2
+    ],
+    [
+     47.11,
+     171.19
+    ],
+    [
+     75.3,
+     177.9
+    ],
+    [
+     74.6,
+     180.8
+    ],
+    [
+     10.5,
+     165.6
+    ],
+    [
+     10.5,
+     109.1
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     10.5,
+     109.1
+    ],
+    [
+     10.5,
+     12.0
+    ],
+    [
+     13.6,
+     12.0
+    ],
+    [
+     13.6,
+     13.5
+    ],
+    [
+     13.5,
+     13.5
+    ],
+    [
+     13.5,
+     109.1
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     48.8,
+     13.5
+    ],
+    [
+     56.8,
+     13.5
+    ],
+    [
+     56.8,
+     24.0
+    ],
+    [
+     48.8,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     116.9,
+     13.5
+    ],
+    [
+     124.9,
+     13.5
+    ],
+    [
+     124.9,
+     24.0
+    ],
+    [
+     116.9,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     185.1,
+     13.5
+    ],
+    [
+     193.1,
+     13.5
+    ],
+    [
+     193.1,
+     24.0
+    ],
+    [
+     185.1,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     253.2,
+     13.5
+    ],
+    [
+     261.2,
+     13.5
+    ],
+    [
+     261.2,
+     24.0
+    ],
+    [
+     253.2,
+     24.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     324.1,
+     21.2
+    ],
+    [
+     324.1,
+     29.2
+    ],
+    [
+     313.6,
+     29.2
+    ],
+    [
+     313.6,
+     24.0
+    ],
+    [
+     313.5,
+     24.0
+    ],
+    [
+     313.5,
+     21.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     324.1,
+     89.3
+    ],
+    [
+     324.1,
+     97.3
+    ],
+    [
+     313.6,
+     97.3
+    ],
+    [
+     313.6,
+     89.3
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     317.6,
+     153.9
+    ],
+    [
+     318.2,
+     156.5
+    ],
+    [
+     317.5,
+     157.5
+    ],
+    [
+     324.1,
+     157.5
+    ],
+    [
+     324.1,
+     163.2
+    ],
+    [
+     313.8,
+     165.7
+    ],
+    [
+     311.4,
+     155.4
+    ],
+    [
+     313.6,
+     154.9
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     250.7,
+     180.6
+    ],
+    [
+     247.0,
+     181.2
+    ],
+    [
+     245.5,
+     170.8
+    ],
+    [
+     248.7,
+     170.3
+    ],
+    [
+     252.9,
+     169.3
+    ],
+    [
+     255.3,
+     179.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     186.8,
+     187.8
+    ],
+    [
+     178.8,
+     188.2
+    ],
+    [
+     178.3,
+     177.7
+    ],
+    [
+     186.3,
+     177.3
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     117.9,
+     185.2
+    ],
+    [
+     109.9,
+     184.0
+    ],
+    [
+     111.5,
+     173.6
+    ],
+    [
+     119.4,
+     174.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     50.6,
+     172.0
+    ],
+    [
+     42.8,
+     170.2
+    ],
+    [
+     45.3,
+     160.0
+    ],
+    [
+     53.0,
+     161.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     124.9
+    ],
+    [
+     13.5,
+     116.9
+    ],
+    [
+     24.0,
+     116.9
+    ],
+    [
+     24.0,
+     124.9
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     56.8
+    ],
+    [
+     13.5,
+     48.8
+    ],
+    [
+     24.0,
+     48.8
+    ],
+    [
+     24.0,
+     56.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Practice rig hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     43.3,
+     0.0
+    ],
+    [
+     43.3,
+     10.5
+    ],
+    [
+     10.6,
+     10.5
+    ],
+    [
+     10.6,
+     5.2
+    ],
+    [
+     5.2,
+     5.2
+    ],
+    [
+     5.2,
+     0.0
+    ]
+   ],
+   "about": "Full-size practice rigs of the plant around it, where trainees learn on real valves, switches and panels.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Simulator room",
+   "level": "L1",
+   "outline_m": [
+    [
+     43.3,
+     0.0
+    ],
+    [
+     54.8,
+     0.0
+    ],
+    [
+     54.8,
+     10.5
+    ],
+    [
+     43.3,
+     10.5
+    ]
+   ],
+   "about": "Control-desk simulators where trainees handle faults and alarms safely.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Locker room",
+   "level": "L1",
+   "outline_m": [
+    [
+     54.8,
+     0.0
+    ],
+    [
+     63.3,
+     0.0
+    ],
+    [
+     63.3,
+     10.5
+    ],
+    [
+     54.8,
+     10.5
+    ]
+   ],
+   "about": "Lockers and changing benches for staff arriving for their shift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     63.3,
+     0.0
+    ],
+    [
+     69.1,
+     0.0
+    ],
+    [
+     69.1,
+     10.5
+    ],
+    [
+     63.3,
+     10.5
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "First-aid room",
+   "level": "L1",
+   "outline_m": [
+    [
+     69.1,
+     0.0
+    ],
+    [
+     72.7,
+     0.0
+    ],
+    [
+     72.7,
+     10.5
+    ],
+    [
+     69.1,
+     10.5
+    ]
+   ],
+   "about": "A couch, first-aid kit and defibrillator for anyone taken ill.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.7,
+     0.0
+    ],
+    [
+     95.6,
+     0.0
+    ],
+    [
+     95.6,
+     10.5
+    ],
+    [
+     72.7,
+     10.5
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     95.6,
+     0.0
+    ],
+    [
+     118.4,
+     0.0
+    ],
+    [
+     118.4,
+     10.5
+    ],
+    [
+     95.6,
+     10.5
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     118.4,
+     0.0
+    ],
+    [
+     141.3,
+     0.0
+    ],
+    [
+     141.3,
+     10.5
+    ],
+    [
+     118.4,
+     10.5
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     141.3,
+     0.0
+    ],
+    [
+     164.2,
+     0.0
+    ],
+    [
+     164.2,
+     10.5
+    ],
+    [
+     141.3,
+     10.5
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     164.2,
+     0.0
+    ],
+    [
+     187.0,
+     0.0
+    ],
+    [
+     187.0,
+     10.5
+    ],
+    [
+     164.2,
+     10.5
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     187.0,
+     0.0
+    ],
+    [
+     209.9,
+     0.0
+    ],
+    [
+     209.9,
+     10.5
+    ],
+    [
+     187.0,
+     10.5
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     209.9,
+     0.0
+    ],
+    [
+     232.7,
+     0.0
+    ],
+    [
+     232.7,
+     10.5
+    ],
+    [
+     209.9,
+     10.5
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     232.7,
+     0.0
+    ],
+    [
+     255.6,
+     0.0
+    ],
+    [
+     255.6,
+     10.5
+    ],
+    [
+     232.7,
+     10.5
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     255.6,
+     0.0
+    ],
+    [
+     278.4,
+     0.0
+    ],
+    [
+     278.4,
+     10.5
+    ],
+    [
+     255.6,
+     10.5
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     278.4,
+     0.0
+    ],
+    [
+     301.3,
+     0.0
+    ],
+    [
+     301.3,
+     10.5
+    ],
+    [
+     278.4,
+     10.5
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     301.3,
+     0.0
+    ],
+    [
+     324.2,
+     0.0
+    ],
+    [
+     324.2,
+     10.5
+    ],
+    [
+     301.3,
+     10.5
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     337.6,
+     0.0
+    ],
+    [
+     337.6,
+     19.9
+    ],
+    [
+     327.1,
+     19.9
+    ],
+    [
+     327.1,
+     10.5
+    ],
+    [
+     324.2,
+     10.5
+    ],
+    [
+     324.2,
+     0.0
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     337.6,
+     19.9
+    ],
+    [
+     337.6,
+     42.8
+    ],
+    [
+     327.1,
+     42.8
+    ],
+    [
+     327.1,
+     19.9
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     337.6,
+     42.8
+    ],
+    [
+     337.6,
+     65.6
+    ],
+    [
+     327.1,
+     65.6
+    ],
+    [
+     327.1,
+     42.8
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     337.6,
+     65.6
+    ],
+    [
+     337.6,
+     88.5
+    ],
+    [
+     327.1,
+     88.5
+    ],
+    [
+     327.1,
+     65.6
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     337.6,
+     88.5
+    ],
+    [
+     337.6,
+     111.3
+    ],
+    [
+     327.1,
+     111.3
+    ],
+    [
+     327.1,
+     88.5
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     337.6,
+     111.3
+    ],
+    [
+     337.6,
+     134.2
+    ],
+    [
+     327.1,
+     134.2
+    ],
+    [
+     327.1,
+     111.3
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     337.6,
+     134.2
+    ],
+    [
+     337.6,
+     157.1
+    ],
+    [
+     327.1,
+     157.1
+    ],
+    [
+     327.1,
+     134.2
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     337.6,
+     173.9
+    ],
+    [
+     323.7,
+     177.2
+    ],
+    [
+     321.2,
+     167.0
+    ],
+    [
+     327.1,
+     165.6
+    ],
+    [
+     327.1,
+     157.1
+    ],
+    [
+     337.6,
+     157.1
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     323.7,
+     177.2
+    ],
+    [
+     301.4,
+     182.5
+    ],
+    [
+     299.0,
+     172.3
+    ],
+    [
+     321.2,
+     167.0
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     301.4,
+     182.5
+    ],
+    [
+     279.2,
+     187.7
+    ],
+    [
+     276.81,
+     177.52
+    ],
+    [
+     284.82,
+     175.62
+    ],
+    [
+     299.0,
+     172.3
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     279.2,
+     187.7
+    ],
+    [
+     256.9,
+     193.0
+    ],
+    [
+     254.5,
+     182.82
+    ],
+    [
+     276.81,
+     177.52
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     253.2,
+     193.9
+    ],
+    [
+     233.9,
+     196.7
+    ],
+    [
+     232.41,
+     186.34
+    ],
+    [
+     251.2,
+     183.6
+    ],
+    [
+     254.5,
+     182.82
+    ],
+    [
+     256.9,
+     193.0
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     210.0,
+     189.6
+    ],
+    [
+     232.41,
+     186.34
+    ],
+    [
+     233.9,
+     196.7
+    ],
+    [
+     212.66,
+     199.9
+    ],
+    [
+     211.29,
+     200.06
+    ],
+    [
+     211.15,
+     199.03
+    ],
+    [
+     210.2,
+     192.2
+    ],
+    [
+     210.4,
+     192.2
+    ],
+    [
+     210.2,
+     189.6
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     210.4,
+     192.2
+    ],
+    [
+     210.2,
+     192.2
+    ],
+    [
+     211.29,
+     200.06
+    ],
+    [
+     211.0,
+     200.1
+    ],
+    [
+     188.0,
+     201.2
+    ],
+    [
+     187.5,
+     190.8
+    ],
+    [
+     210.0,
+     189.6
+    ],
+    [
+     210.2,
+     189.6
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     168.8,
+     202.2
+    ],
+    [
+     164.6,
+     202.0
+    ],
+    [
+     165.2,
+     191.52
+    ],
+    [
+     168.8,
+     191.7
+    ],
+    [
+     187.5,
+     190.8
+    ],
+    [
+     188.0,
+     201.2
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     141.8,
+     200.9
+    ],
+    [
+     142.3,
+     190.4
+    ],
+    [
+     159.58,
+     191.23
+    ],
+    [
+     165.2,
+     191.52
+    ],
+    [
+     164.6,
+     202.0
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     126.6,
+     200.1
+    ],
+    [
+     118.6,
+     198.9
+    ],
+    [
+     120.1,
+     188.51
+    ],
+    [
+     127.6,
+     189.6
+    ],
+    [
+     142.3,
+     190.4
+    ],
+    [
+     141.8,
+     200.9
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     120.1,
+     188.51
+    ],
+    [
+     118.6,
+     198.9
+    ],
+    [
+     95.9,
+     195.6
+    ],
+    [
+     97.5,
+     185.22
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     84.4,
+     193.9
+    ],
+    [
+     73.1,
+     191.2
+    ],
+    [
+     75.5,
+     181.01
+    ],
+    [
+     86.4,
+     183.6
+    ],
+    [
+     97.5,
+     185.22
+    ],
+    [
+     95.9,
+     195.6
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     73.1,
+     191.2
+    ],
+    [
+     50.8,
+     185.9
+    ],
+    [
+     53.19,
+     175.72
+    ],
+    [
+     74.6,
+     180.8
+    ],
+    [
+     75.5,
+     181.01
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     28.6,
+     180.7
+    ],
+    [
+     31.0,
+     170.5
+    ],
+    [
+     44.42,
+     173.64
+    ],
+    [
+     53.19,
+     175.72
+    ],
+    [
+     50.8,
+     185.9
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     28.6,
+     180.7
+    ],
+    [
+     6.3,
+     175.4
+    ],
+    [
+     8.8,
+     165.1
+    ],
+    [
+     10.5,
+     165.5
+    ],
+    [
+     10.5,
+     165.6
+    ],
+    [
+     31.0,
+     170.5
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     7.73,
+     169.53
+    ],
+    [
+     7.7,
+     169.5
+    ],
+    [
+     6.3,
+     175.4
+    ],
+    [
+     0.0,
+     173.9
+    ],
+    [
+     0.0,
+     149.3
+    ],
+    [
+     10.5,
+     149.3
+    ],
+    [
+     10.5,
+     165.5
+    ],
+    [
+     8.8,
+     165.1
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     149.3
+    ],
+    [
+     0.0,
+     126.4
+    ],
+    [
+     10.5,
+     126.4
+    ],
+    [
+     10.5,
+     149.3
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     126.4
+    ],
+    [
+     0.0,
+     103.5
+    ],
+    [
+     10.5,
+     103.5
+    ],
+    [
+     10.5,
+     126.4
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E064",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     103.5
+    ],
+    [
+     0.0,
+     80.7
+    ],
+    [
+     10.5,
+     80.7
+    ],
+    [
+     10.5,
+     103.5
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E065",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     80.7
+    ],
+    [
+     0.0,
+     57.8
+    ],
+    [
+     10.5,
+     57.8
+    ],
+    [
+     10.5,
+     80.7
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E066",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     57.8
+    ],
+    [
+     0.0,
+     35.0
+    ],
+    [
+     10.5,
+     35.0
+    ],
+    [
+     10.5,
+     57.8
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E067",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     35.0
+    ],
+    [
+     0.0,
+     5.2
+    ],
+    [
+     10.6,
+     5.2
+    ],
+    [
+     10.6,
+     10.5
+    ],
+    [
+     10.5,
+     10.5
+    ],
+    [
+     10.5,
+     35.0
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E068",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     18.8,
+     13.5
+    ],
+    [
+     48.8,
+     13.5
+    ],
+    [
+     48.8,
+     24.0
+    ],
+    [
+     24.0,
+     24.0
+    ],
+    [
+     24.0,
+     24.1
+    ],
+    [
+     18.8,
+     24.1
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E069",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     56.8,
+     13.5
+    ],
+    [
+     79.7,
+     13.5
+    ],
+    [
+     79.7,
+     24.0
+    ],
+    [
+     56.8,
+     24.0
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E070",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     79.7,
+     13.5
+    ],
+    [
+     102.5,
+     13.5
+    ],
+    [
+     102.5,
+     24.0
+    ],
+    [
+     79.7,
+     24.0
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E071",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     102.5,
+     13.5
+    ],
+    [
+     116.9,
+     13.5
+    ],
+    [
+     116.9,
+     24.0
+    ],
+    [
+     102.5,
+     24.0
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E072",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     124.9,
+     13.5
+    ],
+    [
+     147.8,
+     13.5
+    ],
+    [
+     147.8,
+     24.0
+    ],
+    [
+     124.9,
+     24.0
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E073",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     147.8,
+     13.5
+    ],
+    [
+     170.7,
+     13.5
+    ],
+    [
+     170.7,
+     24.0
+    ],
+    [
+     147.8,
+     24.0
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E074",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     170.7,
+     13.5
+    ],
+    [
+     185.1,
+     13.5
+    ],
+    [
+     185.1,
+     24.0
+    ],
+    [
+     170.7,
+     24.0
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E075",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     193.1,
+     13.5
+    ],
+    [
+     215.9,
+     13.5
+    ],
+    [
+     215.9,
+     24.0
+    ],
+    [
+     193.1,
+     24.0
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E076",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     215.9,
+     13.5
+    ],
+    [
+     238.8,
+     13.5
+    ],
+    [
+     238.8,
+     24.0
+    ],
+    [
+     215.9,
+     24.0
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E077",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     238.8,
+     13.5
+    ],
+    [
+     253.2,
+     13.5
+    ],
+    [
+     253.2,
+     24.0
+    ],
+    [
+     238.8,
+     24.0
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E078",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     261.2,
+     13.5
+    ],
+    [
+     284.1,
+     13.5
+    ],
+    [
+     284.1,
+     24.0
+    ],
+    [
+     261.2,
+     24.0
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E079",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     284.1,
+     13.5
+    ],
+    [
+     306.9,
+     13.5
+    ],
+    [
+     306.9,
+     24.0
+    ],
+    [
+     284.1,
+     24.0
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E080",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     324.1,
+     13.5
+    ],
+    [
+     324.1,
+     21.2
+    ],
+    [
+     318.7,
+     21.2
+    ],
+    [
+     313.5,
+     21.2
+    ],
+    [
+     313.5,
+     24.0
+    ],
+    [
+     306.9,
+     24.0
+    ],
+    [
+     306.9,
+     13.5
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E081",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     324.1,
+     29.2
+    ],
+    [
+     324.1,
+     52.1
+    ],
+    [
+     313.6,
+     52.1
+    ],
+    [
+     313.6,
+     29.2
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E082",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     324.1,
+     52.1
+    ],
+    [
+     324.1,
+     74.9
+    ],
+    [
+     313.6,
+     74.9
+    ],
+    [
+     313.6,
+     52.1
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E083",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     324.1,
+     74.9
+    ],
+    [
+     324.1,
+     89.3
+    ],
+    [
+     313.6,
+     89.3
+    ],
+    [
+     313.6,
+     74.9
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E084",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     324.1,
+     97.3
+    ],
+    [
+     324.1,
+     120.2
+    ],
+    [
+     313.6,
+     120.2
+    ],
+    [
+     313.6,
+     97.3
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E085",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     324.1,
+     120.2
+    ],
+    [
+     324.1,
+     143.1
+    ],
+    [
+     313.6,
+     143.1
+    ],
+    [
+     313.6,
+     120.2
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E086",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     324.1,
+     143.1
+    ],
+    [
+     324.1,
+     157.5
+    ],
+    [
+     317.5,
+     157.5
+    ],
+    [
+     318.2,
+     156.5
+    ],
+    [
+     317.6,
+     153.9
+    ],
+    [
+     313.6,
+     154.9
+    ],
+    [
+     313.6,
+     143.1
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E087",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     289.2,
+     160.7
+    ],
+    [
+     311.4,
+     155.4
+    ],
+    [
+     313.79,
+     165.67
+    ],
+    [
+     311.6,
+     166.2
+    ],
+    [
+     304.7,
+     167.83
+    ],
+    [
+     291.6,
+     170.9
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E088",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     289.2,
+     160.7
+    ],
+    [
+     291.6,
+     170.9
+    ],
+    [
+     278.88,
+     173.94
+    ],
+    [
+     269.39,
+     176.18
+    ],
+    [
+     266.9,
+     166.0
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E089",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     252.9,
+     169.3
+    ],
+    [
+     266.9,
+     166.0
+    ],
+    [
+     269.39,
+     176.18
+    ],
+    [
+     260.41,
+     178.3
+    ],
+    [
+     255.3,
+     179.5
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E090",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     222.9,
+     174.1
+    ],
+    [
+     245.5,
+     170.8
+    ],
+    [
+     246.99,
+     181.14
+    ],
+    [
+     224.39,
+     184.45
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E091",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     208.7,
+     176.2
+    ],
+    [
+     222.9,
+     174.1
+    ],
+    [
+     224.39,
+     184.45
+    ],
+    [
+     209.7,
+     186.6
+    ],
+    [
+     201.2,
+     187.04
+    ],
+    [
+     200.7,
+     176.6
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E092",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     186.3,
+     177.3
+    ],
+    [
+     200.7,
+     176.6
+    ],
+    [
+     201.2,
+     187.04
+    ],
+    [
+     194.1,
+     187.4
+    ],
+    [
+     186.8,
+     187.78
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E093",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     168.8,
+     178.2
+    ],
+    [
+     178.3,
+     177.7
+    ],
+    [
+     178.8,
+     188.19
+    ],
+    [
+     168.8,
+     188.7
+    ],
+    [
+     155.5,
+     188.0
+    ],
+    [
+     156.0,
+     177.5
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E094",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     156.0,
+     177.5
+    ],
+    [
+     155.5,
+     188.0
+    ],
+    [
+     149.98,
+     187.73
+    ],
+    [
+     132.7,
+     186.85
+    ],
+    [
+     133.2,
+     176.4
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E095",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     128.9,
+     176.2
+    ],
+    [
+     133.2,
+     176.4
+    ],
+    [
+     132.7,
+     186.85
+    ],
+    [
+     127.9,
+     186.6
+    ],
+    [
+     117.91,
+     185.14
+    ],
+    [
+     119.4,
+     174.8
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E096",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     87.31,
+     180.66
+    ],
+    [
+     88.5,
+     172.9
+    ],
+    [
+     89.09,
+     170.33
+    ],
+    [
+     111.5,
+     173.6
+    ],
+    [
+     109.9,
+     183.97
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E097",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     89.1,
+     170.3
+    ],
+    [
+     88.5,
+     172.9
+    ],
+    [
+     87.31,
+     180.66
+    ],
+    [
+     86.9,
+     180.6
+    ],
+    [
+     64.6,
+     175.3
+    ],
+    [
+     67.1,
+     165.1
+    ],
+    [
+     88.9,
+     170.3
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E098",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     64.6,
+     175.3
+    ],
+    [
+     50.6,
+     172.0
+    ],
+    [
+     53.0,
+     161.8
+    ],
+    [
+     67.1,
+     165.1
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E099",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     24.0,
+     154.9
+    ],
+    [
+     45.3,
+     160.0
+    ],
+    [
+     42.81,
+     170.17
+    ],
+    [
+     20.6,
+     164.89
+    ],
+    [
+     23.0,
+     154.6
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E100",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     20.6,
+     164.89
+    ],
+    [
+     13.5,
+     163.2
+    ],
+    [
+     13.5,
+     139.4
+    ],
+    [
+     24.0,
+     139.4
+    ],
+    [
+     24.0,
+     154.9
+    ],
+    [
+     23.0,
+     154.6
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E101",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     139.4
+    ],
+    [
+     13.5,
+     124.9
+    ],
+    [
+     24.0,
+     124.9
+    ],
+    [
+     24.0,
+     139.4
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E102",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     116.9
+    ],
+    [
+     13.5,
+     94.1
+    ],
+    [
+     24.0,
+     94.1
+    ],
+    [
+     24.0,
+     116.9
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E103",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     94.1
+    ],
+    [
+     13.5,
+     71.2
+    ],
+    [
+     24.0,
+     71.2
+    ],
+    [
+     24.0,
+     94.1
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E104",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     71.2
+    ],
+    [
+     13.5,
+     56.8
+    ],
+    [
+     24.0,
+     56.8
+    ],
+    [
+     24.0,
+     71.2
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E105",
+   "type": "room",
+   "name": "Workshop",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     48.8
+    ],
+    [
+     13.5,
+     18.8
+    ],
+    [
+     18.8,
+     18.8
+    ],
+    [
+     18.8,
+     24.1
+    ],
+    [
+     24.0,
+     24.1
+    ],
+    [
+     24.0,
+     48.8
+    ]
+   ],
+   "about": "Benches where trainees learn to strip and rebuild parts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E106",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     132.0,
+     10.5
+    ],
+    [
+     132.0,
+     13.5
+    ],
+    [
+     13.6,
+     13.5
+    ],
+    [
+     13.6,
+     12.0
+    ],
+    [
+     12.0,
+     12.0
+    ],
+    [
+     12.0,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E107",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     132.0,
+     10.5
+    ],
+    [
+     252.0,
+     10.5
+    ],
+    [
+     252.0,
+     13.5
+    ],
+    [
+     132.0,
+     13.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E108",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     327.1,
+     10.5
+    ],
+    [
+     327.1,
+     58.4
+    ],
+    [
+     324.1,
+     58.4
+    ],
+    [
+     324.1,
+     13.5
+    ],
+    [
+     252.0,
+     13.5
+    ],
+    [
+     252.0,
+     10.5
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E109",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     312.3,
+     169.1
+    ],
+    [
+     311.6,
+     166.2
+    ],
+    [
+     313.79,
+     165.67
+    ],
+    [
+     313.8,
+     165.7
+    ],
+    [
+     324.1,
+     163.2
+    ],
+    [
+     324.1,
+     157.5
+    ],
+    [
+     324.1,
+     58.4
+    ],
+    [
+     327.1,
+     58.4
+    ],
+    [
+     327.1,
+     165.6
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E110",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     194.1,
+     187.4
+    ],
+    [
+     209.7,
+     186.6
+    ],
+    [
+     246.99,
+     181.14
+    ],
+    [
+     247.0,
+     181.2
+    ],
+    [
+     250.7,
+     180.6
+    ],
+    [
+     311.6,
+     166.2
+    ],
+    [
+     312.3,
+     169.1
+    ],
+    [
+     251.2,
+     183.6
+    ],
+    [
+     210.0,
+     189.6
+    ],
+    [
+     194.2,
+     190.4
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E111",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     75.3,
+     177.9
+    ],
+    [
+     86.9,
+     180.6
+    ],
+    [
+     109.91,
+     183.97
+    ],
+    [
+     109.9,
+     184.0
+    ],
+    [
+     117.9,
+     185.2
+    ],
+    [
+     117.91,
+     185.14
+    ],
+    [
+     127.9,
+     186.6
+    ],
+    [
+     168.8,
+     188.7
+    ],
+    [
+     178.8,
+     188.19
+    ],
+    [
+     178.8,
+     188.2
+    ],
+    [
+     186.8,
+     187.8
+    ],
+    [
+     186.8,
+     187.78
+    ],
+    [
+     194.1,
+     187.4
+    ],
+    [
+     194.2,
+     190.4
+    ],
+    [
+     168.8,
+     191.7
+    ],
+    [
+     127.6,
+     189.6
+    ],
+    [
+     86.4,
+     183.6
+    ],
+    [
+     74.6,
+     180.8
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E112",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     109.1
+    ],
+    [
+     13.5,
+     163.2
+    ],
+    [
+     42.81,
+     170.17
+    ],
+    [
+     42.8,
+     170.2
+    ],
+    [
+     47.11,
+     171.19
+    ],
+    [
+     75.3,
+     177.9
+    ],
+    [
+     74.6,
+     180.8
+    ],
+    [
+     10.5,
+     165.6
+    ],
+    [
+     10.5,
+     109.1
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E113",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     10.5,
+     109.1
+    ],
+    [
+     10.5,
+     12.0
+    ],
+    [
+     13.6,
+     12.0
+    ],
+    [
+     13.6,
+     13.5
+    ],
+    [
+     13.5,
+     13.5
+    ],
+    [
+     13.5,
+     109.1
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E114",
+   "type": "room",
+   "name": "Exam room",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     5.2,
+     0.0
+    ],
+    [
+     12.9,
+     0.0
+    ],
+    [
+     12.9,
+     10.5
+    ],
+    [
+     10.5,
+     10.5
+    ],
+    [
+     10.5,
+     10.6
+    ],
+    [
+     5.2,
+     10.6
+    ]
+   ],
+   "about": "Written and practical certification exams.",
+   "status": "proposed"
+  },
+  {
+   "id": "E115",
+   "type": "room",
+   "name": "Staff room",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     12.9,
+     0.0
+    ],
+    [
+     18.6,
+     0.0
+    ],
+    [
+     18.6,
+     10.5
+    ],
+    [
+     12.9,
+     10.5
+    ]
+   ],
+   "about": "Instructors.",
+   "status": "proposed"
+  },
+  {
+   "id": "E116",
+   "type": "room",
+   "name": "Toilets",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     18.6,
+     0.0
+    ],
+    [
+     24.3,
+     0.0
+    ],
+    [
+     24.3,
+     10.5
+    ],
+    [
+     18.6,
+     10.5
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E117",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     24.3,
+     0.0
+    ],
+    [
+     41.4,
+     0.0
+    ],
+    [
+     41.4,
+     10.5
+    ],
+    [
+     24.3,
+     10.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E118",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     41.4,
+     0.0
+    ],
+    [
+     58.6,
+     0.0
+    ],
+    [
+     58.6,
+     10.5
+    ],
+    [
+     41.4,
+     10.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E119",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     58.6,
+     0.0
+    ],
+    [
+     75.7,
+     0.0
+    ],
+    [
+     75.7,
+     10.5
+    ],
+    [
+     58.6,
+     10.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E120",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     75.7,
+     0.0
+    ],
+    [
+     92.9,
+     0.0
+    ],
+    [
+     92.9,
+     10.5
+    ],
+    [
+     75.7,
+     10.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E121",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     92.9,
+     0.0
+    ],
+    [
+     110.0,
+     0.0
+    ],
+    [
+     110.0,
+     10.5
+    ],
+    [
+     92.9,
+     10.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E122",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     110.0,
+     0.0
+    ],
+    [
+     127.2,
+     0.0
+    ],
+    [
+     127.2,
+     10.5
+    ],
+    [
+     110.0,
+     10.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E123",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     127.2,
+     0.0
+    ],
+    [
+     144.3,
+     0.0
+    ],
+    [
+     144.3,
+     10.5
+    ],
+    [
+     127.2,
+     10.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E124",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     144.3,
+     0.0
+    ],
+    [
+     161.4,
+     0.0
+    ],
+    [
+     161.4,
+     10.5
+    ],
+    [
+     144.3,
+     10.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E125",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     161.4,
+     0.0
+    ],
+    [
+     178.6,
+     0.0
+    ],
+    [
+     178.6,
+     10.5
+    ],
+    [
+     161.4,
+     10.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E126",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     178.6,
+     0.0
+    ],
+    [
+     195.7,
+     0.0
+    ],
+    [
+     195.7,
+     10.5
+    ],
+    [
+     178.6,
+     10.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E127",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     195.7,
+     0.0
+    ],
+    [
+     212.9,
+     0.0
+    ],
+    [
+     212.9,
+     10.5
+    ],
+    [
+     195.7,
+     10.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E128",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     212.9,
+     0.0
+    ],
+    [
+     230.0,
+     0.0
+    ],
+    [
+     230.0,
+     10.5
+    ],
+    [
+     212.9,
+     10.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E129",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     230.0,
+     0.0
+    ],
+    [
+     247.2,
+     0.0
+    ],
+    [
+     247.2,
+     10.5
+    ],
+    [
+     230.0,
+     10.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E130",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     247.2,
+     0.0
+    ],
+    [
+     264.3,
+     0.0
+    ],
+    [
+     264.3,
+     10.5
+    ],
+    [
+     247.2,
+     10.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E131",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     264.3,
+     0.0
+    ],
+    [
+     281.4,
+     0.0
+    ],
+    [
+     281.4,
+     10.5
+    ],
+    [
+     264.3,
+     10.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E132",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     281.4,
+     0.0
+    ],
+    [
+     298.6,
+     0.0
+    ],
+    [
+     298.6,
+     10.5
+    ],
+    [
+     281.4,
+     10.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E133",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     298.6,
+     0.0
+    ],
+    [
+     315.7,
+     0.0
+    ],
+    [
+     315.7,
+     10.5
+    ],
+    [
+     298.6,
+     10.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E134",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     337.6,
+     0.0
+    ],
+    [
+     337.6,
+     5.8
+    ],
+    [
+     330.2,
+     5.8
+    ],
+    [
+     327.0,
+     5.8
+    ],
+    [
+     327.0,
+     10.5
+    ],
+    [
+     315.7,
+     10.5
+    ],
+    [
+     315.7,
+     0.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E135",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     337.6,
+     5.8
+    ],
+    [
+     337.6,
+     22.9
+    ],
+    [
+     327.1,
+     22.9
+    ],
+    [
+     327.1,
+     10.5
+    ],
+    [
+     327.0,
+     10.5
+    ],
+    [
+     327.0,
+     5.8
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E136",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     337.6,
+     22.9
+    ],
+    [
+     337.6,
+     40.1
+    ],
+    [
+     327.1,
+     40.1
+    ],
+    [
+     327.1,
+     22.9
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E137",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     337.6,
+     40.1
+    ],
+    [
+     337.6,
+     57.2
+    ],
+    [
+     327.1,
+     57.2
+    ],
+    [
+     327.1,
+     40.1
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E138",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     337.6,
+     57.2
+    ],
+    [
+     337.6,
+     74.3
+    ],
+    [
+     327.1,
+     74.3
+    ],
+    [
+     327.1,
+     57.2
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E139",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     337.6,
+     74.3
+    ],
+    [
+     337.6,
+     91.5
+    ],
+    [
+     327.1,
+     91.5
+    ],
+    [
+     327.1,
+     74.3
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E140",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     337.6,
+     91.5
+    ],
+    [
+     337.6,
+     108.6
+    ],
+    [
+     327.1,
+     108.6
+    ],
+    [
+     327.1,
+     91.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E141",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     337.6,
+     108.6
+    ],
+    [
+     337.6,
+     125.8
+    ],
+    [
+     327.1,
+     125.8
+    ],
+    [
+     327.1,
+     108.6
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E142",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     337.6,
+     125.8
+    ],
+    [
+     337.6,
+     142.9
+    ],
+    [
+     327.1,
+     142.9
+    ],
+    [
+     327.1,
+     125.8
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E143",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     337.6,
+     142.9
+    ],
+    [
+     337.6,
+     160.1
+    ],
+    [
+     327.1,
+     160.1
+    ],
+    [
+     327.1,
+     142.9
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E144",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     337.6,
+     173.9
+    ],
+    [
+     326.3,
+     176.6
+    ],
+    [
+     323.9,
+     166.4
+    ],
+    [
+     327.1,
+     165.6
+    ],
+    [
+     327.1,
+     160.1
+    ],
+    [
+     337.6,
+     160.1
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E145",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     326.3,
+     176.6
+    ],
+    [
+     309.6,
+     180.5
+    ],
+    [
+     307.2,
+     170.31
+    ],
+    [
+     309.93,
+     169.66
+    ],
+    [
+     323.9,
+     166.4
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E146",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     293.0,
+     184.5
+    ],
+    [
+     290.5,
+     174.3
+    ],
+    [
+     302.52,
+     171.42
+    ],
+    [
+     307.2,
+     170.31
+    ],
+    [
+     309.6,
+     180.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E147",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     290.5,
+     174.3
+    ],
+    [
+     293.0,
+     184.5
+    ],
+    [
+     276.3,
+     188.4
+    ],
+    [
+     273.81,
+     178.23
+    ],
+    [
+     282.62,
+     176.14
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E148",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     259.6,
+     192.4
+    ],
+    [
+     257.2,
+     182.2
+    ],
+    [
+     263.75,
+     180.62
+    ],
+    [
+     273.81,
+     178.23
+    ],
+    [
+     276.3,
+     188.4
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E149",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     253.2,
+     193.9
+    ],
+    [
+     242.3,
+     195.5
+    ],
+    [
+     240.8,
+     185.11
+    ],
+    [
+     251.2,
+     183.6
+    ],
+    [
+     257.2,
+     182.2
+    ],
+    [
+     259.6,
+     192.4
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E150",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     225.3,
+     198.0
+    ],
+    [
+     223.8,
+     187.6
+    ],
+    [
+     232.99,
+     186.25
+    ],
+    [
+     240.8,
+     185.11
+    ],
+    [
+     242.3,
+     195.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E151",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     211.0,
+     200.1
+    ],
+    [
+     207.8,
+     200.3
+    ],
+    [
+     207.3,
+     189.8
+    ],
+    [
+     210.0,
+     189.6
+    ],
+    [
+     223.8,
+     187.6
+    ],
+    [
+     225.3,
+     198.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E152",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     207.8,
+     200.3
+    ],
+    [
+     190.7,
+     201.1
+    ],
+    [
+     190.2,
+     190.6
+    ],
+    [
+     191.27,
+     190.55
+    ],
+    [
+     207.3,
+     189.8
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E153",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     173.6,
+     202.0
+    ],
+    [
+     173.1,
+     191.5
+    ],
+    [
+     186.94,
+     190.77
+    ],
+    [
+     190.2,
+     190.6
+    ],
+    [
+     190.7,
+     201.1
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E154",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     168.8,
+     202.2
+    ],
+    [
+     155.9,
+     201.6
+    ],
+    [
+     156.5,
+     191.1
+    ],
+    [
+     168.8,
+     191.7
+    ],
+    [
+     173.1,
+     191.5
+    ],
+    [
+     173.6,
+     202.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E155",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     155.9,
+     201.6
+    ],
+    [
+     138.8,
+     200.7
+    ],
+    [
+     139.3,
+     190.2
+    ],
+    [
+     156.5,
+     191.1
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E156",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     126.6,
+     200.1
+    ],
+    [
+     121.2,
+     199.3
+    ],
+    [
+     122.8,
+     188.9
+    ],
+    [
+     127.6,
+     189.6
+    ],
+    [
+     139.3,
+     190.2
+    ],
+    [
+     138.8,
+     200.7
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E157",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     121.2,
+     199.3
+    ],
+    [
+     104.3,
+     196.8
+    ],
+    [
+     105.8,
+     186.42
+    ],
+    [
+     122.8,
+     188.9
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E158",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     104.3,
+     196.8
+    ],
+    [
+     87.3,
+     194.3
+    ],
+    [
+     88.89,
+     183.96
+    ],
+    [
+     105.8,
+     186.42
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E159",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     84.4,
+     193.9
+    ],
+    [
+     70.2,
+     190.5
+    ],
+    [
+     72.59,
+     180.32
+    ],
+    [
+     74.6,
+     180.8
+    ],
+    [
+     86.4,
+     183.6
+    ],
+    [
+     88.89,
+     183.96
+    ],
+    [
+     87.3,
+     194.3
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E160",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     53.5,
+     186.6
+    ],
+    [
+     55.9,
+     176.4
+    ],
+    [
+     66.28,
+     178.83
+    ],
+    [
+     72.59,
+     180.32
+    ],
+    [
+     70.2,
+     190.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E161",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     53.5,
+     186.6
+    ],
+    [
+     36.8,
+     182.6
+    ],
+    [
+     39.2,
+     172.41
+    ],
+    [
+     41.55,
+     172.96
+    ],
+    [
+     55.9,
+     176.4
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E162",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     36.8,
+     182.6
+    ],
+    [
+     20.1,
+     178.7
+    ],
+    [
+     22.49,
+     168.44
+    ],
+    [
+     39.2,
+     172.41
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E163",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     10.6,
+     169.1
+    ],
+    [
+     10.6,
+     165.62
+    ],
+    [
+     11.47,
+     165.83
+    ],
+    [
+     22.49,
+     168.44
+    ],
+    [
+     20.1,
+     178.7
+    ],
+    [
+     0.0,
+     173.9
+    ],
+    [
+     0.0,
+     169.1
+    ],
+    [
+     7.4,
+     169.1
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E164",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     169.1
+    ],
+    [
+     0.0,
+     152.0
+    ],
+    [
+     10.5,
+     152.0
+    ],
+    [
+     10.5,
+     165.6
+    ],
+    [
+     10.6,
+     165.62
+    ],
+    [
+     10.6,
+     169.1
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E165",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     152.0
+    ],
+    [
+     0.0,
+     134.8
+    ],
+    [
+     10.5,
+     134.8
+    ],
+    [
+     10.5,
+     152.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E166",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     134.8
+    ],
+    [
+     0.0,
+     117.7
+    ],
+    [
+     10.5,
+     117.7
+    ],
+    [
+     10.5,
+     134.8
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E167",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     117.7
+    ],
+    [
+     0.0,
+     100.6
+    ],
+    [
+     10.5,
+     100.6
+    ],
+    [
+     10.5,
+     117.7
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E168",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     100.6
+    ],
+    [
+     0.0,
+     83.4
+    ],
+    [
+     10.5,
+     83.4
+    ],
+    [
+     10.5,
+     100.6
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E169",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     83.4
+    ],
+    [
+     0.0,
+     66.3
+    ],
+    [
+     10.5,
+     66.3
+    ],
+    [
+     10.5,
+     83.4
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E170",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     66.3
+    ],
+    [
+     0.0,
+     49.1
+    ],
+    [
+     10.5,
+     49.1
+    ],
+    [
+     10.5,
+     66.3
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E171",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     49.1
+    ],
+    [
+     0.0,
+     32.0
+    ],
+    [
+     10.5,
+     32.0
+    ],
+    [
+     10.5,
+     49.1
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E172",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     32.0
+    ],
+    [
+     0.0,
+     14.8
+    ],
+    [
+     10.5,
+     14.8
+    ],
+    [
+     10.5,
+     32.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E173",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     14.8
+    ],
+    [
+     0.0,
+     5.2
+    ],
+    [
+     5.2,
+     5.2
+    ],
+    [
+     5.2,
+     10.6
+    ],
+    [
+     10.5,
+     10.6
+    ],
+    [
+     10.5,
+     14.8
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E174",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     35.9,
+     13.5
+    ],
+    [
+     35.9,
+     24.0
+    ],
+    [
+     24.0,
+     24.0
+    ],
+    [
+     24.0,
+     18.8
+    ],
+    [
+     18.8,
+     18.8
+    ],
+    [
+     18.8,
+     13.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E175",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     35.9,
+     13.5
+    ],
+    [
+     48.8,
+     13.5
+    ],
+    [
+     48.8,
+     24.0
+    ],
+    [
+     35.9,
+     24.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E176",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     56.8,
+     13.5
+    ],
+    [
+     74.0,
+     13.5
+    ],
+    [
+     74.0,
+     24.0
+    ],
+    [
+     56.8,
+     24.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E177",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     74.0,
+     13.5
+    ],
+    [
+     91.1,
+     13.5
+    ],
+    [
+     91.1,
+     24.0
+    ],
+    [
+     74.0,
+     24.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E178",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     91.1,
+     13.5
+    ],
+    [
+     108.2,
+     13.5
+    ],
+    [
+     108.2,
+     24.0
+    ],
+    [
+     91.1,
+     24.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E179",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     108.2,
+     13.5
+    ],
+    [
+     116.9,
+     13.5
+    ],
+    [
+     116.9,
+     24.0
+    ],
+    [
+     108.2,
+     24.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E180",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     124.9,
+     13.5
+    ],
+    [
+     142.1,
+     13.5
+    ],
+    [
+     142.1,
+     24.0
+    ],
+    [
+     124.9,
+     24.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E181",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     142.1,
+     13.5
+    ],
+    [
+     159.2,
+     13.5
+    ],
+    [
+     159.2,
+     24.0
+    ],
+    [
+     142.1,
+     24.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E182",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     159.2,
+     13.5
+    ],
+    [
+     176.4,
+     13.5
+    ],
+    [
+     176.4,
+     24.0
+    ],
+    [
+     159.2,
+     24.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E183",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     176.4,
+     13.5
+    ],
+    [
+     185.1,
+     13.5
+    ],
+    [
+     185.1,
+     24.0
+    ],
+    [
+     176.4,
+     24.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E184",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     193.1,
+     13.5
+    ],
+    [
+     210.2,
+     13.5
+    ],
+    [
+     210.2,
+     24.0
+    ],
+    [
+     193.1,
+     24.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E185",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     210.2,
+     13.5
+    ],
+    [
+     227.4,
+     13.5
+    ],
+    [
+     227.4,
+     24.0
+    ],
+    [
+     210.2,
+     24.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E186",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     227.4,
+     13.5
+    ],
+    [
+     244.5,
+     13.5
+    ],
+    [
+     244.5,
+     24.0
+    ],
+    [
+     227.4,
+     24.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E187",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     244.5,
+     13.5
+    ],
+    [
+     253.2,
+     13.5
+    ],
+    [
+     253.2,
+     24.0
+    ],
+    [
+     244.5,
+     24.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E188",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     261.2,
+     13.5
+    ],
+    [
+     278.3,
+     13.5
+    ],
+    [
+     278.3,
+     24.0
+    ],
+    [
+     261.2,
+     24.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E189",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     278.3,
+     13.5
+    ],
+    [
+     295.5,
+     13.5
+    ],
+    [
+     295.5,
+     24.0
+    ],
+    [
+     278.3,
+     24.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E190",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     295.5,
+     13.5
+    ],
+    [
+     312.6,
+     13.5
+    ],
+    [
+     312.6,
+     24.0
+    ],
+    [
+     295.5,
+     24.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E191",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     324.1,
+     13.5
+    ],
+    [
+     324.1,
+     21.2
+    ],
+    [
+     318.7,
+     21.2
+    ],
+    [
+     313.5,
+     21.2
+    ],
+    [
+     313.5,
+     24.0
+    ],
+    [
+     312.6,
+     24.0
+    ],
+    [
+     312.6,
+     13.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E192",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     324.1,
+     29.2
+    ],
+    [
+     324.1,
+     46.4
+    ],
+    [
+     313.6,
+     46.4
+    ],
+    [
+     313.6,
+     29.2
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E193",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     324.1,
+     46.4
+    ],
+    [
+     324.1,
+     63.5
+    ],
+    [
+     313.6,
+     63.5
+    ],
+    [
+     313.6,
+     46.4
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E194",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     324.1,
+     63.5
+    ],
+    [
+     324.1,
+     80.6
+    ],
+    [
+     313.6,
+     80.6
+    ],
+    [
+     313.6,
+     63.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E195",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     324.1,
+     80.6
+    ],
+    [
+     324.1,
+     89.3
+    ],
+    [
+     313.6,
+     89.3
+    ],
+    [
+     313.6,
+     80.6
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E196",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     324.1,
+     97.3
+    ],
+    [
+     324.1,
+     114.5
+    ],
+    [
+     313.6,
+     114.5
+    ],
+    [
+     313.6,
+     97.3
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E197",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     324.1,
+     114.5
+    ],
+    [
+     324.1,
+     131.6
+    ],
+    [
+     313.6,
+     131.6
+    ],
+    [
+     313.6,
+     114.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E198",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     324.1,
+     131.6
+    ],
+    [
+     324.1,
+     148.8
+    ],
+    [
+     313.6,
+     148.8
+    ],
+    [
+     313.6,
+     131.6
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E199",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     324.1,
+     148.8
+    ],
+    [
+     324.1,
+     157.5
+    ],
+    [
+     317.5,
+     157.5
+    ],
+    [
+     318.2,
+     156.5
+    ],
+    [
+     317.6,
+     153.9
+    ],
+    [
+     313.6,
+     154.9
+    ],
+    [
+     313.6,
+     148.8
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E200",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     294.7,
+     159.4
+    ],
+    [
+     311.4,
+     155.4
+    ],
+    [
+     313.79,
+     165.67
+    ],
+    [
+     311.6,
+     166.2
+    ],
+    [
+     300.45,
+     168.84
+    ],
+    [
+     297.2,
+     169.6
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E201",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     294.7,
+     159.4
+    ],
+    [
+     297.2,
+     169.6
+    ],
+    [
+     295.59,
+     169.98
+    ],
+    [
+     280.49,
+     173.56
+    ],
+    [
+     278.0,
+     163.3
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E202",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     261.4,
+     167.3
+    ],
+    [
+     278.0,
+     163.3
+    ],
+    [
+     280.49,
+     173.56
+    ],
+    [
+     264.64,
+     177.3
+    ],
+    [
+     263.8,
+     177.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E203",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     263.8,
+     177.5
+    ],
+    [
+     255.3,
+     179.5
+    ],
+    [
+     252.9,
+     169.3
+    ],
+    [
+     261.4,
+     167.3
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E204",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     228.6,
+     173.3
+    ],
+    [
+     245.5,
+     170.8
+    ],
+    [
+     246.99,
+     181.14
+    ],
+    [
+     230.09,
+     183.61
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E205",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     211.6,
+     175.8
+    ],
+    [
+     228.6,
+     173.3
+    ],
+    [
+     230.09,
+     183.61
+    ],
+    [
+     213.51,
+     186.04
+    ],
+    [
+     213.1,
+     186.1
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E206",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     211.6,
+     175.8
+    ],
+    [
+     213.1,
+     186.1
+    ],
+    [
+     209.7,
+     186.6
+    ],
+    [
+     195.5,
+     187.33
+    ],
+    [
+     195.0,
+     176.9
+    ],
+    [
+     208.7,
+     176.2
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E207",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     186.3,
+     177.3
+    ],
+    [
+     195.0,
+     176.9
+    ],
+    [
+     195.5,
+     187.33
+    ],
+    [
+     194.1,
+     187.4
+    ],
+    [
+     186.8,
+     187.78
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E208",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     168.8,
+     178.2
+    ],
+    [
+     178.3,
+     177.7
+    ],
+    [
+     178.8,
+     188.19
+    ],
+    [
+     168.8,
+     188.7
+    ],
+    [
+     161.2,
+     188.3
+    ],
+    [
+     161.7,
+     177.8
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E209",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     161.7,
+     177.8
+    ],
+    [
+     161.2,
+     188.3
+    ],
+    [
+     159.06,
+     188.2
+    ],
+    [
+     144.1,
+     187.43
+    ],
+    [
+     144.6,
+     177.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E210",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     128.9,
+     176.2
+    ],
+    [
+     144.6,
+     177.0
+    ],
+    [
+     144.1,
+     187.43
+    ],
+    [
+     127.9,
+     186.6
+    ],
+    [
+     126.5,
+     186.4
+    ],
+    [
+     128.0,
+     176.0
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E211",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     119.4,
+     174.8
+    ],
+    [
+     128.0,
+     176.0
+    ],
+    [
+     126.5,
+     186.4
+    ],
+    [
+     117.91,
+     185.14
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E212",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     94.5,
+     171.1
+    ],
+    [
+     111.5,
+     173.6
+    ],
+    [
+     109.9,
+     183.97
+    ],
+    [
+     93.0,
+     181.49
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E213",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     88.9,
+     170.3
+    ],
+    [
+     94.5,
+     171.1
+    ],
+    [
+     93.0,
+     181.49
+    ],
+    [
+     86.9,
+     180.6
+    ],
+    [
+     75.8,
+     178.0
+    ],
+    [
+     78.2,
+     167.8
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E214",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     75.8,
+     178.0
+    ],
+    [
+     59.1,
+     174.0
+    ],
+    [
+     61.5,
+     163.8
+    ],
+    [
+     78.2,
+     167.8
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E215",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     59.1,
+     174.0
+    ],
+    [
+     50.6,
+     172.0
+    ],
+    [
+     53.0,
+     161.8
+    ],
+    [
+     61.5,
+     163.8
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E216",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     28.6,
+     156.0
+    ],
+    [
+     45.3,
+     160.0
+    ],
+    [
+     42.81,
+     170.17
+    ],
+    [
+     32.56,
+     167.73
+    ],
+    [
+     26.2,
+     166.2
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E217",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     163.2
+    ],
+    [
+     13.5,
+     150.8
+    ],
+    [
+     24.0,
+     150.8
+    ],
+    [
+     24.0,
+     154.9
+    ],
+    [
+     28.6,
+     156.0
+    ],
+    [
+     26.2,
+     166.2
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E218",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     150.8
+    ],
+    [
+     13.5,
+     133.6
+    ],
+    [
+     24.0,
+     133.6
+    ],
+    [
+     24.0,
+     150.8
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E219",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     133.6
+    ],
+    [
+     13.5,
+     124.9
+    ],
+    [
+     24.0,
+     124.9
+    ],
+    [
+     24.0,
+     133.6
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E220",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     116.9
+    ],
+    [
+     13.5,
+     99.8
+    ],
+    [
+     24.0,
+     99.8
+    ],
+    [
+     24.0,
+     116.9
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E221",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     99.8
+    ],
+    [
+     13.5,
+     82.7
+    ],
+    [
+     24.0,
+     82.7
+    ],
+    [
+     24.0,
+     99.8
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E222",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     82.7
+    ],
+    [
+     13.5,
+     65.5
+    ],
+    [
+     24.0,
+     65.5
+    ],
+    [
+     24.0,
+     82.7
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E223",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     65.5
+    ],
+    [
+     13.5,
+     56.8
+    ],
+    [
+     24.0,
+     56.8
+    ],
+    [
+     24.0,
+     65.5
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E224",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     48.8
+    ],
+    [
+     13.5,
+     31.7
+    ],
+    [
+     24.0,
+     31.7
+    ],
+    [
+     24.0,
+     48.8
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  },
+  {
+   "id": "E225",
+   "type": "room",
+   "name": "Classroom",
+   "levels": [
+    "L2",
+    "L3"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     31.7
+    ],
+    [
+     13.5,
+     18.8
+    ],
+    [
+     24.0,
+     18.8
+    ],
+    [
+     24.0,
+     24.0
+    ],
+    [
+     24.0,
+     31.7
+    ]
+   ],
+   "about": "Lessons for 24 trainees.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

@@ -1,0 +1,5482 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-waterworks-P3-06",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  205.3,
+  134.4
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Dining floor",
+   "z_m": 0.0,
+   "height_m": 5.4,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Upper dining and staff floor",
+   "z_m": 5.4,
+   "height_m": 4.2,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Dining hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     124.6,
+     89.2
+    ],
+    [
+     124.6,
+     22.0
+    ],
+    [
+     151.4,
+     22.0
+    ],
+    [
+     151.4,
+     112.4
+    ],
+    [
+     22.0,
+     112.4
+    ],
+    [
+     22.0,
+     89.2
+    ]
+   ],
+   "about": "The main dining hall, with long tables, booths and a counter where plant crews collect their meals.",
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "zone",
+   "name": "Terrace court",
+   "level": "L1",
+   "outline_m": [
+    [
+     151.4,
+     22.0
+    ],
+    [
+     183.3,
+     22.0
+    ],
+    [
+     183.3,
+     112.4
+    ],
+    [
+     151.4,
+     112.4
+    ]
+   ],
+   "about": "An open court with tables for eating outside.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     192.8,
+     50.3
+    ],
+    [
+     192.8,
+     12.5
+    ],
+    [
+     115.2,
+     12.5
+    ],
+    [
+     115.2,
+     11.0
+    ],
+    [
+     113.6,
+     11.0
+    ],
+    [
+     113.6,
+     9.5
+    ],
+    [
+     195.8,
+     9.5
+    ],
+    [
+     195.8,
+     50.3
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     195.8,
+     124.9
+    ],
+    [
+     147.4,
+     124.9
+    ],
+    [
+     147.4,
+     121.9
+    ],
+    [
+     192.8,
+     121.9
+    ],
+    [
+     192.8,
+     50.3
+    ],
+    [
+     195.8,
+     50.3
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     147.4,
+     124.9
+    ],
+    [
+     27.4,
+     124.9
+    ],
+    [
+     27.4,
+     121.9
+    ],
+    [
+     147.4,
+     121.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     9.5,
+     76.7
+    ],
+    [
+     69.4,
+     76.7
+    ],
+    [
+     69.4,
+     79.7
+    ],
+    [
+     12.5,
+     79.7
+    ],
+    [
+     12.5,
+     121.9
+    ],
+    [
+     27.4,
+     121.9
+    ],
+    [
+     27.4,
+     124.9
+    ],
+    [
+     9.5,
+     124.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     112.1,
+     11.0
+    ],
+    [
+     115.2,
+     11.0
+    ],
+    [
+     115.2,
+     12.5
+    ],
+    [
+     115.1,
+     12.5
+    ],
+    [
+     115.1,
+     79.7
+    ],
+    [
+     69.4,
+     79.7
+    ],
+    [
+     69.4,
+     76.7
+    ],
+    [
+     112.1,
+     76.7
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     149.7,
+     12.5
+    ],
+    [
+     157.7,
+     12.5
+    ],
+    [
+     157.7,
+     22.0
+    ],
+    [
+     149.7,
+     22.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     192.8,
+     46.6
+    ],
+    [
+     192.8,
+     54.6
+    ],
+    [
+     183.3,
+     54.6
+    ],
+    [
+     183.3,
+     46.6
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     183.3,
+     112.3
+    ],
+    [
+     188.0,
+     112.3
+    ],
+    [
+     188.0,
+     114.2
+    ],
+    [
+     192.8,
+     114.2
+    ],
+    [
+     192.8,
+     121.9
+    ],
+    [
+     183.0,
+     121.9
+    ],
+    [
+     183.0,
+     112.4
+    ],
+    [
+     183.3,
+     112.4
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     123.3,
+     121.9
+    ],
+    [
+     115.3,
+     121.9
+    ],
+    [
+     115.3,
+     112.4
+    ],
+    [
+     123.3,
+     112.4
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     55.6,
+     121.9
+    ],
+    [
+     47.6,
+     121.9
+    ],
+    [
+     47.6,
+     112.4
+    ],
+    [
+     55.6,
+     112.4
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     21.9,
+     89.2
+    ],
+    [
+     17.2,
+     89.2
+    ],
+    [
+     17.2,
+     87.8
+    ],
+    [
+     12.5,
+     87.8
+    ],
+    [
+     12.5,
+     79.7
+    ],
+    [
+     21.9,
+     79.7
+    ],
+    [
+     21.9,
+     84.4
+    ],
+    [
+     22.1,
+     84.4
+    ],
+    [
+     22.1,
+     87.8
+    ],
+    [
+     21.9,
+     87.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     81.5,
+     79.7
+    ],
+    [
+     89.5,
+     79.7
+    ],
+    [
+     89.5,
+     89.2
+    ],
+    [
+     81.5,
+     89.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     115.1,
+     55.1
+    ],
+    [
+     115.1,
+     47.1
+    ],
+    [
+     124.6,
+     47.1
+    ],
+    [
+     124.6,
+     55.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "room",
+   "name": "Serving counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     120.0,
+     0.0
+    ],
+    [
+     120.0,
+     9.5
+    ],
+    [
+     112.2,
+     9.5
+    ],
+    [
+     112.2,
+     4.8
+    ],
+    [
+     107.4,
+     4.8
+    ],
+    [
+     107.4,
+     0.0
+    ]
+   ],
+   "about": "Hot meals, salads and drinks are served here in a fast-moving line.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "room",
+   "name": "Main kitchen",
+   "level": "L1",
+   "outline_m": [
+    [
+     120.0,
+     0.0
+    ],
+    [
+     151.6,
+     0.0
+    ],
+    [
+     151.6,
+     9.5
+    ],
+    [
+     120.0,
+     9.5
+    ]
+   ],
+   "about": "Cooks prepare thousands of meals a day here on big ranges, ovens and kettles.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "room",
+   "name": "Cold room",
+   "level": "L1",
+   "outline_m": [
+    [
+     151.6,
+     0.0
+    ],
+    [
+     157.9,
+     0.0
+    ],
+    [
+     157.9,
+     9.5
+    ],
+    [
+     151.6,
+     9.5
+    ]
+   ],
+   "about": "A walk-in fridge for fresh meat, vegetables and dairy.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "room",
+   "name": "Freezer room",
+   "level": "L1",
+   "outline_m": [
+    [
+     157.9,
+     0.0
+    ],
+    [
+     162.1,
+     0.0
+    ],
+    [
+     162.1,
+     9.5
+    ],
+    [
+     157.9,
+     9.5
+    ]
+   ],
+   "about": "A walk-in freezer for frozen stores.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "room",
+   "name": "Dry store",
+   "level": "L1",
+   "outline_m": [
+    [
+     162.1,
+     0.0
+    ],
+    [
+     170.5,
+     0.0
+    ],
+    [
+     170.5,
+     9.5
+    ],
+    [
+     162.1,
+     9.5
+    ]
+   ],
+   "about": "Shelves of flour, rice, tins and other dry food.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "room",
+   "name": "Dishwash room",
+   "level": "L1",
+   "outline_m": [
+    [
+     170.5,
+     0.0
+    ],
+    [
+     178.9,
+     0.0
+    ],
+    [
+     178.9,
+     9.5
+    ],
+    [
+     170.5,
+     9.5
+    ]
+   ],
+   "about": "Conveyor dishwashers clean trays, plates and cutlery.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "room",
+   "name": "Goods-in bay",
+   "level": "L1",
+   "outline_m": [
+    [
+     178.9,
+     0.0
+    ],
+    [
+     185.2,
+     0.0
+    ],
+    [
+     185.2,
+     9.5
+    ],
+    [
+     178.9,
+     9.5
+    ]
+   ],
+   "about": "Food deliveries arrive and are checked here.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "room",
+   "name": "Waste and recycling room",
+   "level": "L1",
+   "outline_m": [
+    [
+     185.2,
+     0.0
+    ],
+    [
+     188.6,
+     0.0
+    ],
+    [
+     188.6,
+     9.5
+    ],
+    [
+     185.2,
+     9.5
+    ]
+   ],
+   "about": "Food waste goes to the digester; packaging is sorted for recycling.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "room",
+   "name": "Night counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     188.6,
+     0.0
+    ],
+    [
+     192.8,
+     0.0
+    ],
+    [
+     192.8,
+     9.5
+    ],
+    [
+     188.6,
+     9.5
+    ]
+   ],
+   "about": "Hot food through the night shift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     192.8,
+     0.0
+    ],
+    [
+     199.1,
+     0.0
+    ],
+    [
+     199.1,
+     9.6
+    ],
+    [
+     195.8,
+     9.6
+    ],
+    [
+     195.8,
+     9.5
+    ],
+    [
+     192.8,
+     9.5
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     199.1,
+     9.6
+    ],
+    [
+     199.1,
+     5.7
+    ],
+    [
+     199.1,
+     0.0
+    ],
+    [
+     205.3,
+     0.0
+    ],
+    [
+     205.3,
+     15.9
+    ],
+    [
+     195.8,
+     15.9
+    ],
+    [
+     195.8,
+     9.6
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     205.3,
+     15.9
+    ],
+    [
+     205.3,
+     28.6
+    ],
+    [
+     195.8,
+     28.6
+    ],
+    [
+     195.8,
+     15.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     205.3,
+     28.6
+    ],
+    [
+     205.3,
+     41.2
+    ],
+    [
+     195.8,
+     41.2
+    ],
+    [
+     195.8,
+     28.6
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     205.3,
+     41.2
+    ],
+    [
+     205.3,
+     53.8
+    ],
+    [
+     195.8,
+     53.8
+    ],
+    [
+     195.8,
+     41.2
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     205.3,
+     53.8
+    ],
+    [
+     205.3,
+     66.5
+    ],
+    [
+     195.8,
+     66.5
+    ],
+    [
+     195.8,
+     53.8
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     205.3,
+     66.5
+    ],
+    [
+     205.3,
+     79.1
+    ],
+    [
+     195.8,
+     79.1
+    ],
+    [
+     195.8,
+     66.5
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     205.3,
+     79.1
+    ],
+    [
+     205.3,
+     91.7
+    ],
+    [
+     195.8,
+     91.7
+    ],
+    [
+     195.8,
+     79.1
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     205.3,
+     91.7
+    ],
+    [
+     205.3,
+     104.3
+    ],
+    [
+     195.8,
+     104.3
+    ],
+    [
+     195.8,
+     91.7
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     205.3,
+     104.3
+    ],
+    [
+     205.3,
+     117.0
+    ],
+    [
+     195.8,
+     117.0
+    ],
+    [
+     195.8,
+     104.3
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     205.3,
+     117.0
+    ],
+    [
+     205.3,
+     129.6
+    ],
+    [
+     195.7,
+     129.6
+    ],
+    [
+     195.7,
+     124.9
+    ],
+    [
+     195.8,
+     124.9
+    ],
+    [
+     195.8,
+     117.0
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     195.7,
+     129.6
+    ],
+    [
+     198.2,
+     129.6
+    ],
+    [
+     205.3,
+     129.6
+    ],
+    [
+     205.3,
+     134.4
+    ],
+    [
+     188.0,
+     134.4
+    ],
+    [
+     188.0,
+     124.9
+    ],
+    [
+     195.7,
+     124.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     188.0,
+     134.4
+    ],
+    [
+     175.3,
+     134.4
+    ],
+    [
+     175.3,
+     124.9
+    ],
+    [
+     188.0,
+     124.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     175.3,
+     134.4
+    ],
+    [
+     162.7,
+     134.4
+    ],
+    [
+     162.7,
+     124.9
+    ],
+    [
+     175.3,
+     124.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     162.7,
+     134.4
+    ],
+    [
+     150.1,
+     134.4
+    ],
+    [
+     150.1,
+     124.9
+    ],
+    [
+     162.7,
+     124.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     150.1,
+     134.4
+    ],
+    [
+     137.4,
+     134.4
+    ],
+    [
+     137.4,
+     124.9
+    ],
+    [
+     150.1,
+     124.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     137.4,
+     134.4
+    ],
+    [
+     124.8,
+     134.4
+    ],
+    [
+     124.8,
+     124.9
+    ],
+    [
+     137.4,
+     124.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     124.8,
+     134.4
+    ],
+    [
+     112.2,
+     134.4
+    ],
+    [
+     112.2,
+     124.9
+    ],
+    [
+     124.8,
+     124.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     112.2,
+     134.4
+    ],
+    [
+     99.5,
+     134.4
+    ],
+    [
+     99.5,
+     124.9
+    ],
+    [
+     112.2,
+     124.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     99.5,
+     134.4
+    ],
+    [
+     86.9,
+     134.4
+    ],
+    [
+     86.9,
+     124.9
+    ],
+    [
+     99.5,
+     124.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     86.9,
+     134.4
+    ],
+    [
+     74.3,
+     134.4
+    ],
+    [
+     74.3,
+     124.9
+    ],
+    [
+     86.9,
+     124.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     74.3,
+     134.4
+    ],
+    [
+     61.6,
+     134.4
+    ],
+    [
+     61.6,
+     124.9
+    ],
+    [
+     74.3,
+     124.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     61.6,
+     134.4
+    ],
+    [
+     49.0,
+     134.4
+    ],
+    [
+     49.0,
+     124.9
+    ],
+    [
+     61.6,
+     124.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     49.0,
+     134.4
+    ],
+    [
+     36.4,
+     134.4
+    ],
+    [
+     36.4,
+     124.9
+    ],
+    [
+     49.0,
+     124.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     36.4,
+     134.4
+    ],
+    [
+     23.7,
+     134.4
+    ],
+    [
+     23.7,
+     124.9
+    ],
+    [
+     36.4,
+     124.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     23.7,
+     134.4
+    ],
+    [
+     11.1,
+     134.4
+    ],
+    [
+     11.1,
+     124.9
+    ],
+    [
+     23.7,
+     124.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     134.4
+    ],
+    [
+     0.0,
+     123.4
+    ],
+    [
+     9.5,
+     123.4
+    ],
+    [
+     9.5,
+     124.9
+    ],
+    [
+     11.1,
+     124.9
+    ],
+    [
+     11.1,
+     134.4
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     123.4
+    ],
+    [
+     0.0,
+     110.8
+    ],
+    [
+     9.5,
+     110.8
+    ],
+    [
+     9.5,
+     123.4
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     110.8
+    ],
+    [
+     0.0,
+     98.1
+    ],
+    [
+     9.5,
+     98.1
+    ],
+    [
+     9.5,
+     110.8
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     98.1
+    ],
+    [
+     0.0,
+     85.5
+    ],
+    [
+     9.5,
+     85.5
+    ],
+    [
+     9.5,
+     98.1
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     85.5
+    ],
+    [
+     0.0,
+     72.9
+    ],
+    [
+     9.6,
+     72.9
+    ],
+    [
+     9.6,
+     76.7
+    ],
+    [
+     9.5,
+     76.7
+    ],
+    [
+     9.5,
+     85.5
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     9.6,
+     72.9
+    ],
+    [
+     6.2,
+     72.9
+    ],
+    [
+     0.0,
+     72.9
+    ],
+    [
+     0.0,
+     67.2
+    ],
+    [
+     16.5,
+     67.2
+    ],
+    [
+     16.5,
+     76.7
+    ],
+    [
+     9.6,
+     76.7
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     16.5,
+     67.2
+    ],
+    [
+     29.1,
+     67.2
+    ],
+    [
+     29.1,
+     76.7
+    ],
+    [
+     16.5,
+     76.7
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     29.1,
+     67.2
+    ],
+    [
+     41.7,
+     67.2
+    ],
+    [
+     41.7,
+     76.7
+    ],
+    [
+     29.1,
+     76.7
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     41.7,
+     67.2
+    ],
+    [
+     54.4,
+     67.2
+    ],
+    [
+     54.4,
+     76.7
+    ],
+    [
+     41.7,
+     76.7
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     54.4,
+     67.2
+    ],
+    [
+     67.0,
+     67.2
+    ],
+    [
+     67.0,
+     76.7
+    ],
+    [
+     54.4,
+     76.7
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     67.0,
+     67.2
+    ],
+    [
+     79.6,
+     67.2
+    ],
+    [
+     79.6,
+     76.7
+    ],
+    [
+     67.0,
+     76.7
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     79.6,
+     67.2
+    ],
+    [
+     92.3,
+     67.2
+    ],
+    [
+     92.3,
+     76.7
+    ],
+    [
+     79.6,
+     76.7
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     102.6,
+     67.1
+    ],
+    [
+     104.9,
+     67.1
+    ],
+    [
+     104.9,
+     76.7
+    ],
+    [
+     92.3,
+     76.7
+    ],
+    [
+     92.3,
+     67.2
+    ],
+    [
+     102.6,
+     67.2
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E064",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     112.1,
+     76.7
+    ],
+    [
+     104.9,
+     76.7
+    ],
+    [
+     104.9,
+     71.9
+    ],
+    [
+     104.9,
+     67.1
+    ],
+    [
+     102.6,
+     67.1
+    ],
+    [
+     102.6,
+     61.8
+    ],
+    [
+     112.1,
+     61.8
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E065",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     102.6,
+     61.8
+    ],
+    [
+     102.6,
+     49.1
+    ],
+    [
+     112.1,
+     49.1
+    ],
+    [
+     112.1,
+     61.8
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E066",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     102.6,
+     49.1
+    ],
+    [
+     102.6,
+     36.5
+    ],
+    [
+     112.1,
+     36.5
+    ],
+    [
+     112.1,
+     49.1
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E067",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     102.6,
+     36.5
+    ],
+    [
+     102.6,
+     23.9
+    ],
+    [
+     112.1,
+     23.9
+    ],
+    [
+     112.1,
+     36.5
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E068",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     102.6,
+     23.9
+    ],
+    [
+     102.6,
+     11.2
+    ],
+    [
+     112.1,
+     11.2
+    ],
+    [
+     112.1,
+     23.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E069",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     102.6,
+     11.2
+    ],
+    [
+     102.6,
+     4.8
+    ],
+    [
+     112.2,
+     4.8
+    ],
+    [
+     112.2,
+     9.5
+    ],
+    [
+     112.1,
+     9.5
+    ],
+    [
+     112.1,
+     11.2
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E070",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     119.9,
+     12.5
+    ],
+    [
+     132.5,
+     12.5
+    ],
+    [
+     132.5,
+     22.0
+    ],
+    [
+     124.6,
+     22.0
+    ],
+    [
+     124.6,
+     22.1
+    ],
+    [
+     119.9,
+     22.1
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E071",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.5,
+     12.5
+    ],
+    [
+     149.7,
+     12.5
+    ],
+    [
+     149.7,
+     22.0
+    ],
+    [
+     132.5,
+     22.0
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E072",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     157.7,
+     12.5
+    ],
+    [
+     170.3,
+     12.5
+    ],
+    [
+     170.3,
+     22.0
+    ],
+    [
+     157.7,
+     22.0
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E073",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     170.3,
+     12.5
+    ],
+    [
+     183.0,
+     12.5
+    ],
+    [
+     183.0,
+     22.0
+    ],
+    [
+     170.3,
+     22.0
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E074",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     192.8,
+     12.5
+    ],
+    [
+     192.8,
+     24.8
+    ],
+    [
+     183.3,
+     24.8
+    ],
+    [
+     183.3,
+     22.0
+    ],
+    [
+     183.0,
+     22.0
+    ],
+    [
+     183.0,
+     12.5
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E075",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     192.8,
+     24.8
+    ],
+    [
+     192.8,
+     37.4
+    ],
+    [
+     183.3,
+     37.4
+    ],
+    [
+     183.3,
+     24.8
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E076",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     192.8,
+     37.4
+    ],
+    [
+     192.8,
+     46.6
+    ],
+    [
+     183.3,
+     46.6
+    ],
+    [
+     183.3,
+     37.4
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E077",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     192.8,
+     54.6
+    ],
+    [
+     192.8,
+     67.2
+    ],
+    [
+     183.3,
+     67.2
+    ],
+    [
+     183.3,
+     54.6
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E078",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     192.8,
+     67.2
+    ],
+    [
+     192.8,
+     79.8
+    ],
+    [
+     183.3,
+     79.8
+    ],
+    [
+     183.3,
+     67.2
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E079",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     192.8,
+     79.8
+    ],
+    [
+     192.8,
+     92.5
+    ],
+    [
+     183.3,
+     92.5
+    ],
+    [
+     183.3,
+     79.8
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E080",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     192.8,
+     92.5
+    ],
+    [
+     192.8,
+     105.1
+    ],
+    [
+     183.3,
+     105.1
+    ],
+    [
+     183.3,
+     92.5
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E081",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     192.8,
+     105.1
+    ],
+    [
+     192.8,
+     114.2
+    ],
+    [
+     188.0,
+     114.2
+    ],
+    [
+     188.0,
+     112.3
+    ],
+    [
+     183.3,
+     112.3
+    ],
+    [
+     183.3,
+     105.1
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E082",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     183.0,
+     121.9
+    ],
+    [
+     170.3,
+     121.9
+    ],
+    [
+     170.3,
+     112.4
+    ],
+    [
+     183.0,
+     112.4
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E083",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     170.3,
+     121.9
+    ],
+    [
+     157.7,
+     121.9
+    ],
+    [
+     157.7,
+     112.4
+    ],
+    [
+     170.3,
+     112.4
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E084",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     157.7,
+     121.9
+    ],
+    [
+     145.1,
+     121.9
+    ],
+    [
+     145.1,
+     112.4
+    ],
+    [
+     157.7,
+     112.4
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E085",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     145.1,
+     121.9
+    ],
+    [
+     132.4,
+     121.9
+    ],
+    [
+     132.4,
+     112.4
+    ],
+    [
+     145.1,
+     112.4
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E086",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     132.4,
+     121.9
+    ],
+    [
+     123.3,
+     121.9
+    ],
+    [
+     123.3,
+     112.4
+    ],
+    [
+     132.4,
+     112.4
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E087",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     115.3,
+     121.9
+    ],
+    [
+     102.7,
+     121.9
+    ],
+    [
+     102.7,
+     112.4
+    ],
+    [
+     115.3,
+     112.4
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E088",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     102.7,
+     121.9
+    ],
+    [
+     90.0,
+     121.9
+    ],
+    [
+     90.0,
+     112.4
+    ],
+    [
+     102.7,
+     112.4
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E089",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     90.0,
+     121.9
+    ],
+    [
+     77.4,
+     121.9
+    ],
+    [
+     77.4,
+     112.4
+    ],
+    [
+     90.0,
+     112.4
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E090",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     77.4,
+     121.9
+    ],
+    [
+     64.8,
+     121.9
+    ],
+    [
+     64.8,
+     112.4
+    ],
+    [
+     77.4,
+     112.4
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E091",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     64.8,
+     121.9
+    ],
+    [
+     55.6,
+     121.9
+    ],
+    [
+     55.6,
+     112.4
+    ],
+    [
+     64.8,
+     112.4
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E092",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     47.6,
+     121.9
+    ],
+    [
+     35.0,
+     121.9
+    ],
+    [
+     35.0,
+     112.4
+    ],
+    [
+     47.6,
+     112.4
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E093",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     35.0,
+     121.9
+    ],
+    [
+     22.3,
+     121.9
+    ],
+    [
+     22.3,
+     112.4
+    ],
+    [
+     35.0,
+     112.4
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E094",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.5,
+     121.9
+    ],
+    [
+     12.5,
+     109.6
+    ],
+    [
+     22.0,
+     109.6
+    ],
+    [
+     22.0,
+     112.4
+    ],
+    [
+     22.3,
+     112.4
+    ],
+    [
+     22.3,
+     121.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E095",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.5,
+     109.6
+    ],
+    [
+     12.5,
+     97.0
+    ],
+    [
+     22.0,
+     97.0
+    ],
+    [
+     22.0,
+     109.6
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E096",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     12.5,
+     97.0
+    ],
+    [
+     12.5,
+     87.8
+    ],
+    [
+     17.2,
+     87.8
+    ],
+    [
+     17.2,
+     89.2
+    ],
+    [
+     21.9,
+     89.2
+    ],
+    [
+     21.9,
+     87.8
+    ],
+    [
+     22.1,
+     87.8
+    ],
+    [
+     22.1,
+     89.2
+    ],
+    [
+     22.0,
+     89.2
+    ],
+    [
+     22.0,
+     97.0
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E097",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     34.5,
+     79.7
+    ],
+    [
+     34.5,
+     89.2
+    ],
+    [
+     22.1,
+     89.2
+    ],
+    [
+     22.1,
+     87.8
+    ],
+    [
+     22.1,
+     84.4
+    ],
+    [
+     21.9,
+     84.4
+    ],
+    [
+     21.9,
+     79.7
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E098",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     34.5,
+     79.7
+    ],
+    [
+     47.1,
+     79.7
+    ],
+    [
+     47.1,
+     89.2
+    ],
+    [
+     34.5,
+     89.2
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E099",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     47.1,
+     79.7
+    ],
+    [
+     59.8,
+     79.7
+    ],
+    [
+     59.8,
+     89.2
+    ],
+    [
+     47.1,
+     89.2
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E100",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     59.8,
+     79.7
+    ],
+    [
+     72.4,
+     79.7
+    ],
+    [
+     72.4,
+     89.2
+    ],
+    [
+     59.8,
+     89.2
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E101",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     72.4,
+     79.7
+    ],
+    [
+     81.5,
+     79.7
+    ],
+    [
+     81.5,
+     89.2
+    ],
+    [
+     72.4,
+     89.2
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E102",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     89.5,
+     79.7
+    ],
+    [
+     102.2,
+     79.7
+    ],
+    [
+     102.2,
+     89.2
+    ],
+    [
+     89.5,
+     89.2
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E103",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     102.2,
+     79.7
+    ],
+    [
+     114.8,
+     79.7
+    ],
+    [
+     114.8,
+     89.2
+    ],
+    [
+     102.2,
+     89.2
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E104",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     115.1,
+     79.7
+    ],
+    [
+     115.1,
+     76.9
+    ],
+    [
+     124.6,
+     76.9
+    ],
+    [
+     124.6,
+     89.2
+    ],
+    [
+     114.8,
+     89.2
+    ],
+    [
+     114.8,
+     79.7
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E105",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     115.1,
+     76.9
+    ],
+    [
+     115.1,
+     64.2
+    ],
+    [
+     124.6,
+     64.2
+    ],
+    [
+     124.6,
+     76.9
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E106",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     115.1,
+     64.2
+    ],
+    [
+     115.1,
+     55.1
+    ],
+    [
+     124.6,
+     55.1
+    ],
+    [
+     124.6,
+     64.2
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E107",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     115.1,
+     47.1
+    ],
+    [
+     115.1,
+     34.5
+    ],
+    [
+     124.6,
+     34.5
+    ],
+    [
+     124.6,
+     47.1
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E108",
+   "type": "room",
+   "name": "Grab-and-go kiosk",
+   "level": "L1",
+   "outline_m": [
+    [
+     115.1,
+     34.5
+    ],
+    [
+     115.1,
+     17.2
+    ],
+    [
+     119.9,
+     17.2
+    ],
+    [
+     119.9,
+     22.1
+    ],
+    [
+     124.6,
+     22.1
+    ],
+    [
+     124.6,
+     34.5
+    ]
+   ],
+   "about": "Sandwiches, snacks and coffee for people in a hurry.",
+   "status": "proposed"
+  },
+  {
+   "id": "E109",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     192.8,
+     50.3
+    ],
+    [
+     192.8,
+     12.5
+    ],
+    [
+     115.2,
+     12.5
+    ],
+    [
+     115.2,
+     11.0
+    ],
+    [
+     113.6,
+     11.0
+    ],
+    [
+     113.6,
+     9.5
+    ],
+    [
+     195.8,
+     9.5
+    ],
+    [
+     195.8,
+     50.3
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E110",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     195.8,
+     124.9
+    ],
+    [
+     147.4,
+     124.9
+    ],
+    [
+     147.4,
+     121.9
+    ],
+    [
+     192.8,
+     121.9
+    ],
+    [
+     192.8,
+     50.3
+    ],
+    [
+     195.8,
+     50.3
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E111",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     147.4,
+     124.9
+    ],
+    [
+     27.4,
+     124.9
+    ],
+    [
+     27.4,
+     121.9
+    ],
+    [
+     147.4,
+     121.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E112",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     9.5,
+     76.7
+    ],
+    [
+     69.4,
+     76.7
+    ],
+    [
+     69.4,
+     79.7
+    ],
+    [
+     12.5,
+     79.7
+    ],
+    [
+     12.5,
+     121.9
+    ],
+    [
+     27.4,
+     121.9
+    ],
+    [
+     27.4,
+     124.9
+    ],
+    [
+     9.5,
+     124.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E113",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     112.1,
+     11.0
+    ],
+    [
+     115.2,
+     11.0
+    ],
+    [
+     115.2,
+     12.5
+    ],
+    [
+     115.1,
+     12.5
+    ],
+    [
+     115.1,
+     79.7
+    ],
+    [
+     69.4,
+     79.7
+    ],
+    [
+     69.4,
+     76.7
+    ],
+    [
+     112.1,
+     76.7
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E114",
+   "type": "room",
+   "name": "Upper dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     138.9,
+     0.0
+    ],
+    [
+     138.9,
+     9.5
+    ],
+    [
+     112.2,
+     9.5
+    ],
+    [
+     112.2,
+     4.8
+    ],
+    [
+     107.4,
+     4.8
+    ],
+    [
+     107.4,
+     0.0
+    ]
+   ],
+   "about": "A quieter dining room with tables for groups.",
+   "status": "proposed"
+  },
+  {
+   "id": "E115",
+   "type": "room",
+   "name": "Kitchen staff changing room",
+   "level": "L2",
+   "outline_m": [
+    [
+     138.9,
+     0.0
+    ],
+    [
+     144.2,
+     0.0
+    ],
+    [
+     144.2,
+     9.5
+    ],
+    [
+     138.9,
+     9.5
+    ]
+   ],
+   "about": "Kitchen crews change into whites and wash before their shift.",
+   "status": "proposed"
+  },
+  {
+   "id": "E116",
+   "type": "room",
+   "name": "Catering manager's office",
+   "level": "L2",
+   "outline_m": [
+    [
+     144.2,
+     0.0
+    ],
+    [
+     147.5,
+     0.0
+    ],
+    [
+     147.5,
+     9.5
+    ],
+    [
+     144.2,
+     9.5
+    ]
+   ],
+   "about": "Where menus are planned and food is ordered.",
+   "status": "proposed"
+  },
+  {
+   "id": "E117",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "level": "L2",
+   "outline_m": [
+    [
+     147.5,
+     0.0
+    ],
+    [
+     154.9,
+     0.0
+    ],
+    [
+     154.9,
+     9.5
+    ],
+    [
+     147.5,
+     9.5
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E118",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     154.9,
+     0.0
+    ],
+    [
+     170.7,
+     0.0
+    ],
+    [
+     170.7,
+     9.5
+    ],
+    [
+     154.9,
+     9.5
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E119",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     170.7,
+     0.0
+    ],
+    [
+     186.5,
+     0.0
+    ],
+    [
+     186.5,
+     9.5
+    ],
+    [
+     170.7,
+     9.5
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E120",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     205.3,
+     0.0
+    ],
+    [
+     205.3,
+     6.5
+    ],
+    [
+     199.9,
+     6.5
+    ],
+    [
+     195.7,
+     6.5
+    ],
+    [
+     195.7,
+     9.5
+    ],
+    [
+     186.5,
+     9.5
+    ],
+    [
+     186.5,
+     0.0
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E121",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     205.3,
+     6.5
+    ],
+    [
+     205.3,
+     22.2
+    ],
+    [
+     195.8,
+     22.2
+    ],
+    [
+     195.8,
+     9.5
+    ],
+    [
+     195.7,
+     9.5
+    ],
+    [
+     195.7,
+     6.5
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E122",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     205.3,
+     22.2
+    ],
+    [
+     205.3,
+     38.0
+    ],
+    [
+     195.8,
+     38.0
+    ],
+    [
+     195.8,
+     22.2
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E123",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     205.3,
+     38.0
+    ],
+    [
+     205.3,
+     53.8
+    ],
+    [
+     195.8,
+     53.8
+    ],
+    [
+     195.8,
+     38.0
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E124",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     205.3,
+     53.8
+    ],
+    [
+     205.3,
+     69.6
+    ],
+    [
+     195.8,
+     69.6
+    ],
+    [
+     195.8,
+     53.8
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E125",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     205.3,
+     69.6
+    ],
+    [
+     205.3,
+     85.4
+    ],
+    [
+     195.8,
+     85.4
+    ],
+    [
+     195.8,
+     69.6
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E126",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     205.3,
+     85.4
+    ],
+    [
+     205.3,
+     101.2
+    ],
+    [
+     195.8,
+     101.2
+    ],
+    [
+     195.8,
+     85.4
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E127",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     205.3,
+     101.2
+    ],
+    [
+     205.3,
+     117.0
+    ],
+    [
+     195.8,
+     117.0
+    ],
+    [
+     195.8,
+     101.2
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E128",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     205.3,
+     117.0
+    ],
+    [
+     205.3,
+     134.4
+    ],
+    [
+     197.4,
+     134.4
+    ],
+    [
+     197.4,
+     129.6
+    ],
+    [
+     197.4,
+     124.8
+    ],
+    [
+     195.8,
+     124.8
+    ],
+    [
+     195.8,
+     117.0
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E129",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     197.4,
+     134.4
+    ],
+    [
+     181.6,
+     134.4
+    ],
+    [
+     181.6,
+     124.9
+    ],
+    [
+     195.8,
+     124.9
+    ],
+    [
+     195.8,
+     124.8
+    ],
+    [
+     197.4,
+     124.8
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E130",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     181.6,
+     134.4
+    ],
+    [
+     165.9,
+     134.4
+    ],
+    [
+     165.9,
+     124.9
+    ],
+    [
+     181.6,
+     124.9
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E131",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     165.9,
+     134.4
+    ],
+    [
+     150.1,
+     134.4
+    ],
+    [
+     150.1,
+     124.9
+    ],
+    [
+     165.9,
+     124.9
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E132",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     150.1,
+     134.4
+    ],
+    [
+     134.3,
+     134.4
+    ],
+    [
+     134.3,
+     124.9
+    ],
+    [
+     150.1,
+     124.9
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E133",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     134.3,
+     134.4
+    ],
+    [
+     118.5,
+     134.4
+    ],
+    [
+     118.5,
+     124.9
+    ],
+    [
+     134.3,
+     124.9
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E134",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     118.5,
+     134.4
+    ],
+    [
+     102.7,
+     134.4
+    ],
+    [
+     102.7,
+     124.9
+    ],
+    [
+     118.5,
+     124.9
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E135",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     102.7,
+     134.4
+    ],
+    [
+     86.9,
+     134.4
+    ],
+    [
+     86.9,
+     124.9
+    ],
+    [
+     102.7,
+     124.9
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E136",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     86.9,
+     134.4
+    ],
+    [
+     71.1,
+     134.4
+    ],
+    [
+     71.1,
+     124.9
+    ],
+    [
+     86.9,
+     124.9
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E137",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     71.1,
+     134.4
+    ],
+    [
+     55.3,
+     134.4
+    ],
+    [
+     55.3,
+     124.9
+    ],
+    [
+     71.1,
+     124.9
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E138",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     55.3,
+     134.4
+    ],
+    [
+     39.5,
+     134.4
+    ],
+    [
+     39.5,
+     124.9
+    ],
+    [
+     55.3,
+     124.9
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E139",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     39.5,
+     134.4
+    ],
+    [
+     23.7,
+     134.4
+    ],
+    [
+     23.7,
+     124.9
+    ],
+    [
+     39.5,
+     124.9
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E140",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     23.7,
+     134.4
+    ],
+    [
+     8.0,
+     134.4
+    ],
+    [
+     8.0,
+     124.8
+    ],
+    [
+     9.5,
+     124.8
+    ],
+    [
+     9.5,
+     124.9
+    ],
+    [
+     23.7,
+     124.9
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E141",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     8.0,
+     124.8
+    ],
+    [
+     8.0,
+     129.6
+    ],
+    [
+     8.0,
+     134.4
+    ],
+    [
+     0.0,
+     134.4
+    ],
+    [
+     0.0,
+     117.1
+    ],
+    [
+     9.5,
+     117.1
+    ],
+    [
+     9.5,
+     124.8
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E142",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     117.1
+    ],
+    [
+     0.0,
+     101.3
+    ],
+    [
+     9.5,
+     101.3
+    ],
+    [
+     9.5,
+     117.1
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E143",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     101.3
+    ],
+    [
+     0.0,
+     85.5
+    ],
+    [
+     9.5,
+     85.5
+    ],
+    [
+     9.5,
+     101.3
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E144",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     67.2
+    ],
+    [
+     7.0,
+     67.2
+    ],
+    [
+     7.0,
+     72.1
+    ],
+    [
+     7.0,
+     76.7
+    ],
+    [
+     9.5,
+     76.7
+    ],
+    [
+     9.5,
+     85.5
+    ],
+    [
+     0.0,
+     85.5
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E145",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     7.0,
+     67.2
+    ],
+    [
+     22.8,
+     67.2
+    ],
+    [
+     22.8,
+     76.7
+    ],
+    [
+     9.5,
+     76.7
+    ],
+    [
+     7.0,
+     76.7
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E146",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     22.8,
+     67.2
+    ],
+    [
+     38.6,
+     67.2
+    ],
+    [
+     38.6,
+     76.7
+    ],
+    [
+     22.8,
+     76.7
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E147",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     38.6,
+     67.2
+    ],
+    [
+     54.4,
+     67.2
+    ],
+    [
+     54.4,
+     76.7
+    ],
+    [
+     38.6,
+     76.7
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E148",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     54.4,
+     67.2
+    ],
+    [
+     70.2,
+     67.2
+    ],
+    [
+     70.2,
+     76.7
+    ],
+    [
+     54.4,
+     76.7
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E149",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     70.2,
+     67.2
+    ],
+    [
+     85.9,
+     67.2
+    ],
+    [
+     85.9,
+     76.7
+    ],
+    [
+     70.2,
+     76.7
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E150",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     85.9,
+     67.2
+    ],
+    [
+     101.7,
+     67.2
+    ],
+    [
+     101.7,
+     76.7
+    ],
+    [
+     85.9,
+     76.7
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E151",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     102.6,
+     67.2
+    ],
+    [
+     102.6,
+     61.8
+    ],
+    [
+     112.1,
+     61.8
+    ],
+    [
+     112.1,
+     76.7
+    ],
+    [
+     101.7,
+     76.7
+    ],
+    [
+     101.7,
+     67.2
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E152",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     102.6,
+     61.8
+    ],
+    [
+     102.6,
+     46.0
+    ],
+    [
+     112.1,
+     46.0
+    ],
+    [
+     112.1,
+     61.8
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E153",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     102.6,
+     46.0
+    ],
+    [
+     102.6,
+     30.2
+    ],
+    [
+     112.1,
+     30.2
+    ],
+    [
+     112.1,
+     46.0
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E154",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     102.6,
+     30.2
+    ],
+    [
+     102.6,
+     14.4
+    ],
+    [
+     112.1,
+     14.4
+    ],
+    [
+     112.1,
+     30.2
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E155",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     102.6,
+     14.4
+    ],
+    [
+     102.6,
+     4.8
+    ],
+    [
+     112.2,
+     4.8
+    ],
+    [
+     112.2,
+     9.5
+    ],
+    [
+     112.1,
+     9.5
+    ],
+    [
+     112.1,
+     14.4
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E156",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     135.6,
+     12.5
+    ],
+    [
+     135.6,
+     22.0
+    ],
+    [
+     124.7,
+     22.0
+    ],
+    [
+     124.7,
+     17.2
+    ],
+    [
+     119.9,
+     17.2
+    ],
+    [
+     119.9,
+     12.5
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E157",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     135.6,
+     12.5
+    ],
+    [
+     149.7,
+     12.5
+    ],
+    [
+     149.7,
+     22.0
+    ],
+    [
+     135.6,
+     22.0
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E158",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     157.7,
+     12.5
+    ],
+    [
+     173.5,
+     12.5
+    ],
+    [
+     173.5,
+     22.0
+    ],
+    [
+     157.7,
+     22.0
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E159",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     192.8,
+     12.5
+    ],
+    [
+     192.8,
+     18.5
+    ],
+    [
+     186.9,
+     18.5
+    ],
+    [
+     183.2,
+     18.5
+    ],
+    [
+     183.2,
+     22.0
+    ],
+    [
+     173.5,
+     22.0
+    ],
+    [
+     173.5,
+     12.5
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E160",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     192.8,
+     18.5
+    ],
+    [
+     192.8,
+     34.3
+    ],
+    [
+     183.3,
+     34.3
+    ],
+    [
+     183.3,
+     22.0
+    ],
+    [
+     183.2,
+     22.0
+    ],
+    [
+     183.2,
+     18.5
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E161",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     192.8,
+     34.3
+    ],
+    [
+     192.8,
+     46.6
+    ],
+    [
+     183.3,
+     46.6
+    ],
+    [
+     183.3,
+     34.3
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E162",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     192.8,
+     54.6
+    ],
+    [
+     192.8,
+     70.4
+    ],
+    [
+     183.3,
+     70.4
+    ],
+    [
+     183.3,
+     54.6
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E163",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     192.8,
+     70.4
+    ],
+    [
+     192.8,
+     86.1
+    ],
+    [
+     183.3,
+     86.1
+    ],
+    [
+     183.3,
+     70.4
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E164",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     192.8,
+     86.1
+    ],
+    [
+     192.8,
+     101.9
+    ],
+    [
+     183.3,
+     101.9
+    ],
+    [
+     183.3,
+     86.1
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E165",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     192.8,
+     101.9
+    ],
+    [
+     192.8,
+     114.2
+    ],
+    [
+     188.0,
+     114.2
+    ],
+    [
+     188.0,
+     112.3
+    ],
+    [
+     183.3,
+     112.3
+    ],
+    [
+     183.3,
+     101.9
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E166",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     183.0,
+     121.9
+    ],
+    [
+     167.2,
+     121.9
+    ],
+    [
+     167.2,
+     112.4
+    ],
+    [
+     183.0,
+     112.4
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E167",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     167.2,
+     121.9
+    ],
+    [
+     151.4,
+     121.9
+    ],
+    [
+     151.4,
+     112.4
+    ],
+    [
+     167.2,
+     112.4
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E168",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     151.4,
+     121.9
+    ],
+    [
+     135.6,
+     121.9
+    ],
+    [
+     135.6,
+     112.4
+    ],
+    [
+     151.4,
+     112.4
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E169",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     135.6,
+     121.9
+    ],
+    [
+     123.3,
+     121.9
+    ],
+    [
+     123.3,
+     112.4
+    ],
+    [
+     135.6,
+     112.4
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E170",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     115.3,
+     121.9
+    ],
+    [
+     99.5,
+     121.9
+    ],
+    [
+     99.5,
+     112.4
+    ],
+    [
+     115.3,
+     112.4
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E171",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     99.5,
+     121.9
+    ],
+    [
+     83.7,
+     121.9
+    ],
+    [
+     83.7,
+     112.4
+    ],
+    [
+     99.5,
+     112.4
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E172",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     83.7,
+     121.9
+    ],
+    [
+     67.9,
+     121.9
+    ],
+    [
+     67.9,
+     112.4
+    ],
+    [
+     83.7,
+     112.4
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E173",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     67.9,
+     121.9
+    ],
+    [
+     55.6,
+     121.9
+    ],
+    [
+     55.6,
+     112.4
+    ],
+    [
+     67.9,
+     112.4
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E174",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     47.6,
+     121.9
+    ],
+    [
+     31.8,
+     121.9
+    ],
+    [
+     31.8,
+     112.4
+    ],
+    [
+     47.6,
+     112.4
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E175",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     31.8,
+     121.9
+    ],
+    [
+     12.5,
+     121.9
+    ],
+    [
+     12.5,
+     115.9
+    ],
+    [
+     18.4,
+     115.9
+    ],
+    [
+     22.1,
+     115.9
+    ],
+    [
+     22.1,
+     112.4
+    ],
+    [
+     31.8,
+     112.4
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E176",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     115.9
+    ],
+    [
+     12.5,
+     100.1
+    ],
+    [
+     22.0,
+     100.1
+    ],
+    [
+     22.0,
+     112.4
+    ],
+    [
+     22.1,
+     112.4
+    ],
+    [
+     22.1,
+     115.9
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E177",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     12.5,
+     100.1
+    ],
+    [
+     12.5,
+     87.8
+    ],
+    [
+     17.2,
+     87.8
+    ],
+    [
+     17.2,
+     89.2
+    ],
+    [
+     21.9,
+     89.2
+    ],
+    [
+     21.9,
+     87.8
+    ],
+    [
+     22.1,
+     87.8
+    ],
+    [
+     22.1,
+     89.2
+    ],
+    [
+     22.0,
+     89.2
+    ],
+    [
+     22.0,
+     100.1
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E178",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     37.7,
+     79.7
+    ],
+    [
+     37.7,
+     89.2
+    ],
+    [
+     22.1,
+     89.2
+    ],
+    [
+     22.1,
+     87.8
+    ],
+    [
+     22.1,
+     84.4
+    ],
+    [
+     21.9,
+     84.4
+    ],
+    [
+     21.9,
+     79.7
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E179",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     37.7,
+     79.7
+    ],
+    [
+     53.4,
+     79.7
+    ],
+    [
+     53.4,
+     89.2
+    ],
+    [
+     37.7,
+     89.2
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E180",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     53.4,
+     79.7
+    ],
+    [
+     69.2,
+     79.7
+    ],
+    [
+     69.2,
+     89.2
+    ],
+    [
+     53.4,
+     89.2
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E181",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     69.2,
+     79.7
+    ],
+    [
+     81.5,
+     79.7
+    ],
+    [
+     81.5,
+     89.2
+    ],
+    [
+     69.2,
+     89.2
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E182",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     89.5,
+     79.7
+    ],
+    [
+     105.3,
+     79.7
+    ],
+    [
+     105.3,
+     89.2
+    ],
+    [
+     89.5,
+     89.2
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E183",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     115.1,
+     83.2
+    ],
+    [
+     118.7,
+     83.2
+    ],
+    [
+     124.6,
+     83.2
+    ],
+    [
+     124.6,
+     89.2
+    ],
+    [
+     105.3,
+     89.2
+    ],
+    [
+     105.3,
+     79.7
+    ],
+    [
+     115.1,
+     79.7
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E184",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     115.1,
+     79.7
+    ],
+    [
+     115.1,
+     67.4
+    ],
+    [
+     124.6,
+     67.4
+    ],
+    [
+     124.6,
+     83.2
+    ],
+    [
+     115.1,
+     83.2
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E185",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     115.1,
+     67.4
+    ],
+    [
+     115.1,
+     55.1
+    ],
+    [
+     124.6,
+     55.1
+    ],
+    [
+     124.6,
+     67.4
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E186",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     115.1,
+     47.1
+    ],
+    [
+     115.1,
+     31.3
+    ],
+    [
+     124.6,
+     31.3
+    ],
+    [
+     124.6,
+     47.1
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  },
+  {
+   "id": "E187",
+   "type": "room",
+   "name": "Meeting and dining room",
+   "level": "L2",
+   "outline_m": [
+    [
+     115.1,
+     31.3
+    ],
+    [
+     115.1,
+     17.2
+    ],
+    [
+     124.7,
+     17.2
+    ],
+    [
+     124.7,
+     22.0
+    ],
+    [
+     124.6,
+     22.0
+    ],
+    [
+     124.6,
+     31.3
+    ]
+   ],
+   "about": "A small room that can be booked for working lunches.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-28"
+}

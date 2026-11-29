@@ -1,0 +1,10895 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D6-core-plaza-P3-01",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  180.3,
+  473.2
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. All proposed.",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · State floor",
+   "z_m": 0.0,
+   "height_m": 7.5,
+   "status": "proposed"
+  },
+  {
+   "id": "L2",
+   "name": "Level 2 · Guild council floor",
+   "z_m": 7.5,
+   "height_m": 5.0,
+   "status": "proposed"
+  },
+  {
+   "id": "L3",
+   "name": "Level 3 · Ministry floor 1",
+   "z_m": 12.5,
+   "height_m": 4.4,
+   "status": "proposed"
+  },
+  {
+   "id": "L4",
+   "name": "Level 4 · Ministry floor 2",
+   "z_m": 16.9,
+   "height_m": 4.4,
+   "status": "proposed"
+  },
+  {
+   "id": "L5",
+   "name": "Level 5 · Ministry floor 3",
+   "z_m": 21.3,
+   "height_m": 4.4,
+   "status": "proposed"
+  },
+  {
+   "id": "L6",
+   "name": "Level 6 · Roof terrace floor",
+   "z_m": 25.7,
+   "height_m": 4.4,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "room",
+   "name": "Guild hall",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     120.2,
+     266.6
+    ],
+    [
+     120.2,
+     30.0
+    ],
+    [
+     150.3,
+     30.0
+    ],
+    [
+     150.3,
+     272.9
+    ],
+    [
+     30.0,
+     272.9
+    ],
+    [
+     30.0,
+     266.6
+    ]
+   ],
+   "about": "The great public hall of Machina's government. Residents queue at the petition desks to bring requests and complaints to the Guildmaster's clerks, and the Guildmaster holds open audiences here once a week.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "State reception room",
+   "levels": [
+    "L1",
+    "L2"
+   ],
+   "outline_m": [
+    [
+     30.0,
+     272.9
+    ],
+    [
+     150.3,
+     272.9
+    ],
+    [
+     150.3,
+     338.4
+    ],
+    [
+     30.0,
+     338.4
+    ]
+   ],
+   "about": "A formal room for receiving ship officials, captains and visiting delegations, and for signing agreements.",
+   "full_height": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Cabinet garden",
+   "level": "L1",
+   "outline_m": [
+    [
+     150.3,
+     338.4
+    ],
+    [
+     150.3,
+     403.9
+    ],
+    [
+     30.0,
+     403.9
+    ],
+    [
+     30.0,
+     338.4
+    ]
+   ],
+   "about": "A walled inner garden, private to the Guildmaster's staff, used for quiet talks.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Clerks' court",
+   "level": "L1",
+   "outline_m": [
+    [
+     150.3,
+     403.9
+    ],
+    [
+     150.3,
+     443.2
+    ],
+    [
+     30.0,
+     443.2
+    ],
+    [
+     30.0,
+     403.9
+    ]
+   ],
+   "about": "A planted light court between the ministry wings.",
+   "outdoor": true,
+   "status": "proposed"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     163.8,
+     74.9
+    ],
+    [
+     163.8,
+     16.5
+    ],
+    [
+     106.7,
+     16.5
+    ],
+    [
+     106.7,
+     15.0
+    ],
+    [
+     105.2,
+     15.0
+    ],
+    [
+     105.2,
+     13.5
+    ],
+    [
+     166.8,
+     13.5
+    ],
+    [
+     166.8,
+     74.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E006",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     166.8,
+     74.9
+    ],
+    [
+     166.8,
+     194.9
+    ],
+    [
+     163.8,
+     194.9
+    ],
+    [
+     163.8,
+     74.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E007",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     166.8,
+     194.9
+    ],
+    [
+     166.8,
+     314.9
+    ],
+    [
+     163.8,
+     314.9
+    ],
+    [
+     163.8,
+     194.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E008",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     166.8,
+     314.9
+    ],
+    [
+     166.8,
+     434.9
+    ],
+    [
+     163.8,
+     434.9
+    ],
+    [
+     163.8,
+     314.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E009",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     166.8,
+     459.7
+    ],
+    [
+     68.6,
+     459.7
+    ],
+    [
+     68.6,
+     456.7
+    ],
+    [
+     163.8,
+     456.7
+    ],
+    [
+     163.8,
+     434.9
+    ],
+    [
+     166.8,
+     434.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E010",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     459.7
+    ],
+    [
+     13.5,
+     391.8
+    ],
+    [
+     16.5,
+     391.8
+    ],
+    [
+     16.5,
+     456.7
+    ],
+    [
+     68.6,
+     456.7
+    ],
+    [
+     68.6,
+     459.7
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E011",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     391.8
+    ],
+    [
+     13.5,
+     271.8
+    ],
+    [
+     16.5,
+     271.8
+    ],
+    [
+     16.5,
+     391.8
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E012",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     103.7,
+     250.1
+    ],
+    [
+     103.7,
+     242.0
+    ],
+    [
+     106.7,
+     242.0
+    ],
+    [
+     106.7,
+     253.1
+    ],
+    [
+     16.5,
+     253.1
+    ],
+    [
+     16.5,
+     271.8
+    ],
+    [
+     13.5,
+     271.8
+    ],
+    [
+     13.5,
+     250.1
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E013",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     103.7,
+     242.0
+    ],
+    [
+     103.7,
+     122.0
+    ],
+    [
+     106.7,
+     122.0
+    ],
+    [
+     106.7,
+     242.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E014",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L1",
+   "outline_m": [
+    [
+     103.7,
+     122.0
+    ],
+    [
+     103.7,
+     15.0
+    ],
+    [
+     106.7,
+     15.0
+    ],
+    [
+     106.7,
+     16.5
+    ],
+    [
+     106.7,
+     122.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E015",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ],
+   "outline_m": [
+    [
+     144.5,
+     16.5
+    ],
+    [
+     152.5,
+     16.5
+    ],
+    [
+     152.5,
+     30.1
+    ],
+    [
+     150.3,
+     30.1
+    ],
+    [
+     150.3,
+     30.0
+    ],
+    [
+     144.5,
+     30.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E016",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ],
+   "outline_m": [
+    [
+     163.8,
+     80.7
+    ],
+    [
+     163.8,
+     88.7
+    ],
+    [
+     150.3,
+     88.7
+    ],
+    [
+     150.3,
+     80.7
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E017",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ],
+   "outline_m": [
+    [
+     163.8,
+     150.8
+    ],
+    [
+     163.8,
+     158.8
+    ],
+    [
+     150.3,
+     158.8
+    ],
+    [
+     150.3,
+     150.8
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E018",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ],
+   "outline_m": [
+    [
+     163.8,
+     220.9
+    ],
+    [
+     163.8,
+     228.9
+    ],
+    [
+     150.3,
+     228.9
+    ],
+    [
+     150.3,
+     220.9
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E019",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ],
+   "outline_m": [
+    [
+     163.8,
+     290.9
+    ],
+    [
+     163.8,
+     298.9
+    ],
+    [
+     150.3,
+     298.9
+    ],
+    [
+     150.3,
+     290.9
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E020",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ],
+   "outline_m": [
+    [
+     163.8,
+     361.0
+    ],
+    [
+     163.8,
+     369.0
+    ],
+    [
+     150.3,
+     369.0
+    ],
+    [
+     150.3,
+     361.0
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E021",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ],
+   "outline_m": [
+    [
+     163.8,
+     431.1
+    ],
+    [
+     163.8,
+     439.1
+    ],
+    [
+     150.3,
+     439.1
+    ],
+    [
+     150.3,
+     431.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E022",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ],
+   "outline_m": [
+    [
+     105.9,
+     456.7
+    ],
+    [
+     97.9,
+     456.7
+    ],
+    [
+     97.9,
+     443.2
+    ],
+    [
+     105.9,
+     443.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E023",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ],
+   "outline_m": [
+    [
+     35.8,
+     456.7
+    ],
+    [
+     27.8,
+     456.7
+    ],
+    [
+     27.8,
+     443.2
+    ],
+    [
+     30.0,
+     443.2
+    ],
+    [
+     35.8,
+     443.2
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E024",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ],
+   "outline_m": [
+    [
+     16.5,
+     392.5
+    ],
+    [
+     16.5,
+     384.5
+    ],
+    [
+     30.0,
+     384.5
+    ],
+    [
+     30.0,
+     392.5
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E025",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ],
+   "outline_m": [
+    [
+     16.5,
+     322.4
+    ],
+    [
+     16.5,
+     314.4
+    ],
+    [
+     30.0,
+     314.4
+    ],
+    [
+     30.0,
+     322.4
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E026",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ],
+   "outline_m": [
+    [
+     30.8,
+     253.1
+    ],
+    [
+     38.8,
+     253.1
+    ],
+    [
+     38.8,
+     266.6
+    ],
+    [
+     30.8,
+     266.6
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E027",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ],
+   "outline_m": [
+    [
+     106.7,
+     253.1
+    ],
+    [
+     108.8,
+     253.1
+    ],
+    [
+     108.8,
+     266.6
+    ],
+    [
+     100.8,
+     266.6
+    ],
+    [
+     100.8,
+     253.1
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E028",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ],
+   "outline_m": [
+    [
+     106.7,
+     202.4
+    ],
+    [
+     106.7,
+     194.4
+    ],
+    [
+     120.2,
+     194.4
+    ],
+    [
+     120.2,
+     202.4
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E029",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ],
+   "outline_m": [
+    [
+     106.7,
+     132.3
+    ],
+    [
+     106.7,
+     124.3
+    ],
+    [
+     120.2,
+     124.3
+    ],
+    [
+     120.2,
+     132.3
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E030",
+   "type": "core",
+   "name": "Stairs and lifts",
+   "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ],
+   "outline_m": [
+    [
+     106.7,
+     62.3
+    ],
+    [
+     106.7,
+     54.3
+    ],
+    [
+     120.2,
+     54.3
+    ],
+    [
+     120.2,
+     62.3
+    ]
+   ],
+   "about": "Stairs, lifts and service risers serving every floor; also the protected escape route in a fire.",
+   "status": "proposed"
+  },
+  {
+   "id": "E031",
+   "type": "room",
+   "name": "Grand entrance",
+   "level": "L1",
+   "outline_m": [
+    [
+     141.4,
+     0.0
+    ],
+    [
+     141.4,
+     13.5
+    ],
+    [
+     103.7,
+     13.5
+    ],
+    [
+     103.7,
+     6.8
+    ],
+    [
+     96.9,
+     6.8
+    ],
+    [
+     96.9,
+     0.0
+    ]
+   ],
+   "about": "The ceremonial entrance from the Core Plaza, under the Machina crest, with guards at the doors.",
+   "status": "proposed"
+  },
+  {
+   "id": "E032",
+   "type": "room",
+   "name": "Security screening",
+   "level": "L1",
+   "outline_m": [
+    [
+     141.4,
+     0.0
+    ],
+    [
+     156.2,
+     0.0
+    ],
+    [
+     156.2,
+     13.5
+    ],
+    [
+     141.4,
+     13.5
+    ]
+   ],
+   "about": "Visitors pass through scanners and bag checks before entering the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E033",
+   "type": "room",
+   "name": "Visitors' desk",
+   "level": "L1",
+   "outline_m": [
+    [
+     156.2,
+     0.0
+    ],
+    [
+     165.1,
+     0.0
+    ],
+    [
+     165.1,
+     13.5
+    ],
+    [
+     156.2,
+     13.5
+    ]
+   ],
+   "about": "Visitors are booked in for meetings and given passes.",
+   "status": "proposed"
+  },
+  {
+   "id": "E034",
+   "type": "room",
+   "name": "Petitions office",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     0.0
+    ],
+    [
+     180.3,
+     20.5
+    ],
+    [
+     166.8,
+     20.5
+    ],
+    [
+     166.8,
+     13.5
+    ],
+    [
+     165.1,
+     13.5
+    ],
+    [
+     165.1,
+     0.0
+    ]
+   ],
+   "about": "Clerks sort the day's written petitions and send each one to the right department.",
+   "status": "proposed"
+  },
+  {
+   "id": "E035",
+   "type": "room",
+   "name": "Press room",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     20.5
+    ],
+    [
+     180.3,
+     31.6
+    ],
+    [
+     166.8,
+     31.6
+    ],
+    [
+     166.8,
+     20.5
+    ]
+   ],
+   "about": "Where the Guildmaster's office briefs reporters and makes public announcements.",
+   "status": "proposed"
+  },
+  {
+   "id": "E036",
+   "type": "room",
+   "name": "Interview rooms",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     31.6
+    ],
+    [
+     180.3,
+     36.4
+    ],
+    [
+     166.8,
+     36.4
+    ],
+    [
+     166.8,
+     31.6
+    ]
+   ],
+   "about": "Small private rooms where clerks meet residents about their cases.",
+   "status": "proposed"
+  },
+  {
+   "id": "E037",
+   "type": "room",
+   "name": "Interview rooms",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     36.4
+    ],
+    [
+     180.3,
+     41.1
+    ],
+    [
+     166.8,
+     41.1
+    ],
+    [
+     166.8,
+     36.4
+    ]
+   ],
+   "about": "Small private rooms where clerks meet residents about their cases.",
+   "status": "proposed"
+  },
+  {
+   "id": "E038",
+   "type": "room",
+   "name": "Interview rooms",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     41.1
+    ],
+    [
+     180.3,
+     45.8
+    ],
+    [
+     166.8,
+     45.8
+    ],
+    [
+     166.8,
+     41.1
+    ]
+   ],
+   "about": "Small private rooms where clerks meet residents about their cases.",
+   "status": "proposed"
+  },
+  {
+   "id": "E039",
+   "type": "room",
+   "name": "Interview rooms",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     45.8
+    ],
+    [
+     180.3,
+     50.5
+    ],
+    [
+     166.8,
+     50.5
+    ],
+    [
+     166.8,
+     45.8
+    ]
+   ],
+   "about": "Small private rooms where clerks meet residents about their cases.",
+   "status": "proposed"
+  },
+  {
+   "id": "E040",
+   "type": "room",
+   "name": "Interview rooms",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     50.5
+    ],
+    [
+     180.3,
+     55.3
+    ],
+    [
+     166.8,
+     55.3
+    ],
+    [
+     166.8,
+     50.5
+    ]
+   ],
+   "about": "Small private rooms where clerks meet residents about their cases.",
+   "status": "proposed"
+  },
+  {
+   "id": "E041",
+   "type": "room",
+   "name": "Interview rooms",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     55.3
+    ],
+    [
+     180.3,
+     60.0
+    ],
+    [
+     166.8,
+     60.0
+    ],
+    [
+     166.8,
+     55.3
+    ]
+   ],
+   "about": "Small private rooms where clerks meet residents about their cases.",
+   "status": "proposed"
+  },
+  {
+   "id": "E042",
+   "type": "room",
+   "name": "Guard room",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     60.0
+    ],
+    [
+     180.3,
+     65.9
+    ],
+    [
+     166.8,
+     65.9
+    ],
+    [
+     166.8,
+     60.0
+    ]
+   ],
+   "about": "The Guildmaster's Guard detachment inside the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E043",
+   "type": "room",
+   "name": "Toilets",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     65.9
+    ],
+    [
+     180.3,
+     70.6
+    ],
+    [
+     166.8,
+     70.6
+    ],
+    [
+     166.8,
+     65.9
+    ]
+   ],
+   "about": "Public toilets, with an accessible toilet and baby-changing room.",
+   "status": "proposed"
+  },
+  {
+   "id": "E044",
+   "type": "room",
+   "name": "Post room",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     70.6
+    ],
+    [
+     180.3,
+     75.4
+    ],
+    [
+     166.8,
+     75.4
+    ],
+    [
+     166.8,
+     70.6
+    ]
+   ],
+   "about": "Where letters and parcels for the building are sorted and handed out.",
+   "status": "proposed"
+  },
+  {
+   "id": "E045",
+   "type": "room",
+   "name": "Pod stop",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     75.4
+    ],
+    [
+     180.3,
+     95.4
+    ],
+    [
+     166.8,
+     95.4
+    ],
+    [
+     166.8,
+     75.4
+    ]
+   ],
+   "about": "A covered pod stop at the hall's kerb door, on the deck's pod network (canon errata D11), so crews ride straight to the Keelway and home.",
+   "status": "proposed",
+   "was": "Public service counter",
+   "planner": "city review, 29 Nov 2026"
+  },
+  {
+   "id": "E046",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     95.4
+    ],
+    [
+     180.3,
+     122.0
+    ],
+    [
+     166.8,
+     122.0
+    ],
+    [
+     166.8,
+     95.4
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E047",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     122.0
+    ],
+    [
+     180.3,
+     166.5
+    ],
+    [
+     166.8,
+     166.5
+    ],
+    [
+     166.8,
+     122.0
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E048",
+   "type": "room",
+   "name": "Crew canteen",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     166.5
+    ],
+    [
+     180.3,
+     186.5
+    ],
+    [
+     166.8,
+     186.5
+    ],
+    [
+     166.8,
+     166.5
+    ]
+   ],
+   "about": "A canteen with hot food round the clock for the crews of this hall and its neighbours, stocked by hauler drones.",
+   "status": "proposed",
+   "was": "Public service counter",
+   "planner": "city review, 29 Nov 2026"
+  },
+  {
+   "id": "E049",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     186.5
+    ],
+    [
+     180.3,
+     213.1
+    ],
+    [
+     166.8,
+     213.1
+    ],
+    [
+     166.8,
+     186.5
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E050",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     213.1
+    ],
+    [
+     180.3,
+     257.6
+    ],
+    [
+     166.8,
+     257.6
+    ],
+    [
+     166.8,
+     213.1
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E051",
+   "type": "room",
+   "name": "First-aid room",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     257.6
+    ],
+    [
+     180.3,
+     277.6
+    ],
+    [
+     166.8,
+     277.6
+    ],
+    [
+     166.8,
+     257.6
+    ]
+   ],
+   "about": "A couch, first-aid kit, defibrillator and an emergency call point that sends the nearest medical responder drone.",
+   "status": "proposed",
+   "was": "Public service counter",
+   "planner": "city review, 29 Nov 2026"
+  },
+  {
+   "id": "E052",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     277.6
+    ],
+    [
+     180.3,
+     304.2
+    ],
+    [
+     166.8,
+     304.2
+    ],
+    [
+     166.8,
+     277.6
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E053",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     304.2
+    ],
+    [
+     180.3,
+     348.7
+    ],
+    [
+     166.8,
+     348.7
+    ],
+    [
+     166.8,
+     304.2
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E054",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     348.7
+    ],
+    [
+     180.3,
+     368.7
+    ],
+    [
+     166.8,
+     368.7
+    ],
+    [
+     166.8,
+     348.7
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E055",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     368.7
+    ],
+    [
+     180.3,
+     395.4
+    ],
+    [
+     166.8,
+     395.4
+    ],
+    [
+     166.8,
+     368.7
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E056",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     395.4
+    ],
+    [
+     180.3,
+     439.8
+    ],
+    [
+     166.8,
+     439.8
+    ],
+    [
+     166.8,
+     395.4
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E057",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     180.3,
+     439.8
+    ],
+    [
+     180.3,
+     459.8
+    ],
+    [
+     166.7,
+     459.8
+    ],
+    [
+     166.7,
+     459.7
+    ],
+    [
+     166.8,
+     459.7
+    ],
+    [
+     166.8,
+     439.8
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E058",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     166.7,
+     459.8
+    ],
+    [
+     173.5,
+     459.8
+    ],
+    [
+     180.3,
+     459.8
+    ],
+    [
+     180.3,
+     473.2
+    ],
+    [
+     153.5,
+     473.2
+    ],
+    [
+     153.5,
+     459.7
+    ],
+    [
+     166.7,
+     459.7
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E059",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     153.5,
+     473.2
+    ],
+    [
+     109.1,
+     473.2
+    ],
+    [
+     109.1,
+     459.7
+    ],
+    [
+     153.5,
+     459.7
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E060",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     109.1,
+     473.2
+    ],
+    [
+     89.1,
+     473.2
+    ],
+    [
+     89.1,
+     459.7
+    ],
+    [
+     109.1,
+     459.7
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E061",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     89.1,
+     473.2
+    ],
+    [
+     62.4,
+     473.2
+    ],
+    [
+     62.4,
+     459.7
+    ],
+    [
+     89.1,
+     459.7
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E062",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     62.4,
+     473.2
+    ],
+    [
+     18.0,
+     473.2
+    ],
+    [
+     18.0,
+     459.7
+    ],
+    [
+     62.4,
+     459.7
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E063",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     473.2
+    ],
+    [
+     0.0,
+     457.7
+    ],
+    [
+     13.5,
+     457.7
+    ],
+    [
+     13.5,
+     459.7
+    ],
+    [
+     18.0,
+     459.7
+    ],
+    [
+     18.0,
+     473.2
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E064",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     457.7
+    ],
+    [
+     0.0,
+     431.0
+    ],
+    [
+     13.5,
+     431.0
+    ],
+    [
+     13.5,
+     457.7
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E065",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     431.0
+    ],
+    [
+     0.0,
+     386.6
+    ],
+    [
+     13.5,
+     386.6
+    ],
+    [
+     13.5,
+     431.0
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E066",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     386.6
+    ],
+    [
+     0.0,
+     366.6
+    ],
+    [
+     13.5,
+     366.6
+    ],
+    [
+     13.5,
+     386.6
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E067",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     366.6
+    ],
+    [
+     0.0,
+     339.9
+    ],
+    [
+     13.5,
+     339.9
+    ],
+    [
+     13.5,
+     366.6
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E068",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     339.9
+    ],
+    [
+     0.0,
+     295.5
+    ],
+    [
+     13.5,
+     295.5
+    ],
+    [
+     13.5,
+     339.9
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E069",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     295.5
+    ],
+    [
+     0.0,
+     275.5
+    ],
+    [
+     13.5,
+     275.5
+    ],
+    [
+     13.5,
+     295.5
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E070",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     275.5
+    ],
+    [
+     0.0,
+     248.8
+    ],
+    [
+     13.5,
+     248.8
+    ],
+    [
+     13.5,
+     250.1
+    ],
+    [
+     13.5,
+     275.5
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E071",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     13.5,
+     248.8
+    ],
+    [
+     6.7,
+     248.8
+    ],
+    [
+     0.0,
+     248.8
+    ],
+    [
+     0.0,
+     236.6
+    ],
+    [
+     45.8,
+     236.6
+    ],
+    [
+     45.8,
+     250.1
+    ],
+    [
+     13.5,
+     250.1
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E072",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     45.8,
+     236.6
+    ],
+    [
+     65.8,
+     236.6
+    ],
+    [
+     65.8,
+     250.1
+    ],
+    [
+     45.8,
+     250.1
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E073",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     90.2,
+     236.6
+    ],
+    [
+     92.4,
+     236.6
+    ],
+    [
+     92.4,
+     250.1
+    ],
+    [
+     65.8,
+     250.1
+    ],
+    [
+     65.8,
+     236.6
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E074",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     103.7,
+     250.1
+    ],
+    [
+     92.4,
+     250.1
+    ],
+    [
+     92.4,
+     243.4
+    ],
+    [
+     92.4,
+     236.6
+    ],
+    [
+     90.2,
+     236.6
+    ],
+    [
+     90.2,
+     203.4
+    ],
+    [
+     103.7,
+     203.4
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E075",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     90.2,
+     203.4
+    ],
+    [
+     90.2,
+     183.4
+    ],
+    [
+     103.7,
+     183.4
+    ],
+    [
+     103.7,
+     203.4
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E076",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     90.2,
+     183.4
+    ],
+    [
+     90.2,
+     156.8
+    ],
+    [
+     103.7,
+     156.8
+    ],
+    [
+     103.7,
+     183.4
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E077",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     90.2,
+     156.8
+    ],
+    [
+     90.2,
+     112.3
+    ],
+    [
+     103.7,
+     112.3
+    ],
+    [
+     103.7,
+     156.8
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E078",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     90.2,
+     112.3
+    ],
+    [
+     90.2,
+     92.3
+    ],
+    [
+     103.7,
+     92.3
+    ],
+    [
+     103.7,
+     112.3
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E079",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     90.2,
+     92.3
+    ],
+    [
+     90.2,
+     65.7
+    ],
+    [
+     103.7,
+     65.7
+    ],
+    [
+     103.7,
+     92.3
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E080",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     90.2,
+     65.7
+    ],
+    [
+     90.2,
+     21.2
+    ],
+    [
+     103.7,
+     21.2
+    ],
+    [
+     103.7,
+     65.7
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E081",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     90.2,
+     21.2
+    ],
+    [
+     90.2,
+     6.8
+    ],
+    [
+     103.7,
+     6.8
+    ],
+    [
+     103.7,
+     13.5
+    ],
+    [
+     103.7,
+     21.2
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E082",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     144.5,
+     16.5
+    ],
+    [
+     144.5,
+     30.0
+    ],
+    [
+     120.2,
+     30.0
+    ],
+    [
+     120.2,
+     23.2
+    ],
+    [
+     113.4,
+     23.2
+    ],
+    [
+     113.4,
+     16.5
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E083",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     152.5,
+     30.1
+    ],
+    [
+     152.5,
+     23.2
+    ],
+    [
+     152.5,
+     16.5
+    ],
+    [
+     163.8,
+     16.5
+    ],
+    [
+     163.8,
+     63.1
+    ],
+    [
+     150.3,
+     63.1
+    ],
+    [
+     150.3,
+     30.1
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E084",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     163.8,
+     63.1
+    ],
+    [
+     163.8,
+     80.7
+    ],
+    [
+     150.3,
+     80.7
+    ],
+    [
+     150.3,
+     63.1
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E085",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     163.8,
+     88.7
+    ],
+    [
+     163.8,
+     115.4
+    ],
+    [
+     150.3,
+     115.4
+    ],
+    [
+     150.3,
+     88.7
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E086",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     163.8,
+     115.4
+    ],
+    [
+     163.8,
+     150.8
+    ],
+    [
+     150.3,
+     150.8
+    ],
+    [
+     150.3,
+     115.4
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E087",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     163.8,
+     158.8
+    ],
+    [
+     163.8,
+     178.8
+    ],
+    [
+     150.3,
+     178.8
+    ],
+    [
+     150.3,
+     158.8
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E088",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     163.8,
+     178.8
+    ],
+    [
+     163.8,
+     220.9
+    ],
+    [
+     150.3,
+     220.9
+    ],
+    [
+     150.3,
+     178.8
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E089",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     163.8,
+     228.9
+    ],
+    [
+     163.8,
+     273.3
+    ],
+    [
+     150.3,
+     273.3
+    ],
+    [
+     150.3,
+     228.9
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E090",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     163.8,
+     273.3
+    ],
+    [
+     163.8,
+     290.9
+    ],
+    [
+     150.3,
+     290.9
+    ],
+    [
+     150.3,
+     273.3
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E091",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     163.8,
+     298.9
+    ],
+    [
+     163.8,
+     325.6
+    ],
+    [
+     150.3,
+     325.6
+    ],
+    [
+     150.3,
+     298.9
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E092",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     163.8,
+     325.6
+    ],
+    [
+     163.8,
+     361.0
+    ],
+    [
+     150.3,
+     361.0
+    ],
+    [
+     150.3,
+     325.6
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E093",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     163.8,
+     369.0
+    ],
+    [
+     163.8,
+     389.0
+    ],
+    [
+     150.3,
+     389.0
+    ],
+    [
+     150.3,
+     369.0
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E094",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     163.8,
+     389.0
+    ],
+    [
+     163.8,
+     431.1
+    ],
+    [
+     150.3,
+     431.1
+    ],
+    [
+     150.3,
+     389.0
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E095",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     163.8,
+     456.7
+    ],
+    [
+     123.5,
+     456.7
+    ],
+    [
+     123.5,
+     443.2
+    ],
+    [
+     150.3,
+     443.2
+    ],
+    [
+     150.3,
+     439.1
+    ],
+    [
+     163.8,
+     439.1
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E096",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     123.5,
+     456.7
+    ],
+    [
+     105.9,
+     456.7
+    ],
+    [
+     105.9,
+     443.2
+    ],
+    [
+     123.5,
+     443.2
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E097",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     97.9,
+     456.7
+    ],
+    [
+     71.2,
+     456.7
+    ],
+    [
+     71.2,
+     443.2
+    ],
+    [
+     97.9,
+     443.2
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E098",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     71.2,
+     456.7
+    ],
+    [
+     35.8,
+     456.7
+    ],
+    [
+     35.8,
+     443.2
+    ],
+    [
+     71.2,
+     443.2
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E099",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     27.8,
+     443.2
+    ],
+    [
+     27.8,
+     450.0
+    ],
+    [
+     27.8,
+     456.7
+    ],
+    [
+     16.5,
+     456.7
+    ],
+    [
+     16.5,
+     434.5
+    ],
+    [
+     30.0,
+     434.5
+    ],
+    [
+     30.0,
+     443.2
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E100",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     16.5,
+     434.5
+    ],
+    [
+     16.5,
+     392.5
+    ],
+    [
+     30.0,
+     392.5
+    ],
+    [
+     30.0,
+     434.5
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E101",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     16.5,
+     384.5
+    ],
+    [
+     16.5,
+     340.0
+    ],
+    [
+     30.0,
+     340.0
+    ],
+    [
+     30.0,
+     384.5
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E102",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     16.5,
+     340.0
+    ],
+    [
+     16.5,
+     322.4
+    ],
+    [
+     30.0,
+     322.4
+    ],
+    [
+     30.0,
+     340.0
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E103",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     16.5,
+     314.4
+    ],
+    [
+     16.5,
+     287.7
+    ],
+    [
+     30.0,
+     287.7
+    ],
+    [
+     30.0,
+     314.4
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E104",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     16.5,
+     253.1
+    ],
+    [
+     30.8,
+     253.1
+    ],
+    [
+     30.8,
+     266.6
+    ],
+    [
+     30.0,
+     266.6
+    ],
+    [
+     30.0,
+     287.7
+    ],
+    [
+     16.5,
+     287.7
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E105",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     38.8,
+     253.1
+    ],
+    [
+     58.8,
+     253.1
+    ],
+    [
+     58.8,
+     266.6
+    ],
+    [
+     38.8,
+     266.6
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E106",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     58.8,
+     253.1
+    ],
+    [
+     100.8,
+     253.1
+    ],
+    [
+     100.8,
+     266.6
+    ],
+    [
+     58.8,
+     266.6
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E107",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     120.2,
+     266.6
+    ],
+    [
+     108.8,
+     266.6
+    ],
+    [
+     108.8,
+     259.9
+    ],
+    [
+     108.8,
+     253.1
+    ],
+    [
+     106.7,
+     253.1
+    ],
+    [
+     106.7,
+     220.0
+    ],
+    [
+     120.2,
+     220.0
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E108",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     106.7,
+     220.0
+    ],
+    [
+     106.7,
+     202.4
+    ],
+    [
+     120.2,
+     202.4
+    ],
+    [
+     120.2,
+     220.0
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E109",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     106.7,
+     194.4
+    ],
+    [
+     106.7,
+     167.7
+    ],
+    [
+     120.2,
+     167.7
+    ],
+    [
+     120.2,
+     194.4
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E110",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     106.7,
+     167.7
+    ],
+    [
+     106.7,
+     132.3
+    ],
+    [
+     120.2,
+     132.3
+    ],
+    [
+     120.2,
+     167.7
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E111",
+   "type": "room",
+   "name": "Public service counter",
+   "level": "L1",
+   "outline_m": [
+    [
+     106.7,
+     124.3
+    ],
+    [
+     106.7,
+     104.3
+    ],
+    [
+     120.2,
+     104.3
+    ],
+    [
+     120.2,
+     124.3
+    ]
+   ],
+   "about": "Counters where residents get help with everyday government business.",
+   "status": "proposed"
+  },
+  {
+   "id": "E112",
+   "type": "room",
+   "name": "Department enquiry office",
+   "level": "L1",
+   "outline_m": [
+    [
+     106.7,
+     104.3
+    ],
+    [
+     106.7,
+     62.3
+    ],
+    [
+     120.2,
+     62.3
+    ],
+    [
+     120.2,
+     104.3
+    ]
+   ],
+   "about": "Each department's public office, where residents ask about transport, housing or budgets.",
+   "status": "proposed"
+  },
+  {
+   "id": "E113",
+   "type": "room",
+   "name": "Waiting hall",
+   "level": "L1",
+   "outline_m": [
+    [
+     106.7,
+     54.3
+    ],
+    [
+     106.7,
+     23.2
+    ],
+    [
+     120.2,
+     23.2
+    ],
+    [
+     120.2,
+     30.0
+    ],
+    [
+     120.2,
+     54.3
+    ]
+   ],
+   "about": "Seats and screens where residents wait for their number to be called.",
+   "status": "proposed"
+  },
+  {
+   "id": "E114",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     74.9
+    ],
+    [
+     163.8,
+     16.5
+    ],
+    [
+     106.7,
+     16.5
+    ],
+    [
+     106.7,
+     15.0
+    ],
+    [
+     105.2,
+     15.0
+    ],
+    [
+     105.2,
+     13.5
+    ],
+    [
+     166.8,
+     13.5
+    ],
+    [
+     166.8,
+     74.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E115",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     166.8,
+     74.9
+    ],
+    [
+     166.8,
+     194.9
+    ],
+    [
+     163.8,
+     194.9
+    ],
+    [
+     163.8,
+     74.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E116",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     166.8,
+     194.9
+    ],
+    [
+     166.8,
+     314.9
+    ],
+    [
+     163.8,
+     314.9
+    ],
+    [
+     163.8,
+     194.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E117",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     166.8,
+     314.9
+    ],
+    [
+     166.8,
+     434.9
+    ],
+    [
+     163.8,
+     434.9
+    ],
+    [
+     163.8,
+     314.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E118",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     166.8,
+     459.7
+    ],
+    [
+     68.6,
+     459.7
+    ],
+    [
+     68.6,
+     456.7
+    ],
+    [
+     163.8,
+     456.7
+    ],
+    [
+     163.8,
+     434.9
+    ],
+    [
+     166.8,
+     434.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E119",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     459.7
+    ],
+    [
+     13.5,
+     391.8
+    ],
+    [
+     16.5,
+     391.8
+    ],
+    [
+     16.5,
+     456.7
+    ],
+    [
+     68.6,
+     456.7
+    ],
+    [
+     68.6,
+     459.7
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E120",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     13.5,
+     391.8
+    ],
+    [
+     13.5,
+     271.8
+    ],
+    [
+     16.5,
+     271.8
+    ],
+    [
+     16.5,
+     391.8
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E121",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     103.7,
+     250.1
+    ],
+    [
+     103.7,
+     242.0
+    ],
+    [
+     106.7,
+     242.0
+    ],
+    [
+     106.7,
+     253.1
+    ],
+    [
+     16.5,
+     253.1
+    ],
+    [
+     16.5,
+     271.8
+    ],
+    [
+     13.5,
+     271.8
+    ],
+    [
+     13.5,
+     250.1
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E122",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     103.7,
+     242.0
+    ],
+    [
+     103.7,
+     122.0
+    ],
+    [
+     106.7,
+     122.0
+    ],
+    [
+     106.7,
+     242.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E123",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L2",
+   "outline_m": [
+    [
+     103.7,
+     122.0
+    ],
+    [
+     103.7,
+     15.0
+    ],
+    [
+     106.7,
+     15.0
+    ],
+    [
+     106.7,
+     16.5
+    ],
+    [
+     106.7,
+     122.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E124",
+   "type": "room",
+   "name": "Guildmaster's office",
+   "level": "L2",
+   "outline_m": [
+    [
+     105.8,
+     0.0
+    ],
+    [
+     105.8,
+     13.5
+    ],
+    [
+     103.7,
+     13.5
+    ],
+    [
+     103.7,
+     6.8
+    ],
+    [
+     96.9,
+     6.8
+    ],
+    [
+     96.9,
+     0.0
+    ]
+   ],
+   "about": "The Guildmaster's (Tessera acts for the Guildmaster until one is hired) own office, overlooking the Core Plaza.",
+   "status": "proposed"
+  },
+  {
+   "id": "E125",
+   "type": "room",
+   "name": "Guildmaster's private study",
+   "level": "L2",
+   "outline_m": [
+    [
+     105.8,
+     0.0
+    ],
+    [
+     110.6,
+     0.0
+    ],
+    [
+     110.6,
+     13.5
+    ],
+    [
+     105.8,
+     13.5
+    ]
+   ],
+   "about": "A small private room beside the Guildmaster's office.",
+   "status": "proposed"
+  },
+  {
+   "id": "E126",
+   "type": "room",
+   "name": "Chief of staff's office",
+   "level": "L2",
+   "outline_m": [
+    [
+     110.6,
+     0.0
+    ],
+    [
+     115.3,
+     0.0
+    ],
+    [
+     115.3,
+     13.5
+    ],
+    [
+     110.6,
+     13.5
+    ]
+   ],
+   "about": "The chief of staff runs the Guildmaster's diary and staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E127",
+   "type": "room",
+   "name": "Cabinet room",
+   "level": "L2",
+   "outline_m": [
+    [
+     115.3,
+     0.0
+    ],
+    [
+     127.1,
+     0.0
+    ],
+    [
+     127.1,
+     13.5
+    ],
+    [
+     115.3,
+     13.5
+    ]
+   ],
+   "about": "The Guildmaster meets the heads of the deck's departments here every week.",
+   "status": "proposed"
+  },
+  {
+   "id": "E128",
+   "type": "room",
+   "name": "Situation room",
+   "level": "L2",
+   "outline_m": [
+    [
+     127.1,
+     0.0
+    ],
+    [
+     136.0,
+     0.0
+    ],
+    [
+     136.0,
+     13.5
+    ],
+    [
+     127.1,
+     13.5
+    ]
+   ],
+   "about": "A secure room with live feeds from Grid Control, the Deck Chief and security, used in emergencies.",
+   "status": "proposed"
+  },
+  {
+   "id": "E129",
+   "type": "room",
+   "name": "Private secretaries' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     136.0,
+     0.0
+    ],
+    [
+     144.9,
+     0.0
+    ],
+    [
+     144.9,
+     13.5
+    ],
+    [
+     136.0,
+     13.5
+    ]
+   ],
+   "about": "Secretaries who handle the Guildmaster's letters, calls and meetings.",
+   "status": "proposed"
+  },
+  {
+   "id": "E130",
+   "type": "room",
+   "name": "Guest waiting room",
+   "level": "L2",
+   "outline_m": [
+    [
+     144.9,
+     0.0
+    ],
+    [
+     149.6,
+     0.0
+    ],
+    [
+     149.6,
+     13.5
+    ],
+    [
+     144.9,
+     13.5
+    ]
+   ],
+   "about": "A quiet room where visitors wait to see the Guildmaster.",
+   "status": "proposed"
+  },
+  {
+   "id": "E131",
+   "type": "room",
+   "name": "Tea point",
+   "level": "L2",
+   "outline_m": [
+    [
+     149.6,
+     0.0
+    ],
+    [
+     154.4,
+     0.0
+    ],
+    [
+     154.4,
+     13.5
+    ],
+    [
+     149.6,
+     13.5
+    ]
+   ],
+   "about": "A small kitchen with a sink, fridge and drinks machine for staff on this floor.",
+   "status": "proposed"
+  },
+  {
+   "id": "E132",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "level": "L2",
+   "outline_m": [
+    [
+     154.4,
+     0.0
+    ],
+    [
+     159.6,
+     0.0
+    ],
+    [
+     159.6,
+     13.5
+    ],
+    [
+     154.4,
+     13.5
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E133",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     159.6,
+     0.0
+    ],
+    [
+     168.4,
+     0.0
+    ],
+    [
+     168.4,
+     13.6
+    ],
+    [
+     166.8,
+     13.6
+    ],
+    [
+     166.8,
+     13.5
+    ],
+    [
+     159.6,
+     13.5
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E134",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     168.4,
+     13.6
+    ],
+    [
+     168.4,
+     6.8
+    ],
+    [
+     168.4,
+     0.0
+    ],
+    [
+     180.3,
+     0.0
+    ],
+    [
+     180.3,
+     35.0
+    ],
+    [
+     166.8,
+     35.0
+    ],
+    [
+     166.8,
+     13.6
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E135",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     35.0
+    ],
+    [
+     180.3,
+     43.9
+    ],
+    [
+     166.8,
+     43.9
+    ],
+    [
+     166.8,
+     35.0
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E136",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     43.9
+    ],
+    [
+     180.3,
+     77.2
+    ],
+    [
+     166.8,
+     77.2
+    ],
+    [
+     166.8,
+     43.9
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E137",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     77.2
+    ],
+    [
+     180.3,
+     86.1
+    ],
+    [
+     166.8,
+     86.1
+    ],
+    [
+     166.8,
+     77.2
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E138",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     86.1
+    ],
+    [
+     180.3,
+     119.4
+    ],
+    [
+     166.8,
+     119.4
+    ],
+    [
+     166.8,
+     86.1
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E139",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     119.4
+    ],
+    [
+     180.3,
+     128.3
+    ],
+    [
+     166.8,
+     128.3
+    ],
+    [
+     166.8,
+     119.4
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E140",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     128.3
+    ],
+    [
+     180.3,
+     161.6
+    ],
+    [
+     166.8,
+     161.6
+    ],
+    [
+     166.8,
+     128.3
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E141",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     161.6
+    ],
+    [
+     180.3,
+     170.5
+    ],
+    [
+     166.8,
+     170.5
+    ],
+    [
+     166.8,
+     161.6
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E142",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     170.5
+    ],
+    [
+     180.3,
+     203.9
+    ],
+    [
+     166.8,
+     203.9
+    ],
+    [
+     166.8,
+     170.5
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E143",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     203.9
+    ],
+    [
+     180.3,
+     212.8
+    ],
+    [
+     166.8,
+     212.8
+    ],
+    [
+     166.8,
+     203.9
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E144",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     212.8
+    ],
+    [
+     180.3,
+     246.1
+    ],
+    [
+     166.8,
+     246.1
+    ],
+    [
+     166.8,
+     212.8
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E145",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     246.1
+    ],
+    [
+     180.3,
+     255.0
+    ],
+    [
+     166.8,
+     255.0
+    ],
+    [
+     166.8,
+     246.1
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E146",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     255.0
+    ],
+    [
+     180.3,
+     288.3
+    ],
+    [
+     166.8,
+     288.3
+    ],
+    [
+     166.8,
+     255.0
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E147",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     288.3
+    ],
+    [
+     180.3,
+     297.2
+    ],
+    [
+     166.8,
+     297.2
+    ],
+    [
+     166.8,
+     288.3
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E148",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     297.2
+    ],
+    [
+     180.3,
+     330.5
+    ],
+    [
+     166.8,
+     330.5
+    ],
+    [
+     166.8,
+     297.2
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E149",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     330.5
+    ],
+    [
+     180.3,
+     339.4
+    ],
+    [
+     166.8,
+     339.4
+    ],
+    [
+     166.8,
+     330.5
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E150",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     339.4
+    ],
+    [
+     180.3,
+     372.8
+    ],
+    [
+     166.8,
+     372.8
+    ],
+    [
+     166.8,
+     339.4
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E151",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     372.8
+    ],
+    [
+     180.3,
+     381.6
+    ],
+    [
+     166.8,
+     381.6
+    ],
+    [
+     166.8,
+     372.8
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E152",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     381.6
+    ],
+    [
+     180.3,
+     415.0
+    ],
+    [
+     166.8,
+     415.0
+    ],
+    [
+     166.8,
+     381.6
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E153",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     415.0
+    ],
+    [
+     180.3,
+     423.9
+    ],
+    [
+     166.8,
+     423.9
+    ],
+    [
+     166.8,
+     415.0
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E154",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     423.9
+    ],
+    [
+     180.3,
+     457.2
+    ],
+    [
+     166.8,
+     457.2
+    ],
+    [
+     166.8,
+     423.9
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E155",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     180.3,
+     457.2
+    ],
+    [
+     180.3,
+     466.1
+    ],
+    [
+     166.7,
+     466.1
+    ],
+    [
+     166.7,
+     459.7
+    ],
+    [
+     166.8,
+     459.7
+    ],
+    [
+     166.8,
+     457.2
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E156",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     166.7,
+     466.1
+    ],
+    [
+     170.5,
+     466.1
+    ],
+    [
+     180.3,
+     466.1
+    ],
+    [
+     180.3,
+     473.2
+    ],
+    [
+     140.6,
+     473.2
+    ],
+    [
+     140.6,
+     459.7
+    ],
+    [
+     166.7,
+     459.7
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E157",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     140.6,
+     473.2
+    ],
+    [
+     131.7,
+     473.2
+    ],
+    [
+     131.7,
+     459.7
+    ],
+    [
+     140.6,
+     459.7
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E158",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     131.7,
+     473.2
+    ],
+    [
+     98.4,
+     473.2
+    ],
+    [
+     98.4,
+     459.7
+    ],
+    [
+     131.7,
+     459.7
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E159",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     98.4,
+     473.2
+    ],
+    [
+     89.5,
+     473.2
+    ],
+    [
+     89.5,
+     459.7
+    ],
+    [
+     98.4,
+     459.7
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E160",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     89.5,
+     473.2
+    ],
+    [
+     56.1,
+     473.2
+    ],
+    [
+     56.1,
+     459.7
+    ],
+    [
+     89.5,
+     459.7
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E161",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     56.1,
+     473.2
+    ],
+    [
+     47.2,
+     473.2
+    ],
+    [
+     47.2,
+     459.7
+    ],
+    [
+     56.1,
+     459.7
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E162",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     47.2,
+     473.2
+    ],
+    [
+     13.9,
+     473.2
+    ],
+    [
+     13.9,
+     459.7
+    ],
+    [
+     47.2,
+     459.7
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E163",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     8.4,
+     464.7
+    ],
+    [
+     6.7,
+     463.1
+    ],
+    [
+     6.7,
+     459.7
+    ],
+    [
+     13.5,
+     459.7
+    ],
+    [
+     13.9,
+     459.7
+    ],
+    [
+     13.9,
+     473.2
+    ],
+    [
+     0.0,
+     473.2
+    ],
+    [
+     0.0,
+     464.7
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E164",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     431.4
+    ],
+    [
+     13.5,
+     431.4
+    ],
+    [
+     13.5,
+     459.7
+    ],
+    [
+     6.7,
+     459.7
+    ],
+    [
+     6.7,
+     463.1
+    ],
+    [
+     8.4,
+     464.7
+    ],
+    [
+     0.0,
+     464.7
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E165",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     431.4
+    ],
+    [
+     0.0,
+     422.5
+    ],
+    [
+     13.5,
+     422.5
+    ],
+    [
+     13.5,
+     431.4
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E166",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     422.5
+    ],
+    [
+     0.0,
+     389.2
+    ],
+    [
+     13.5,
+     389.2
+    ],
+    [
+     13.5,
+     422.5
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E167",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     389.2
+    ],
+    [
+     0.0,
+     380.3
+    ],
+    [
+     13.5,
+     380.3
+    ],
+    [
+     13.5,
+     389.2
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E168",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     380.3
+    ],
+    [
+     0.0,
+     346.9
+    ],
+    [
+     13.5,
+     346.9
+    ],
+    [
+     13.5,
+     380.3
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E169",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     346.9
+    ],
+    [
+     0.0,
+     338.1
+    ],
+    [
+     13.5,
+     338.1
+    ],
+    [
+     13.5,
+     346.9
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E170",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     338.1
+    ],
+    [
+     0.0,
+     304.7
+    ],
+    [
+     13.5,
+     304.7
+    ],
+    [
+     13.5,
+     338.1
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E171",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     304.7
+    ],
+    [
+     0.0,
+     295.8
+    ],
+    [
+     13.5,
+     295.8
+    ],
+    [
+     13.5,
+     304.7
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E172",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     295.8
+    ],
+    [
+     0.0,
+     262.5
+    ],
+    [
+     13.5,
+     262.5
+    ],
+    [
+     13.5,
+     295.8
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E173",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     262.5
+    ],
+    [
+     0.0,
+     253.6
+    ],
+    [
+     13.5,
+     253.6
+    ],
+    [
+     13.5,
+     262.5
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E174",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     0.0,
+     236.6
+    ],
+    [
+     29.8,
+     236.6
+    ],
+    [
+     29.8,
+     250.1
+    ],
+    [
+     13.5,
+     250.1
+    ],
+    [
+     13.5,
+     253.6
+    ],
+    [
+     0.0,
+     253.6
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E175",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     29.8,
+     236.6
+    ],
+    [
+     38.7,
+     236.6
+    ],
+    [
+     38.7,
+     250.1
+    ],
+    [
+     29.8,
+     250.1
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E176",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     38.7,
+     236.6
+    ],
+    [
+     72.0,
+     236.6
+    ],
+    [
+     72.0,
+     250.1
+    ],
+    [
+     38.7,
+     250.1
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E177",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.0,
+     236.6
+    ],
+    [
+     80.9,
+     236.6
+    ],
+    [
+     80.9,
+     250.1
+    ],
+    [
+     72.0,
+     250.1
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E178",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     90.2,
+     236.6
+    ],
+    [
+     90.2,
+     226.0
+    ],
+    [
+     103.7,
+     226.0
+    ],
+    [
+     103.7,
+     250.1
+    ],
+    [
+     80.9,
+     250.1
+    ],
+    [
+     80.9,
+     236.6
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E179",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     90.2,
+     226.0
+    ],
+    [
+     90.2,
+     217.1
+    ],
+    [
+     103.7,
+     217.1
+    ],
+    [
+     103.7,
+     226.0
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E180",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     90.2,
+     217.1
+    ],
+    [
+     90.2,
+     183.8
+    ],
+    [
+     103.7,
+     183.8
+    ],
+    [
+     103.7,
+     217.1
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E181",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     90.2,
+     183.8
+    ],
+    [
+     90.2,
+     174.9
+    ],
+    [
+     103.7,
+     174.9
+    ],
+    [
+     103.7,
+     183.8
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E182",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     90.2,
+     174.9
+    ],
+    [
+     90.2,
+     141.6
+    ],
+    [
+     103.7,
+     141.6
+    ],
+    [
+     103.7,
+     174.9
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E183",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     90.2,
+     141.6
+    ],
+    [
+     90.2,
+     132.7
+    ],
+    [
+     103.7,
+     132.7
+    ],
+    [
+     103.7,
+     141.6
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E184",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     90.2,
+     132.7
+    ],
+    [
+     90.2,
+     99.4
+    ],
+    [
+     103.7,
+     99.4
+    ],
+    [
+     103.7,
+     132.7
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E185",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     90.2,
+     99.4
+    ],
+    [
+     90.2,
+     90.5
+    ],
+    [
+     103.7,
+     90.5
+    ],
+    [
+     103.7,
+     99.4
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E186",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     90.2,
+     90.5
+    ],
+    [
+     90.2,
+     57.1
+    ],
+    [
+     103.7,
+     57.1
+    ],
+    [
+     103.7,
+     90.5
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E187",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     90.2,
+     57.1
+    ],
+    [
+     90.2,
+     48.3
+    ],
+    [
+     103.7,
+     48.3
+    ],
+    [
+     103.7,
+     57.1
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E188",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     90.2,
+     48.3
+    ],
+    [
+     90.2,
+     14.9
+    ],
+    [
+     103.7,
+     14.9
+    ],
+    [
+     103.7,
+     48.3
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E189",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     90.2,
+     14.9
+    ],
+    [
+     90.2,
+     6.8
+    ],
+    [
+     103.7,
+     6.8
+    ],
+    [
+     103.7,
+     13.5
+    ],
+    [
+     103.7,
+     14.9
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E190",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     144.5,
+     16.5
+    ],
+    [
+     144.5,
+     30.0
+    ],
+    [
+     120.2,
+     30.0
+    ],
+    [
+     120.2,
+     23.2
+    ],
+    [
+     113.4,
+     23.2
+    ],
+    [
+     113.4,
+     16.5
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E191",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     152.5,
+     27.6
+    ],
+    [
+     152.5,
+     23.2
+    ],
+    [
+     152.5,
+     16.5
+    ],
+    [
+     163.8,
+     16.5
+    ],
+    [
+     163.8,
+     27.6
+    ],
+    [
+     157.0,
+     27.6
+    ],
+    [
+     157.0,
+     30.1
+    ],
+    [
+     152.5,
+     30.1
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E192",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     60.9
+    ],
+    [
+     150.3,
+     60.9
+    ],
+    [
+     150.3,
+     30.1
+    ],
+    [
+     152.5,
+     30.1
+    ],
+    [
+     157.0,
+     30.1
+    ],
+    [
+     157.0,
+     27.6
+    ],
+    [
+     163.8,
+     27.6
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E193",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     60.9
+    ],
+    [
+     163.8,
+     80.7
+    ],
+    [
+     150.3,
+     80.7
+    ],
+    [
+     150.3,
+     60.9
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E194",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     88.7
+    ],
+    [
+     163.8,
+     122.1
+    ],
+    [
+     150.3,
+     122.1
+    ],
+    [
+     150.3,
+     88.7
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E195",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     122.1
+    ],
+    [
+     163.8,
+     131.0
+    ],
+    [
+     150.3,
+     131.0
+    ],
+    [
+     150.3,
+     122.1
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E196",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     131.0
+    ],
+    [
+     163.8,
+     150.8
+    ],
+    [
+     150.3,
+     150.8
+    ],
+    [
+     150.3,
+     131.0
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E197",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     158.8
+    ],
+    [
+     163.8,
+     167.7
+    ],
+    [
+     150.3,
+     167.7
+    ],
+    [
+     150.3,
+     158.8
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E198",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     167.7
+    ],
+    [
+     163.8,
+     201.0
+    ],
+    [
+     150.3,
+     201.0
+    ],
+    [
+     150.3,
+     167.7
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E199",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     201.0
+    ],
+    [
+     163.8,
+     220.9
+    ],
+    [
+     150.3,
+     220.9
+    ],
+    [
+     150.3,
+     201.0
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E200",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     228.9
+    ],
+    [
+     163.8,
+     262.2
+    ],
+    [
+     150.3,
+     262.2
+    ],
+    [
+     150.3,
+     228.9
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E201",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     262.2
+    ],
+    [
+     163.8,
+     271.1
+    ],
+    [
+     150.3,
+     271.1
+    ],
+    [
+     150.3,
+     262.2
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E202",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     271.1
+    ],
+    [
+     163.8,
+     290.9
+    ],
+    [
+     150.3,
+     290.9
+    ],
+    [
+     150.3,
+     271.1
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E203",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     298.9
+    ],
+    [
+     163.8,
+     307.8
+    ],
+    [
+     150.3,
+     307.8
+    ],
+    [
+     150.3,
+     298.9
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E204",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     307.8
+    ],
+    [
+     163.8,
+     341.2
+    ],
+    [
+     150.3,
+     341.2
+    ],
+    [
+     150.3,
+     307.8
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E205",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     341.2
+    ],
+    [
+     163.8,
+     361.0
+    ],
+    [
+     150.3,
+     361.0
+    ],
+    [
+     150.3,
+     341.2
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E206",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     369.0
+    ],
+    [
+     163.8,
+     402.3
+    ],
+    [
+     150.3,
+     402.3
+    ],
+    [
+     150.3,
+     369.0
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E207",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     402.3
+    ],
+    [
+     163.8,
+     411.2
+    ],
+    [
+     150.3,
+     411.2
+    ],
+    [
+     150.3,
+     402.3
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E208",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     411.2
+    ],
+    [
+     163.8,
+     431.1
+    ],
+    [
+     150.3,
+     431.1
+    ],
+    [
+     150.3,
+     411.2
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E209",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     163.8,
+     439.1
+    ],
+    [
+     163.8,
+     447.9
+    ],
+    [
+     150.2,
+     447.9
+    ],
+    [
+     150.2,
+     443.2
+    ],
+    [
+     150.3,
+     443.2
+    ],
+    [
+     150.3,
+     439.1
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E210",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     150.2,
+     447.9
+    ],
+    [
+     155.7,
+     447.9
+    ],
+    [
+     163.8,
+     447.9
+    ],
+    [
+     163.8,
+     456.7
+    ],
+    [
+     125.7,
+     456.7
+    ],
+    [
+     125.7,
+     443.2
+    ],
+    [
+     150.2,
+     443.2
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E211",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     125.7,
+     456.7
+    ],
+    [
+     105.9,
+     456.7
+    ],
+    [
+     105.9,
+     443.2
+    ],
+    [
+     125.7,
+     443.2
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E212",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     97.9,
+     456.7
+    ],
+    [
+     64.5,
+     456.7
+    ],
+    [
+     64.5,
+     443.2
+    ],
+    [
+     97.9,
+     443.2
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E213",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     64.5,
+     456.7
+    ],
+    [
+     55.7,
+     456.7
+    ],
+    [
+     55.7,
+     443.2
+    ],
+    [
+     64.5,
+     443.2
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E214",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     55.7,
+     456.7
+    ],
+    [
+     35.8,
+     456.7
+    ],
+    [
+     35.8,
+     443.2
+    ],
+    [
+     55.7,
+     443.2
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E215",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     23.2,
+     445.6
+    ],
+    [
+     23.2,
+     443.2
+    ],
+    [
+     27.8,
+     443.2
+    ],
+    [
+     27.8,
+     445.6
+    ],
+    [
+     27.8,
+     450.0
+    ],
+    [
+     27.8,
+     456.7
+    ],
+    [
+     16.5,
+     456.7
+    ],
+    [
+     16.5,
+     445.6
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E216",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     16.5,
+     412.3
+    ],
+    [
+     30.0,
+     412.3
+    ],
+    [
+     30.0,
+     443.2
+    ],
+    [
+     27.8,
+     443.2
+    ],
+    [
+     23.2,
+     443.2
+    ],
+    [
+     23.2,
+     445.6
+    ],
+    [
+     16.5,
+     445.6
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E217",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     16.5,
+     412.3
+    ],
+    [
+     16.5,
+     392.5
+    ],
+    [
+     30.0,
+     392.5
+    ],
+    [
+     30.0,
+     412.3
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E218",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     16.5,
+     384.5
+    ],
+    [
+     16.5,
+     351.1
+    ],
+    [
+     30.0,
+     351.1
+    ],
+    [
+     30.0,
+     384.5
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E219",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     16.5,
+     351.1
+    ],
+    [
+     16.5,
+     342.2
+    ],
+    [
+     30.0,
+     342.2
+    ],
+    [
+     30.0,
+     351.1
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E220",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     16.5,
+     342.2
+    ],
+    [
+     16.5,
+     322.4
+    ],
+    [
+     30.0,
+     322.4
+    ],
+    [
+     30.0,
+     342.2
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E221",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     16.5,
+     314.4
+    ],
+    [
+     16.5,
+     305.5
+    ],
+    [
+     30.0,
+     305.5
+    ],
+    [
+     30.0,
+     314.4
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E222",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     16.5,
+     305.5
+    ],
+    [
+     16.5,
+     272.2
+    ],
+    [
+     30.0,
+     272.2
+    ],
+    [
+     30.0,
+     305.5
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E223",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     16.5,
+     253.1
+    ],
+    [
+     30.8,
+     253.1
+    ],
+    [
+     30.8,
+     266.6
+    ],
+    [
+     30.0,
+     266.6
+    ],
+    [
+     30.0,
+     272.2
+    ],
+    [
+     16.5,
+     272.2
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E224",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     38.8,
+     253.1
+    ],
+    [
+     72.1,
+     253.1
+    ],
+    [
+     72.1,
+     266.6
+    ],
+    [
+     38.8,
+     266.6
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E225",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     72.1,
+     253.1
+    ],
+    [
+     81.0,
+     253.1
+    ],
+    [
+     81.0,
+     266.6
+    ],
+    [
+     72.1,
+     266.6
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E226",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     81.0,
+     253.1
+    ],
+    [
+     100.8,
+     253.1
+    ],
+    [
+     100.8,
+     266.6
+    ],
+    [
+     81.0,
+     266.6
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E227",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     108.8,
+     259.9
+    ],
+    [
+     108.8,
+     255.6
+    ],
+    [
+     108.8,
+     253.1
+    ],
+    [
+     113.4,
+     253.1
+    ],
+    [
+     113.4,
+     255.6
+    ],
+    [
+     120.2,
+     255.6
+    ],
+    [
+     120.2,
+     266.6
+    ],
+    [
+     108.8,
+     266.6
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E228",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     106.7,
+     222.2
+    ],
+    [
+     120.2,
+     222.2
+    ],
+    [
+     120.2,
+     255.6
+    ],
+    [
+     113.4,
+     255.6
+    ],
+    [
+     113.4,
+     253.1
+    ],
+    [
+     108.8,
+     253.1
+    ],
+    [
+     106.7,
+     253.1
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E229",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     106.7,
+     222.2
+    ],
+    [
+     106.7,
+     202.4
+    ],
+    [
+     120.2,
+     202.4
+    ],
+    [
+     120.2,
+     222.2
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E230",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     106.7,
+     194.4
+    ],
+    [
+     106.7,
+     161.1
+    ],
+    [
+     120.2,
+     161.1
+    ],
+    [
+     120.2,
+     194.4
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E231",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     106.7,
+     161.1
+    ],
+    [
+     106.7,
+     152.2
+    ],
+    [
+     120.2,
+     152.2
+    ],
+    [
+     120.2,
+     161.1
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E232",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     106.7,
+     152.2
+    ],
+    [
+     106.7,
+     132.3
+    ],
+    [
+     120.2,
+     132.3
+    ],
+    [
+     120.2,
+     152.2
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E233",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     106.7,
+     124.3
+    ],
+    [
+     106.7,
+     115.5
+    ],
+    [
+     120.2,
+     115.5
+    ],
+    [
+     120.2,
+     124.3
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E234",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     106.7,
+     115.5
+    ],
+    [
+     106.7,
+     82.1
+    ],
+    [
+     120.2,
+     82.1
+    ],
+    [
+     120.2,
+     115.5
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E235",
+   "type": "room",
+   "name": "Advisers' office",
+   "level": "L2",
+   "outline_m": [
+    [
+     106.7,
+     82.1
+    ],
+    [
+     106.7,
+     62.3
+    ],
+    [
+     120.2,
+     62.3
+    ],
+    [
+     120.2,
+     82.1
+    ]
+   ],
+   "about": "Offices for the Guildmaster's advisers on transport, budget and the districts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E236",
+   "type": "room",
+   "name": "Policy unit",
+   "level": "L2",
+   "outline_m": [
+    [
+     106.7,
+     54.3
+    ],
+    [
+     106.7,
+     23.2
+    ],
+    [
+     120.2,
+     23.2
+    ],
+    [
+     120.2,
+     30.0
+    ],
+    [
+     120.2,
+     54.3
+    ]
+   ],
+   "about": "Teams who write the Guildmaster's plans and new rules for the deck.",
+   "status": "proposed"
+  },
+  {
+   "id": "E237",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     163.8,
+     74.9
+    ],
+    [
+     163.8,
+     16.5
+    ],
+    [
+     106.7,
+     16.5
+    ],
+    [
+     106.7,
+     15.0
+    ],
+    [
+     105.2,
+     15.0
+    ],
+    [
+     105.2,
+     13.5
+    ],
+    [
+     166.8,
+     13.5
+    ],
+    [
+     166.8,
+     74.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E238",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     166.8,
+     74.9
+    ],
+    [
+     166.8,
+     194.9
+    ],
+    [
+     163.8,
+     194.9
+    ],
+    [
+     163.8,
+     74.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E239",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     166.8,
+     194.9
+    ],
+    [
+     166.8,
+     314.9
+    ],
+    [
+     163.8,
+     314.9
+    ],
+    [
+     163.8,
+     194.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E240",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     166.8,
+     314.9
+    ],
+    [
+     166.8,
+     434.9
+    ],
+    [
+     163.8,
+     434.9
+    ],
+    [
+     163.8,
+     314.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E241",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     166.8,
+     459.7
+    ],
+    [
+     68.6,
+     459.7
+    ],
+    [
+     68.6,
+     456.7
+    ],
+    [
+     163.8,
+     456.7
+    ],
+    [
+     163.8,
+     434.9
+    ],
+    [
+     166.8,
+     434.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E242",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     459.7
+    ],
+    [
+     13.5,
+     391.8
+    ],
+    [
+     16.5,
+     391.8
+    ],
+    [
+     16.5,
+     456.7
+    ],
+    [
+     68.6,
+     456.7
+    ],
+    [
+     68.6,
+     459.7
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E243",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     13.5,
+     391.8
+    ],
+    [
+     13.5,
+     271.8
+    ],
+    [
+     16.5,
+     271.8
+    ],
+    [
+     16.5,
+     391.8
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E244",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     103.7,
+     250.1
+    ],
+    [
+     103.7,
+     242.0
+    ],
+    [
+     106.7,
+     242.0
+    ],
+    [
+     106.7,
+     253.1
+    ],
+    [
+     16.5,
+     253.1
+    ],
+    [
+     16.5,
+     271.8
+    ],
+    [
+     13.5,
+     271.8
+    ],
+    [
+     13.5,
+     250.1
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E245",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     103.7,
+     242.0
+    ],
+    [
+     103.7,
+     122.0
+    ],
+    [
+     106.7,
+     122.0
+    ],
+    [
+     106.7,
+     242.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E246",
+   "type": "zone",
+   "name": "Corridor",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     103.7,
+     122.0
+    ],
+    [
+     103.7,
+     15.0
+    ],
+    [
+     106.7,
+     15.0
+    ],
+    [
+     106.7,
+     16.5
+    ],
+    [
+     106.7,
+     122.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E247",
+   "type": "room",
+   "name": "Department head's office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     96.9,
+     0.0
+    ],
+    [
+     101.7,
+     0.0
+    ],
+    [
+     101.7,
+     13.6
+    ],
+    [
+     96.9,
+     13.6
+    ]
+   ],
+   "about": "The head of one of the deck's government departments.",
+   "status": "proposed"
+  },
+  {
+   "id": "E248",
+   "type": "room",
+   "name": "Department head's office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     101.7,
+     0.0
+    ],
+    [
+     106.4,
+     0.0
+    ],
+    [
+     106.4,
+     13.5
+    ],
+    [
+     103.7,
+     13.5
+    ],
+    [
+     103.7,
+     13.6
+    ],
+    [
+     101.7,
+     13.6
+    ]
+   ],
+   "about": "The head of one of the deck's government departments.",
+   "status": "proposed"
+  },
+  {
+   "id": "E249",
+   "type": "room",
+   "name": "Meeting room",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     106.4,
+     0.0
+    ],
+    [
+     111.1,
+     0.0
+    ],
+    [
+     111.1,
+     13.5
+    ],
+    [
+     106.4,
+     13.5
+    ]
+   ],
+   "about": "Bookable meeting room for department teams.",
+   "status": "proposed"
+  },
+  {
+   "id": "E250",
+   "type": "room",
+   "name": "Meeting room",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     111.1,
+     0.0
+    ],
+    [
+     115.8,
+     0.0
+    ],
+    [
+     115.8,
+     13.5
+    ],
+    [
+     111.1,
+     13.5
+    ]
+   ],
+   "about": "Bookable meeting room for department teams.",
+   "status": "proposed"
+  },
+  {
+   "id": "E251",
+   "type": "room",
+   "name": "Meeting room",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     115.8,
+     0.0
+    ],
+    [
+     120.6,
+     0.0
+    ],
+    [
+     120.6,
+     13.5
+    ],
+    [
+     115.8,
+     13.5
+    ]
+   ],
+   "about": "Bookable meeting room for department teams.",
+   "status": "proposed"
+  },
+  {
+   "id": "E252",
+   "type": "room",
+   "name": "Meeting room",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     120.6,
+     0.0
+    ],
+    [
+     125.3,
+     0.0
+    ],
+    [
+     125.3,
+     13.5
+    ],
+    [
+     120.6,
+     13.5
+    ]
+   ],
+   "about": "Bookable meeting room for department teams.",
+   "status": "proposed"
+  },
+  {
+   "id": "E253",
+   "type": "room",
+   "name": "Records room",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     125.3,
+     0.0
+    ],
+    [
+     130.0,
+     0.0
+    ],
+    [
+     130.0,
+     13.5
+    ],
+    [
+     125.3,
+     13.5
+    ]
+   ],
+   "about": "Working files for the departments on this floor.",
+   "status": "proposed"
+  },
+  {
+   "id": "E254",
+   "type": "room",
+   "name": "Tea point",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     130.0,
+     0.0
+    ],
+    [
+     134.7,
+     0.0
+    ],
+    [
+     134.7,
+     13.5
+    ],
+    [
+     130.0,
+     13.5
+    ]
+   ],
+   "about": "A small kitchen with a sink, fridge and drinks machine for staff on this floor.",
+   "status": "proposed"
+  },
+  {
+   "id": "E255",
+   "type": "room",
+   "name": "Comms room",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     134.7,
+     0.0
+    ],
+    [
+     139.5,
+     0.0
+    ],
+    [
+     139.5,
+     13.5
+    ],
+    [
+     134.7,
+     13.5
+    ]
+   ],
+   "about": "Network switches and the building's data and radio links.",
+   "status": "proposed"
+  },
+  {
+   "id": "E256",
+   "type": "room",
+   "name": "Staff toilets and showers",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     139.5,
+     0.0
+    ],
+    [
+     144.7,
+     0.0
+    ],
+    [
+     144.7,
+     13.5
+    ],
+    [
+     139.5,
+     13.5
+    ]
+   ],
+   "about": "Toilets, showers and changing space for the staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E257",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     180.3,
+     0.0
+    ],
+    [
+     180.3,
+     44.5
+    ],
+    [
+     166.8,
+     44.5
+    ],
+    [
+     166.8,
+     13.5
+    ],
+    [
+     144.7,
+     13.5
+    ],
+    [
+     144.7,
+     0.0
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E258",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     180.3,
+     44.5
+    ],
+    [
+     180.3,
+     111.2
+    ],
+    [
+     166.8,
+     111.2
+    ],
+    [
+     166.8,
+     44.5
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E259",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     180.3,
+     111.2
+    ],
+    [
+     180.3,
+     177.9
+    ],
+    [
+     166.8,
+     177.9
+    ],
+    [
+     166.8,
+     111.2
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E260",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     180.3,
+     177.9
+    ],
+    [
+     180.3,
+     244.5
+    ],
+    [
+     166.8,
+     244.5
+    ],
+    [
+     166.8,
+     177.9
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E261",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     180.3,
+     244.5
+    ],
+    [
+     180.3,
+     311.2
+    ],
+    [
+     166.8,
+     311.2
+    ],
+    [
+     166.8,
+     244.5
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E262",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     180.3,
+     311.2
+    ],
+    [
+     180.3,
+     377.9
+    ],
+    [
+     166.8,
+     377.9
+    ],
+    [
+     166.8,
+     311.2
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E263",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     180.3,
+     377.9
+    ],
+    [
+     180.3,
+     444.5
+    ],
+    [
+     166.8,
+     444.5
+    ],
+    [
+     166.8,
+     377.9
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E264",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     180.3,
+     473.2
+    ],
+    [
+     128.8,
+     473.2
+    ],
+    [
+     128.8,
+     459.7
+    ],
+    [
+     166.8,
+     459.7
+    ],
+    [
+     166.8,
+     444.5
+    ],
+    [
+     180.3,
+     444.5
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E265",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     128.8,
+     473.2
+    ],
+    [
+     62.1,
+     473.2
+    ],
+    [
+     62.1,
+     459.7
+    ],
+    [
+     128.8,
+     459.7
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E266",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     473.2
+    ],
+    [
+     0.0,
+     455.2
+    ],
+    [
+     13.5,
+     455.2
+    ],
+    [
+     13.5,
+     459.7
+    ],
+    [
+     62.1,
+     459.7
+    ],
+    [
+     62.1,
+     473.2
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E267",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     455.2
+    ],
+    [
+     0.0,
+     388.5
+    ],
+    [
+     13.5,
+     388.5
+    ],
+    [
+     13.5,
+     455.2
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E268",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     388.5
+    ],
+    [
+     0.0,
+     321.8
+    ],
+    [
+     13.5,
+     321.8
+    ],
+    [
+     13.5,
+     388.5
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E269",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     321.8
+    ],
+    [
+     0.0,
+     255.2
+    ],
+    [
+     13.5,
+     255.2
+    ],
+    [
+     13.5,
+     321.8
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E270",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     0.0,
+     236.6
+    ],
+    [
+     61.6,
+     236.6
+    ],
+    [
+     61.6,
+     250.1
+    ],
+    [
+     13.5,
+     250.1
+    ],
+    [
+     13.5,
+     255.2
+    ],
+    [
+     0.0,
+     255.2
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E271",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     90.2,
+     236.6
+    ],
+    [
+     90.2,
+     212.0
+    ],
+    [
+     103.7,
+     212.0
+    ],
+    [
+     103.7,
+     250.1
+    ],
+    [
+     61.6,
+     250.1
+    ],
+    [
+     61.6,
+     236.6
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E272",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     90.2,
+     212.0
+    ],
+    [
+     90.2,
+     145.4
+    ],
+    [
+     103.7,
+     145.4
+    ],
+    [
+     103.7,
+     212.0
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E273",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     90.2,
+     145.4
+    ],
+    [
+     90.2,
+     78.7
+    ],
+    [
+     103.7,
+     78.7
+    ],
+    [
+     103.7,
+     145.4
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E274",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     90.2,
+     78.7
+    ],
+    [
+     90.2,
+     6.8
+    ],
+    [
+     96.9,
+     6.8
+    ],
+    [
+     96.9,
+     13.6
+    ],
+    [
+     101.7,
+     13.6
+    ],
+    [
+     103.7,
+     13.6
+    ],
+    [
+     103.7,
+     78.7
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E275",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     144.5,
+     16.5
+    ],
+    [
+     144.5,
+     30.0
+    ],
+    [
+     120.2,
+     30.0
+    ],
+    [
+     120.2,
+     23.2
+    ],
+    [
+     113.4,
+     23.2
+    ],
+    [
+     113.4,
+     16.5
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E276",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     152.5,
+     30.1
+    ],
+    [
+     152.5,
+     23.2
+    ],
+    [
+     152.5,
+     16.5
+    ],
+    [
+     163.8,
+     16.5
+    ],
+    [
+     163.8,
+     80.7
+    ],
+    [
+     150.3,
+     80.7
+    ],
+    [
+     150.3,
+     30.1
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E277",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     163.8,
+     88.7
+    ],
+    [
+     163.8,
+     150.8
+    ],
+    [
+     150.3,
+     150.8
+    ],
+    [
+     150.3,
+     88.7
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E278",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     163.8,
+     158.8
+    ],
+    [
+     163.8,
+     220.9
+    ],
+    [
+     150.3,
+     220.9
+    ],
+    [
+     150.3,
+     158.8
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E279",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     163.8,
+     228.9
+    ],
+    [
+     163.8,
+     290.9
+    ],
+    [
+     150.3,
+     290.9
+    ],
+    [
+     150.3,
+     228.9
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E280",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     163.8,
+     298.9
+    ],
+    [
+     163.8,
+     361.0
+    ],
+    [
+     150.3,
+     361.0
+    ],
+    [
+     150.3,
+     298.9
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E281",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     163.8,
+     369.0
+    ],
+    [
+     163.8,
+     431.1
+    ],
+    [
+     150.3,
+     431.1
+    ],
+    [
+     150.3,
+     369.0
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E282",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     163.8,
+     456.7
+    ],
+    [
+     105.9,
+     456.7
+    ],
+    [
+     105.9,
+     443.2
+    ],
+    [
+     150.3,
+     443.2
+    ],
+    [
+     150.3,
+     439.1
+    ],
+    [
+     163.8,
+     439.1
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E283",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     97.9,
+     456.7
+    ],
+    [
+     35.8,
+     456.7
+    ],
+    [
+     35.8,
+     443.2
+    ],
+    [
+     97.9,
+     443.2
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E284",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     27.8,
+     443.2
+    ],
+    [
+     27.8,
+     450.0
+    ],
+    [
+     27.8,
+     456.7
+    ],
+    [
+     16.5,
+     456.7
+    ],
+    [
+     16.5,
+     392.5
+    ],
+    [
+     30.0,
+     392.5
+    ],
+    [
+     30.0,
+     443.2
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E285",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     16.5,
+     384.5
+    ],
+    [
+     16.5,
+     322.4
+    ],
+    [
+     30.0,
+     322.4
+    ],
+    [
+     30.0,
+     384.5
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E286",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     16.5,
+     253.1
+    ],
+    [
+     30.8,
+     253.1
+    ],
+    [
+     30.8,
+     266.6
+    ],
+    [
+     30.0,
+     266.6
+    ],
+    [
+     30.0,
+     314.4
+    ],
+    [
+     16.5,
+     314.4
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E287",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     38.8,
+     253.1
+    ],
+    [
+     100.8,
+     253.1
+    ],
+    [
+     100.8,
+     266.6
+    ],
+    [
+     38.8,
+     266.6
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E288",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     120.2,
+     266.6
+    ],
+    [
+     108.8,
+     266.6
+    ],
+    [
+     108.8,
+     259.9
+    ],
+    [
+     108.8,
+     253.1
+    ],
+    [
+     106.7,
+     253.1
+    ],
+    [
+     106.7,
+     202.4
+    ],
+    [
+     120.2,
+     202.4
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E289",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     106.7,
+     194.4
+    ],
+    [
+     106.7,
+     132.3
+    ],
+    [
+     120.2,
+     132.3
+    ],
+    [
+     120.2,
+     194.4
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E290",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     106.7,
+     124.3
+    ],
+    [
+     106.7,
+     62.3
+    ],
+    [
+     120.2,
+     62.3
+    ],
+    [
+     120.2,
+     124.3
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E291",
+   "type": "room",
+   "name": "Open-plan office",
+   "levels": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "outline_m": [
+    [
+     106.7,
+     54.3
+    ],
+    [
+     106.7,
+     23.2
+    ],
+    [
+     120.2,
+     23.2
+    ],
+    [
+     120.2,
+     30.0
+    ],
+    [
+     120.2,
+     54.3
+    ]
+   ],
+   "about": "Desks for civil servants running Machina's transport, housing, budget and district services.",
+   "status": "proposed"
+  },
+  {
+   "id": "E292",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L6",
+   "outline_m": [
+    [
+     163.8,
+     74.9
+    ],
+    [
+     163.8,
+     16.5
+    ],
+    [
+     106.7,
+     16.5
+    ],
+    [
+     106.7,
+     15.0
+    ],
+    [
+     105.2,
+     15.0
+    ],
+    [
+     105.2,
+     13.5
+    ],
+    [
+     166.8,
+     13.5
+    ],
+    [
+     166.8,
+     74.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E293",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L6",
+   "outline_m": [
+    [
+     166.8,
+     74.9
+    ],
+    [
+     166.8,
+     194.9
+    ],
+    [
+     163.8,
+     194.9
+    ],
+    [
+     163.8,
+     74.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E294",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L6",
+   "outline_m": [
+    [
+     166.8,
+     194.9
+    ],
+    [
+     166.8,
+     314.9
+    ],
+    [
+     163.8,
+     314.9
+    ],
+    [
+     163.8,
+     194.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E295",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L6",
+   "outline_m": [
+    [
+     166.8,
+     314.9
+    ],
+    [
+     166.8,
+     434.9
+    ],
+    [
+     163.8,
+     434.9
+    ],
+    [
+     163.8,
+     314.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E296",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L6",
+   "outline_m": [
+    [
+     166.8,
+     459.7
+    ],
+    [
+     68.6,
+     459.7
+    ],
+    [
+     68.6,
+     456.7
+    ],
+    [
+     163.8,
+     456.7
+    ],
+    [
+     163.8,
+     434.9
+    ],
+    [
+     166.8,
+     434.9
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E297",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L6",
+   "outline_m": [
+    [
+     13.5,
+     459.7
+    ],
+    [
+     13.5,
+     391.8
+    ],
+    [
+     16.5,
+     391.8
+    ],
+    [
+     16.5,
+     456.7
+    ],
+    [
+     68.6,
+     456.7
+    ],
+    [
+     68.6,
+     459.7
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E298",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L6",
+   "outline_m": [
+    [
+     13.5,
+     391.8
+    ],
+    [
+     13.5,
+     271.8
+    ],
+    [
+     16.5,
+     271.8
+    ],
+    [
+     16.5,
+     391.8
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E299",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L6",
+   "outline_m": [
+    [
+     103.7,
+     250.1
+    ],
+    [
+     103.7,
+     242.0
+    ],
+    [
+     106.7,
+     242.0
+    ],
+    [
+     106.7,
+     253.1
+    ],
+    [
+     16.5,
+     253.1
+    ],
+    [
+     16.5,
+     271.8
+    ],
+    [
+     13.5,
+     271.8
+    ],
+    [
+     13.5,
+     250.1
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E300",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L6",
+   "outline_m": [
+    [
+     103.7,
+     242.0
+    ],
+    [
+     103.7,
+     122.0
+    ],
+    [
+     106.7,
+     122.0
+    ],
+    [
+     106.7,
+     242.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E301",
+   "type": "zone",
+   "name": "Corridor",
+   "level": "L6",
+   "outline_m": [
+    [
+     103.7,
+     122.0
+    ],
+    [
+     103.7,
+     15.0
+    ],
+    [
+     106.7,
+     15.0
+    ],
+    [
+     106.7,
+     16.5
+    ],
+    [
+     106.7,
+     122.0
+    ]
+   ],
+   "about": "The corridor linking the rooms on this floor to the stairs and lifts.",
+   "status": "proposed"
+  },
+  {
+   "id": "E302",
+   "type": "room",
+   "name": "Roof terrace",
+   "level": "L6",
+   "outline_m": [
+    [
+     96.9,
+     0.0
+    ],
+    [
+     126.6,
+     0.0
+    ],
+    [
+     126.6,
+     13.5
+    ],
+    [
+     103.7,
+     13.5
+    ],
+    [
+     103.7,
+     13.6
+    ],
+    [
+     96.9,
+     13.6
+    ]
+   ],
+   "about": "A planted terrace for staff and receptions, looking out over the Core Plaza.",
+   "status": "proposed"
+  },
+  {
+   "id": "E303",
+   "type": "room",
+   "name": "Staff restaurant",
+   "level": "L6",
+   "outline_m": [
+    [
+     126.6,
+     0.0
+    ],
+    [
+     148.8,
+     0.0
+    ],
+    [
+     148.8,
+     13.5
+    ],
+    [
+     126.6,
+     13.5
+    ]
+   ],
+   "about": "Restaurant for the hall's staff.",
+   "status": "proposed"
+  },
+  {
+   "id": "E304",
+   "type": "room",
+   "name": "Staff kitchen",
+   "level": "L6",
+   "outline_m": [
+    [
+     148.8,
+     0.0
+    ],
+    [
+     157.7,
+     0.0
+    ],
+    [
+     157.7,
+     13.5
+    ],
+    [
+     148.8,
+     13.5
+    ]
+   ],
+   "about": "Kitchen for the staff restaurant and official receptions.",
+   "status": "proposed"
+  },
+  {
+   "id": "E305",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     157.7,
+     0.0
+    ],
+    [
+     166.6,
+     0.0
+    ],
+    [
+     166.6,
+     13.5
+    ],
+    [
+     157.7,
+     13.5
+    ]
+   ],
+   "about": "Air handling units, pumps and electrical boards that keep this floor running.",
+   "status": "proposed"
+  },
+  {
+   "id": "E306",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     180.3,
+     0.0
+    ],
+    [
+     180.3,
+     35.3
+    ],
+    [
+     166.8,
+     35.3
+    ],
+    [
+     166.8,
+     13.5
+    ],
+    [
+     166.6,
+     13.5
+    ],
+    [
+     166.6,
+     0.0
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E307",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     180.3,
+     35.3
+    ],
+    [
+     180.3,
+     70.9
+    ],
+    [
+     166.8,
+     70.9
+    ],
+    [
+     166.8,
+     35.3
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E308",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     180.3,
+     70.9
+    ],
+    [
+     180.3,
+     106.4
+    ],
+    [
+     166.8,
+     106.4
+    ],
+    [
+     166.8,
+     70.9
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E309",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     180.3,
+     106.4
+    ],
+    [
+     180.3,
+     142.0
+    ],
+    [
+     166.8,
+     142.0
+    ],
+    [
+     166.8,
+     106.4
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E310",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     180.3,
+     142.0
+    ],
+    [
+     180.3,
+     177.6
+    ],
+    [
+     166.8,
+     177.6
+    ],
+    [
+     166.8,
+     142.0
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E311",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     180.3,
+     177.6
+    ],
+    [
+     180.3,
+     213.1
+    ],
+    [
+     166.8,
+     213.1
+    ],
+    [
+     166.8,
+     177.6
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E312",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     180.3,
+     213.1
+    ],
+    [
+     180.3,
+     248.7
+    ],
+    [
+     166.8,
+     248.7
+    ],
+    [
+     166.8,
+     213.1
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E313",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     180.3,
+     248.7
+    ],
+    [
+     180.3,
+     284.2
+    ],
+    [
+     166.8,
+     284.2
+    ],
+    [
+     166.8,
+     248.7
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E314",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     180.3,
+     284.2
+    ],
+    [
+     180.3,
+     319.8
+    ],
+    [
+     166.8,
+     319.8
+    ],
+    [
+     166.8,
+     284.2
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E315",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     180.3,
+     319.8
+    ],
+    [
+     180.3,
+     355.3
+    ],
+    [
+     166.8,
+     355.3
+    ],
+    [
+     166.8,
+     319.8
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E316",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     180.3,
+     355.3
+    ],
+    [
+     180.3,
+     390.9
+    ],
+    [
+     166.8,
+     390.9
+    ],
+    [
+     166.8,
+     355.3
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E317",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     180.3,
+     390.9
+    ],
+    [
+     180.3,
+     426.4
+    ],
+    [
+     166.8,
+     426.4
+    ],
+    [
+     166.8,
+     390.9
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E318",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     180.3,
+     426.4
+    ],
+    [
+     180.3,
+     462.0
+    ],
+    [
+     166.7,
+     462.0
+    ],
+    [
+     166.7,
+     459.7
+    ],
+    [
+     166.8,
+     459.7
+    ],
+    [
+     166.8,
+     426.4
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E319",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     166.7,
+     462.0
+    ],
+    [
+     173.5,
+     462.0
+    ],
+    [
+     180.3,
+     462.0
+    ],
+    [
+     180.3,
+     473.2
+    ],
+    [
+     142.4,
+     473.2
+    ],
+    [
+     142.4,
+     459.7
+    ],
+    [
+     166.7,
+     459.7
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E320",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     142.4,
+     473.2
+    ],
+    [
+     106.9,
+     473.2
+    ],
+    [
+     106.9,
+     459.7
+    ],
+    [
+     142.4,
+     459.7
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E321",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     106.9,
+     473.2
+    ],
+    [
+     71.3,
+     473.2
+    ],
+    [
+     71.3,
+     459.7
+    ],
+    [
+     106.9,
+     459.7
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E322",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     71.3,
+     473.2
+    ],
+    [
+     35.8,
+     473.2
+    ],
+    [
+     35.8,
+     459.7
+    ],
+    [
+     71.3,
+     459.7
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E323",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     35.8,
+     473.2
+    ],
+    [
+     0.0,
+     473.2
+    ],
+    [
+     0.0,
+     459.9
+    ],
+    [
+     6.7,
+     459.9
+    ],
+    [
+     13.5,
+     459.9
+    ],
+    [
+     13.5,
+     459.7
+    ],
+    [
+     35.8,
+     459.7
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E324",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     0.0,
+     459.9
+    ],
+    [
+     0.0,
+     424.4
+    ],
+    [
+     13.5,
+     424.4
+    ],
+    [
+     13.5,
+     459.7
+    ],
+    [
+     13.5,
+     459.9
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E325",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     0.0,
+     424.4
+    ],
+    [
+     0.0,
+     388.8
+    ],
+    [
+     13.5,
+     388.8
+    ],
+    [
+     13.5,
+     424.4
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E326",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     0.0,
+     388.8
+    ],
+    [
+     0.0,
+     353.3
+    ],
+    [
+     13.5,
+     353.3
+    ],
+    [
+     13.5,
+     388.8
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E327",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     0.0,
+     353.3
+    ],
+    [
+     0.0,
+     317.7
+    ],
+    [
+     13.5,
+     317.7
+    ],
+    [
+     13.5,
+     353.3
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E328",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     0.0,
+     317.7
+    ],
+    [
+     0.0,
+     282.1
+    ],
+    [
+     13.5,
+     282.1
+    ],
+    [
+     13.5,
+     317.7
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E329",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     0.0,
+     282.1
+    ],
+    [
+     0.0,
+     246.6
+    ],
+    [
+     13.5,
+     246.6
+    ],
+    [
+     13.5,
+     250.1
+    ],
+    [
+     13.5,
+     282.1
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E330",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     13.5,
+     246.6
+    ],
+    [
+     6.9,
+     246.6
+    ],
+    [
+     0.0,
+     246.6
+    ],
+    [
+     0.0,
+     236.6
+    ],
+    [
+     39.1,
+     236.6
+    ],
+    [
+     39.1,
+     250.1
+    ],
+    [
+     13.5,
+     250.1
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E331",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     39.1,
+     236.6
+    ],
+    [
+     74.6,
+     236.6
+    ],
+    [
+     74.6,
+     250.1
+    ],
+    [
+     39.1,
+     250.1
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E332",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     90.2,
+     236.6
+    ],
+    [
+     90.2,
+     230.1
+    ],
+    [
+     103.7,
+     230.1
+    ],
+    [
+     103.7,
+     250.1
+    ],
+    [
+     74.6,
+     250.1
+    ],
+    [
+     74.6,
+     236.6
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E333",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     90.2,
+     230.1
+    ],
+    [
+     90.2,
+     194.6
+    ],
+    [
+     103.7,
+     194.6
+    ],
+    [
+     103.7,
+     230.1
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E334",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     90.2,
+     194.6
+    ],
+    [
+     90.2,
+     159.0
+    ],
+    [
+     103.7,
+     159.0
+    ],
+    [
+     103.7,
+     194.6
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E335",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     90.2,
+     159.0
+    ],
+    [
+     90.2,
+     123.5
+    ],
+    [
+     103.7,
+     123.5
+    ],
+    [
+     103.7,
+     159.0
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E336",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     90.2,
+     123.5
+    ],
+    [
+     90.2,
+     87.9
+    ],
+    [
+     103.7,
+     87.9
+    ],
+    [
+     103.7,
+     123.5
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E337",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     90.2,
+     87.9
+    ],
+    [
+     90.2,
+     52.3
+    ],
+    [
+     103.7,
+     52.3
+    ],
+    [
+     103.7,
+     87.9
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E338",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     90.2,
+     52.3
+    ],
+    [
+     90.2,
+     6.8
+    ],
+    [
+     96.9,
+     6.8
+    ],
+    [
+     96.9,
+     13.6
+    ],
+    [
+     103.7,
+     13.6
+    ],
+    [
+     103.7,
+     52.3
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E339",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     144.5,
+     16.5
+    ],
+    [
+     144.5,
+     30.0
+    ],
+    [
+     120.2,
+     30.0
+    ],
+    [
+     120.2,
+     23.2
+    ],
+    [
+     113.4,
+     23.2
+    ],
+    [
+     113.4,
+     16.5
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E340",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     152.5,
+     30.1
+    ],
+    [
+     152.5,
+     23.2
+    ],
+    [
+     152.5,
+     16.5
+    ],
+    [
+     163.8,
+     16.5
+    ],
+    [
+     163.8,
+     54.2
+    ],
+    [
+     150.3,
+     54.2
+    ],
+    [
+     150.3,
+     30.1
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E341",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     163.8,
+     54.2
+    ],
+    [
+     163.8,
+     80.7
+    ],
+    [
+     150.3,
+     80.7
+    ],
+    [
+     150.3,
+     54.2
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E342",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     163.8,
+     88.7
+    ],
+    [
+     163.8,
+     124.3
+    ],
+    [
+     150.3,
+     124.3
+    ],
+    [
+     150.3,
+     88.7
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E343",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     163.8,
+     124.3
+    ],
+    [
+     163.8,
+     150.8
+    ],
+    [
+     150.3,
+     150.8
+    ],
+    [
+     150.3,
+     124.3
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E344",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     163.8,
+     158.8
+    ],
+    [
+     163.8,
+     194.4
+    ],
+    [
+     150.3,
+     194.4
+    ],
+    [
+     150.3,
+     158.8
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E345",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     163.8,
+     194.4
+    ],
+    [
+     163.8,
+     220.9
+    ],
+    [
+     150.3,
+     220.9
+    ],
+    [
+     150.3,
+     194.4
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E346",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     163.8,
+     228.9
+    ],
+    [
+     163.8,
+     264.4
+    ],
+    [
+     150.3,
+     264.4
+    ],
+    [
+     150.3,
+     228.9
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E347",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     163.8,
+     264.4
+    ],
+    [
+     163.8,
+     290.9
+    ],
+    [
+     150.3,
+     290.9
+    ],
+    [
+     150.3,
+     264.4
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E348",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     163.8,
+     298.9
+    ],
+    [
+     163.8,
+     334.5
+    ],
+    [
+     150.3,
+     334.5
+    ],
+    [
+     150.3,
+     298.9
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E349",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     163.8,
+     334.5
+    ],
+    [
+     163.8,
+     361.0
+    ],
+    [
+     150.3,
+     361.0
+    ],
+    [
+     150.3,
+     334.5
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E350",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     163.8,
+     369.0
+    ],
+    [
+     163.8,
+     404.5
+    ],
+    [
+     150.3,
+     404.5
+    ],
+    [
+     150.3,
+     369.0
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E351",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     163.8,
+     404.5
+    ],
+    [
+     163.8,
+     431.1
+    ],
+    [
+     150.3,
+     431.1
+    ],
+    [
+     150.3,
+     404.5
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E352",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     163.8,
+     456.7
+    ],
+    [
+     132.4,
+     456.7
+    ],
+    [
+     132.4,
+     443.2
+    ],
+    [
+     150.3,
+     443.2
+    ],
+    [
+     150.3,
+     439.1
+    ],
+    [
+     163.8,
+     439.1
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E353",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     132.4,
+     456.7
+    ],
+    [
+     105.9,
+     456.7
+    ],
+    [
+     105.9,
+     443.2
+    ],
+    [
+     132.4,
+     443.2
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E354",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     97.9,
+     456.7
+    ],
+    [
+     62.3,
+     456.7
+    ],
+    [
+     62.3,
+     443.2
+    ],
+    [
+     97.9,
+     443.2
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E355",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     62.3,
+     456.7
+    ],
+    [
+     35.8,
+     456.7
+    ],
+    [
+     35.8,
+     443.2
+    ],
+    [
+     62.3,
+     443.2
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E356",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     27.8,
+     443.2
+    ],
+    [
+     27.8,
+     450.0
+    ],
+    [
+     27.8,
+     456.7
+    ],
+    [
+     16.5,
+     456.7
+    ],
+    [
+     16.5,
+     419.0
+    ],
+    [
+     30.0,
+     419.0
+    ],
+    [
+     30.0,
+     443.2
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E357",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     16.5,
+     419.0
+    ],
+    [
+     16.5,
+     392.5
+    ],
+    [
+     30.0,
+     392.5
+    ],
+    [
+     30.0,
+     419.0
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E358",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     16.5,
+     384.5
+    ],
+    [
+     16.5,
+     348.9
+    ],
+    [
+     30.0,
+     348.9
+    ],
+    [
+     30.0,
+     384.5
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E359",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     16.5,
+     348.9
+    ],
+    [
+     16.5,
+     322.4
+    ],
+    [
+     30.0,
+     322.4
+    ],
+    [
+     30.0,
+     348.9
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E360",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     16.5,
+     314.4
+    ],
+    [
+     16.5,
+     278.8
+    ],
+    [
+     30.0,
+     278.8
+    ],
+    [
+     30.0,
+     314.4
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E361",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     16.5,
+     253.1
+    ],
+    [
+     30.8,
+     253.1
+    ],
+    [
+     30.8,
+     266.6
+    ],
+    [
+     30.0,
+     266.6
+    ],
+    [
+     30.0,
+     278.8
+    ],
+    [
+     16.5,
+     278.8
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E362",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     38.8,
+     253.1
+    ],
+    [
+     74.3,
+     253.1
+    ],
+    [
+     74.3,
+     266.6
+    ],
+    [
+     38.8,
+     266.6
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E363",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     74.3,
+     253.1
+    ],
+    [
+     100.8,
+     253.1
+    ],
+    [
+     100.8,
+     266.6
+    ],
+    [
+     74.3,
+     266.6
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E364",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     120.2,
+     266.6
+    ],
+    [
+     108.8,
+     266.6
+    ],
+    [
+     108.8,
+     259.9
+    ],
+    [
+     108.8,
+     253.1
+    ],
+    [
+     106.7,
+     253.1
+    ],
+    [
+     106.7,
+     228.9
+    ],
+    [
+     120.2,
+     228.9
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E365",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     106.7,
+     228.9
+    ],
+    [
+     106.7,
+     202.4
+    ],
+    [
+     120.2,
+     202.4
+    ],
+    [
+     120.2,
+     228.9
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E366",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     106.7,
+     194.4
+    ],
+    [
+     106.7,
+     158.9
+    ],
+    [
+     120.2,
+     158.9
+    ],
+    [
+     120.2,
+     194.4
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E367",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     106.7,
+     158.9
+    ],
+    [
+     106.7,
+     132.3
+    ],
+    [
+     120.2,
+     132.3
+    ],
+    [
+     120.2,
+     158.9
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E368",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     106.7,
+     124.3
+    ],
+    [
+     106.7,
+     88.8
+    ],
+    [
+     120.2,
+     88.8
+    ],
+    [
+     120.2,
+     124.3
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E369",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     106.7,
+     88.8
+    ],
+    [
+     106.7,
+     62.3
+    ],
+    [
+     120.2,
+     62.3
+    ],
+    [
+     120.2,
+     88.8
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  },
+  {
+   "id": "E370",
+   "type": "room",
+   "name": "Plant room",
+   "level": "L6",
+   "outline_m": [
+    [
+     106.7,
+     54.3
+    ],
+    [
+     106.7,
+     23.2
+    ],
+    [
+     120.2,
+     23.2
+    ],
+    [
+     120.2,
+     30.0
+    ],
+    [
+     120.2,
+     54.3
+    ]
+   ],
+   "about": "Air handling and lift machinery for the hall.",
+   "status": "proposed"
+  }
+ ],
+ "updated": "2026-11-29"
+}
