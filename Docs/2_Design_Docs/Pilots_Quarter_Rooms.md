@@ -2,7 +2,7 @@
 
 Deck 5 · Pilots' Quarter. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**209 buildings, 224,241 rooms.**
+**211 buildings, 224,247 rooms.**
 
 This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
 
@@ -5062,6 +5062,28 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 |---|---|---|---|
 | Garden court home, upper floor | 804 | 1,730 sq ft (160 m²) each | The upper floor of one home: bedrooms and a bathroom. |
 
+### P4-40 · Neighbourhood Park 6
+
+**What it is for:** A local park in the Port Homes with a playground and lawn for the families living nearby.
+
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
+
+**Look:** A neighbourhood park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Kiosk | 1 | 1,030 sq ft (96 m²) | Sells drinks, ice cream and snacks. |
+| Toilets | 1 | 1,030 sq ft (96 m²) | Public toilets for garden visitors. |
+| Gardeners' store | 1 | 1,030 sq ft (96 m²) | Tools and mowers for the garden crew. |
+| Lawn (open air) | 1 | 53,540 sq ft (4,974 m²) | Open grass for sitting, picnics and games. |
+| Playground (open air) | 1 | 17,790 sq ft (1,653 m²) | A playground for local children. |
+| Paths and benches (open air) | 1 | 17,890 sq ft (1,662 m²) | Paved paths with benches and lamps that lead through the neighbourhood park. |
+| Tree grove (open air) | 1 | 35,700 sq ft (3,316 m²) | Shady trees with benches underneath. |
+
 ## P5 · Quarter Station
 
 Pilots' Quarter Keelway station (F65), deck teleport hall, Keelway depot
@@ -6787,3 +6809,24 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
 | Terraced house, upper floor | 342 | 1,820 sq ft (169 m²) each | The upper floor of one home: bedrooms and a bathroom. |
+
+### P6-38 · Neighbourhood Park 7
+
+**What it is for:** A local park in the Starboard Homes with a playground and lawn for the families living nearby.
+
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
+
+**Look:** A neighbourhood park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Kiosk | 1 | 1,030 sq ft (96 m²) | Sells drinks, ice cream and snacks. |
+| Toilets | 1 | 1,030 sq ft (96 m²) | Public toilets for garden visitors. |
+| Gardeners' store | 1 | 1,030 sq ft (96 m²) | Tools and mowers for the garden crew. |
+| Lawn (open air) | 1 | 74,990 sq ft (6,967 m²) | Open grass for sitting, picnics and games. |
+| Paths and benches (open air) | 1 | 25,010 sq ft (2,323 m²) | Paved paths with benches and lamps that lead through the neighbourhood park. |
+| Playground (open air) | 1 | 24,960 sq ft (2,319 m²) | A playground for local children. |

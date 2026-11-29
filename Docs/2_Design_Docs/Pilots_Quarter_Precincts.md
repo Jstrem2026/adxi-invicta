@@ -212,6 +212,7 @@ Streets: Port Homes Road, 98 ft (30 m); F65 Street, 98 ft (30 m).
 | Terrace Row 5 | 2,310 × 2,215 ft (704 × 675 m) | **Canon** · row houses · shape: courtyard | D5F6P4B12A3 |
 | Apartment Block 6 | 2,195 × 2,215 ft (669 × 675 m) | **Canon** · flats for pilots' and crews' families · shape: L-shape | D5F6P4B13A3 |
 | Garden Court 6 | 1,985 × 1,444 ft (605 × 440 m) | **Canon** · homes round a shared garden · shape: courtyard | D5F6P4B14A3 |
+| Neighbourhood Park 6 | 466 × 522 ft (142 × 159 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · playground and lawn (fills empty D5-F64-B, Jordan, 29 Nov 2026) |  |
 
 ## P5 · Quarter Station — F63 to F67, lanes L–N
 
@@ -285,6 +286,7 @@ Streets: Starboard Homes Road, 98 ft (30 m); F65 Street, 98 ft (30 m).
 | Garden Court 5 | 2,280 × 2,215 ft (695 × 675 m) | **Canon** · homes round a shared garden · shape: courtyard | D5F6P6B12A3 |
 | Neighbourhood Park 5 | 1,283 × 1,444 ft (391 × 440 m) | **Canon** · playground and lawn · shape: rounded corners | D5F6P6B13A3 |
 | Terrace Row 5 | 1,227 × 1,234 ft (374 × 376 m) | **Canon** · row houses · shape: courtyard | D5F6P6B14A2 |
+| Neighbourhood Park 7 | 466 × 522 ft (142 × 159 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · playground and lawn (fills empty D5-F64-W, Jordan, 29 Nov 2026) |  |
 
 <!-- purposes:start -->
 ## What each building is for
@@ -456,6 +458,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P4-37 Terrace Row 5**: A row of terraced houses in the Port Homes for pilots' and crews' families.
 - **P4-38 Apartment Block 6**: A block of flats in the Port Homes for the families of pilots and crews.
 - **P4-39 Garden Court 6**: Homes built around a shared garden in the Port Homes, where neighbours share a green court.
+- **P4-40 Neighbourhood Park 6**: A local park in the Port Homes with a playground and lawn for the families living nearby.
 
 ### P5 Quarter Station
 
@@ -517,5 +520,6 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P6-35 Garden Court 5**: Homes built around a shared garden in the Starboard Homes, where neighbours share a green court.
 - **P6-36 Neighbourhood Park 5**: A local park in the Starboard Homes with a playground and lawn for the families living nearby.
 - **P6-37 Terrace Row 5**: A row of terraced houses in the Starboard Homes for pilots' and crews' families.
+- **P6-38 Neighbourhood Park 7**: A local park in the Starboard Homes with a playground and lawn for the families living nearby.
 
 <!-- purposes:end -->

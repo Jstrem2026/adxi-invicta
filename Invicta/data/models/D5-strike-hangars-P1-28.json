@@ -1,0 +1,154 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-strike-hangars-P1-28",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  191.6,
+  80.8
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. Canon (Jordan, 29 Nov 2026).",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground",
+   "z_m": 0.0,
+   "height_m": 4.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Tug parking",
+   "level": "L1",
+   "outline_m": [
+    [
+     102.4,
+     43.2
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     102.4,
+     0.0
+    ]
+   ],
+   "about": "Tugs that tow craft.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Yard hut",
+   "level": "L1",
+   "outline_m": [
+    [
+     89.3,
+     8.4
+    ],
+    [
+     89.3,
+     0.4
+    ],
+    [
+     101.3,
+     0.4
+    ],
+    [
+     101.3,
+     8.4
+    ]
+   ],
+   "about": "The yard marshal's hut.",
+   "status": "canon"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Charging lanes",
+   "level": "L1",
+   "outline_m": [
+    [
+     125.4,
+     52.9
+    ],
+    [
+     102.4,
+     43.2
+    ],
+    [
+     102.4,
+     0.0
+    ],
+    [
+     125.4,
+     0.0
+    ]
+   ],
+   "about": "Charging points.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Pod parking",
+   "level": "L1",
+   "outline_m": [
+    [
+     177.4,
+     74.8
+    ],
+    [
+     125.4,
+     52.9
+    ],
+    [
+     125.4,
+     0.0
+    ],
+    [
+     177.4,
+     0.0
+    ]
+   ],
+   "about": "Crew pods parked in rows.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Access lane",
+   "level": "L1",
+   "outline_m": [
+    [
+     191.6,
+     0.0
+    ],
+    [
+     191.6,
+     80.8
+    ],
+    [
+     177.4,
+     74.8
+    ],
+    [
+     177.4,
+     0.0
+    ]
+   ],
+   "about": "Lane in and out.",
+   "outdoor": true,
+   "status": "canon"
+  }
+ ],
+ "updated": "2026-11-28"
+}

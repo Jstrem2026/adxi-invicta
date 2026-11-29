@@ -1,0 +1,189 @@
+{
+ "schema": "invicta-atlas/model@1",
+ "building_uid": "D5-strike-hangars-P3-24",
+ "units": "m",
+ "frame": "Metres from the lot's bow-port corner: x toward the stern, y toward starboard, z above the deck.",
+ "footprint_m": [
+  480.0,
+  236.8
+ ],
+ "grid_m": 10,
+ "source": "Designed room by room for this building from its outline and its program in tools/room_programs, laid out with tools/design_rooms.py, 2026-11-28. Canon (Jordan, 29 Nov 2026).",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1 · Ground",
+   "z_m": 0.0,
+   "height_m": 4.0,
+   "status": "proposed"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "type": "zone",
+   "name": "Fuel point",
+   "level": "L1",
+   "outline_m": [
+    [
+     0.0,
+     195.5
+    ],
+    [
+     125.8,
+     142.4
+    ],
+    [
+     125.8,
+     236.8
+    ],
+    [
+     0.0,
+     236.8
+    ]
+   ],
+   "about": "Quick refuelling.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E002",
+   "type": "room",
+   "name": "Marshal's hut",
+   "level": "L1",
+   "outline_m": [
+    [
+     104.7,
+     181.4
+    ],
+    [
+     104.7,
+     173.4
+    ],
+    [
+     116.7,
+     173.4
+    ],
+    [
+     116.7,
+     181.4
+    ]
+   ],
+   "about": "The marshal's hut.",
+   "status": "canon"
+  },
+  {
+   "id": "E003",
+   "type": "zone",
+   "name": "Launch line",
+   "level": "L1",
+   "outline_m": [
+    [
+     125.8,
+     142.4
+    ],
+    [
+     316.2,
+     62.1
+    ],
+    [
+     316.2,
+     236.8
+    ],
+    [
+     125.8,
+     236.8
+    ]
+   ],
+   "about": "Craft lined up for the shafts.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E004",
+   "type": "zone",
+   "name": "Holding bay",
+   "level": "L1",
+   "outline_m": [
+    [
+     316.2,
+     62.1
+    ],
+    [
+     404.5,
+     24.9
+    ],
+    [
+     404.5,
+     236.8
+    ],
+    [
+     316.2,
+     236.8
+    ]
+   ],
+   "about": "Craft waiting for a slot.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E005",
+   "type": "zone",
+   "name": "Tug lane",
+   "level": "L1",
+   "outline_m": [
+    [
+     404.5,
+     24.9
+    ],
+    [
+     443.3,
+     8.5
+    ],
+    [
+     443.3,
+     236.8
+    ],
+    [
+     404.5,
+     236.8
+    ]
+   ],
+   "about": "Tugs move craft.",
+   "outdoor": true,
+   "status": "canon"
+  },
+  {
+   "id": "E006",
+   "type": "zone",
+   "name": "Taxi lane",
+   "level": "L1",
+   "outline_m": [
+    [
+     443.3,
+     8.5
+    ],
+    [
+     446.0,
+     7.4
+    ],
+    [
+     480.0,
+     0.0
+    ],
+    [
+     480.0,
+     236.8
+    ],
+    [
+     443.3,
+     236.8
+    ]
+   ],
+   "about": "The taxi lane.",
+   "outdoor": true,
+   "status": "canon"
+  }
+ ],
+ "updated": "2026-11-28"
+}

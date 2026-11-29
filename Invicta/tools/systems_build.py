@@ -463,10 +463,71 @@ def groundfloor(B, rounds=4):
     print("Changed the ground floors of %d buildings (backups in backups/)." % len(changed))
 
 
+# ------------------------------------------------------------------ empty blocks
+
+# Jordan, 29 Nov 2026 ("Fix these: ... Empty blocks"): fill each empty city block with the kind of place its precinct
+# already has, following the block's shape. (district, precinct): (family for big blocks, family for slivers)
+BLOCK_FILL = {
+    ("atrium-plaza", "P1"): ("Rim Garden", "Rim Garden"),
+    ("atrium-plaza", "P2"): ("Plaza Pavilion", "Plaza Pavilion"),
+    ("atrium-plaza", "P3"): ("Rim Garden", "Rim Garden"),
+    ("cruiser-docks", "P6"): ("Dockside Shops", "Pocket Park"),
+    ("pilots-quarter", "P4"): ("Neighbourhood Park", "Neighbourhood Park"),
+    ("pilots-quarter", "P6"): ("Neighbourhood Park", "Neighbourhood Park"),
+    ("strike-hangars", "P1"): ("Gate Yard", "Crew Garden"),
+    ("strike-hangars", "P2"): ("Blast Berm", "Blast Berm"),
+    ("strike-hangars", "P3"): ("Launch Apron", "Crew Garden"),
+    ("strike-hangars", "P4"): ("Launch Apron", "Crew Garden"),
+    ("strike-hangars", "P7"): ("Parts Shed", "Parts Shed"),
+    ("strike-hangars", "P9"): ("Parts Shed", "Parts Shed"),
+}
+SLIVER_KM2 = 0.01
+
+
+def blocks(B):
+    from shapely.geometry import MultiPolygon
+    sets = B.model["precinct_sets"]
+    for (slug, pid), (big, small) in BLOCK_FILL.items():
+        ps = sets.get("D%d-%s" % (B.n, slug))
+        lp = next(q for q in ps["precincts"] if q["id"] == pid)
+        p = next(q for q in B.files[slug]["data"]["precincts"] if q["id"] == pid)
+        for blk in lp.get("blocks") or []:
+            if blk.get("contents"):
+                continue
+            pk = blk.get("part_km")
+            shp = Polygon(pk[0] if isinstance(pk[0][0], list) else pk).buffer(0).intersection(B.D.outline)
+            if shp.is_empty:
+                continue
+            fam = small if shp.area < SLIVER_KM2 else big
+            # keep 33 ft (10 m) back from the streets round the block (16 ft, 5 m, on slivers)
+            inner = shp.buffer(-0.005 if shp.area < SLIVER_KM2 else -0.01, join_style=2).simplify(0.001)
+            if isinstance(inner, MultiPolygon):
+                inner = max(inner.geoms, key=lambda g: g.area)
+            if inner.is_empty or inner.area < 0.0004:
+                inner = shp.buffer(-0.002, join_style=2)
+            if isinstance(inner, MultiPolygon):
+                inner = max(inner.geoms, key=lambda g: g.area)
+            x0, y0, x1, y1 = inner.bounds
+            rect = [round(x0, 4), round(x1, 4), round(y0, 4), round(y1, 4)]
+            ref = next((b for q in B.files[slug]["data"]["precincts"] for b in q["buildings"] if b["name"].startswith(fam + " ")), None)
+            num = B.next_number(fam)
+            name = "%s %d" % (fam, num)
+            purpose = (ref or {}).get("purpose", "").replace(re.sub(r" \d+$", "", ref["name"]) if ref else "", fam)
+            purpose = purpose if purpose else "%s in %s." % (fam, p["name"])
+            for q in B.files[slug]["data"]["precincts"]:
+                if q["id"] != pid and q.get("name"):
+                    purpose = purpose.replace("in the %s" % q["name"], "in the %s" % p["name"])
+            b = B.add(slug, p, rect, name, ref.get("kind", "building"), ref.get("category"), purpose,
+                      "%s (fills empty %s, Jordan, 29 Nov 2026)" % (ref.get("notes", fam.lower()), blk["id"]))
+            b["outline_km"] = [[[round(x, 4), round(y, 4)] for x, y in list(inner.exterior.coords)[:-1]]]
+            b["shape"] = "follows its block"
+            b["status"] = "canon"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("deck", type=int)
-    ap.add_argument("step", choices=["homes", "shafts", "power", "hubs", "groundfloor"])
+    ap.add_argument("step", choices=["homes", "shafts", "power", "hubs", "groundfloor", "blocks"])
     ap.add_argument("--dry", action="store_true")
     a = ap.parse_args()
     try:
@@ -474,7 +535,7 @@ def main():
     except AttributeError:
         pass
     B = Build(a.deck, a.dry)
-    {"homes": homes, "shafts": shafts, "power": power, "hubs": hubs, "groundfloor": groundfloor}[a.step](B)
+    {"homes": homes, "shafts": shafts, "power": power, "hubs": hubs, "groundfloor": groundfloor, "blocks": blocks}[a.step](B)
     n = B.save()
     print("%d new buildings%s." % (n if not a.dry else sum(len(f["added"]) for f in B.files.values()), " (dry run)" if a.dry else ""))
 

@@ -8,8 +8,8 @@ Made by `Invicta/tools/systems_layers.py` on 2026-11-29 from the deck's design d
 
 | Check | Target | Now | |
 |---|---|---|---|
-| Beds for residents | 180,000 | 292,115 | ✅ |
-| Home floor area | 67,812,640 sq ft (6,300,000 m²) (35 m² each) | 183,137,334 sq ft (17,014,014 m²) (58.2 m² each) | ✅ |
+| Beds for residents | 180,000 | 292,480 | ✅ |
+| Home floor area | 67,812,640 sq ft (6,300,000 m²) (35 m² each) | 183,279,913 sq ft (17,027,260 m²) (58.2 m² each) | ✅ |
 | Arrivals floor area | 3,229,173 sq ft (300,000 m²) to 4,036,467 sq ft (375,000 m²) | 74,290,189 sq ft (6,901,784 m²) | ✅ |
 | Arrivals cleared per hour | 2,500 to 3,200 | 287,520 (4,792 booths and lanes) | ✅ |
 | Buildings with a height | all | 0 missing (11 roads stay at deck level) | ✅ |
@@ -19,29 +19,29 @@ Made by `Invicta/tools/systems_layers.py` on 2026-11-29 from the deck's design d
 | A second substation within 1.24 mi (2 km) (N+1) | all | nothing on one feed | ✅ |
 | Service shaft (water, waste risers) in every precinct | all | 0 missing | ✅ |
 | Street mains clear of berths and launch aprons | all | all clear | ✅ |
-| Homes with every need in a 5 and 10 minute walk | all | 97 of 97 buildings (292,115 of 292,115 residents) | ✅ |
+| Homes with every need in a 5 and 10 minute walk | all | 99 of 99 buildings (292,480 of 292,480 residents) | ✅ |
 
 ## 1. Capacity
 
 Beds are counted room by room from the plans with the occupancy rules in `standards.json` (`capacity.occupancy`): 1.5 people in a one-bedroom flat, 2.5 in two bedrooms, 3.5 in three, 4 to 5 in a house; a bunk room holds the bunks its description names, otherwise one per 91 sq ft (8.5 m²). Rooms repeated on several floors are counted on every floor. Hotel and hostel rooms are visitor beds. Bunks in fire stations, police posts, clinics, offices, hangars and plants are on-duty beds for crews on shift, not homes (4,116 of them).
 
-- Residents' beds: **292,115** of 180,000.
+- Residents' beds: **292,480** of 180,000.
 - Visitor beds (hotels, hostels, crew cabins): 37,358.
-- Home floor area: 183,137,334 sq ft (17,014,014 m²), 58.2 m² (626 sq ft) per resident against 35 m² (377 sq ft).
+- Home floor area: 183,279,913 sq ft (17,027,260 m²), 58.2 m² (626 sq ft) per resident against 35 m² (377 sq ft).
 - Arrivals: 38,683,107 sq ft (3,593,778 m²) of processing halls plus 35,607,083 sq ft (3,308,006 m²) of visitor rooms. Health screening and border control have room for about 4,792 booths, desks and lanes (one per 323 sq ft, 30 m², of screening and passport floor); at one person a minute each that is about 287,520 an hour, far over the 3,200 needed, so arrivals are not the limit.
 
 | Precinct | District | Residents | Visitor beds | Floor area |
 |---|---|---|---|---|
-| P1 Governor's Quarter | Atrium Plaza | 0 | 0 | 6,281,872 sq ft (583,605 m²) |
-| P2 Station Quarter | Atrium Plaza | 0 | 0 | 4,484,331 sq ft (416,608 m²) |
-| P3 Guild Quarter | Atrium Plaza | 0 | 1,408 | 8,749,542 sq ft (812,859 m²) |
+| P1 Governor's Quarter | Atrium Plaza | 0 | 0 | 6,284,025 sq ft (583,805 m²) |
+| P2 Station Quarter | Atrium Plaza | 0 | 0 | 4,617,169 sq ft (428,949 m²) |
+| P3 Guild Quarter | Atrium Plaza | 0 | 1,408 | 8,751,695 sq ft (813,059 m²) |
 | P4 Rim Gardens | Atrium Plaza | 0 | 0 | 2,215,966 sq ft (205,870 m²) |
 | P1 Cruiser Gates | Cruiser Docks | 0 | 0 | 6,290,440 sq ft (584,401 m²) |
 | P2 Fleet Stores | Cruiser Docks | 0 | 0 | 31,593,478 sq ft (2,935,130 m²) |
 | P3 Cruiser Repair Yards | Cruiser Docks | 0 | 0 | 50,121,915 sq ft (4,656,478 m²) |
 | P4 Dock Freight | Cruiser Docks | 0 | 0 | 65,486,204 sq ft (6,083,867 m²) |
 | P5 Fleet Quarter | Cruiser Docks | 23,700 | 8 | 46,726,117 sq ft (4,340,998 m²) |
-| P6 Dockside | Cruiser Docks | 1,482 | 7,736 | 13,871,786 sq ft (1,288,731 m²) |
+| P6 Dockside | Cruiser Docks | 1,847 | 7,736 | 14,941,525 sq ft (1,388,113 m²) |
 | P1 Port Approach | Flight Control | 0 | 0 | 6,033,936 sq ft (560,571 m²) |
 | P2 Briefing Halls | Flight Control | 0 | 156 | 38,623,873 sq ft (3,588,275 m²) |
 | P3 Beacon | Flight Control | 0 | 0 | 7,332,172 sq ft (681,181 m²) |
@@ -50,9 +50,9 @@ Beds are counted room by room from the plans with the occupancy rules in `standa
 | P1 Flight School | Pilots' Quarter | 98,047 | 0 | 91,305,683 sq ft (8,482,575 m²) |
 | P2 Simulator Halls | Pilots' Quarter | 0 | 0 | 64,748,413 sq ft (6,015,324 m²) |
 | P3 Pilots' Commons | Pilots' Quarter | 21,091 | 6,648 | 54,757,824 sq ft (5,087,168 m²) |
-| P4 Port Homes | Pilots' Quarter | 63,181 | 0 | 62,797,217 sq ft (5,834,052 m²) |
+| P4 Port Homes | Pilots' Quarter | 63,181 | 0 | 62,800,317 sq ft (5,834,340 m²) |
 | P5 Quarter Station | Pilots' Quarter | 0 | 1,916 | 5,688,458 sq ft (528,475 m²) |
-| P6 Starboard Homes | Pilots' Quarter | 58,368 | 0 | 61,837,862 sq ft (5,744,925 m²) |
+| P6 Starboard Homes | Pilots' Quarter | 58,368 | 0 | 61,840,962 sq ft (5,745,213 m²) |
 | P2 Arrivals | Port of Arrivals | 160 | 756 | 19,277,239 sq ft (1,790,914 m²) |
 | P5 Terminals | Port of Arrivals | 0 | 0 | 60,329,677 sq ft (5,604,810 m²) |
 | P6 Concourse | Port of Arrivals | 0 | 18,581 | 52,425,489 sq ft (4,870,487 m²) |
@@ -61,15 +61,15 @@ Beds are counted room by room from the plans with the occupancy rules in `standa
 | P3 Stern Docks | Port of Arrivals | 0 | 0 | 51,665,611 sq ft (4,799,892 m²) |
 | P4 Freight | Port of Arrivals | 0 | 0 | 141,811,278 sq ft (13,174,698 m²) |
 | P8 Shuttle Yards | Port of Arrivals | 0 | 0 | 74,788,849 sq ft (6,948,111 m²) |
-| P1 Keelway Gate | Strike Hangars | 3,534 | 0 | 11,191,281 sq ft (1,039,704 m²) |
-| P2 Ordnance Yards | Strike Hangars | 11,004 | 0 | 209,284,866 sq ft (19,443,199 m²) |
-| P3 Port Launch Wing | Strike Hangars | 0 | 0 | 4,985,456 sq ft (463,164 m²) |
-| P4 Starboard Launch Wing | Strike Hangars | 0 | 0 | 5,381,719 sq ft (499,978 m²) |
+| P1 Keelway Gate | Strike Hangars | 3,534 | 0 | 11,194,381 sq ft (1,039,992 m²) |
+| P2 Ordnance Yards | Strike Hangars | 11,004 | 0 | 210,412,396 sq ft (19,547,950 m²) |
+| P3 Port Launch Wing | Strike Hangars | 0 | 0 | 4,989,589 sq ft (463,548 m²) |
+| P4 Starboard Launch Wing | Strike Hangars | 0 | 0 | 5,385,852 sq ft (500,362 m²) |
 | P5 Port Rack Halls | Strike Hangars | 0 | 0 | 124,131,081 sq ft (11,532,154 m²) |
 | P6 Starboard Rack Halls | Strike Hangars | 0 | 0 | 114,577,582 sq ft (10,644,605 m²) |
-| P7 Port Repair Yards | Strike Hangars | 0 | 0 | 37,555,361 sq ft (3,489,007 m²) |
+| P7 Port Repair Yards | Strike Hangars | 0 | 0 | 38,757,830 sq ft (3,600,720 m²) |
 | P8 Wing Command | Strike Hangars | 11,548 | 0 | 95,216,255 sq ft (8,845,879 m²) |
-| P9 Starboard Repair Yards | Strike Hangars | 0 | 0 | 39,491,089 sq ft (3,668,842 m²) |
+| P9 Starboard Repair Yards | Strike Hangars | 0 | 0 | 40,694,731 sq ft (3,780,664 m²) |
 
 **Heights.** The other AI's "81 buildings missing heights" is the Deck 3 Canal Gardens (Kylee's district: 74 in Grand Canal, 7 in Garden Squares). On Deck 5, 0 stations, stops and depots have no height yet; 11 roads stay at deck level and need none.
 
@@ -88,7 +88,7 @@ The Invicta is built of void ore, which needs no support beams (Jordan, 29 Nov 2
 | Air | 4,612 m³/s (4,100 to 5,125; 42 to 53 cfm a person) plus hangar exhaust | Hangars and port yards at negative pressure, homes and civic blocks at positive; 69 street crossings get air curtains |
 | Water | 30,750 m³ a day (40 US gal a person) plus 15,000 m³ washdown | Potable and recycled greywater loops; blackwater down the service shafts to Deck 6 Machina Waterworks and Deck 8 treatment, down the service shafts |
 | Power | 450 to 600 MW for people and hangars | Ring bus, N+1 substations every 0.9 to 1.2 mi (1.5 to 2 km); 115 critical buildings on two feeds |
-| Data | civic fibre in every street main, mesh per sector | Flight and military net air-gapped in its own duct bank (117 buildings) |
+| Data | civic fibre in every street main, mesh per sector | Flight and military net air-gapped in its own duct bank (119 buildings) |
 
 Jordan's spec sizes distribution for people and hangars at 450-600 MW. Canon Sheet S5 puts the whole deck's peacetime draw at 22.64 GW (gravity plates 6.26 GW, sky ceilings 5.30 GW, hangar operations 7.00 GW, homes and services 1.98 GW). The canon figures stand; the spec is the floor for the district substations.
 

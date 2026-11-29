@@ -2,7 +2,7 @@
 
 Deck 5 · Strike Hangars. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**313 buildings, 107,723 rooms.**
+**327 buildings, 108,188 rooms.**
 
 This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
 
@@ -585,6 +585,66 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 | Toilets | 1 | 640 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
 | Classroom | 13 | 1,540 sq ft (143 m²) each | A classroom for 28 children aged 11 to 16. |
 | Specialist room | 12 | 2,080 sq ft (193 m²) each | A room for art, music, science or computing. |
+
+### P1-27 · Gate Yard 7
+
+**What it is for:** A yard in the Keelway Gate where crew pods and tugs are parked between trips.
+
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
+
+**Look:** A yard of parked crew pods and tugs under floodlights.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Yard hut | 1 | 1,030 sq ft (96 m²) | The yard marshal's hut. |
+| Pod parking (open air) | 1 | 497,000 sq ft (46,170 m²) | Crew pods parked in rows. |
+| Tug parking (open air) | 1 | 331,300 sq ft (30,770 m²) | Tugs that tow craft. |
+| Wash bay (open air) | 1 | 165,800 sq ft (15,410 m²) | Pods and tugs are washed. |
+| Access lane (open air) | 1 | 165,600 sq ft (15,380 m²) | Lane in and out. |
+
+### P1-28 · Gate Yard 8
+
+**What it is for:** A yard in the Keelway Gate where crew pods and tugs are parked between trips.
+
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
+
+**Look:** Rows of yellow tugs and white crew pods.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Yard hut | 1 | 1,030 sq ft (96 m²) | The yard marshal's hut. |
+| Tug parking (open air) | 1 | 23,810 sq ft (2,212 m²) | Tugs that tow craft. |
+| Charging lanes (open air) | 1 | 11,900 sq ft (1,105 m²) | Charging points. |
+| Pod parking (open air) | 1 | 35,740 sq ft (3,320 m²) | Crew pods parked in rows. |
+| Access lane (open air) | 1 | 11,890 sq ft (1,105 m²) | Lane in and out. |
+
+### P1-29 · Gate Yard 9
+
+**What it is for:** A yard in the Keelway Gate where crew pods and tugs are parked between trips.
+
+26 ft (8 m) tall, open yard; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
+
+**Look:** Rows of yellow tugs and white crew pods.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Yard hut | 1 | 1,030 sq ft (96 m²) | The yard marshal's hut. |
+| Pod parking (open air) | 1 | 492,000 sq ft (45,700 m²) | Crew pods parked in rows. |
+| Charging lanes (open air) | 1 | 164,200 sq ft (15,250 m²) | Charging points. |
+| Wash bay (open air) | 1 | 163,800 sq ft (15,220 m²) | Pods and tugs are washed. |
+| Access lane (open air) | 1 | 164,100 sq ft (15,250 m²) | Lane in and out. |
 
 ## P2 · Ordnance Yards
 
@@ -2508,6 +2568,96 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 | Armourers' workshop | 19 | 3,710 sq ft (344 m²) each | Checks and repairs rounds. |
 | Inspection bay | 19 | 3,230 sq ft (300 m²) each | Rounds are checked before issue. |
 
+### P2-54 · Blast Berm 16
+
+**What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
+
+52 ft (16 m) tall, earth berm. Room plan canon.
+
+**Look:** A long grassed earth berm with an armoured core.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Earth berm (open air) | 1 | 387,300 sq ft (35,980 m²) | An earth and armour berm that keeps a blast in one magazine from reaching the next. |
+| Armour wall (open air) | 1 | 96,910 sq ft (9,004 m²) | An armoured wall in the berm. |
+| Berm path (open air) | 1 | 96,880 sq ft (9,001 m²) | A patrol path along the top. |
+
+### P2-55 · Blast Berm 17
+
+**What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
+
+52 ft (16 m) tall, earth berm. Room plan canon.
+
+**Look:** A long grassed earth berm with an armoured core.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Earth berm (open air) | 1 | 141,200 sq ft (13,120 m²) | An earth and armour berm that keeps a blast in one magazine from reaching the next. |
+| Armour wall (open air) | 1 | 35,250 sq ft (3,275 m²) | An armoured wall in the berm. |
+| Berm path (open air) | 1 | 35,270 sq ft (3,277 m²) | A patrol path along the top. |
+
+### P2-56 · Blast Berm 18
+
+**What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
+
+52 ft (16 m) tall, earth berm. Room plan canon.
+
+**Look:** A long grassed earth berm with an armoured core.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Earth berm (open air) | 1 | 141,200 sq ft (13,120 m²) | An earth and armour berm that keeps a blast in one magazine from reaching the next. |
+| Armour wall (open air) | 1 | 35,250 sq ft (3,275 m²) | An armoured wall in the berm. |
+| Berm path (open air) | 1 | 35,270 sq ft (3,277 m²) | A patrol path along the top. |
+
+### P2-57 · Blast Berm 19
+
+**What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
+
+52 ft (16 m) tall, earth berm. Room plan canon.
+
+**Look:** A long grassed earth berm with an armoured core.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Earth berm (open air) | 1 | 40,980 sq ft (3,807 m²) | An earth and armour berm that keeps a blast in one magazine from reaching the next. |
+| Armour wall (open air) | 1 | 10,280 sq ft (955 m²) | An armoured wall in the berm. |
+| Berm path (open air) | 1 | 10,220 sq ft (950 m²) | A patrol path along the top. |
+
+### P2-58 · Blast Berm 20
+
+**What it is for:** An earth and armour berm in the Ordnance Yards that keeps a blast in one magazine from reaching the next.
+
+52 ft (16 m) tall, earth berm. Room plan canon.
+
+**Look:** A long grassed earth berm with an armoured core.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Earth berm (open air) | 1 | 40,980 sq ft (3,807 m²) | An earth and armour berm that keeps a blast in one magazine from reaching the next. |
+| Armour wall (open air) | 1 | 10,280 sq ft (955 m²) | An armoured wall in the berm. |
+| Berm path (open air) | 1 | 10,220 sq ft (950 m²) | A patrol path along the top. |
+
 ## P3 · Port Launch Wing
 
 Launch shafts 1–16 to the port Forward Grid, launch control, arming aprons
@@ -3094,6 +3244,49 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 | Launch line (open air) | 1 | 1,944,500 sq ft (180,650 m²) | Craft lined up for the shafts. |
 | Holding bay (open air) | 1 | 1,296,100 sq ft (120,420 m²) | Craft waiting for a slot. |
 | Taxi lane (open air) | 1 | 648,400 sq ft (60,240 m²) | The taxi lane. |
+
+### P3-23 · Crew Garden 11
+
+**What it is for:** A small garden in the Port Launch Wing where crews relax between shifts.
+
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
+
+**Look:** A crew garden of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Kiosk | 1 | 1,030 sq ft (96 m²) | Sells drinks, ice cream and snacks. |
+| Toilets | 1 | 1,030 sq ft (96 m²) | Public toilets for garden visitors. |
+| Gardeners' store | 1 | 1,030 sq ft (96 m²) | Tools and mowers for the garden crew. |
+| Lawn (open air) | 1 | 11,270 sq ft (1,047 m²) | Open grass for sitting, picnics and games. |
+| Paths and benches (open air) | 1 | 3,750 sq ft (349 m²) | Paved paths with benches and lamps that lead through the crew garden. |
+| Tree grove (open air) | 1 | 7,510 sq ft (698 m²) | Shady trees with benches underneath. |
+| Rest lawn (open air) | 1 | 3,760 sq ft (350 m²) | Grass to lie on between shifts. |
+
+### P3-24 · Launch Apron 11
+
+**What it is for:** An open apron in the Port Launch Wing where craft line up for the launch shafts.
+
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
+
+**Look:** Rows of strike craft on a marked apron.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Marshal's hut | 1 | 1,030 sq ft (96 m²) | The marshal's hut. |
+| Fuel point (open air) | 1 | 91,880 sq ft (8,536 m²) | Quick refuelling. |
+| Launch line (open air) | 1 | 275,800 sq ft (25,620 m²) | Craft lined up for the shafts. |
+| Holding bay (open air) | 1 | 183,700 sq ft (17,070 m²) | Craft waiting for a slot. |
+| Tug lane (open air) | 1 | 91,920 sq ft (8,540 m²) | Tugs move craft. |
+| Taxi lane (open air) | 1 | 91,960 sq ft (8,543 m²) | The taxi lane. |
 
 ## P4 · Starboard Launch Wing
 
@@ -3691,6 +3884,48 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 | Tug lane (open air) | 1 | 360,900 sq ft (33,530 m²) | Tugs move craft. |
 | Fuel point (open air) | 1 | 361,400 sq ft (33,580 m²) | Quick refuelling. |
 | Taxi lane (open air) | 1 | 360,900 sq ft (33,530 m²) | The taxi lane. |
+
+### P4-22 · Crew Garden 12
+
+**What it is for:** A small garden in the Starboard Launch Wing where crews relax between shifts.
+
+39 ft (12 m) tall, open ground; one small pavilion, 3,100 sq ft (288 m²) of rooms. Room plan canon.
+
+**Look:** A crew garden of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Kiosk | 1 | 1,030 sq ft (96 m²) | Sells drinks, ice cream and snacks. |
+| Toilets | 1 | 1,030 sq ft (96 m²) | Public toilets for garden visitors. |
+| Gardeners' store | 1 | 1,030 sq ft (96 m²) | Tools and mowers for the garden crew. |
+| Lawn (open air) | 1 | 11,270 sq ft (1,047 m²) | Open grass for sitting, picnics and games. |
+| Tree grove (open air) | 1 | 7,510 sq ft (698 m²) | Shady trees with benches underneath. |
+| Paths and benches (open air) | 1 | 3,760 sq ft (350 m²) | Paved paths with benches and lamps that lead through the crew garden. |
+| Rest lawn (open air) | 1 | 3,760 sq ft (350 m²) | Grass to lie on between shifts. |
+
+### P4-23 · Launch Apron 12
+
+**What it is for:** An open apron in the Starboard Launch Wing where craft line up for the launch shafts.
+
+26 ft (8 m) tall, open apron; a hut, 1,030 sq ft (96 m²) of rooms. Room plan canon.
+
+**Look:** An apron of craft in neat lines under floodlights.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Marshal's hut | 1 | 1,030 sq ft (96 m²) | The marshal's hut. |
+| Holding bay (open air) | 1 | 210,000 sq ft (19,510 m²) | Craft waiting for a slot. |
+| Launch line (open air) | 1 | 315,100 sq ft (29,280 m²) | Craft lined up for the shafts. |
+| Tug lane (open air) | 1 | 105,100 sq ft (9,764 m²) | Tugs move craft. |
+| Taxi lane (open air) | 1 | 104,920 sq ft (9,747 m²) | The taxi lane. |
 
 ## P5 · Port Rack Halls
 
@@ -8073,6 +8308,60 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 | Rack bay 14 | 1 | 323,800 sq ft (30,080 m²) | A bay of racks. |
 | Mezzanine store | 76 | 1,790 sq ft (166 m²) each | Light parts. |
 
+### P7-21 · Parts Shed 7
+
+**What it is for:** A covered store in the Port Repair Yards for parts close to where the repairs happen.
+
+48 ft (14.5 m) tall, 2 above deck, 1,202,500 sq ft (111,710 m²) of rooms. Room plan canon.
+
+**Look:** A steel shed with roller doors.
+
+#### Level 1 · Hall floor
+
+Floor at deck level; 33 ft (10 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Rack bay 1 | 1 | 59,900 sq ft (5,565 m²) | A bay of racks. |
+| Rack bay 2 | 1 | 59,890 sq ft (5,564 m²) | A bay of racks. |
+| Rack bay 3 | 1 | 59,910 sq ft (5,566 m²) | A bay of racks. |
+| Rack bay 4 | 1 | 59,950 sq ft (5,569 m²) | A bay of racks. |
+| Rack bay 5 | 1 | 59,880 sq ft (5,563 m²) | A bay of racks. |
+| Rack bay 6 | 1 | 59,920 sq ft (5,567 m²) | A bay of racks. |
+| Rack bay 7 | 1 | 59,910 sq ft (5,566 m²) | A bay of racks. |
+| Rack bay 8 | 1 | 59,880 sq ft (5,563 m²) | A bay of racks. |
+| Rack bay 9 | 1 | 59,910 sq ft (5,565 m²) | A bay of racks. |
+| Rack bay 10 | 1 | 59,920 sq ft (5,567 m²) | A bay of racks. |
+| Rack bay 11 | 1 | 59,910 sq ft (5,566 m²) | A bay of racks. |
+| Rack bay 12 | 1 | 60,020 sq ft (5,576 m²) | A bay of racks. |
+| Rack bay 13 | 1 | 59,780 sq ft (5,553 m²) | A bay of racks. |
+| Rack bay 14 | 1 | 59,990 sq ft (5,573 m²) | A bay of racks. |
+| Issue counter | 1 | 660 sq ft (61 m²) | Parts are signed out. |
+| Staff toilets and showers | 1 | 750 sq ft (69 m²) | Toilets, showers and changing space for the staff. |
+| Small parts cage | 103 | 1,750 sq ft (163 m²) each | Small parts. |
+
+#### Level 2 · Gallery floor
+
+Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Rack bay 1 | 1 | 59,900 sq ft (5,565 m²) | A bay of racks. |
+| Rack bay 2 | 1 | 59,890 sq ft (5,564 m²) | A bay of racks. |
+| Rack bay 3 | 1 | 59,910 sq ft (5,566 m²) | A bay of racks. |
+| Rack bay 4 | 1 | 59,950 sq ft (5,569 m²) | A bay of racks. |
+| Rack bay 5 | 1 | 59,880 sq ft (5,563 m²) | A bay of racks. |
+| Rack bay 6 | 1 | 59,920 sq ft (5,567 m²) | A bay of racks. |
+| Rack bay 7 | 1 | 59,910 sq ft (5,566 m²) | A bay of racks. |
+| Rack bay 8 | 1 | 59,880 sq ft (5,563 m²) | A bay of racks. |
+| Rack bay 9 | 1 | 59,910 sq ft (5,565 m²) | A bay of racks. |
+| Rack bay 10 | 1 | 59,920 sq ft (5,567 m²) | A bay of racks. |
+| Rack bay 11 | 1 | 59,910 sq ft (5,566 m²) | A bay of racks. |
+| Rack bay 12 | 1 | 60,020 sq ft (5,576 m²) | A bay of racks. |
+| Rack bay 13 | 1 | 59,780 sq ft (5,553 m²) | A bay of racks. |
+| Rack bay 14 | 1 | 59,990 sq ft (5,573 m²) | A bay of racks. |
+| Mezzanine store | 104 | 1,750 sq ft (162 m²) each | Light parts. |
+
 ## P8 · Wing Command
 
 Strike wing headquarters, operations, briefings, duty lodges, mess, medical
@@ -10633,3 +10922,57 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 | Rack bay 13 | 1 | 344,800 sq ft (32,030 m²) | A bay of racks. |
 | Rack bay 14 | 1 | 344,800 sq ft (32,030 m²) | A bay of racks. |
 | Mezzanine store | 80 | 1,730 sq ft (160 m²) each | Light parts. |
+
+### P9-25 · Parts Shed 8
+
+**What it is for:** A covered store in the Starboard Repair Yards for parts close to where the repairs happen.
+
+48 ft (14.5 m) tall, 2 above deck, 1,203,600 sq ft (111,820 m²) of rooms. Room plan canon.
+
+**Look:** A steel shed with roller doors.
+
+#### Level 1 · Hall floor
+
+Floor at deck level; 33 ft (10 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Rack bay 1 | 1 | 59,500 sq ft (5,527 m²) | A bay of racks. |
+| Rack bay 2 | 1 | 59,490 sq ft (5,527 m²) | A bay of racks. |
+| Rack bay 3 | 1 | 59,580 sq ft (5,535 m²) | A bay of racks. |
+| Rack bay 4 | 1 | 59,570 sq ft (5,534 m²) | A bay of racks. |
+| Rack bay 5 | 1 | 59,460 sq ft (5,524 m²) | A bay of racks. |
+| Rack bay 6 | 1 | 59,600 sq ft (5,537 m²) | A bay of racks. |
+| Rack bay 7 | 1 | 59,460 sq ft (5,524 m²) | A bay of racks. |
+| Rack bay 8 | 1 | 59,550 sq ft (5,532 m²) | A bay of racks. |
+| Rack bay 9 | 1 | 59,550 sq ft (5,533 m²) | A bay of racks. |
+| Rack bay 10 | 1 | 59,570 sq ft (5,534 m²) | A bay of racks. |
+| Rack bay 11 | 1 | 59,550 sq ft (5,533 m²) | A bay of racks. |
+| Rack bay 12 | 1 | 59,650 sq ft (5,542 m²) | A bay of racks. |
+| Rack bay 13 | 1 | 59,410 sq ft (5,520 m²) | A bay of racks. |
+| Rack bay 14 | 1 | 59,600 sq ft (5,537 m²) | A bay of racks. |
+| Issue counter | 1 | 640 sq ft (60 m²) | Parts are signed out. |
+| Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
+| Small parts cage | 107 | 1,720 sq ft (159 m²) each | Small parts. |
+
+#### Level 2 · Gallery floor
+
+Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Rack bay 1 | 1 | 59,500 sq ft (5,527 m²) | A bay of racks. |
+| Rack bay 2 | 1 | 59,490 sq ft (5,527 m²) | A bay of racks. |
+| Rack bay 3 | 1 | 59,580 sq ft (5,535 m²) | A bay of racks. |
+| Rack bay 4 | 1 | 59,570 sq ft (5,534 m²) | A bay of racks. |
+| Rack bay 5 | 1 | 59,460 sq ft (5,524 m²) | A bay of racks. |
+| Rack bay 6 | 1 | 59,600 sq ft (5,537 m²) | A bay of racks. |
+| Rack bay 7 | 1 | 59,460 sq ft (5,524 m²) | A bay of racks. |
+| Rack bay 8 | 1 | 59,550 sq ft (5,532 m²) | A bay of racks. |
+| Rack bay 9 | 1 | 59,550 sq ft (5,533 m²) | A bay of racks. |
+| Rack bay 10 | 1 | 59,570 sq ft (5,534 m²) | A bay of racks. |
+| Rack bay 11 | 1 | 59,550 sq ft (5,533 m²) | A bay of racks. |
+| Rack bay 12 | 1 | 59,650 sq ft (5,542 m²) | A bay of racks. |
+| Rack bay 13 | 1 | 59,410 sq ft (5,520 m²) | A bay of racks. |
+| Rack bay 14 | 1 | 59,600 sq ft (5,537 m²) | A bay of racks. |
+| Mezzanine store | 108 | 1,710 sq ft (159 m²) each | Light parts. |

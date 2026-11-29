@@ -2,7 +2,7 @@
 
 Deck 5 · Cruiser Docks. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**179 buildings, 56,850 rooms.**
+**182 buildings, 57,480 rooms.**
 
 This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
 
@@ -6544,3 +6544,103 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 | Toilets | 1 | 640 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
 | Classroom | 13 | 1,550 sq ft (144 m²) each | A classroom for 28 children aged 11 to 16. |
 | Specialist room | 12 | 2,070 sq ft (192 m²) each | A room for art, music, science or computing. |
+
+### P6-33 · Dockside Shops 10
+
+**What it is for:** Shops and cafés in the Dockside for dock workers and visiting crews.
+
+30 ft (9 m) tall, 2 above deck, 668,600 sq ft (62,110 m²) of rooms. Room plan canon.
+
+**Look:** Shops with neon signs and flats above.
+
+#### Level 1 · Shop floor
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Toilets | 1 | 650 sq ft (61 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Pawn shop | 1 | 650 sq ft (60 m²) | Buys and sells. |
+| Noodle bar | 1 | 1,070 sq ft (99 m²) | Hot noodles. |
+| Tattoo studio | 1 | 540 sq ft (50 m²) | Crews' tattoos. |
+| Bar | 1 | 1,620 sq ft (150 m²) | A dockside bar. |
+| Shop | 38 | 2,080 sq ft (193 m²) each | A small shop. |
+| Takeaway | 40 | 2,060 sq ft (192 m²) each | A small shop. |
+| Bakery | 40 | 2,040 sq ft (190 m²) each | A small shop. |
+| Repair shop | 36 | 2,080 sq ft (193 m²) each | A small shop. |
+| Family clinic | 1 | 2,270 sq ft (211 m²) | A family doctor's clinic with consulting rooms for the homes around it. |
+| Pharmacy and first aid | 1 | 2,270 sq ft (211 m²) | A pharmacy with a first-aid room, open all day. |
+| Civic desk | 1 | 2,260 sq ft (210 m²) | The city's civic desk: permits, housing and orientation for new residents. |
+| Fire post appliance bay | 1 | 2,640 sq ft (245 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
+| Police post | 1 | 2,270 sq ft (211 m²) | A police post with a front desk, an interview room and a duty office. |
+| Light court (open air) | 1 | 1,502,800 sq ft (139,610 m²) | An open court in the middle of the block that brings light and air to the inner rooms. |
+
+#### Level 2 · Upper floor
+
+Floor at 16 ft (5 m) above the deck; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Tea point | 1 | 280 sq ft (26 m²) | A small kitchen with a sink, fridge and drinks machine for staff on this floor. |
+| Flat | 77 | 1,550 sq ft (144 m²) each | A small flat above the shops. |
+| Studio flat | 76 | 1,550 sq ft (144 m²) each | A small flat above the shops. |
+| Store room | 76 | 1,280 sq ft (119 m²) each | Stock. |
+
+### P6-34 · Pocket Park 12
+
+**What it is for:** A small park in the Dockside.
+
+39 ft (12 m) tall, open ground; one small pavilion, 1,120 sq ft (104 m²) of rooms. Room plan canon.
+
+**Look:** A small dockside park of lawns and trees under the deck's daylight panels, with lamp posts along the paths.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Kiosk | 1 | 370 sq ft (35 m²) | Sells drinks, ice cream and snacks. |
+| Toilets | 1 | 370 sq ft (35 m²) | Public toilets for garden visitors. |
+| Gardeners' store | 1 | 370 sq ft (35 m²) | Tools and mowers for the garden crew. |
+| Lawn (open air) | 1 | 4,570 sq ft (424 m²) | Open grass for sitting, picnics and games. |
+| Paths and benches (open air) | 1 | 1,530 sq ft (142 m²) | Paved paths with benches and lamps that lead through the small dockside park. |
+| Seating corner (open air) | 1 | 1,540 sq ft (143 m²) | Benches under trees. |
+| Play area (open air) | 1 | 1,510 sq ft (141 m²) | Swings and climbing frames. |
+
+### P6-35 · Dockside Shops 11
+
+**What it is for:** Shops and cafés in the Dockside for dock workers and visiting crews.
+
+30 ft (9 m) tall, 2 above deck, 400,100 sq ft (37,170 m²) of rooms. Room plan canon.
+
+**Look:** A row of small shops with bright signs and awnings.
+
+#### Level 1 · Shop floor
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Toilets | 1 | 640 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Pharmacy | 1 | 860 sq ft (80 m²) | Medicines. |
+| Convenience store | 1 | 1,620 sq ft (150 m²) | Daily essentials. |
+| Pawn shop | 1 | 640 sq ft (59 m²) | Buys and sells. |
+| Chandler | 1 | 1,620 sq ft (150 m²) | Kit and clothing for ship crews. |
+| Shop | 22 | 2,120 sq ft (197 m²) each | A small shop. |
+| Takeaway | 23 | 2,130 sq ft (198 m²) each | A small shop. |
+| Bakery | 23 | 2,090 sq ft (194 m²) each | A small shop. |
+| Repair shop | 23 | 2,080 sq ft (193 m²) each | A small shop. |
+| Pod stop | 1 | 2,900 sq ft (270 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
+| Light court (open air) | 1 | 415,300 sq ft (38,580 m²) | An open court in the middle of the block that brings light and air to the inner rooms. |
+
+#### Level 2 · Upper floor
+
+Floor at 16 ft (5 m) above the deck; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Tea point | 1 | 280 sq ft (26 m²) | A small kitchen with a sink, fridge and drinks machine for staff on this floor. |
+| Flat | 45 | 1,570 sq ft (146 m²) each | A small flat above the shops. |
+| Studio flat | 45 | 1,580 sq ft (146 m²) each | A small flat above the shops. |
+| Store room | 45 | 1,290 sq ft (120 m²) each | Stock. |

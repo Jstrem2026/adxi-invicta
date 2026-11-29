@@ -2,7 +2,7 @@
 
 Deck 5 · Atrium Plaza. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**38 buildings, 5,428 rooms.**
+**42 buildings, 5,490 rooms.**
 
 This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
 
@@ -400,6 +400,28 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 | Shaft ventilation fans | 1 | 1,300 sq ft (120 m²) | Fans that push fresh air down the shaft and the service tunnels. |
 | Machine gallery | 5 | 920 sq ft (85 m²) each | Walkways around the lift machinery for inspection. |
 
+### P1-11 · Rim Garden 3
+
+**What it is for:** A garden on the ring around the Spine Atrium in the Governor's Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
+
+39 ft (12 m) tall, open garden; one kiosk, 2,150 sq ft (200 m²) of rooms. Room plan canon.
+
+**Look:** A garden of lawns and trees on the plaza ring, opening toward the Spine Atrium.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Kiosk | 1 | 1,080 sq ft (100 m²) | Sells coffee, drinks and snacks to people crossing the plaza. |
+| Toilets | 1 | 1,080 sq ft (100 m²) | Public toilets. |
+| Lawn (open air) | 1 | 77,540 sq ft (7,203 m²) | Open grass for sitting and picnics. |
+| Flower beds (open air) | 1 | 77,490 sq ft (7,199 m²) | Seasonal flowers in raised beds, changed four times a year. |
+| Children's play lawn (open air) | 1 | 38,580 sq ft (3,584 m²) | A soft lawn with low climbing frames for small children. |
+| Reading benches (open air) | 1 | 38,910 sq ft (3,614 m²) | Quiet benches under pergolas, away from the main paths. |
+| Paths (open air) | 1 | 38,660 sq ft (3,591 m²) | Paved paths that join the plaza crossings. |
+
 ## P2 · Station Quarter
 
 Atrium Central station (canon), interchange, transit crews
@@ -652,6 +674,49 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 | Winding machinery | 1 | 1,830 sq ft (170 m²) | The motors, brakes and cables that drive the shaft lifts. |
 | Shaft ventilation fans | 1 | 1,300 sq ft (120 m²) | Fans that push fresh air down the shaft and the service tunnels. |
 | Machine gallery | 5 | 920 sq ft (85 m²) each | Walkways around the lift machinery for inspection. |
+
+### P2-11 · Plaza Pavilion 3
+
+**What it is for:** A light pavilion with kiosks and seating in the Station Quarter, where people buy a drink or snack and rest while crossing the plaza.
+
+20 ft (6 m) tall, 1 above deck, 74,570 sq ft (6,928 m²) of rooms. Room plan canon.
+
+**Look:** A long open pavilion under a wavy canopy, with kiosk counters at each end.
+
+#### Level 1 · Pavilion floor
+
+Floor at deck level; 20 ft (6 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Covered seating | 1 | 40,290 sq ft (3,743 m²) | Tables and chairs under the pavilion's glass roof, open to the plaza on all sides. |
+| Souvenir stall | 1 | 320 sq ft (30 m²) | Postcards and souvenirs of the Atrium and the Spine. |
+| Newsstand | 1 | 310 sq ft (29 m²) | Papers, magazines, maps and travel guides. |
+| Flower stall | 1 | 320 sq ft (30 m²) | Cut flowers and potted plants. |
+| Bakery counter | 1 | 540 sq ft (50 m²) | Fresh bread, pies and sweet buns. |
+| Toilets | 1 | 640 sq ft (59 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Seating | 23 | 1,400 sq ft (130 m²) each | Tables and chairs under the pavilion roof. |
+
+### P2-12 · Plaza Pavilion 4
+
+**What it is for:** A light pavilion with kiosks and seating in the Station Quarter, where people buy a drink or snack and rest while crossing the plaza.
+
+20 ft (6 m) tall, 1 above deck, 58,260 sq ft (5,413 m²) of rooms. Room plan canon.
+
+**Look:** A pavilion of curved glass and timber, with folding shutters on its kiosks.
+
+#### Level 1 · Pavilion floor
+
+Floor at deck level; 20 ft (6 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Covered seating | 1 | 27,490 sq ft (2,554 m²) | Tables and chairs under the pavilion's glass roof, open to the plaza on all sides. |
+| Coffee bar | 1 | 640 sq ft (60 m²) | Coffee, tea and pastries to take away or drink at the tables. |
+| Ice cream counter | 1 | 320 sq ft (30 m²) | Ice cream and cold drinks. |
+| Juice bar | 1 | 420 sq ft (39 m²) | Fresh juices and smoothies. |
+| Toilets | 1 | 650 sq ft (61 m²) | Public toilets, with an accessible toilet and baby-changing room. |
+| Seating | 24 | 1,200 sq ft (111 m²) each | Tables and chairs under the pavilion roof. |
 
 ## P3 · Guild Quarter
 
@@ -935,6 +1000,28 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 | Winding machinery | 1 | 1,830 sq ft (170 m²) | The motors, brakes and cables that drive the shaft lifts. |
 | Shaft ventilation fans | 1 | 1,230 sq ft (114 m²) | Fans that push fresh air down the shaft and the service tunnels. |
 | Machine gallery | 5 | 930 sq ft (86 m²) each | Walkways around the lift machinery for inspection. |
+
+### P3-09 · Rim Garden 4
+
+**What it is for:** A garden on the ring around the Spine Atrium in the Guild Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
+
+39 ft (12 m) tall, open garden; one kiosk, 2,150 sq ft (200 m²) of rooms. Room plan canon.
+
+**Look:** A green on the plaza ring with a winding path, benches and views across the shaft.
+
+#### Level 1 · Ground
+
+Floor at deck level; 13 ft (4 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Kiosk | 1 | 1,080 sq ft (100 m²) | Sells coffee, drinks and snacks to people crossing the plaza. |
+| Toilets | 1 | 1,080 sq ft (100 m²) | Public toilets. |
+| Lawn (open air) | 1 | 77,580 sq ft (7,207 m²) | Open grass for sitting and picnics. |
+| Shade trees (open air) | 1 | 77,460 sq ft (7,196 m²) | Rows of trees with benches beneath. |
+| Reading benches (open air) | 1 | 38,630 sq ft (3,589 m²) | Quiet benches under pergolas, away from the main paths. |
+| Overlook rail (open air) | 1 | 38,850 sq ft (3,609 m²) | A railed edge along the Spine Atrium with views down the shaft; telescopes for children. |
+| Paths (open air) | 1 | 38,700 sq ft (3,596 m²) | Paved paths that join the plaza crossings. |
 
 ## P4 · Rim Gardens
 
