@@ -650,7 +650,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An emergency post for Keelway Gate: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
-36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan canon.
 
 **Look:** A low graphite post with red doors, a white-and-red medical stripe and drone hatches glowing along its roof.
 
@@ -688,7 +688,7 @@ Floor at 23 ft (7 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Keelway Gate: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -709,7 +709,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Keelway Gate: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -730,7 +730,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Keelway Gate: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -751,7 +751,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Keelway Gate: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -772,7 +772,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Keelway Gate: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -2829,7 +2829,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An emergency post for Ordnance Yards: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
-36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan canon.
 
 **Look:** A compact red-trimmed post with two big appliance doors, a row of roof drone hatches and a lit red and white emergency band.
 
@@ -2867,7 +2867,7 @@ Floor at 23 ft (7 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Ordnance Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -2888,7 +2888,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Ordnance Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -2909,7 +2909,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Ordnance Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -2930,7 +2930,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Ordnance Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -3584,7 +3584,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An emergency post for Port Launch Wing: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
-36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan canon.
 
 **Look:** A compact red-trimmed post with two big appliance doors, a row of roof drone hatches and a lit red and white emergency band.
 
@@ -3622,7 +3622,7 @@ Floor at 23 ft (7 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** An emergency post for Port Launch Wing: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
-36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan canon.
 
 **Look:** A compact red-trimmed post with two big appliance doors, a row of roof drone hatches and a lit red and white emergency band.
 
@@ -3660,7 +3660,7 @@ Floor at 23 ft (7 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** An emergency post for Port Launch Wing: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
-36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan canon.
 
 **Look:** A compact red-trimmed post with two big appliance doors, a row of roof drone hatches and a lit red and white emergency band.
 
@@ -3698,7 +3698,7 @@ Floor at 23 ft (7 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -3719,7 +3719,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -3740,7 +3740,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -3761,7 +3761,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -3782,7 +3782,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -3803,7 +3803,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -3824,7 +3824,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -3845,7 +3845,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -3866,7 +3866,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -3887,7 +3887,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -3908,7 +3908,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -3929,7 +3929,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -3950,7 +3950,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -3971,7 +3971,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -3992,7 +3992,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -4652,7 +4652,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An emergency post for Starboard Launch Wing: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
-36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan canon.
 
 **Look:** A low graphite post with red doors, a white-and-red medical stripe and drone hatches glowing along its roof.
 
@@ -4690,7 +4690,7 @@ Floor at 23 ft (7 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** An emergency post for Starboard Launch Wing: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
-36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan canon.
 
 **Look:** A compact red-trimmed post with two big appliance doors, a row of roof drone hatches and a lit red and white emergency band.
 
@@ -4728,7 +4728,7 @@ Floor at 23 ft (7 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** An emergency post for Starboard Launch Wing: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
-36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan canon.
 
 **Look:** A low graphite post with red doors, a white-and-red medical stripe and drone hatches glowing along its roof.
 
@@ -4766,7 +4766,7 @@ Floor at 23 ft (7 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -4787,7 +4787,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -4808,7 +4808,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -4829,7 +4829,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -4850,7 +4850,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -4871,7 +4871,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -4892,7 +4892,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -4913,7 +4913,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -4934,7 +4934,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -4955,7 +4955,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -4976,7 +4976,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -4997,7 +4997,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -5018,7 +5018,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -5039,7 +5039,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -5060,7 +5060,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -5081,7 +5081,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -5102,7 +5102,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Launch Wing: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -6856,7 +6856,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Rack Halls: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -6877,7 +6877,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Rack Halls: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -6898,7 +6898,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Rack Halls: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -6919,7 +6919,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Port Rack Halls: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -8788,7 +8788,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** An emergency post for Starboard Rack Halls: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
-36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan proposed.
+36 ft (11 m) tall, 2 above deck, 34,500 sq ft (3,205 m²) of rooms. Room plan canon.
 
 **Look:** A compact red-trimmed post with two big appliance doors, a row of roof drone hatches and a lit red and white emergency band.
 
@@ -8826,7 +8826,7 @@ Floor at 23 ft (7 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Rack Halls: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -8847,7 +8847,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Rack Halls: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -8868,7 +8868,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Starboard Rack Halls: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -11324,7 +11324,7 @@ Floor at 16 ft (4.8 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Wing Command: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
 
@@ -11345,7 +11345,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Wing Command: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -11366,7 +11366,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Wing Command: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 
@@ -11387,7 +11387,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** A pod stop for the workplaces of Wing Command: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
-16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan canon.
 
 **Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
 

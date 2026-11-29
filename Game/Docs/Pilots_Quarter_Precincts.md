@@ -240,8 +240,8 @@ Streets: Keelway, 328 ft (100 m); F64 Street, 98 ft (30 m).
 | Quarter Station Neighbourhood Hub 2 | 210 × 157 ft (64 × 48 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood hub (systems build: daily needs within a 5-minute walk) |  |
 | Quarter Station Neighbourhood School 1 | 236 × 315 ft (72 × 96 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood school (systems build: a school within a 10-minute walk) |  |
 | Quarter Station Neighbourhood School 2 | 236 × 315 ft (72 × 96 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · neighbourhood school (systems build: a school within a 10-minute walk) |  |
-| Quarter Station Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Quarter Station Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Quarter Station Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Quarter Station Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P6 · Starboard Homes — F63 to F67, lanes N–Y
 

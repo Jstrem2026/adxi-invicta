@@ -45,11 +45,17 @@ def walk_grid(D, bridges=()):
     return SY.WalkGrid(D, hazards, solid, br)
 
 
+def is_open_yard(x):
+    """Open ground (blast berms, aprons, open bays, pits): under 200 m2 (2,153 sq ft) of enclosed rooms. Crews there are
+    served from the buildings around it, so it is not checked as a workplace on its own."""
+    return x["kind"] == "yard" and sum(r[1] * r[3] for r in (x.get("rooms") or []) if r[2] == "room") < 200
+
+
 def is_workplace(x):
-    """A building people work in: has a room plan, is not a home, a park, a road or a field of antennas."""
+    """A building people work in: has a room plan, is not a home, a park, a road, a field of antennas or open ground."""
     if x["road"] or x["kind"] in ("park", "plaza") or x["cat"] in ("parks", "keelway"):
         return False
-    if x.get("residents", 0) > 0 or not x.get("rooms"):
+    if x.get("residents", 0) > 0 or not x.get("rooms") or is_open_yard(x):
         return False
     return True
 

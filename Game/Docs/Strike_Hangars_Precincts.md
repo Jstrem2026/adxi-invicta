@@ -51,12 +51,12 @@ Streets: Keelway, 197 ft (60 m); F6 Street, 98 ft (30 m).
 | Gate Yard 7 | 1,247 × 1,194 ft (380 × 364 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · parking for crew pods and tugs (fills empty D5-F5-O, Jordan, 29 Nov 2026) |  |
 | Gate Yard 8 | 630 × 266 ft (192 × 81 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · parking for crew pods and tugs (fills empty D5-F5-P, Jordan, 29 Nov 2026) |  |
 | Gate Yard 9 | 1,575 × 958 ft (480 × 292 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · parking for crew pods and tugs (fills empty D5-F7-P, Jordan, 29 Nov 2026) |  |
-| Keelway Gate Emergency Post 1 | 131 × 210 ft (40 × 64 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
-| Keelway Gate Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Keelway Gate Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Keelway Gate Pod Stop 3 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Keelway Gate Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Keelway Gate Pod Stop 5 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Keelway Gate Emergency Post 1 | 131 × 210 ft (40 × 64 m) | **Canon** · city review (Jordan, 29 Nov 2026) · emergency post (city review: every building within reach of fire and medical response) |  |
+| Keelway Gate Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Keelway Gate Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Keelway Gate Pod Stop 3 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Keelway Gate Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Keelway Gate Pod Stop 5 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P2 · Ordnance Yards — F8 to F16, lanes G–S
 
@@ -124,11 +124,11 @@ Streets: Keelway, 197 ft (60 m); Magazine Road, 131 ft (40 m); Armory Road, 131 
 | Blast Berm 18 | 1,001 × 423 ft (305 × 129 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · earth and armour berm between the magazines (fills empty D5-F10-R, Jordan, 29 Nov 2026) |  |
 | Blast Berm 19 | 541 × 226 ft (165 × 69 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · earth and armour berm between the magazines (fills empty D5-F13-F, Jordan, 29 Nov 2026) |  |
 | Blast Berm 20 | 541 × 226 ft (165 × 69 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · earth and armour berm between the magazines (fills empty D5-F13-S, Jordan, 29 Nov 2026) |  |
-| Ordnance Yards Emergency Post 1 | 131 × 210 ft (40 × 64 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
-| Ordnance Yards Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Ordnance Yards Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Ordnance Yards Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Ordnance Yards Pod Stop 4 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Ordnance Yards Emergency Post 1 | 131 × 210 ft (40 × 64 m) | **Canon** · city review (Jordan, 29 Nov 2026) · emergency post (city review: every building within reach of fire and medical response) |  |
+| Ordnance Yards Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Ordnance Yards Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Ordnance Yards Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Ordnance Yards Pod Stop 4 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P3 · Port Launch Wing — F16 to F28, lanes A–F
 
@@ -162,24 +162,24 @@ Streets: Port Launch Road, 131 ft (40 m); F20 Street, 98 ft (30 m); F24 Street, 
 | Launch Apron 10 | 2,041 × 2,759 ft (622 × 841 m) | **Canon** · open apron where craft line up for the shafts | D5F2P3B13A3 |
 | Crew Garden 11 | 354 × 148 ft (108 × 45 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · small park for crews between shifts (fills empty D5-F19-C, Jordan, 29 Nov 2026) |  |
 | Launch Apron 11 | 1,575 × 778 ft (480 × 237 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · open apron where craft line up for the shafts (fills empty D5-F21-C, Jordan, 29 Nov 2026) |  |
-| Port Launch Wing Emergency Post 1 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
-| Port Launch Wing Emergency Post 2 | 131 × 210 ft (40 × 64 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
-| Port Launch Wing Emergency Post 3 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
-| Port Launch Wing Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Port Launch Wing Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Port Launch Wing Pod Stop 3 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Port Launch Wing Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Port Launch Wing Pod Stop 5 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Port Launch Wing Pod Stop 6 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Port Launch Wing Pod Stop 7 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Port Launch Wing Pod Stop 8 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Port Launch Wing Pod Stop 9 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Port Launch Wing Pod Stop 10 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Port Launch Wing Pod Stop 11 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Port Launch Wing Pod Stop 12 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Port Launch Wing Pod Stop 13 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Port Launch Wing Pod Stop 14 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Port Launch Wing Pod Stop 15 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Launch Wing Emergency Post 1 | 210 × 131 ft (64 × 40 m) | **Canon** · city review (Jordan, 29 Nov 2026) · emergency post (city review: every building within reach of fire and medical response) |  |
+| Port Launch Wing Emergency Post 2 | 131 × 210 ft (40 × 64 m) | **Canon** · city review (Jordan, 29 Nov 2026) · emergency post (city review: every building within reach of fire and medical response) |  |
+| Port Launch Wing Emergency Post 3 | 210 × 131 ft (64 × 40 m) | **Canon** · city review (Jordan, 29 Nov 2026) · emergency post (city review: every building within reach of fire and medical response) |  |
+| Port Launch Wing Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Launch Wing Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Launch Wing Pod Stop 3 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Launch Wing Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Launch Wing Pod Stop 5 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Launch Wing Pod Stop 6 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Launch Wing Pod Stop 7 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Launch Wing Pod Stop 8 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Launch Wing Pod Stop 9 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Launch Wing Pod Stop 10 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Launch Wing Pod Stop 11 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Launch Wing Pod Stop 12 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Launch Wing Pod Stop 13 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Launch Wing Pod Stop 14 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Launch Wing Pod Stop 15 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P4 · Starboard Launch Wing — F16 to F28, lanes T–Y
 
@@ -212,26 +212,26 @@ Streets: Starboard Launch Road, 131 ft (40 m); F20 Street, 98 ft (30 m); F24 Str
 | Launch Apron 8 | 1,394 × 2,070 ft (425 × 631 m) | **Canon** · open apron where craft line up for the shafts | D5F2P4B10A2 |
 | Crew Garden 12 | 354 × 148 ft (108 × 45 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · small park for crews between shifts (fills empty D5-F19-V, Jordan, 29 Nov 2026) |  |
 | Launch Apron 12 | 1,575 × 778 ft (480 × 237 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · open apron where craft line up for the shafts (fills empty D5-F21-V, Jordan, 29 Nov 2026) |  |
-| Starboard Launch Wing Emergency Post 1 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
-| Starboard Launch Wing Emergency Post 2 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
-| Starboard Launch Wing Emergency Post 3 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
-| Starboard Launch Wing Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Launch Wing Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Launch Wing Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Launch Wing Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Launch Wing Pod Stop 5 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Launch Wing Pod Stop 6 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Launch Wing Pod Stop 7 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Launch Wing Pod Stop 8 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Launch Wing Pod Stop 9 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Launch Wing Pod Stop 10 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Launch Wing Pod Stop 11 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Launch Wing Pod Stop 12 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Launch Wing Pod Stop 13 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Launch Wing Pod Stop 14 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Launch Wing Pod Stop 15 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Launch Wing Pod Stop 16 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Launch Wing Pod Stop 17 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Launch Wing Emergency Post 1 | 210 × 131 ft (64 × 40 m) | **Canon** · city review (Jordan, 29 Nov 2026) · emergency post (city review: every building within reach of fire and medical response) |  |
+| Starboard Launch Wing Emergency Post 2 | 210 × 131 ft (64 × 40 m) | **Canon** · city review (Jordan, 29 Nov 2026) · emergency post (city review: every building within reach of fire and medical response) |  |
+| Starboard Launch Wing Emergency Post 3 | 210 × 131 ft (64 × 40 m) | **Canon** · city review (Jordan, 29 Nov 2026) · emergency post (city review: every building within reach of fire and medical response) |  |
+| Starboard Launch Wing Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Launch Wing Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Launch Wing Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Launch Wing Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Launch Wing Pod Stop 5 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Launch Wing Pod Stop 6 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Launch Wing Pod Stop 7 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Launch Wing Pod Stop 8 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Launch Wing Pod Stop 9 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Launch Wing Pod Stop 10 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Launch Wing Pod Stop 11 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Launch Wing Pod Stop 12 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Launch Wing Pod Stop 13 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Launch Wing Pod Stop 14 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Launch Wing Pod Stop 15 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Launch Wing Pod Stop 16 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Launch Wing Pod Stop 17 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P5 · Port Rack Halls — F16 to F28, lanes G–M
 
@@ -292,10 +292,10 @@ Streets: Keelway, 164 ft (50 m); Port Hangar Road, 131 ft (40 m); F20 Street, 98
 | Taxi Apron 13 | 1,444 × 919 ft (440 × 280 m) | **Canon** · craft taxi between the halls and the launch roads | D5F2P5B24A2 |
 | Open Bay 14 | 2,156 × 1,706 ft (657 × 520 m) | **Canon** · open hangar floor for craft parked between sorties (canon look: vast open bays) | D5F2P5B26A2 |
 | Taxi Apron 14 | 2,493 × 2,690 ft (760 × 820 m) | **Canon** · craft taxi between the halls and the launch roads | D5F2P5B27A3 |
-| Port Rack Halls Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Port Rack Halls Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Port Rack Halls Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Port Rack Halls Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Rack Halls Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Rack Halls Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Rack Halls Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Port Rack Halls Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P6 · Starboard Rack Halls — F16 to F28, lanes M–S
 
@@ -360,10 +360,10 @@ Streets: Keelway, 164 ft (50 m); Starboard Hangar Road, 131 ft (40 m); F20 Stree
 | Open Bay 15 | 1,444 × 1,998 ft (440 × 609 m) | **Canon** · open hangar floor for craft parked between sorties (canon look: vast open bays) | D5F2P6B24A3 |
 | Taxi Apron 15 | 2,060 × 2,690 ft (628 × 820 m) | **Canon** · craft taxi between the halls and the launch roads | D5F2P6B26A3 |
 | Open Bay 16 | 2,329 × 1,706 ft (710 × 520 m) | **Canon** · open hangar floor for craft parked between sorties (canon look: vast open bays) | D5F2P6B27A3 |
-| Starboard Rack Halls Emergency Post 1 | 131 × 210 ft (40 × 64 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
-| Starboard Rack Halls Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Rack Halls Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Starboard Rack Halls Pod Stop 3 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Rack Halls Emergency Post 1 | 131 × 210 ft (40 × 64 m) | **Canon** · city review (Jordan, 29 Nov 2026) · emergency post (city review: every building within reach of fire and medical response) |  |
+| Starboard Rack Halls Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Rack Halls Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Starboard Rack Halls Pod Stop 3 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P7 · Port Repair Yards — F28 to F34, lanes A–F
 
@@ -454,10 +454,10 @@ Streets: Keelway, 328 ft (100 m); Command Road, 131 ft (40 m); Ready Road, 131 f
 | Staff Offices 14 | 853 × 1,017 ft (260 × 310 m) | **Canon** · offices for wing staff · shape: courtyard | D5F2P8B28A3 |
 | Command Garden 15 | 2,060 × 2,100 ft (628 × 640 m) | **Canon** · garden between the command buildings · shape: rounded corners | D5F2P8B29A2 |
 | Staff Offices 15 | 2,110 × 1,870 ft (643 × 570 m) | **Canon** · offices for wing staff · shape: courtyard | D5F2P8B31A3 |
-| Wing Command Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Wing Command Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Wing Command Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
-| Wing Command Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Wing Command Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Wing Command Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Wing Command Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Wing Command Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P9 · Starboard Repair Yards — F28 to F34, lanes T–Y
 
