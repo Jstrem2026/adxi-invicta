@@ -10,7 +10,7 @@ Made by `Invicta/tools/shared_designs.py` from the rules in `Invicta/data/shared
 | Using a shared design | 1,107, in 52 shared designs |
 | One-off designs (landmarks and special buildings) | 72 |
 | **Designs in all** | **124** |
-| Designs that still need a concept image | 61 (15 shared, 46 one-off) |
+| Designs that still need a concept image | 43 (15 shared, 28 one-off) |
 
 A design "has art" when any building that uses it has a concept image. The site then shows that image on every building with the same design.
 
@@ -105,23 +105,23 @@ Landmarks and special buildings keep a design of their own. Repeats with the sam
 | Pilots' Quarter | Pilots' Quarter Town Hall | P3-01 | needs art |
 | Pilots' Quarter | Quarter Deck Teleport Hall | P5-03 | needs art |
 | Pilots' Quarter | Quarter Hospital | P3-08 | needs art |
-| Pilots' Quarter | Quarter Secondary School | P3-06 | needs art |
-| Pilots' Quarter | Senior Pilots' Villas | P4-14 | needs art |
-| Pilots' Quarter | Simulator Data Centre | P2-11 | needs art |
-| Pilots' Quarter | Sports Centre | P3-14 | needs art |
-| Pilots' Quarter | Survival School | P1-06 | needs art |
-| Pilots' Quarter | Zero-G Training Tank | P2-04 | needs art |
+| Pilots' Quarter | Quarter Secondary School | P3-06 | ✅ |
+| Pilots' Quarter | Senior Pilots' Villas | P4-14 | ✅ |
+| Pilots' Quarter | Simulator Data Centre | P2-11 | ✅ |
+| Pilots' Quarter | Sports Centre | P3-14 | ✅ |
+| Pilots' Quarter | Survival School | P1-06 | ✅ |
+| Pilots' Quarter | Zero-G Training Tank | P2-04 | ✅ |
 | Port of Arrivals | Apron yards | P2-05 | ✅ |
 | Port of Arrivals | Arrivals Terminal | P5-02 | ✅ |
 | Port of Arrivals | Baggage Hall | P2-14 | ✅ |
 | Port of Arrivals | Baggage Logistics | P4-04 | ✅ |
 | Port of Arrivals | Cargo Customs | P5-04 | ✅ |
-| Port of Arrivals | Cargo Teleport Hall | P4-17 | needs art |
+| Port of Arrivals | Cargo Teleport Hall | P4-17 | ✅ |
 | Port of Arrivals | Corvette Berths | P3-15 | ✅ |
 | Port of Arrivals | Customs & Border Hq | P5-08 | ✅ |
 | Port of Arrivals | Deck Teleport Hall | P7-06 | ✅ |
 | Port of Arrivals | Departures Terminal | P5-03 | ✅ |
-| Port of Arrivals | Freight Gate | P1-16 | needs art |
+| Port of Arrivals | Freight Gate | P1-16 | ✅ |
 | Port of Arrivals | Frigate Berths | P3-16 | ✅ |
 | Port of Arrivals | Gate Concourse | P2-04 | ✅ |
 | Port of Arrivals | Grand Port Hotel | P6-10 | ✅ |
@@ -131,21 +131,21 @@ Landmarks and special buildings keep a design of their own. Repeats with the sam
 | Port of Arrivals | Interchange Hall | P7-03 | ✅ |
 | Port of Arrivals | Medium Berths | P1-11 | ✅ |
 | Port of Arrivals | Parts & Avionics | P8-07 | ✅ |
-| Port of Arrivals | Port Security Command | P2-25 | needs art |
+| Port of Arrivals | Port Security Command | P2-25 | ✅ |
 | Port of Arrivals | Shuttle Yards Training Centre | P8-18 | ✅ |
 | Port of Arrivals | Shuttle gates G1–G16 | P2-03 | ✅ |
-| Port of Arrivals | Skiff Lock | P1-19 | needs art |
+| Port of Arrivals | Skiff Lock | P1-19 | ✅ |
 | Port of Arrivals | Skiff Marina | P1-12 | ✅ |
 | Port of Arrivals | Stern Harbourmaster | P3-10 | ✅ |
 | Port of Arrivals | Transfer Hall | P5-01 | ✅ |
 | Port of Arrivals | Visitor Centre | P2-15 | ✅ |
 | Port of Arrivals | Waste Transfer & Recycling | P4-09 | ✅ |
 | Port of Arrivals | Yard Locks | P3-17 | ✅ |
-| Strike Hangars | Crew Gate Hall | P1-02 | needs art |
-| Strike Hangars | Deck Lift Hall | P1-03 | needs art |
-| Strike Hangars | Disposal Pit | P2-10 | needs art |
-| Strike Hangars | Engine Test Stand | P7-03 | needs art |
-| Strike Hangars | Fitness Hall | P8-13 | needs art |
-| Strike Hangars | Intelligence Briefing Hall | P8-03 | needs art |
-| Strike Hangars | Ordnance Test Range | P2-09 | needs art |
-| Strike Hangars | Wing Memorial Garden | P8-14 | needs art |
+| Strike Hangars | Crew Gate Hall | P1-02 | ✅ |
+| Strike Hangars | Deck Lift Hall | P1-03 | ✅ |
+| Strike Hangars | Disposal Pit | P2-10 | ✅ |
+| Strike Hangars | Engine Test Stand | P7-03 | ✅ |
+| Strike Hangars | Fitness Hall | P8-13 | ✅ |
+| Strike Hangars | Intelligence Briefing Hall | P8-03 | ✅ |
+| Strike Hangars | Ordnance Test Range | P2-09 | ✅ |
+| Strike Hangars | Wing Memorial Garden | P8-14 | ✅ |
