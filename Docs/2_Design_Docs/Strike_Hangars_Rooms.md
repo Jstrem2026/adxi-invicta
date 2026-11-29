@@ -1206,7 +1206,15 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Mess | 1 | 3,250 sq ft (302 m²) | Hot food any hour. |
 | Showers | 2 | 1,080 sq ft (100 m²) each | Showers. |
 | Toilets | 1 | 650 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
-| Quiet lounge | 357 | 2,590 sq ft (241 m²) each | Dim lounge for resting. |
+| Quiet lounge | 349 | 2,550 sq ft (237 m²) each | Dim lounge for resting. |
+| Pharmacy and first aid | 1 | 4,430 sq ft (412 m²) | A pharmacy with a first-aid room, open all day. |
+| Pod stop | 1 | 4,420 sq ft (410 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
+| Fire post appliance bay | 1 | 4,590 sq ft (427 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
+| Neighbourhood school classrooms | 1 | 4,460 sq ft (414 m²) | Nursery and primary classrooms for the children who live nearby. |
+| Police post | 1 | 4,440 sq ft (412 m²) | A police post with a front desk, an interview room and a duty office. |
+| Civic desk | 1 | 4,420 sq ft (411 m²) | The city's civic desk: permits, housing and orientation for new residents. |
+| Café | 1 | 4,420 sq ft (411 m²) | A neighbourhood café and meeting place, open early to late. |
+| Family clinic | 1 | 4,460 sq ft (415 m²) | A family doctor's clinic with consulting rooms for the homes around it. |
 
 #### Level 2 to Level 4 · Bunk floor (3 identical floors)
 
@@ -8379,7 +8387,15 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Front desk | 1 | 660 sq ft (61 m²) | Assigns bunks. |
 | Mess | 1 | 3,220 sq ft (299 m²) | Food. |
 | Toilets | 1 | 640 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
-| Quiet lounge | 166 | 2,470 sq ft (229 m²) each | Rest. |
+| Quiet lounge | 158 | 2,450 sq ft (228 m²) each | Rest. |
+| Civic desk | 1 | 2,590 sq ft (240 m²) | The city's civic desk: permits, housing and orientation for new residents. |
+| Pod stop | 1 | 2,590 sq ft (240 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
+| Pharmacy and first aid | 1 | 2,590 sq ft (240 m²) | A pharmacy with a first-aid room, open all day. |
+| Neighbourhood school classrooms | 1 | 2,590 sq ft (241 m²) | Nursery and primary classrooms for the children who live nearby. |
+| Police post | 1 | 2,590 sq ft (241 m²) | A police post with a front desk, an interview room and a duty office. |
+| Fire post appliance bay | 1 | 3,500 sq ft (325 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
+| Café | 1 | 2,590 sq ft (240 m²) | A neighbourhood café and meeting place, open early to late. |
+| Family clinic | 1 | 3,200 sq ft (297 m²) | A family doctor's clinic with consulting rooms for the homes around it. |
 | Light court (open air) | 1 | 1,045,800 sq ft (97,160 m²) | An open court in the middle of the block that brings light and air to the inner rooms. |
 
 #### Level 2 to Level 5 · Bunk floor (4 identical floors)

@@ -576,3 +576,20 @@ SPORTS_CENTRE["rooms"][0] = list(SPORTS_CENTRE["rooms"][0]) + [F("Dance studio",
 # Shared programs for what the Deck 5 systems build adds (28 Nov 2026); this district's own programs win.
 from .systems import SYSTEMS_PROGRAMS  # noqa: E402
 PROGRAMS = list(PROGRAMS) + SYSTEMS_PROGRAMS
+
+# Jordan, 29 Nov 2026 (errata D14): the Quarter Deck Lifts become a teleport hall for people with pads to every
+# other deck, like the Port of Arrivals' Deck Teleport Hall (errata D13). Footprint and map code kept.
+import copy as _copy  # noqa: E402
+from .port_of_arrivals import DECK_TELEPORT_HALL as _DTH  # noqa: E402
+
+QUARTER_DECK_TELEPORT_HALL = _copy.deepcopy(_DTH)
+QUARTER_DECK_TELEPORT_HALL["rooms"][0][0] = R(
+    "Departures concourse", 1600, "Pilots, crews and their families from the Quarter Station walk in, check the boards and go to the pad room for their deck.")
+QUARTER_DECK_TELEPORT_HALL["rooms"][1][3] = R(
+    "Hall management office", 150, "The managers who run the Quarter Deck Teleport Hall day to day.")
+QUARTER_DECK_TELEPORT_HALL["look"] = ("A tall hall in gunmetal panels with a band of pale blue light round its top, glowing round pads in each "
+                                      "pad room, and a glazed gallery over the concourse, beside the Quarter Station.")
+QUARTER_DECK_TELEPORT_HALL["entrances"] = ("Main entrance from the Quarter Station onto the departures concourse; exit from the arrivals "
+                                           "concourse; staff door to the gallery wing.")
+
+PROGRAMS = [(r"^Quarter Deck Teleport Hall$", QUARTER_DECK_TELEPORT_HALL)] + list(PROGRAMS)

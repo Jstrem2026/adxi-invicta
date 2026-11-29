@@ -2,7 +2,7 @@
 
 Deck 5 · Pilots' Quarter. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**209 buildings, 224,221 rooms.**
+**209 buildings, 224,241 rooms.**
 
 This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
 
@@ -324,11 +324,12 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
 | Front desk | 1 | 740 sq ft (69 m²) | Reception and post. |
-| Common room | 1 | 1,990 sq ft (185 m²) | Sofas, games and a big screen. |
+| Café | 1 | 1,990 sq ft (185 m²) | A neighbourhood café and meeting place, open early to late. |
 | Laundry | 1 | 740 sq ft (69 m²) | Washing machines and dryers. |
 | Kitchen and dining room | 1 | 2,150 sq ft (200 m²) | Meals for residents. |
 | Toilets | 1 | 740 sq ft (69 m²) | Public toilets, with an accessible toilet and baby-changing room. |
-| Study room | 587 | 930 sq ft (86 m²) each | Quiet study. |
+| Study room | 586 | 930 sq ft (86 m²) each | Quiet study. |
+| Pod stop | 1 | 1,570 sq ft (146 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
 
 #### Level 2 to Level 4 · Bedroom floor (3 identical floors)
 
@@ -357,9 +358,16 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 880 sq ft (81 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 420 sq ft (39 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 35 | 2,570 sq ft (238 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 35 | 2,730 sq ft (254 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Two-bedroom flat | 31 | 2,540 sq ft (236 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 32 | 2,720 sq ft (253 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 34 | 1,620 sq ft (151 m²) each | A flat for a couple or one person. |
+| Pharmacy and first aid | 1 | 2,750 sq ft (255 m²) | A pharmacy with a first-aid room, open all day. |
+| Pod stop | 1 | 2,750 sq ft (255 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
+| Café | 1 | 2,750 sq ft (255 m²) | A neighbourhood café and meeting place, open early to late. |
+| Civic desk | 1 | 2,750 sq ft (255 m²) | The city's civic desk: permits, housing and orientation for new residents. |
+| Family clinic | 1 | 2,750 sq ft (255 m²) | A family doctor's clinic with consulting rooms for the homes around it. |
+| Police post | 1 | 2,750 sq ft (255 m²) | A police post with a front desk, an interview room and a duty office. |
+| Fire post appliance bay | 1 | 3,080 sq ft (286 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
 | Residents' courtyard (open air) | 1 | 366,900 sq ft (34,090 m²) | A shared courtyard garden for the instructors' families. |
 
 #### Level 2 to Level 5 · Flat floor (4 identical floors)
@@ -614,12 +622,18 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
 | Front desk | 1 | 440 sq ft (41 m²) | Reception and post. |
-| Common room | 1 | 2,060 sq ft (192 m²) | Sofas, games and a big screen. |
+| Fire post appliance bay | 1 | 2,060 sq ft (192 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
 | Laundry | 1 | 640 sq ft (60 m²) | Washing machines and dryers. |
 | Kitchen and dining room | 1 | 2,160 sq ft (201 m²) | Meals for residents. |
 | Toilets | 1 | 640 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
 | Housemaster's flat | 1 | 970 sq ft (90 m²) | The housemaster lives in and looks after the cadets. |
-| Study room | 464 | 980 sq ft (91 m²) each | Quiet study. |
+| Study room | 458 | 980 sq ft (91 m²) each | Quiet study. |
+| Police post | 1 | 1,280 sq ft (119 m²) | A police post with a front desk, an interview room and a duty office. |
+| Pharmacy and first aid | 1 | 1,280 sq ft (119 m²) | A pharmacy with a first-aid room, open all day. |
+| Café | 1 | 1,280 sq ft (119 m²) | A neighbourhood café and meeting place, open early to late. |
+| Family clinic | 1 | 1,280 sq ft (119 m²) | A family doctor's clinic with consulting rooms for the homes around it. |
+| Civic desk | 1 | 1,280 sq ft (119 m²) | The city's civic desk: permits, housing and orientation for new residents. |
+| Pod stop | 1 | 1,280 sq ft (119 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
 | Residents' garden (open air) | 1 | 1,969,200 sq ft (182,950 m²) | A garden court for residents. |
 
 #### Level 2 to Level 4 · Bedroom floor (3 identical floors)
@@ -666,12 +680,14 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
 | Front desk | 1 | 440 sq ft (41 m²) | Reception and post. |
-| Common room | 1 | 2,060 sq ft (192 m²) | Sofas, games and a big screen. |
+| Pharmacy and first aid | 1 | 2,060 sq ft (192 m²) | A pharmacy with a first-aid room, open all day. |
 | Laundry | 1 | 640 sq ft (60 m²) | Washing machines and dryers. |
 | Kitchen and dining room | 1 | 2,160 sq ft (201 m²) | Meals for residents. |
 | Toilets | 1 | 640 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
 | Housemaster's flat | 1 | 970 sq ft (90 m²) | The housemaster lives in and looks after the cadets. |
-| Study room | 367 | 970 sq ft (90 m²) each | Quiet study. |
+| Study room | 365 | 970 sq ft (90 m²) each | Quiet study. |
+| Café | 1 | 1,050 sq ft (98 m²) | A neighbourhood café and meeting place, open early to late. |
+| Pod stop | 1 | 1,050 sq ft (98 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
 | Residents' garden (open air) | 1 | 1,189,500 sq ft (110,510 m²) | A garden court for residents. |
 
 #### Level 2 to Level 4 · Bedroom floor (3 identical floors)
@@ -823,12 +839,14 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
 | Front desk | 1 | 440 sq ft (41 m²) | Reception and post. |
-| Common room | 1 | 2,120 sq ft (197 m²) | Sofas, games and a big screen. |
+| Pharmacy and first aid | 1 | 2,120 sq ft (197 m²) | A pharmacy with a first-aid room, open all day. |
 | Laundry | 1 | 640 sq ft (59 m²) | Washing machines and dryers. |
 | Kitchen and dining room | 1 | 2,160 sq ft (201 m²) | Meals for residents. |
 | Toilets | 1 | 650 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
 | Housemaster's flat | 1 | 970 sq ft (90 m²) | The housemaster lives in and looks after the cadets. |
-| Study room | 1650 | 950 sq ft (89 m²) each | Quiet study. |
+| Study room | 1648 | 950 sq ft (88 m²) each | Quiet study. |
+| Café | 1 | 2,070 sq ft (192 m²) | A neighbourhood café and meeting place, open early to late. |
+| Pod stop | 1 | 1,840 sq ft (171 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
 
 #### Level 2 to Level 6 · Bedroom floor (5 identical floors)
 
@@ -875,12 +893,16 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
 | Front desk | 1 | 440 sq ft (41 m²) | Reception and post. |
-| Common room | 1 | 2,060 sq ft (192 m²) | Sofas, games and a big screen. |
+| Fire post appliance bay | 1 | 2,060 sq ft (192 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
 | Laundry | 1 | 640 sq ft (60 m²) | Washing machines and dryers. |
 | Kitchen and dining room | 1 | 2,160 sq ft (201 m²) | Meals for residents. |
 | Toilets | 1 | 640 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
 | Housemaster's flat | 1 | 970 sq ft (90 m²) | The housemaster lives in and looks after the cadets. |
-| Study room | 297 | 980 sq ft (91 m²) each | Quiet study. |
+| Study room | 293 | 980 sq ft (91 m²) each | Quiet study. |
+| Civic desk | 1 | 1,310 sq ft (122 m²) | The city's civic desk: permits, housing and orientation for new residents. |
+| Pod stop | 1 | 1,310 sq ft (122 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
+| Café | 1 | 1,310 sq ft (122 m²) | A neighbourhood café and meeting place, open early to late. |
+| Police post | 1 | 1,310 sq ft (122 m²) | A police post with a front desk, an interview room and a duty office. |
 | Residents' garden (open air) | 1 | 428,900 sq ft (39,850 m²) | A garden court for residents. |
 
 #### Level 2 to Level 6 · Bedroom floor (5 identical floors)
@@ -928,12 +950,13 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
 | Front desk | 1 | 440 sq ft (41 m²) | Reception and post. |
-| Common room | 1 | 2,110 sq ft (196 m²) | Sofas, games and a big screen. |
+| Pharmacy and first aid | 1 | 2,110 sq ft (196 m²) | A pharmacy with a first-aid room, open all day. |
 | Laundry | 1 | 640 sq ft (59 m²) | Washing machines and dryers. |
 | Kitchen and dining room | 1 | 2,160 sq ft (201 m²) | Meals for residents. |
 | Toilets | 1 | 650 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
 | Housemaster's flat | 1 | 970 sq ft (90 m²) | The housemaster lives in and looks after the cadets. |
-| Study room | 1660 | 950 sq ft (88 m²) each | Quiet study. |
+| Study room | 1659 | 950 sq ft (88 m²) each | Quiet study. |
+| Pod stop | 1 | 2,090 sq ft (194 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
 
 #### Level 2 to Level 6 · Bedroom floor (5 identical floors)
 
@@ -3178,7 +3201,9 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 | Shop | 49 | 2,200 sq ft (205 m²) each | A small shop. |
 | Takeaway | 49 | 2,320 sq ft (216 m²) each | A small shop. |
 | Boutique | 49 | 2,330 sq ft (217 m²) each | A small shop. |
-| Optician | 49 | 2,380 sq ft (221 m²) each | A small shop. |
+| Optician | 47 | 2,340 sq ft (218 m²) each | A small shop. |
+| Pharmacy and first aid | 1 | 3,210 sq ft (298 m²) | A pharmacy with a first-aid room, open all day. |
+| Family clinic | 1 | 3,440 sq ft (319 m²) | A family doctor's clinic with consulting rooms for the homes around it. |
 
 #### Level 2 to Level 3 · Flat floor (2 identical floors)
 
@@ -3347,10 +3372,13 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 | Bakery | 1 | 860 sq ft (80 m²) | Fresh bread. |
 | Café | 1 | 1,090 sq ft (101 m²) | Coffee and cake. |
 | Toy shop | 1 | 1,080 sq ft (100 m²) | Toys. |
-| Shop | 199 | 2,210 sq ft (206 m²) each | A small shop. |
+| Shop | 198 | 2,210 sq ft (205 m²) each | A small shop. |
 | Takeaway | 199 | 2,230 sq ft (207 m²) each | A small shop. |
 | Boutique | 199 | 2,220 sq ft (206 m²) each | A small shop. |
-| Optician | 199 | 2,190 sq ft (204 m²) each | A small shop. |
+| Optician | 197 | 2,180 sq ft (202 m²) each | A small shop. |
+| Fire post appliance bay | 1 | 3,890 sq ft (361 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
+| Police post | 1 | 3,650 sq ft (339 m²) | A police post with a front desk, an interview room and a duty office. |
+| Pod stop | 1 | 3,650 sq ft (339 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
 
 #### Level 2 to Level 4 · Flat floor (3 identical floors)
 
@@ -3406,7 +3434,8 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 | Shop | 52 | 2,240 sq ft (208 m²) each | A small shop. |
 | Takeaway | 51 | 2,280 sq ft (212 m²) each | A small shop. |
 | Boutique | 51 | 2,260 sq ft (210 m²) each | A small shop. |
-| Optician | 51 | 2,280 sq ft (212 m²) each | A small shop. |
+| Optician | 50 | 2,280 sq ft (212 m²) each | A small shop. |
+| Pod stop | 1 | 2,430 sq ft (226 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
 | Light court (open air) | 1 | 2,070,300 sq ft (192,340 m²) | An open court in the middle of the block that brings light and air to the inner rooms. |
 
 #### Level 2 to Level 4 · Flat floor (3 identical floors)
@@ -3463,7 +3492,8 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 | Shop | 60 | 2,300 sq ft (214 m²) each | A small shop. |
 | Takeaway | 60 | 2,310 sq ft (215 m²) each | A small shop. |
 | Boutique | 60 | 2,280 sq ft (212 m²) each | A small shop. |
-| Optician | 59 | 2,280 sq ft (212 m²) each | A small shop. |
+| Optician | 58 | 2,280 sq ft (212 m²) each | A small shop. |
+| Pod stop | 1 | 2,540 sq ft (236 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
 | Light court (open air) | 1 | 2,972,000 sq ft (276,100 m²) | An open court in the middle of the block that brings light and air to the inner rooms. |
 
 #### Level 2 to Level 3 · Flat floor (2 identical floors)
@@ -3596,10 +3626,11 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 | Bakery | 1 | 1,010 sq ft (93 m²) | Fresh bread. |
 | Pharmacy | 1 | 1,020 sq ft (95 m²) | Medicines. |
 | Florist | 1 | 1,010 sq ft (93 m²) | Flowers. |
-| Shop | 96 | 2,210 sq ft (205 m²) each | A small shop. |
+| Shop | 95 | 2,190 sq ft (204 m²) each | A small shop. |
 | Takeaway | 95 | 2,170 sq ft (201 m²) each | A small shop. |
 | Boutique | 95 | 2,180 sq ft (203 m²) each | A small shop. |
 | Optician | 95 | 2,230 sq ft (207 m²) each | A small shop. |
+| Pod stop | 1 | 3,210 sq ft (298 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
 
 #### Level 2 to Level 3 · Flat floor (2 identical floors)
 
@@ -3887,9 +3918,12 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 870 sq ft (81 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 420 sq ft (39 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 25 | 2,700 sq ft (251 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 24 | 2,610 sq ft (242 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Two-bedroom flat | 23 | 2,690 sq ft (250 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 23 | 2,590 sq ft (240 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 24 | 1,630 sq ft (151 m²) each | A flat for a couple or one person. |
+| Corner grocer | 1 | 3,050 sq ft (284 m²) | A grocer and deli for everyday food shopping. |
+| Family clinic | 1 | 3,080 sq ft (286 m²) | A family doctor's clinic with consulting rooms for the homes around it. |
+| Pharmacy and first aid | 1 | 2,750 sq ft (256 m²) | A pharmacy with a first-aid room, open all day. |
 | Lobby garden (open air) | 1 | 268,000 sq ft (24,900 m²) | A small garden at the tower's foot. |
 
 #### Level 2 to Level 16 · Flat floor (15 identical floors)
@@ -3952,9 +3986,12 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 880 sq ft (81 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 420 sq ft (39 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 37 | 2,570 sq ft (239 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 37 | 2,740 sq ft (254 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Two-bedroom flat | 36 | 2,570 sq ft (238 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 35 | 2,730 sq ft (253 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 36 | 1,630 sq ft (152 m²) each | A flat for a couple or one person. |
+| Pod stop | 1 | 2,750 sq ft (255 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
+| Café | 1 | 2,820 sq ft (262 m²) | A neighbourhood café and meeting place, open early to late. |
+| Pharmacy and first aid | 1 | 3,080 sq ft (286 m²) | A pharmacy with a first-aid room, open all day. |
 | Residents' courtyard (open air) | 1 | 263,200 sq ft (24,450 m²) | A shared courtyard garden for the families. |
 
 #### Level 2 to Level 9 · Flat floor (8 identical floors)
@@ -3986,8 +4023,9 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Bike and pram store | 1 | 810 sq ft (75 m²) | Bikes and prams. |
 | Bin store | 1 | 820 sq ft (76 m²) | Rubbish and recycling. |
 | Two-bedroom flat | 69 | 2,390 sq ft (222 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 68 | 2,580 sq ft (240 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 67 | 2,560 sq ft (238 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 68 | 1,810 sq ft (168 m²) each | A flat for a couple or one person. |
+| Pharmacy and first aid | 1 | 4,060 sq ft (377 m²) | A pharmacy with a first-aid room, open all day. |
 
 #### Level 2 to Level 6 · Flat floor (5 identical floors)
 
@@ -4070,9 +4108,12 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 880 sq ft (81 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 420 sq ft (39 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 46 | 2,720 sq ft (253 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 45 | 2,650 sq ft (246 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Two-bedroom flat | 45 | 2,720 sq ft (252 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 43 | 2,640 sq ft (245 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 45 | 1,620 sq ft (150 m²) each | A flat for a couple or one person. |
+| Café | 1 | 2,750 sq ft (256 m²) | A neighbourhood café and meeting place, open early to late. |
+| Pharmacy and first aid | 1 | 2,750 sq ft (256 m²) | A pharmacy with a first-aid room, open all day. |
+| Family clinic | 1 | 3,150 sq ft (293 m²) | A family doctor's clinic with consulting rooms for the homes around it. |
 | Residents' courtyard (open air) | 1 | 582,100 sq ft (54,080 m²) | A shared courtyard garden for the families. |
 
 #### Level 2 to Level 8 · Flat floor (7 identical floors)
@@ -4184,7 +4225,8 @@ Floor at deck level; 11 ft (3.4 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Terraced house, ground floor | 37 | 1,910 sq ft (178 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Terraced house, ground floor | 36 | 1,900 sq ft (176 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Pod stop | 1 | 2,360 sq ft (220 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
 | Back gardens (open air) | 1 | 241,500 sq ft (22,430 m²) | A shared green court where neighbours meet and children play. |
 
 #### Level 2 · Upper floor
@@ -4422,9 +4464,14 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 1,070 sq ft (99 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 1,070 sq ft (99 m²) | Bikes and prams. |
 | Bin store | 1 | 1,050 sq ft (97 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 177 | 2,540 sq ft (236 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 177 | 2,450 sq ft (228 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Two-bedroom flat | 174 | 2,520 sq ft (234 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 175 | 2,440 sq ft (226 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 177 | 1,770 sq ft (164 m²) each | A flat for a couple or one person. |
+| Pod stop | 1 | 3,730 sq ft (347 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
+| Fire post appliance bay | 1 | 3,730 sq ft (347 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
+| Police post | 1 | 3,730 sq ft (347 m²) | A police post with a front desk, an interview room and a duty office. |
+| Café | 1 | 3,730 sq ft (347 m²) | A neighbourhood café and meeting place, open early to late. |
+| Civic desk | 1 | 3,730 sq ft (347 m²) | The city's civic desk: permits, housing and orientation for new residents. |
 
 #### Level 2 to Level 5 · Flat floor (4 identical floors)
 
@@ -4525,9 +4572,17 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 860 sq ft (80 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 650 sq ft (61 m²) | Bikes and prams. |
 | Bin store | 1 | 320 sq ft (30 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 85 | 2,740 sq ft (254 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 87 | 2,840 sq ft (264 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| One-bedroom flat | 89 | 1,870 sq ft (174 m²) each | A flat for a couple or one person. |
+| Two-bedroom flat | 82 | 2,650 sq ft (246 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 85 | 2,800 sq ft (260 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| One-bedroom flat | 86 | 1,770 sq ft (165 m²) each | A flat for a couple or one person. |
+| Pharmacy and first aid | 1 | 4,530 sq ft (421 m²) | A pharmacy with a first-aid room, open all day. |
+| Police post | 1 | 4,920 sq ft (457 m²) | A police post with a front desk, an interview room and a duty office. |
+| Pod stop | 1 | 4,460 sq ft (415 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
+| Fire post appliance bay | 1 | 6,100 sq ft (567 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
+| Café | 1 | 4,480 sq ft (416 m²) | A neighbourhood café and meeting place, open early to late. |
+| Family clinic | 1 | 4,990 sq ft (464 m²) | A family doctor's clinic with consulting rooms for the homes around it. |
+| Civic desk | 1 | 4,460 sq ft (415 m²) | The city's civic desk: permits, housing and orientation for new residents. |
+| Corner grocer | 1 | 4,540 sq ft (421 m²) | A grocer and deli for everyday food shopping. |
 
 #### Level 2 to Level 7 · Flat floor (6 identical floors)
 
@@ -4629,8 +4684,9 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 420 sq ft (39 m²) | Rubbish and recycling. |
 | Two-bedroom flat | 29 | 2,670 sq ft (248 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 29 | 2,750 sq ft (256 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 28 | 2,740 sq ft (255 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 29 | 1,580 sq ft (147 m²) each | A flat for a couple or one person. |
+| Pharmacy and first aid | 1 | 2,950 sq ft (274 m²) | A pharmacy with a first-aid room, open all day. |
 | Residents' courtyard (open air) | 1 | 499,900 sq ft (46,440 m²) | A shared courtyard garden for the families. |
 
 #### Level 2 to Level 6 · Flat floor (5 identical floors)
@@ -4731,9 +4787,14 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 860 sq ft (80 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 650 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 370 sq ft (35 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 292 | 2,540 sq ft (236 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 291 | 2,490 sq ft (231 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Two-bedroom flat | 291 | 2,530 sq ft (235 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 287 | 2,470 sq ft (229 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 290 | 1,820 sq ft (169 m²) each | A flat for a couple or one person. |
+| Fire post appliance bay | 1 | 4,390 sq ft (408 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
+| Civic desk | 1 | 3,690 sq ft (343 m²) | The city's civic desk: permits, housing and orientation for new residents. |
+| Pod stop | 1 | 3,680 sq ft (342 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
+| Police post | 1 | 3,700 sq ft (344 m²) | A police post with a front desk, an interview room and a duty office. |
+| Family clinic | 1 | 3,650 sq ft (339 m²) | A family doctor's clinic with consulting rooms for the homes around it. |
 
 #### Level 2 to Level 5 · Flat floor (4 identical floors)
 
@@ -4760,7 +4821,9 @@ Floor at deck level; 11 ft (3.4 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Garden court home, ground floor | 73 | 2,000 sq ft (186 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Garden court home, ground floor | 71 | 1,980 sq ft (184 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Corner grocer | 1 | 2,550 sq ft (237 m²) | A grocer and deli for everyday food shopping. |
+| Café | 1 | 2,550 sq ft (237 m²) | A neighbourhood café and meeting place, open early to late. |
 | Shared garden court (open air) | 1 | 837,500 sq ft (77,800 m²) | A shared green court where neighbours meet and children play. |
 
 #### Level 2 · Upper floor
@@ -4834,9 +4897,16 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 880 sq ft (81 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 420 sq ft (39 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 109 | 2,650 sq ft (247 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 109 | 2,740 sq ft (254 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Two-bedroom flat | 106 | 2,650 sq ft (246 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 105 | 2,730 sq ft (254 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 108 | 1,620 sq ft (150 m²) each | A flat for a couple or one person. |
+| Family clinic | 1 | 2,750 sq ft (255 m²) | A family doctor's clinic with consulting rooms for the homes around it. |
+| Police post | 1 | 2,750 sq ft (255 m²) | A police post with a front desk, an interview room and a duty office. |
+| Corner grocer | 1 | 2,750 sq ft (255 m²) | A grocer and deli for everyday food shopping. |
+| Pharmacy and first aid | 1 | 2,750 sq ft (255 m²) | A pharmacy with a first-aid room, open all day. |
+| Café | 1 | 2,750 sq ft (255 m²) | A neighbourhood café and meeting place, open early to late. |
+| Civic desk | 1 | 2,750 sq ft (255 m²) | The city's civic desk: permits, housing and orientation for new residents. |
+| Fire post appliance bay | 1 | 3,160 sq ft (294 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
 | Residents' courtyard (open air) | 1 | 3,265,200 sq ft (303,350 m²) | A shared courtyard garden for the families. |
 
 #### Level 2 to Level 5 · Flat floor (4 identical floors)
@@ -4864,7 +4934,15 @@ Floor at deck level; 11 ft (3.4 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Garden court home, ground floor | 227 | 1,780 sq ft (166 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Garden court home, ground floor | 219 | 1,740 sq ft (162 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Neighbourhood school classrooms | 1 | 3,080 sq ft (287 m²) | Nursery and primary classrooms for the children who live nearby. |
+| Pharmacy and first aid | 1 | 2,770 sq ft (258 m²) | A pharmacy with a first-aid room, open all day. |
+| Corner grocer | 1 | 2,770 sq ft (258 m²) | A grocer and deli for everyday food shopping. |
+| Café | 1 | 2,770 sq ft (258 m²) | A neighbourhood café and meeting place, open early to late. |
+| Police post | 1 | 2,970 sq ft (276 m²) | A police post with a front desk, an interview room and a duty office. |
+| Fire post appliance bay | 1 | 3,740 sq ft (348 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
+| Pod stop | 1 | 2,700 sq ft (251 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
+| Civic desk | 1 | 2,700 sq ft (251 m²) | The city's civic desk: permits, housing and orientation for new residents. |
 
 #### Level 2 · Upper floor
 
@@ -4909,7 +4987,11 @@ Floor at deck level; 11 ft (3.4 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Terraced house, ground floor | 1076 | 1,720 sq ft (159 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Terraced house, ground floor | 1072 | 1,710 sq ft (159 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Pod stop | 1 | 2,880 sq ft (267 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
+| Neighbourhood school classrooms | 1 | 3,160 sq ft (294 m²) | Nursery and primary classrooms for the children who live nearby. |
+| Corner grocer | 1 | 3,040 sq ft (283 m²) | A grocer and deli for everyday food shopping. |
+| Café | 1 | 2,880 sq ft (267 m²) | A neighbourhood café and meeting place, open early to late. |
 
 #### Level 2 · Upper floor
 
@@ -4937,8 +5019,9 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 420 sq ft (39 m²) | Rubbish and recycling. |
 | Two-bedroom flat | 78 | 2,720 sq ft (252 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 78 | 2,740 sq ft (255 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 77 | 2,740 sq ft (255 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 78 | 1,610 sq ft (149 m²) each | A flat for a couple or one person. |
+| Pharmacy and first aid | 1 | 2,830 sq ft (263 m²) | A pharmacy with a first-aid room, open all day. |
 | Residents' courtyard (open air) | 1 | 2,976,200 sq ft (276,500 m²) | A shared courtyard garden for the families. |
 
 #### Level 2 to Level 6 · Flat floor (5 identical floors)
@@ -4966,7 +5049,10 @@ Floor at deck level; 11 ft (3.4 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Garden court home, ground floor | 804 | 1,730 sq ft (160 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Garden court home, ground floor | 801 | 1,720 sq ft (160 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Pod stop | 1 | 2,880 sq ft (267 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
+| Café | 1 | 2,990 sq ft (278 m²) | A neighbourhood café and meeting place, open early to late. |
+| Corner grocer | 1 | 3,080 sq ft (286 m²) | A grocer and deli for everyday food shopping. |
 
 #### Level 2 to Level 3 · Upper floor (2 identical floors)
 
@@ -4978,7 +5064,7 @@ Floor at 11 ft (3.4 m) above the deck; 10 ft (3 m) floor to floor.
 
 ## P5 · Quarter Station
 
-Pilots' Quarter Keelway station (F65), deck lifts, Keelway depot
+Pilots' Quarter Keelway station (F65), deck teleport hall, Keelway depot
 
 ### P5-01 · Pilots' Quarter Station
 
@@ -5021,41 +5107,66 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 | Bike park (open air) | 1 | 401,700 sq ft (37,320 m²) | Racks for residents' bikes. |
 | Tree terrace (open air) | 1 | 401,900 sq ft (37,340 m²) | Trees and benches. |
 
-### P5-03 · Quarter Deck Lifts
+### P5-03 · Quarter Deck Teleport Hall
 
-**What it is for:** Lifts linking the Pilots' Quarter with the other decks of the ship.
+**What it is for:** Teleport pads for people linking the Pilots' Quarter with every other deck of the ship: pilots, crews and their families step onto the pad room for their deck and arrive there at once.
 
-59 ft (18 m) tall, 2 above deck, 694,100 sq ft (64,480 m²) of rooms. Room plan proposed.
+59 ft (18 m) tall, 2 above deck, 736,500 sq ft (68,420 m²) of rooms. Room plan proposed.
 
 **Look:** A tall concrete hall with a row of big lift doors, each with a lit car number above it.
 
-#### Level 1 · Lift hall
+#### Level 1 · Pad floor
 
 Floor at deck level; 39 ft (12 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Lift car bay 1 | 1 | 75,800 sq ft (7,042 m²) | The doors of one lift car and its loading space. |
-| Lift car bay 2 | 1 | 75,590 sq ft (7,023 m²) | The doors of one lift car and its loading space. |
-| Lift car bay 3 | 1 | 75,800 sq ft (7,042 m²) | The doors of one lift car and its loading space. |
-| Lift car bay 4 | 1 | 75,590 sq ft (7,023 m²) | The doors of one lift car and its loading space. |
-| Lift car bay 5 | 1 | 75,800 sq ft (7,042 m²) | The doors of one lift car and its loading space. |
-| Lift car bay 6 | 1 | 75,590 sq ft (7,023 m²) | The doors of one lift car and its loading space. |
-| Lift car bay 7 | 1 | 75,800 sq ft (7,042 m²) | The doors of one lift car and its loading space. |
-| Lift car bay 8 | 1 | 75,590 sq ft (7,023 m²) | The doors of one lift car and its loading space. |
-| Lift control room | 1 | 650 sq ft (60 m²) | Operators send the lifts and watch every car on screens. |
-| Locker room | 1 | 970 sq ft (90 m²) | Lockers and changing benches for staff arriving for their shift. |
-| Staff toilets and showers | 1 | 1,150 sq ft (107 m²) | Toilets, showers and changing space for the staff. |
-| Holding area | 15 | 2,770 sq ft (257 m²) each | Space for loads or passengers waiting for the next car. |
+| Teleport pads to Deck 1 (Solenne) | 1 | 75,760 sq ft (7,038 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 2 (Halcyon) | 1 | 75,940 sq ft (7,055 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 3 (Meridian) | 1 | 75,760 sq ft (7,038 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 4 (Bastion) | 1 | 75,760 sq ft (7,038 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 6 (Machina) | 1 | 75,760 sq ft (7,038 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 7 (Claustra) | 1 | 75,940 sq ft (7,055 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 8 (Ferrum) | 1 | 75,760 sq ft (7,038 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Departures concourse | 1 | 5,600 sq ft (520 m²) | Pilots, crews and their families from the Quarter Station walk in, check the boards and go to the pad room for their deck. |
+| Arrivals concourse | 1 | 12,980 sq ft (1,206 m²) | People arriving from the other decks walk out from the pad rooms to the station, pods and taxis. |
+| Departure boards hall | 1 | 6,470 sq ft (601 m²) | Boards showing every pad room, the deck it goes to, and when its pads are next clear. |
+| Travel desk | 1 | 2,150 sq ft (200 m²) | Staff help travellers find the right pad room and book help for anyone who needs it. |
+| Pad safety check | 1 | 4,320 sq ft (401 m²) | Walk-through scanners and staff make sure nothing dangerous goes onto a pad. |
+| Assisted travel room | 1 | 1,610 sq ft (150 m²) | Help for travellers with a wheelchair, a guide or small children before they use a pad. |
+| Waiting lounge | 1 | 8,620 sq ft (801 m²) | Seats for people waiting for a friend arriving from another deck. |
+| Security desk | 1 | 1,290 sq ft (120 m²) | Guards watch the cameras and the doors from here. |
+| First-aid room | 1 | 1,450 sq ft (135 m²) | A couch, first-aid kit and defibrillator for anyone taken ill. |
+| Toilets | 2 | 1,320 sq ft (123 m²) each | Public toilets, with an accessible toilet and baby-changing room. |
+| Locker room | 1 | 1,270 sq ft (118 m²) | Lockers and changing benches for staff arriving for their shift. |
+| Cleaners' room | 1 | 1,240 sq ft (116 m²) | Cleaning machines, supplies and a sink for the building's cleaning crew. |
+| Kiosk | 4 | 1,290 sq ft (120 m²) each | Coffee, water and snacks for travellers. |
+| Concourse seating | 15 | 3,200 sq ft (297 m²) each | Seats along the concourse where travellers wait for their pad room to be called. |
 
-#### Level 2 · Machine floor
+#### Level 2 · Gallery floor
 
 Floor at 39 ft (12 m) above the deck; 20 ft (6 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Lift machinery | 1 | 2,770 sq ft (258 m²) | The motors, brakes and controls that drive the lifts. |
-| Machine gallery | 22 | 1,890 sq ft (175 m²) each | Walkways around the machinery. |
+| Teleport pads to Deck 1 (Solenne) | 1 | 75,760 sq ft (7,038 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 2 (Halcyon) | 1 | 75,940 sq ft (7,055 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 3 (Meridian) | 1 | 75,760 sq ft (7,038 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 4 (Bastion) | 1 | 75,760 sq ft (7,038 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 6 (Machina) | 1 | 75,760 sq ft (7,038 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 7 (Claustra) | 1 | 75,940 sq ft (7,055 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport pads to Deck 8 (Ferrum) | 1 | 75,760 sq ft (7,038 m²) | Teleport pads for people going to and coming from one other deck. Travellers step onto a pad when it is clear and are sent straight to that deck's arrival pads; arrivals step off and walk out to the departures concourse. Number of pads per room is a placeholder (TUNE). |
+| Teleport control room | 1 | 5,580 sq ft (518 m²) | Operators line up each send and receive with the other decks and stop a pad if anything is wrong. |
+| Pad power room | 1 | 6,450 sq ft (599 m²) | The converters that feed each pad its burst of power. |
+| Engineers' workshop | 1 | 2,710 sq ft (252 m²) | Engineers test and repair the pads and their power. |
+| Hall management office | 1 | 1,610 sq ft (150 m²) | The managers who run the Quarter Deck Teleport Hall day to day. |
+| Viewing gallery | 1 | 2,210 sq ft (205 m²) | A gallery where visitors watch the pad rooms below. |
+| Tea point | 1 | 1,290 sq ft (120 m²) | A small kitchen with a sink, fridge and drinks machine for staff on this floor. |
+| Staff toilets and showers | 1 | 1,290 sq ft (120 m²) | Toilets, showers and changing space for the staff. |
+| Plant room | 1 | 1,290 sq ft (120 m²) | Air handling units, pumps and electrical boards that keep this floor running. |
+| Comms room | 1 | 1,270 sq ft (118 m²) | Network switches and the building's data and radio links. |
+| Staff office | 4 | 1,290 sq ft (120 m²) each | Desks for the hall's operators, guides and engineers. |
+| Pad operators' office | 17 | 4,360 sq ft (405 m²) each | Open offices for the operators and planners who run each pad room's sends and arrivals. |
 
 ### P5-04 · Station Shops
 
@@ -5648,9 +5759,13 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 880 sq ft (81 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 420 sq ft (39 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 44 | 2,710 sq ft (251 m²) each | A family flat with its own share of the roof garden. |
-| Three-bedroom flat | 43 | 2,650 sq ft (246 m²) each | A family flat with its own share of the roof garden. |
+| Two-bedroom flat | 41 | 2,700 sq ft (251 m²) each | A family flat with its own share of the roof garden. |
+| Three-bedroom flat | 42 | 2,640 sq ft (245 m²) each | A family flat with its own share of the roof garden. |
 | One-bedroom flat | 43 | 1,630 sq ft (151 m²) each | A flat for a couple or one person. |
+| Police post | 1 | 2,750 sq ft (255 m²) | A police post with a front desk, an interview room and a duty office. |
+| Fire post appliance bay | 1 | 3,140 sq ft (292 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
+| Civic desk | 1 | 2,750 sq ft (255 m²) | The city's civic desk: permits, housing and orientation for new residents. |
+| Pod stop | 1 | 2,750 sq ft (255 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
 | Residents' courtyard (open air) | 1 | 394,800 sq ft (36,680 m²) | A shared courtyard garden for the families. |
 
 #### Level 2 to Level 5 · Flat floor (4 identical floors)
@@ -5681,7 +5796,9 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 880 sq ft (81 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 420 sq ft (39 m²) | Rubbish and recycling. |
-| Loft | 54 | 3,960 sq ft (368 m²) each | A big open loft with high ceilings, for crews who want flexible space. |
+| Loft | 52 | 3,920 sq ft (364 m²) each | A big open loft with high ceilings, for crews who want flexible space. |
+| Pharmacy and first aid | 1 | 4,520 sq ft (420 m²) | A pharmacy with a first-aid room, open all day. |
+| Family clinic | 1 | 5,290 sq ft (492 m²) | A family doctor's clinic with consulting rooms for the homes around it. |
 | Residents' courtyard (open air) | 1 | 524,800 sq ft (48,760 m²) | A shared courtyard garden for the loft residents. |
 
 #### Level 2 to Level 4 · Flat floor (3 identical floors)
@@ -5757,9 +5874,13 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 880 sq ft (81 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 420 sq ft (39 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 33 | 2,560 sq ft (238 m²) each | A family flat with its own share of the roof garden. |
-| Three-bedroom flat | 33 | 2,700 sq ft (251 m²) each | A family flat with its own share of the roof garden. |
+| Two-bedroom flat | 30 | 2,540 sq ft (236 m²) each | A family flat with its own share of the roof garden. |
+| Three-bedroom flat | 32 | 2,690 sq ft (250 m²) each | A family flat with its own share of the roof garden. |
 | One-bedroom flat | 32 | 1,620 sq ft (151 m²) each | A flat for a couple or one person. |
+| Pharmacy and first aid | 1 | 2,750 sq ft (255 m²) | A pharmacy with a first-aid room, open all day. |
+| Civic desk | 1 | 2,750 sq ft (255 m²) | The city's civic desk: permits, housing and orientation for new residents. |
+| Police post | 1 | 2,750 sq ft (255 m²) | A police post with a front desk, an interview room and a duty office. |
+| Fire post appliance bay | 1 | 3,070 sq ft (285 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
 | Residents' courtyard (open air) | 1 | 352,200 sq ft (32,720 m²) | A shared courtyard garden for the families. |
 
 #### Level 2 to Level 5 · Flat floor (4 identical floors)
@@ -5823,8 +5944,15 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 860 sq ft (80 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 490 sq ft (45 m²) | Rubbish and recycling. |
-| Studio flat | 134 | 1,080 sq ft (101 m²) each | A small flat for a new graduate pilot or crew member. |
-| One-bedroom flat | 132 | 1,100 sq ft (103 m²) each | A small flat for a new graduate pilot or crew member. |
+| Studio flat | 131 | 1,070 sq ft (99 m²) each | A small flat for a new graduate pilot or crew member. |
+| One-bedroom flat | 128 | 1,080 sq ft (101 m²) each | A small flat for a new graduate pilot or crew member. |
+| Police post | 1 | 1,740 sq ft (162 m²) | A police post with a front desk, an interview room and a duty office. |
+| Café | 1 | 1,730 sq ft (161 m²) | A neighbourhood café and meeting place, open early to late. |
+| Pharmacy and first aid | 1 | 1,740 sq ft (161 m²) | A pharmacy with a first-aid room, open all day. |
+| Corner grocer | 1 | 1,740 sq ft (162 m²) | A grocer and deli for everyday food shopping. |
+| Civic desk | 1 | 1,730 sq ft (161 m²) | The city's civic desk: permits, housing and orientation for new residents. |
+| Fire post appliance bay | 1 | 1,770 sq ft (165 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
+| Pod stop | 1 | 1,730 sq ft (160 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
 
 #### Level 2 to Level 5 · Flat floor (4 identical floors)
 
@@ -5934,7 +6062,8 @@ Floor at deck level; 11 ft (3.4 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Row house, ground floor | 37 | 1,910 sq ft (178 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Row house, ground floor | 36 | 1,900 sq ft (176 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Café | 1 | 2,350 sq ft (219 m²) | A neighbourhood café and meeting place, open early to late. |
 | Back gardens (open air) | 1 | 203,800 sq ft (18,930 m²) | A shared green court where neighbours meet and children play. |
 
 #### Level 2 · Upper floor
@@ -6239,9 +6368,12 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 880 sq ft (81 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 640 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 420 sq ft (39 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 34 | 2,720 sq ft (253 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Two-bedroom flat | 31 | 2,700 sq ft (251 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | Three-bedroom flat | 33 | 2,740 sq ft (255 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 33 | 1,590 sq ft (148 m²) each | A flat for a couple or one person. |
+| Café | 1 | 2,760 sq ft (256 m²) | A neighbourhood café and meeting place, open early to late. |
+| Pharmacy and first aid | 1 | 2,760 sq ft (257 m²) | A pharmacy with a first-aid room, open all day. |
+| Corner grocer | 1 | 3,250 sq ft (302 m²) | A grocer and deli for everyday food shopping. |
 | Residents' courtyard (open air) | 1 | 612,600 sq ft (56,910 m²) | A shared courtyard garden for the families. |
 
 #### Level 2 to Level 6 · Flat floor (5 identical floors)
@@ -6315,7 +6447,8 @@ Floor at deck level; 11 ft (3.4 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Terraced house, ground floor | 48 | 1,540 sq ft (143 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Terraced house, ground floor | 47 | 1,540 sq ft (143 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Corner grocer | 1 | 1,780 sq ft (166 m²) | A grocer and deli for everyday food shopping. |
 | Back gardens (open air) | 1 | 293,200 sq ft (27,240 m²) | A shared green court where neighbours meet and children play. |
 
 #### Level 2 · Upper floor
@@ -6373,7 +6506,10 @@ Floor at deck level; 11 ft (3.4 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Garden court home, ground floor | 775 | 1,730 sq ft (161 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Garden court home, ground floor | 772 | 1,720 sq ft (160 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Pod stop | 1 | 2,880 sq ft (267 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
+| Pharmacy and first aid | 1 | 2,880 sq ft (267 m²) | A pharmacy with a first-aid room, open all day. |
+| Corner grocer | 1 | 2,880 sq ft (267 m²) | A grocer and deli for everyday food shopping. |
 
 #### Level 2 to Level 3 · Upper floor (2 identical floors)
 
@@ -6418,7 +6554,9 @@ Floor at deck level; 11 ft (3.4 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Terraced house, ground floor | 1115 | 1,720 sq ft (160 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Terraced house, ground floor | 1113 | 1,720 sq ft (159 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Pod stop | 1 | 2,920 sq ft (271 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
+| Café | 1 | 3,130 sq ft (291 m²) | A neighbourhood café and meeting place, open early to late. |
 
 #### Level 2 · Upper floor
 
@@ -6445,9 +6583,16 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 860 sq ft (80 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 650 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 370 sq ft (35 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 209 | 2,590 sq ft (241 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Two-bedroom flat | 202 | 2,530 sq ft (235 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | Three-bedroom flat | 208 | 2,520 sq ft (234 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 208 | 1,790 sq ft (166 m²) each | A flat for a couple or one person. |
+| Corner grocer | 1 | 4,270 sq ft (397 m²) | A grocer and deli for everyday food shopping. |
+| Police post | 1 | 4,430 sq ft (412 m²) | A police post with a front desk, an interview room and a duty office. |
+| Civic desk | 1 | 4,240 sq ft (394 m²) | The city's civic desk: permits, housing and orientation for new residents. |
+| Café | 1 | 4,250 sq ft (394 m²) | A neighbourhood café and meeting place, open early to late. |
+| Pod stop | 1 | 4,240 sq ft (394 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
+| Fire post appliance bay | 1 | 4,470 sq ft (415 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
+| Pharmacy and first aid | 1 | 4,250 sq ft (395 m²) | A pharmacy with a first-aid room, open all day. |
 
 #### Level 2 to Level 7 · Flat floor (6 identical floors)
 
@@ -6474,7 +6619,8 @@ Floor at deck level; 11 ft (3.4 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Garden court home, ground floor | 962 | 1,720 sq ft (160 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Garden court home, ground floor | 961 | 1,720 sq ft (160 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Family clinic | 1 | 2,990 sq ft (278 m²) | A family doctor's clinic with consulting rooms for the homes around it. |
 
 #### Level 2 to Level 3 · Upper floor (2 identical floors)
 
@@ -6520,7 +6666,8 @@ Floor at deck level; 11 ft (3.4 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Terraced house, ground floor | 103 | 1,990 sq ft (185 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Terraced house, ground floor | 102 | 1,990 sq ft (185 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Family clinic | 1 | 2,490 sq ft (231 m²) | A family doctor's clinic with consulting rooms for the homes around it. |
 | Back gardens (open air) | 1 | 1,649,200 sq ft (153,220 m²) | A shared green court where neighbours meet and children play. |
 
 #### Level 2 · Upper floor
@@ -6548,9 +6695,16 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Entrance lobby | 1 | 860 sq ft (80 m²) | Post boxes and the lift lobby. |
 | Bike and pram store | 1 | 650 sq ft (60 m²) | Bikes and prams. |
 | Bin store | 1 | 370 sq ft (35 m²) | Rubbish and recycling. |
-| Two-bedroom flat | 258 | 2,520 sq ft (234 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
-| Three-bedroom flat | 257 | 2,500 sq ft (232 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Two-bedroom flat | 256 | 2,510 sq ft (234 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
+| Three-bedroom flat | 252 | 2,470 sq ft (229 m²) each | A family flat with a living room, kitchen, bedrooms and bathroom. |
 | One-bedroom flat | 256 | 1,830 sq ft (170 m²) each | A flat for a couple or one person. |
+| Café | 1 | 3,450 sq ft (320 m²) | A neighbourhood café and meeting place, open early to late. |
+| Fire post appliance bay | 1 | 4,400 sq ft (409 m²) | A fire post on the street front: one rescue appliance, its crew room and kit store. |
+| Pharmacy and first aid | 1 | 3,510 sq ft (326 m²) | A pharmacy with a first-aid room, open all day. |
+| Civic desk | 1 | 3,390 sq ft (315 m²) | The city's civic desk: permits, housing and orientation for new residents. |
+| Police post | 1 | 4,390 sq ft (408 m²) | A police post with a front desk, an interview room and a duty office. |
+| Corner grocer | 1 | 3,720 sq ft (345 m²) | A grocer and deli for everyday food shopping. |
+| Pod stop | 1 | 3,380 sq ft (314 m²) | A covered kerbside pod stop with a waiting room, on the city's transit pod network. |
 
 #### Level 2 to Level 5 · Flat floor (4 identical floors)
 
@@ -6577,7 +6731,8 @@ Floor at deck level; 11 ft (3.4 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Garden court home, ground floor | 1066 | 1,720 sq ft (160 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Garden court home, ground floor | 1065 | 1,720 sq ft (160 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Neighbourhood school classrooms | 1 | 3,060 sq ft (284 m²) | Nursery and primary classrooms for the children who live nearby. |
 
 #### Level 2 to Level 3 · Upper floor (2 identical floors)
 
@@ -6622,7 +6777,8 @@ Floor at deck level; 11 ft (3.4 m) floor to floor.
 
 | Room | How many | Floor area | What it does |
 |---|---|---|---|
-| Terraced house, ground floor | 342 | 1,820 sq ft (169 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Terraced house, ground floor | 341 | 1,810 sq ft (168 m²) each | The ground floor of one home: front door, kitchen, living room and a toilet. |
+| Neighbourhood school classrooms | 1 | 3,600 sq ft (335 m²) | Nursery and primary classrooms for the children who live nearby. |
 
 #### Level 2 · Upper floor
 

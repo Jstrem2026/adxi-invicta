@@ -98,6 +98,10 @@ def rooms_of(uid):
         return None
     with open(p, encoding="utf-8") as f:
         m = json.load(f)
+    return rooms_from_model(m)
+
+
+def rooms_from_model(m):
     out = []
     for e in m.get("elements", []):
         if e.get("type") not in ("room", "zone") or not e.get("outline_m"):

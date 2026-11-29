@@ -16,7 +16,7 @@ Building shapes (Jordan, 27 Nov 2026): buildings follow their blocks. Each block
 | P2 | Simulator Halls | F58.6–F63 | S–Y | 7,283 × 12,543 ft (2.22 × 3.82 km) | 3.17 sq mi (8.22 km²) | Flight and bridge simulators, zero-g tank, centrifuge, public flight arcade |
 | P3 | Pilots' Commons | F58.6–F63 | I–Q | 7,283 × 14,764 ft (2.22 × 4.50 km) | 3.86 sq mi (9.99 km²) | Town centre: town hall, schools, hospital, market, park, museum |
 | P4 | Port Homes | F63–F67 | A–L | 6,296 × 16,097 ft (1.92 × 4.91 km) | 3.02 sq mi (7.83 km²) | Homes: family apartments, towers, terraces, courtyard homes |
-| P5 | Quarter Station | F63–F67 | L–N | 6,296 × 4,921 ft (1.92 × 1.50 km) | 1.11 sq mi (2.88 km²) | Pilots' Quarter Keelway station (F65), deck lifts, Keelway depot |
+| P5 | Quarter Station | F63–F67 | L–N | 6,296 × 4,921 ft (1.92 × 1.50 km) | 1.11 sq mi (2.88 km²) | Pilots' Quarter Keelway station (F65), deck teleport hall, Keelway depot |
 | P6 | Starboard Homes | F63–F67 | N–Y | 6,296 × 16,097 ft (1.92 × 4.91 km) | 3.02 sq mi (7.83 km²) | Homes: garden apartments, lofts, towers, family courts |
 
 Total 17.37 sq mi (44.98 km²).
@@ -215,7 +215,7 @@ Streets: Port Homes Road, 98 ft (30 m); F65 Street, 98 ft (30 m).
 
 ## P5 · Quarter Station — F63 to F67, lanes L–N
 
-6,296 × 4,921 ft (1.92 × 1.50 km), 1.11 sq mi (2.88 km²). The end of the Keelway: the Pilots' Quarter stop (canon, F65), deck lifts and the depot where Keelway trains rest. Status: canon.
+6,296 × 4,921 ft (1.92 × 1.50 km), 1.11 sq mi (2.88 km²). The end of the Keelway: the Pilots' Quarter stop (canon, F65), the deck teleport hall and the depot where Keelway trains rest. Status: canon.
 
 Streets: Keelway, 328 ft (100 m); F64 Street, 98 ft (30 m).
 
@@ -223,7 +223,7 @@ Streets: Keelway, 328 ft (100 m); F64 Street, 98 ft (30 m).
 |---|---|---|---|
 | Pilots' Quarter Station | 1,969 × 525 ft (600 × 160 m) | **Canon** · Keelway stop Pilots' Quarter, F65 (canon) · end of the line | D5F6P5B4A1 |
 | Station Square | 1,394 × 1,742 ft (425 × 531 m) | **Canon** · square in front of the station · shape: rounded corners | D5F6P5B1A1 |
-| Quarter Deck Lifts | 951 × 689 ft (290 × 210 m) | **Canon** · lifts to the other decks | D5F6P5B2A1 |
+| Quarter Deck Teleport Hall | 951 × 689 ft (290 × 210 m) | **Canon** · teleport pads for people to every other deck (Jordan, 29 Nov 2026, errata D14; was the Quarter Deck Lifts) | D5F6P5B2A1 |
 | Station Shops | 1,394 × 820 ft (425 × 250 m) | **Canon** · grocery and daily needs | D5F6P5B2A2 |
 | Pod and Taxi Rank | 1,280 × 591 ft (390 × 180 m) | **Canon** · pods and taxis | D5F6P5B3A1 |
 | Keelway Depot | 2,133 × 853 ft (650 × 260 m) | **Canon** · Keelway trains stabled at the end of the line | D5F6P5B4A2 |
@@ -461,7 +461,7 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 
 - **P5-01 Pilots' Quarter Station**: Pilots' Quarter station, the last stop at the stern end of the Keelway, bringing residents to and from the rest of the deck.
 - **P5-02 Station Square**: The square in front of the station where residents meet and set off into the Quarter.
-- **P5-03 Quarter Deck Lifts**: Lifts linking the Pilots' Quarter with the other decks of the ship.
+- **P5-03 Quarter Deck Teleport Hall**: Teleport pads for people linking the Pilots' Quarter with every other deck of the ship: pilots, crews and their families step onto the pad room for their deck and arrive there at once.
 - **P5-04 Station Shops**: Everyday shops at the station, such as a grocery, for commuters on their way home.
 - **P5-05 Pod and Taxi Rank**: The rank where pods and taxis wait to take people from the station to their homes.
 - **P5-06 Keelway Depot**: The depot at the end of the line where Keelway trains are parked, cleaned and serviced overnight.
