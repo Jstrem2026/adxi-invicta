@@ -59,6 +59,8 @@ Elevations are above the keel. A 197 ft (60 m) crew-only service layer sits unde
 
 Keelway stops: Strike Hangars F7 (F3 until errata C10), Port F46, Atrium Central F52, Pilots' Quarter F65. Cross-line at F52: Flight Control (3.2 mi / 5.1 km to port), Atrium Central, Dockside (3.2 mi / 5.1 km to starboard).
 
+City review (Jordan, 29 Nov 2026, `Game/Docs/Aerion_City_Review.md`): the Sheet S5 drone depot is placed as the **Aerion Drone Depot** (Atrium Plaza P4-11, in the Rim Gardens, with its repair bay); emergency posts (fire appliance, paramedics, fire-and-rescue and medical responder drones) bring every building within 1 mi (1.6 km) of fire and 1.55 mi (2.5 km) of medical response; workplace pod stops with automated food kiosks and first aid points; day nurseries in the Pilots' Quarter homes. Ship-wide sources it relies on (canon sheets): food from Deck 3 Verdance farms and the Deck 8 Culture Vats, specialist hospitals on Deck 2 Halcyon, courts at the Deck 1 Chancery, the Brig on Deck 4 Bastion, recycling on Deck 8 Ferrum.
+
 Blueprint sources: outline from `geometry_revB/deck5_Aerion_net_km_revB.csv` and `_gross_km_revB.csv`; district boundaries, plaza, Keelway and drone depot from the Sheet S5 plan (`1_Canon_Source/Invicta/datasheets/05-Deck-5-Aerion.html`), clipped to the Rev B outline.
 
 ## 4. Hall of Arrivals and arrival hangar

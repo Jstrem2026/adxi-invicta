@@ -40,6 +40,10 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Rim Garden 2 | 778 × 1,148 ft (237 × 350 m) | **Canon** · garden on the plaza ring · shape: rounded corners | D5F1P1B5A2 |
 | Governor's Quarter Service Shaft | 164 × 197 ft (50 × 60 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · service shaft and water risers (systems build) |  |
 | Rim Garden 3 | 787 × 653 ft (240 × 199 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · garden on the plaza ring (fills empty D5-F48-I, Jordan, 29 Nov 2026) |  |
+| Governor's Quarter Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Governor's Quarter Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Governor's Quarter Pod Stop 3 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Governor's Quarter Pod Stop 4 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P2 · Station Quarter — F48.4 to F52, lanes M–Q
 
@@ -61,6 +65,11 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Station Quarter Service Shaft | 197 × 164 ft (60 × 50 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · service shaft and water risers (systems build) |  |
 | Plaza Pavilion 3 | 305 × 561 ft (93 × 171 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · kiosks and seating (fills empty D5-F48-O, Jordan, 29 Nov 2026) |  |
 | Plaza Pavilion 4 | 515 × 305 ft (157 × 93 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · kiosks and seating (fills empty D5-F51-M, Jordan, 29 Nov 2026) |  |
+| Station Quarter Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Station Quarter Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Station Quarter Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Station Quarter Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Station Quarter Pod Stop 5 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P3 · Guild Quarter — F52 to F55.6, lanes I–M
 
@@ -79,6 +88,11 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Plaza Pavilion 1 | 2,362 × 2,100 ft (720 × 640 m) | **Canon** · kiosks and seating · shape: rounded corners | D5F1P3B6A1 |
 | Guild Quarter Service Shaft | 197 × 164 ft (60 × 50 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · service shaft and water risers (systems build) |  |
 | Rim Garden 4 | 787 × 653 ft (240 × 199 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · garden on the plaza ring (fills empty D5-F54-I, Jordan, 29 Nov 2026) |  |
+| Guild Quarter Emergency Post 1 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
+| Guild Quarter Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Guild Quarter Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Guild Quarter Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Guild Quarter Pod Stop 4 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P4 · Rim Gardens — F52 to F55.6, lanes M–Q
 
@@ -98,6 +112,11 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Plaza Pavilion 1 | 581 × 919 ft (177 × 280 m) | **Canon** · kiosks and seating · shape: oval | D5F1P4B3A2 |
 | Rim Garden 2 | 633 × 1,811 ft (193 × 552 m) | **Canon** · garden on the plaza ring · shape: rounded corners | D5F1P4B4A2 |
 | Plaza Pavilion 2 | 538 × 814 ft (164 × 248 m) | **Canon** · kiosks and seating · shape: oval | D5F1P4B5A2 |
+| Aerion Drone Depot | 394 × 787 ft (120 × 240 m) | **Proposed** by the systems build · canon deck drone depot (Sheet S5), placed by the city review |  |
+| Rim Gardens Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Rim Gardens Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Rim Gardens Pod Stop 3 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Rim Gardens Pod Stop 4 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 <!-- purposes:start -->
 ## What each building is for
@@ -117,6 +136,10 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P1-09 Rim Garden 2**: A garden on the ring around the Spine Atrium in the Governor's Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
 - **P1-10 Governor's Quarter Service Shaft**: The Governor's Quarter's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
 - **P1-11 Rim Garden 3**: A garden on the ring around the Spine Atrium in the Governor's Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
+- **P1-12 Governor's Quarter Pod Stop 1**: A pod stop for the workplaces of Governor's Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-13 Governor's Quarter Pod Stop 2**: A pod stop for the workplaces of Governor's Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-14 Governor's Quarter Pod Stop 3**: A pod stop for the workplaces of Governor's Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-15 Governor's Quarter Pod Stop 4**: A pod stop for the workplaces of Governor's Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P2 Station Quarter
 
@@ -132,6 +155,11 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P2-10 Station Quarter Service Shaft**: The Station Quarter's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
 - **P2-11 Plaza Pavilion 3**: A light pavilion with kiosks and seating in the Station Quarter, where people buy a drink or snack and rest while crossing the plaza.
 - **P2-12 Plaza Pavilion 4**: A light pavilion with kiosks and seating in the Station Quarter, where people buy a drink or snack and rest while crossing the plaza.
+- **P2-13 Station Quarter Pod Stop 1**: A pod stop for the workplaces of Station Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-14 Station Quarter Pod Stop 2**: A pod stop for the workplaces of Station Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-15 Station Quarter Pod Stop 3**: A pod stop for the workplaces of Station Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-16 Station Quarter Pod Stop 4**: A pod stop for the workplaces of Station Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-17 Station Quarter Pod Stop 5**: A pod stop for the workplaces of Station Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P3 Guild Quarter
 
@@ -144,6 +172,11 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P3-07 Plaza Pavilion 1**: A light pavilion with kiosks and seating in the Guild Quarter, where people buy a drink or snack and rest while crossing the plaza.
 - **P3-08 Guild Quarter Service Shaft**: The Guild Quarter's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
 - **P3-09 Rim Garden 4**: A garden on the ring around the Spine Atrium in the Guild Quarter, where people crossing the plaza can sit among plants and look out over the shaft.
+- **P3-10 Guild Quarter Emergency Post 1**: An emergency post for Guild Quarter: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
+- **P3-11 Guild Quarter Pod Stop 1**: A pod stop for the workplaces of Guild Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P3-12 Guild Quarter Pod Stop 2**: A pod stop for the workplaces of Guild Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P3-13 Guild Quarter Pod Stop 3**: A pod stop for the workplaces of Guild Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P3-14 Guild Quarter Pod Stop 4**: A pod stop for the workplaces of Guild Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P4 Rim Gardens
 
@@ -157,5 +190,10 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P4-08 Plaza Pavilion 1**: A light pavilion with kiosks and seating in the Rim Gardens, where people buy a drink or snack and rest while crossing the plaza.
 - **P4-09 Rim Garden 2**: A garden on the ring around the Spine Atrium in the Rim Gardens, where people crossing the plaza can sit among plants and look out over the shaft.
 - **P4-10 Plaza Pavilion 2**: A light pavilion with kiosks and seating in the Rim Gardens, where people buy a drink or snack and rest while crossing the plaza.
+- **P4-11 Aerion Drone Depot**: The deck's drone depot with its repair bay (canon Sheet S5: 'drone depot beside the Atrium Plaza, with repair bay'). Aerion's working drones (builders, cleaners, medical responders, fire and rescue, haulers) are parked, charged, repaired and sent out from here. The haulers carry food, parcels and stores from the freight halls to every kiosk, shop and home; Vector, the deck's city assistant, runs them from the control room.
+- **P4-12 Rim Gardens Pod Stop 1**: A pod stop for the workplaces of Rim Gardens: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P4-13 Rim Gardens Pod Stop 2**: A pod stop for the workplaces of Rim Gardens: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P4-14 Rim Gardens Pod Stop 3**: A pod stop for the workplaces of Rim Gardens: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P4-15 Rim Gardens Pod Stop 4**: A pod stop for the workplaces of Rim Gardens: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 <!-- purposes:end -->

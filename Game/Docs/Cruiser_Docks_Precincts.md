@@ -60,6 +60,14 @@ Streets: Quay Road, 131 ft (40 m); F41 Street, 98 ft (30 m); F45 Street, 98 ft (
 | Quay Yard 13 | 1,394 × 1,640 ft (425 × 500 m) | **Canon** · open quay with cranes and stacked stores | D5F4P1B10A2 |
 | Quay Yard 14 | 823 × 492 ft (251 × 150 m) | **Canon** · open quay with cranes and stacked stores | D5F4P1B11A3 |
 | Quay Yard 15 | 2,444 × 2,034 ft (745 × 620 m) | **Canon** · open quay with cranes and stacked stores | D5F4P1B14A3 |
+| Cruiser Gates Emergency Post 1 | 131 × 210 ft (40 × 64 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
+| Cruiser Gates Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Gates Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Gates Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Gates Pod Stop 4 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Gates Pod Stop 5 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Gates Pod Stop 6 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Gates Pod Stop 7 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P2 · Fleet Stores — F34 to F38, lanes T–Y
 
@@ -92,6 +100,10 @@ Streets: Stores Road, 98 ft (30 m); F36 Street, 98 ft (30 m).
 | Stores Shed 6 | 1,394 × 1,276 ft (425 × 389 m) | **Canon** · covered store for fleet supplies | D5F4P2B12A3 |
 | Stores Yard 6 | 1,444 × 804 ft (440 × 245 m) | **Canon** · open stacking yard | D5F4P2B13A2 |
 | Stores Shed 7 | 1,444 × 1,404 ft (440 × 428 m) | **Canon** · covered store for fleet supplies | D5F4P2B15A3 |
+| Fleet Stores Emergency Post 1 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
+| Fleet Stores Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Fleet Stores Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Fleet Stores Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P3 · Cruiser Repair Yards — F48 to F55, lanes T–Y
 
@@ -133,6 +145,13 @@ Streets: Yard Road, 131 ft (40 m); F50 Street, 98 ft (30 m); Cross-line, 164 ft 
 | Module Yard 9 | 1,394 × 912 ft (425 × 278 m) | **Canon** · open yard for modules waiting for repair | D5F4P3B16A2 |
 | Repair Shed 9 | 1,798 × 1,929 ft (548 × 588 m) | **Canon** · covered workshop | D5F4P3B18A2 |
 | Module Yard 10 | 1,798 × 1,841 ft (548 × 561 m) | **Canon** · open yard for modules waiting for repair | D5F4P3B20A3 |
+| Cruiser Repair Yards Emergency Post 1 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
+| Cruiser Repair Yards Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Repair Yards Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Repair Yards Pod Stop 3 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Repair Yards Pod Stop 4 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Repair Yards Pod Stop 5 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Cruiser Repair Yards Pod Stop 6 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P4 · Dock Freight — F34 to F42, lanes M–S
 
@@ -176,6 +195,14 @@ Streets: Keelway, 328 ft (100 m); Freight Road, 131 ft (40 m); F36 Street, 98 ft
 | Container Stacks 10 | 1,444 × 1,175 ft (440 × 358 m) | **Canon** · stacked containers in transit | D5F4P4B17A3 |
 | Freight Shed 10 | 2,126 × 1,936 ft (648 × 590 m) | **Canon** · covered freight store | D5F4P4B19A3 |
 | Container Stacks 11 | 2,083 × 1,870 ft (635 × 570 m) | **Canon** · stacked containers in transit | D5F4P4B21A3 |
+| Dock Freight Emergency Post 1 | 131 × 210 ft (40 × 64 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
+| Dock Freight Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Dock Freight Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Dock Freight Pod Stop 3 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Dock Freight Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Dock Freight Pod Stop 5 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Dock Freight Pod Stop 6 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Dock Freight Emergency Post 2 | 210 × 131 ft (64 × 40 m) | **Proposed** by the systems build · emergency post (city review: every building within reach of fire and medical response) |  |
 
 ## P5 · Fleet Quarter — F42 to F48, lanes M–S
 
@@ -217,6 +244,9 @@ Streets: Keelway, 328 ft (100 m); Fleet Road, 131 ft (40 m); F45 Street, 98 ft (
 | Crew Garden 9 | 2,178 × 1,870 ft (664 × 570 m) | **Canon** · garden for crews ashore · shape: rounded corners | D5F4P5B13A3 |
 | Fleet Offices 10 | 3,084 × 2,444 ft (940 × 745 m) | **Canon** · offices for the fleet's shore staff · shape: courtyard | D5F4P5B14A3 |
 | Crew Garden 10 | 1,444 × 1,381 ft (440 × 421 m) | **Canon** · garden for crews ashore · shape: rounded corners | D5F4P5B15A3 |
+| Fleet Quarter Pod Stop 1 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Fleet Quarter Pod Stop 2 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Fleet Quarter Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P6 · Dockside — F48 to F55, lanes M–S
 
@@ -300,6 +330,14 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P1-29 Quay Yard 13**: An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
 - **P1-30 Quay Yard 14**: An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
 - **P1-31 Quay Yard 15**: An open quay in the Cruiser Gates with cranes and stacked stores waiting to be loaded into the cruisers.
+- **P1-32 Cruiser Gates Emergency Post 1**: An emergency post for Cruiser Gates: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
+- **P1-33 Cruiser Gates Pod Stop 1**: A pod stop for the workplaces of Cruiser Gates: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-34 Cruiser Gates Pod Stop 2**: A pod stop for the workplaces of Cruiser Gates: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-35 Cruiser Gates Pod Stop 3**: A pod stop for the workplaces of Cruiser Gates: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-36 Cruiser Gates Pod Stop 4**: A pod stop for the workplaces of Cruiser Gates: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-37 Cruiser Gates Pod Stop 5**: A pod stop for the workplaces of Cruiser Gates: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-38 Cruiser Gates Pod Stop 6**: A pod stop for the workplaces of Cruiser Gates: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P1-39 Cruiser Gates Pod Stop 7**: A pod stop for the workplaces of Cruiser Gates: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P2 Fleet Stores
 
@@ -326,6 +364,10 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P2-21 Stores Shed 6**: A covered store in the Fleet Stores for fleet supplies waiting to be loaded.
 - **P2-22 Stores Yard 6**: An open yard in the Fleet Stores where fleet stores are stacked.
 - **P2-23 Stores Shed 7**: A covered store in the Fleet Stores for fleet supplies waiting to be loaded.
+- **P2-24 Fleet Stores Emergency Post 1**: An emergency post for Fleet Stores: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
+- **P2-25 Fleet Stores Pod Stop 1**: A pod stop for the workplaces of Fleet Stores: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-26 Fleet Stores Pod Stop 2**: A pod stop for the workplaces of Fleet Stores: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P2-27 Fleet Stores Pod Stop 3**: A pod stop for the workplaces of Fleet Stores: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P3 Cruiser Repair Yards
 
@@ -361,6 +403,13 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P3-30 Module Yard 9**: An open yard in the Cruiser Repair Yards where cruiser modules wait for repair.
 - **P3-31 Repair Shed 9**: A covered workshop in the Cruiser Repair Yards for cruiser repair work.
 - **P3-32 Module Yard 10**: An open yard in the Cruiser Repair Yards where cruiser modules wait for repair.
+- **P3-33 Cruiser Repair Yards Emergency Post 1**: An emergency post for Cruiser Repair Yards: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
+- **P3-34 Cruiser Repair Yards Pod Stop 1**: A pod stop for the workplaces of Cruiser Repair Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P3-35 Cruiser Repair Yards Pod Stop 2**: A pod stop for the workplaces of Cruiser Repair Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P3-36 Cruiser Repair Yards Pod Stop 3**: A pod stop for the workplaces of Cruiser Repair Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P3-37 Cruiser Repair Yards Pod Stop 4**: A pod stop for the workplaces of Cruiser Repair Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P3-38 Cruiser Repair Yards Pod Stop 5**: A pod stop for the workplaces of Cruiser Repair Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P3-39 Cruiser Repair Yards Pod Stop 6**: A pod stop for the workplaces of Cruiser Repair Yards: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P4 Dock Freight
 
@@ -398,6 +447,14 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P4-32 Container Stacks 10**: Stacked containers in transit in the Dock Freight.
 - **P4-33 Freight Shed 10**: A covered freight store in the Dock Freight.
 - **P4-34 Container Stacks 11**: Stacked containers in transit in the Dock Freight.
+- **P4-35 Dock Freight Emergency Post 1**: An emergency post for Dock Freight: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
+- **P4-36 Dock Freight Pod Stop 1**: A pod stop for the workplaces of Dock Freight: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P4-37 Dock Freight Pod Stop 2**: A pod stop for the workplaces of Dock Freight: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P4-38 Dock Freight Pod Stop 3**: A pod stop for the workplaces of Dock Freight: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P4-39 Dock Freight Pod Stop 4**: A pod stop for the workplaces of Dock Freight: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P4-40 Dock Freight Pod Stop 5**: A pod stop for the workplaces of Dock Freight: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P4-41 Dock Freight Pod Stop 6**: A pod stop for the workplaces of Dock Freight: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P4-42 Dock Freight Emergency Post 2**: An emergency post for Dock Freight: a fire appliance and its crew, a paramedic crew, and racks of fire-and-rescue and medical responder drones (canon Sheet S5 stationed drones) that launch through the roof and fly straight to a call under the deck ceiling. It brings every building around it within a 4-minute fire run and a medical responder's reach; casualties are stabilised here and sent on to the Quarter Hospital or by teleport to the hospitals of Deck 2 Halcyon.
 
 ### P5 Fleet Quarter
 
@@ -433,6 +490,9 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P5-30 Crew Garden 9**: A garden in the Fleet Quarter for crews ashore.
 - **P5-31 Fleet Offices 10**: Offices in the Fleet Quarter for the fleet's shore staff.
 - **P5-32 Crew Garden 10**: A garden in the Fleet Quarter for crews ashore.
+- **P5-33 Fleet Quarter Pod Stop 1**: A pod stop for the workplaces of Fleet Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P5-34 Fleet Quarter Pod Stop 2**: A pod stop for the workplaces of Fleet Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P5-35 Fleet Quarter Pod Stop 3**: A pod stop for the workplaces of Fleet Quarter: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P6 Dockside
 

@@ -2,7 +2,7 @@
 
 Deck 5 · Flight Control. Every building in the district, floor by floor, with every room and what it does (Jordan, 27 Nov 2026: "I want to know what each room does").
 
-**106 buildings, 37,090 rooms.**
+**109 buildings, 37,102 rooms.**
 
 This doc is written from the data by `Invicta/tools/rooms_doc.py`; change the building's room program (`Invicta/tools/room_programs/`) or its plan (`Invicta/data/models/`), then re-run it. Rooms with the same name on a floor are counted together; floors that are exactly alike are shown once. Room plans are **proposed** unless a building says otherwise. Sizes are US first, metric in brackets.
 
@@ -90,7 +90,10 @@ Floor at deck level; 39 ft (12 m) floor to floor.
 | Spares cage | 1 | 1,300 sq ft (121 m²) | Spare transmitters, processors and boards, ready to swap in. |
 | Locker room | 1 | 970 sq ft (90 m²) | Lockers and changing benches for staff arriving for their shift. |
 | Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
-| Electronics bench room | 28 | 1,840 sq ft (171 m²) each | Benches where technicians repair circuit boards. |
+| Pod stop | 1 | 1,940 sq ft (181 m²) | A covered pod stop at the hall's kerb door, on the deck's pod network (canon errata D11), so crews ride straight to the Keelway and home. |
+| Crew canteen | 1 | 2,380 sq ft (221 m²) | A canteen with hot food round the clock for the crews of this hall and its neighbours, stocked by hauler drones. |
+| First-aid room | 1 | 1,930 sq ft (179 m²) | A couch, first-aid kit, defibrillator and an emergency call point that sends the nearest medical responder drone. |
+| Electronics bench room | 25 | 1,810 sq ft (168 m²) each | Benches where technicians repair circuit boards. |
 
 #### Level 2 · Gallery floor
 
@@ -223,7 +226,10 @@ Floor at deck level; 23 ft (7 m) floor to floor.
 | Antenna rescue kit room | 1 | 540 sq ft (50 m²) | Climbing gear for rescuing engineers from masts and towers. |
 | Hose store | 1 | 760 sq ft (70 m²) | Spare hoses, branches and couplings, and a rack for drying wet hoses. |
 | Staff toilets and showers | 1 | 750 sq ft (69 m²) | Toilets, showers and changing space for the staff. |
-| Equipment store | 17 | 1,830 sq ft (170 m²) each | Rescue tools, ladders, cutting gear and spare kit. |
+| Pod stop | 1 | 1,940 sq ft (181 m²) | A covered pod stop at the hall's kerb door, on the deck's pod network (canon errata D11), so crews ride straight to the Keelway and home. |
+| Crew canteen | 1 | 1,940 sq ft (181 m²) | A canteen with hot food round the clock for the crews of this hall and its neighbours, stocked by hauler drones. |
+| First-aid room | 1 | 1,930 sq ft (180 m²) | A couch, first-aid kit, defibrillator and an emergency call point that sends the nearest medical responder drone. |
+| Equipment store | 14 | 1,800 sq ft (168 m²) each | Rescue tools, ladders, cutting gear and spare kit. |
 | Drill yard (open air) | 1 | 112,700 sq ft (10,470 m²) | Open yard where crews practise ladders, hoses and rescues. |
 
 #### Level 2 · Crew floor
@@ -295,7 +301,10 @@ Floor at deck level; 26 ft (8 m) floor to floor.
 | Antenna power room | 1 | 1,620 sq ft (150 m²) | Power supplies for the antennas on the hull above. |
 | Locker room | 1 | 970 sq ft (90 m²) | Lockers and changing benches for staff arriving for their shift. |
 | Staff toilets and showers | 1 | 1,610 sq ft (149 m²) | Toilets, showers and changing space for the staff. |
-| Spares store | 19 | 1,940 sq ft (180 m²) each | Racked spare pumps, valves, filters and fuses, so repairs never wait for parts. |
+| Pod stop | 1 | 2,320 sq ft (215 m²) | A covered pod stop at the hall's kerb door, on the deck's pod network (canon errata D11), so crews ride straight to the Keelway and home. |
+| Crew canteen | 1 | 2,330 sq ft (216 m²) | A canteen with hot food round the clock for the crews of this hall and its neighbours, stocked by hauler drones. |
+| First-aid room | 1 | 1,060 sq ft (98 m²) | A couch, first-aid kit, defibrillator and an emergency call point that sends the nearest medical responder drone. |
+| Spares store | 16 | 1,940 sq ft (180 m²) each | Racked spare pumps, valves, filters and fuses, so repairs never wait for parts. |
 
 #### Level 2 · Upper plant deck
 
@@ -354,7 +363,10 @@ Floor at deck level; 26 ft (8 m) floor to floor.
 | Workshop | 1 | 1,510 sq ft (140 m²) | Benches and tools where the plant crew repair pumps, valves and fans. |
 | Locker room | 1 | 970 sq ft (90 m²) | Lockers and changing benches for staff arriving for their shift. |
 | Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
-| Spares store | 16 | 1,770 sq ft (164 m²) each | Racked spare pumps, valves, filters and fuses, so repairs never wait for parts. |
+| Pod stop | 1 | 1,730 sq ft (161 m²) | A covered pod stop at the hall's kerb door, on the deck's pod network (canon errata D11), so crews ride straight to the Keelway and home. |
+| Crew canteen | 1 | 780 sq ft (72 m²) | A canteen with hot food round the clock for the crews of this hall and its neighbours, stocked by hauler drones. |
+| First-aid room | 1 | 1,730 sq ft (161 m²) | A couch, first-aid kit, defibrillator and an emergency call point that sends the nearest medical responder drone. |
+| Spares store | 13 | 1,850 sq ft (172 m²) each | Racked spare pumps, valves, filters and fuses, so repairs never wait for parts. |
 
 #### Level 2 · Upper plant deck
 
@@ -950,9 +962,12 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 | Evidence store | 1 | 2,150 sq ft (200 m²) | Locked store for evidence from every open investigation. |
 | Reception | 1 | 540 sq ft (51 m²) | Visitors and witnesses sign in. |
 | Toilets | 1 | 640 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
-| Investigators' office | 46 | 1,340 sq ft (125 m²) each | Investigators who lead each case. |
+| Pod stop | 1 | 1,290 sq ft (120 m²) | A covered pod stop at the hall's kerb door, on the deck's pod network (canon errata D11), so crews ride straight to the Keelway and home. |
 | Case room | 46 | 1,920 sq ft (179 m²) each | A team's room for one open investigation, its walls covered with timelines, photos and radar plots. |
 | Parts examination bay | 46 | 2,450 sq ft (227 m²) each | A bench room where one damaged part is taken apart and photographed. |
+| Crew canteen | 1 | 1,300 sq ft (121 m²) | A canteen with hot food round the clock for the crews of this hall and its neighbours, stocked by hauler drones. |
+| First-aid room | 1 | 1,290 sq ft (120 m²) | A couch, first-aid kit, defibrillator and an emergency call point that sends the nearest medical responder drone. |
+| Investigators' office | 43 | 1,340 sq ft (125 m²) each | Investigators who lead each case. |
 | Light court (open air) | 1 | 285,900 sq ft (26,560 m²) | An open court in the middle of the building that brings light and air to the inner rooms. |
 
 #### Level 2 · Office floor 1
@@ -1050,7 +1065,10 @@ Floor at deck level; 18 ft (5.4 m) floor to floor.
 | Waste and recycling room | 1 | 350 sq ft (32 m²) | Food waste goes to the digester; packaging is sorted for recycling. |
 | Quick-meal counter | 1 | 530 sq ft (49 m²) | Meals packed to eat on the way to a flight. |
 | Toilets | 1 | 640 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
-| Grab-and-go kiosk | 94 | 1,280 sq ft (119 m²) each | Sandwiches, snacks and coffee for people in a hurry. |
+| Pod stop | 1 | 1,300 sq ft (121 m²) | A covered pod stop at the hall's kerb door, on the deck's pod network (canon errata D11), so crews ride straight to the Keelway and home. |
+| Crew canteen | 1 | 1,290 sq ft (120 m²) | A canteen with hot food round the clock for the crews of this hall and its neighbours, stocked by hauler drones. |
+| First-aid room | 1 | 1,290 sq ft (120 m²) | A couch, first-aid kit, defibrillator and an emergency call point that sends the nearest medical responder drone. |
+| Grab-and-go kiosk | 91 | 1,280 sq ft (118 m²) each | Sandwiches, snacks and coffee for people in a hurry. |
 | Terrace court (open air) | 1 | 47,240 sq ft (4,389 m²) | An open court with tables for eating outside. |
 
 ### P2-09 · Briefing Halls Utility Plant
@@ -2018,6 +2036,69 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 | Shaft ventilation fans | 1 | 1,300 sq ft (120 m²) | Fans that push fresh air down the shaft and the service tunnels. |
 | Machine gallery | 5 | 920 sq ft (85 m²) each | Walkways around the lift machinery for inspection. |
 
+### P3-16 · Beacon Pod Stop 1
+
+**What it is for:** A pod stop for the workplaces of Beacon: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+
+**Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
+
+#### Level 1 · Stop
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Pod platform | 1 | 2,480 sq ft (230 m²) | A covered platform with seats and arrival boards, where workers wait for and board pods to the Keelway and their homes. Inside: Arrival boards. |
+| Automated food kiosk | 1 | 220 sq ft (20 m²) | A drone-stocked kiosk selling hot meals, snacks and drinks round the clock, restocked from the deck's food stores (food is grown on Deck 3 Verdance and in the Deck 8 Culture Vats). |
+| First aid point | 1 | 110 sq ft (10 m²) | A first-aid cabinet, defibrillator and emergency call point; pressing it sends the nearest medical responder drone. |
+| Parcel lockers | 1 | 110 sq ft (10 m²) | Lockers where workers collect parcels the hauler drones drop off. |
+| Pod lane (open air) | 1 | 4,960 sq ft (461 m²) | The lane where pods pull in, stop at the platform and pull away. |
+| Stop forecourt (open air) | 1 | 4,960 sq ft (461 m²) | Paved ground where workers walk in from the streets and building doors around. |
+
+### P3-17 · Beacon Pod Stop 2
+
+**What it is for:** A pod stop for the workplaces of Beacon: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 2,920 sq ft (271 m²) of rooms. Room plan proposed.
+
+**Look:** A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.
+
+#### Level 1 · Stop
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Pod platform | 1 | 2,480 sq ft (230 m²) | A covered platform with seats and arrival boards, where workers wait for and board pods to the Keelway and their homes. Inside: Arrival boards. |
+| Automated food kiosk | 1 | 220 sq ft (20 m²) | A drone-stocked kiosk selling hot meals, snacks and drinks round the clock, restocked from the deck's food stores (food is grown on Deck 3 Verdance and in the Deck 8 Culture Vats). |
+| First aid point | 1 | 110 sq ft (10 m²) | A first-aid cabinet, defibrillator and emergency call point; pressing it sends the nearest medical responder drone. |
+| Parcel lockers | 1 | 110 sq ft (10 m²) | Lockers where workers collect parcels the hauler drones drop off. |
+| Pod lane (open air) | 1 | 4,960 sq ft (461 m²) | The lane where pods pull in, stop at the platform and pull away. |
+| Stop forecourt (open air) | 1 | 4,960 sq ft (461 m²) | Paved ground where workers walk in from the streets and building doors around. |
+
+### P3-18 · Beacon Pod Stop 3
+
+**What it is for:** A pod stop for the workplaces of Beacon: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+
+16 ft (5 m) tall, 1 (covered platform and kiosk) and open pod lanes, 3,680 sq ft (342 m²) of rooms. Room plan proposed.
+
+**Look:** A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross.
+
+#### Level 1 · Stop
+
+Floor at deck level; 16 ft (5 m) floor to floor.
+
+| Room | How many | Floor area | What it does |
+|---|---|---|---|
+| Pod platform | 1 | 2,480 sq ft (230 m²) | A covered platform with seats and arrival boards, where workers wait for and board pods to the Keelway and their homes. Inside: Arrival boards. |
+| Automated food kiosk | 1 | 600 sq ft (56 m²) | A drone-stocked kiosk selling hot meals, snacks and drinks round the clock, restocked from the deck's food stores (food is grown on Deck 3 Verdance and in the Deck 8 Culture Vats). |
+| First aid point | 1 | 300 sq ft (28 m²) | A first-aid cabinet, defibrillator and emergency call point; pressing it sends the nearest medical responder drone. |
+| Parcel lockers | 1 | 300 sq ft (28 m²) | Lockers where workers collect parcels the hauler drones drop off. |
+| Pod lane (open air) | 1 | 4,960 sq ft (461 m²) | The lane where pods pull in, stop at the platform and pull away. |
+| Stop forecourt (open air) | 1 | 4,960 sq ft (461 m²) | Paved ground where workers walk in from the streets and building doors around. |
+
 ## P4 · Dispatch
 
 Dispatch centre, schedules, analysts, controller training
@@ -2163,9 +2244,12 @@ Floor at deck level; 16 ft (4.8 m) floor to floor.
 | Reception | 1 | 550 sq ft (51 m²) | Staff and visitors sign in. |
 | Incident replay room | 1 | 860 sq ft (80 m²) | Analysts replay radar and radio recordings of incidents step by step. |
 | Toilets | 1 | 640 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
-| Analysts' office | 41 | 2,460 sq ft (228 m²) each | Analysts who study traffic data to make flying safer and smoother. |
+| Pod stop | 1 | 2,590 sq ft (240 m²) | A covered pod stop at the hall's kerb door, on the deck's pod network (canon errata D11), so crews ride straight to the Keelway and home. |
 | Delay study room | 41 | 1,620 sq ft (151 m²) each | A team that traces why flights ran late and how to stop it. |
 | Safety report desk | 41 | 1,370 sq ft (127 m²) each | Reads every safety report sent in by pilots and controllers. |
+| Crew canteen | 1 | 2,590 sq ft (240 m²) | A canteen with hot food round the clock for the crews of this hall and its neighbours, stocked by hauler drones. |
+| First-aid room | 1 | 2,580 sq ft (239 m²) | A couch, first-aid kit, defibrillator and an emergency call point that sends the nearest medical responder drone. |
+| Analysts' office | 38 | 2,450 sq ft (227 m²) each | Analysts who study traffic data to make flying safer and smoother. |
 | Light court (open air) | 1 | 232,700 sq ft (21,620 m²) | An open court in the middle of the building that brings light and air to the inner rooms. |
 
 #### Level 2 to Level 4 · Office floor (3 identical floors)
@@ -2262,7 +2346,10 @@ Floor at deck level; 26 ft (8 m) floor to floor.
 | Battery room | 1 | 1,220 sq ft (113 m²) | Keeps the radios on through any power failure. |
 | Locker room | 1 | 970 sq ft (90 m²) | Lockers and changing benches for staff arriving for their shift. |
 | Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
-| Workshop | 21 | 2,470 sq ft (229 m²) each | Repairs radios and boards. |
+| Pod stop | 1 | 2,590 sq ft (240 m²) | A covered pod stop at the hall's kerb door, on the deck's pod network (canon errata D11), so crews ride straight to the Keelway and home. |
+| Crew canteen | 1 | 2,870 sq ft (267 m²) | A canteen with hot food round the clock for the crews of this hall and its neighbours, stocked by hauler drones. |
+| First-aid room | 1 | 2,590 sq ft (240 m²) | A couch, first-aid kit, defibrillator and an emergency call point that sends the nearest medical responder drone. |
+| Workshop | 18 | 2,430 sq ft (226 m²) each | Repairs radios and boards. |
 
 #### Level 2 · Upper floor
 
@@ -2452,7 +2539,10 @@ Floor at deck level; 30 ft (9 m) floor to floor.
 | Crew check-in | 1 | 440 sq ft (41 m²) | Crews going down sign out, pick up radios and gas detectors and sign back in when they return. |
 | Tool store | 1 | 860 sq ft (80 m²) | Tools, harnesses and lamps for work in the service layer. |
 | Staff toilets and showers | 1 | 750 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
-| Holding store | 13 | 1,250 sq ft (117 m²) each | Short-term storage for goods waiting for the lift. |
+| Pod stop | 1 | 1,300 sq ft (120 m²) | A covered pod stop at the hall's kerb door, on the deck's pod network (canon errata D11), so crews ride straight to the Keelway and home. |
+| Crew canteen | 1 | 1,290 sq ft (120 m²) | A canteen with hot food round the clock for the crews of this hall and its neighbours, stocked by hauler drones. |
+| First-aid room | 1 | 650 sq ft (60 m²) | A couch, first-aid kit, defibrillator and an emergency call point that sends the nearest medical responder drone. |
+| Holding store | 10 | 1,310 sq ft (121 m²) each | Short-term storage for goods waiting for the lift. |
 
 #### Level 2 · Winding room
 
@@ -2974,8 +3064,11 @@ Floor at deck level; 16 ft (4.8 m) floor to floor.
 | Gate status board room | 1 | 860 sq ft (80 m²) | Live views of the three gates and their berths. |
 | Reception | 1 | 430 sq ft (40 m²) | Visitors sign in. |
 | Toilets | 1 | 640 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
-| Slot office | 41 | 1,590 sq ft (148 m²) each | Planners who arrange cruiser movements days ahead. |
+| Pod stop | 1 | 1,620 sq ft (150 m²) | A covered pod stop at the hall's kerb door, on the deck's pod network (canon errata D11), so crews ride straight to the Keelway and home. |
 | Berth planning room | 40 | 1,610 sq ft (150 m²) each | Matches each arriving cruiser to a berth in the Cruiser Docks. |
+| Crew canteen | 1 | 1,620 sq ft (150 m²) | A canteen with hot food round the clock for the crews of this hall and its neighbours, stocked by hauler drones. |
+| First-aid room | 1 | 1,620 sq ft (150 m²) | A couch, first-aid kit, defibrillator and an emergency call point that sends the nearest medical responder drone. |
+| Slot office | 38 | 1,590 sq ft (148 m²) each | Planners who arrange cruiser movements days ahead. |
 | Light court (open air) | 1 | 230,400 sq ft (21,400 m²) | An open court in the middle of the block that brings light and air to the inner rooms. |
 
 #### Level 2 to Level 3 · Office floor (2 identical floors)
@@ -3012,7 +3105,10 @@ Floor at deck level; 20 ft (6 m) floor to floor.
 | Kit store | 1 | 1,080 sq ft (100 m²) | Survival kits, beacons and medical packs. |
 | Locker room | 1 | 970 sq ft (90 m²) | Lockers and changing benches for staff arriving for their shift. |
 | Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
-| Duty room | 208 | 1,280 sq ft (119 m²) each | Duty coordinators' room. |
+| Pod stop | 1 | 1,290 sq ft (120 m²) | A covered pod stop at the hall's kerb door, on the deck's pod network (canon errata D11), so crews ride straight to the Keelway and home. |
+| Crew canteen | 1 | 1,290 sq ft (120 m²) | A canteen with hot food round the clock for the crews of this hall and its neighbours, stocked by hauler drones. |
+| First-aid room | 1 | 1,300 sq ft (121 m²) | A couch, first-aid kit, defibrillator and an emergency call point that sends the nearest medical responder drone. |
+| Duty room | 205 | 1,280 sq ft (119 m²) each | Duty coordinators' room. |
 | Light court (open air) | 1 | 274,900 sq ft (25,540 m²) | An open court in the middle of the building that brings light and air to the inner rooms. |
 
 #### Level 2 · Support floor 1
@@ -3071,7 +3167,10 @@ Floor at deck level; 72 ft (22 m) floor to floor.
 | Survival kit store | 1 | 1,610 sq ft (150 m²) | Blankets, water, oxygen and first-aid kits loaded onto the craft. |
 | Locker room | 1 | 970 sq ft (90 m²) | Lockers and changing benches for staff arriving for their shift. |
 | Staff toilets and showers | 1 | 760 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
-| Parts store | 49 | 2,890 sq ft (268 m²) each | Spare parts for the craft. |
+| Pod stop | 1 | 2,590 sq ft (240 m²) | A covered pod stop at the hall's kerb door, on the deck's pod network (canon errata D11), so crews ride straight to the Keelway and home. |
+| Crew canteen | 1 | 2,890 sq ft (269 m²) | A canteen with hot food round the clock for the crews of this hall and its neighbours, stocked by hauler drones. |
+| First-aid room | 1 | 2,590 sq ft (240 m²) | A couch, first-aid kit, defibrillator and an emergency call point that sends the nearest medical responder drone. |
+| Parts store | 46 | 2,900 sq ft (269 m²) each | Spare parts for the craft. |
 
 #### Level 2 · Gallery floor
 
@@ -3112,7 +3211,10 @@ Floor at deck level; 15 ft (4.5 m) floor to floor.
 | Gym | 1 | 1,300 sq ft (121 m²) | Exercise bikes and weights to shake off a long shift. |
 | Front desk | 1 | 430 sq ft (40 m²) | Books rest rooms and wakes controllers in time for their next shift. |
 | Toilets | 1 | 640 sq ft (60 m²) | Public toilets, with an accessible toilet and baby-changing room. |
-| Reading room | 87 | 1,600 sq ft (149 m²) each | A silent room with armchairs and lamps. |
+| Pod stop | 1 | 1,620 sq ft (150 m²) | A covered pod stop at the hall's kerb door, on the deck's pod network (canon errata D11), so crews ride straight to the Keelway and home. |
+| Crew canteen | 1 | 1,620 sq ft (150 m²) | A canteen with hot food round the clock for the crews of this hall and its neighbours, stocked by hauler drones. |
+| First-aid room | 1 | 1,610 sq ft (149 m²) | A couch, first-aid kit, defibrillator and an emergency call point that sends the nearest medical responder drone. |
+| Reading room | 84 | 1,600 sq ft (149 m²) each | A silent room with armchairs and lamps. |
 | Quiet garden (open air) | 1 | 260,700 sq ft (24,220 m²) | A walled garden where controllers unwind in silence between shifts. |
 
 #### Level 2 to Level 3 · Rest floor (2 identical floors)
@@ -3212,7 +3314,10 @@ Floor at deck level; 30 ft (9 m) floor to floor.
 | Crew check-in | 1 | 440 sq ft (41 m²) | Crews going down sign out, pick up radios and gas detectors and sign back in when they return. |
 | Tool store | 1 | 860 sq ft (80 m²) | Tools, harnesses and lamps for work in the service layer. |
 | Staff toilets and showers | 1 | 750 sq ft (70 m²) | Toilets, showers and changing space for the staff. |
-| Holding store | 12 | 1,280 sq ft (119 m²) each | Short-term storage for goods waiting for the lift. |
+| Pod stop | 1 | 1,300 sq ft (120 m²) | A covered pod stop at the hall's kerb door, on the deck's pod network (canon errata D11), so crews ride straight to the Keelway and home. |
+| Crew canteen | 1 | 1,650 sq ft (153 m²) | A canteen with hot food round the clock for the crews of this hall and its neighbours, stocked by hauler drones. |
+| First-aid room | 1 | 1,300 sq ft (120 m²) | A couch, first-aid kit, defibrillator and an emergency call point that sends the nearest medical responder drone. |
+| Holding store | 9 | 1,230 sq ft (114 m²) each | Short-term storage for goods waiting for the lift. |
 
 #### Level 2 · Winding room
 

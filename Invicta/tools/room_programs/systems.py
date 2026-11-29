@@ -225,7 +225,87 @@ LIFT_HALL = {
     "m2_per_person": 50,
 }
 
+# ------------------------------------------------------------------ city review (29 Nov 2026)
+# Jordan, 29 Nov 2026: "Analyze everything on Deck 5 to insure it works and functions like a realistic city with the
+# addition of science fiction technology." tools/city_build.py adds these where atlaslib/city.py finds a gap.
+
+WORK_POD_STOP = {
+    "mode": "yard", "split": "across", "floors": [("Stop", 5.0, 1)], "height_extra": 0.0,
+    "zones": [("Pod lane", 2, "The lane where pods pull in, stop at the platform and pull away."),
+              _covered("Pod platform", "A covered platform with seats and arrival boards, where workers wait for and board pods to the Keelway and their homes.",
+                       [("Arrival boards", "Boards showing the next pods and where each one goes.", (0.05, 0.45, 0.9, 0.08))]),
+              ("Stop forecourt", 2, "Paved ground where workers walk in from the streets and building doors around.",
+               [{"size": (14, 8), "rooms": [("Automated food kiosk", 2, "A drone-stocked kiosk selling hot meals, snacks and drinks round the clock, restocked from the deck's food stores (food is grown on Deck 3 Verdance and in the Deck 8 Culture Vats)."),
+                                            ("First aid point", 1, "A first-aid cabinet, defibrillator and emergency call point; pressing it sends the nearest medical responder drone."),
+                                            ("Parcel lockers", 1, "Lockers where workers collect parcels the hauler drones drop off.")]}])],
+    "floors_text": "1 (covered platform and kiosk) and open pod lanes",
+    "structure": "Steel canopy on slim columns over the platform; a small kiosk pavilion; pod lanes in the deck.",
+    "look": ["A glass-roofed platform beside a pod lane, with blue edge lights, arrival boards and a lit orange kiosk at one end.",
+             "A slim steel canopy over pale paving, lit from below, with a small kiosk pavilion and a green first-aid cross."],
+    "entrances": "From the street and the forecourt on all sides; the platform is open along its length.",
+    "capacity": "About {people} people waiting at once.",
+    "services": "Pod charging points, arrival boards, kiosk cold store and drone hatch, defibrillator, emergency call point, lighting.",
+    "m2_per_person": 5,
+}
+
+EMERGENCY_POST = {
+    "mode": "hall",
+    "floors": [("Appliance floor", 7.0, 1), ("Crew floor", 4.0, 1)],
+    "support": 14,
+    "halls": [{"name": "Appliance and drone hall", "span": 1,
+               "about": "Fire appliances and racks of fire-and-rescue and medical responder drones stand ready here; the drones launch through roof hatches and fly straight under the deck ceiling to a call.",
+               "bays": {"name": "Appliance bay", "width": 8, "max": 4,
+                        "about": "One bay for a fire appliance or rescue carrier, with its charger, hose reels and kit."}}],
+    "rooms": [
+        [R("Drone launch bay", 120, "Racks of fire-and-rescue and medical responder drones on chargers, under roof hatches that open in two seconds."),
+         R("Watch room", 30, "The duty officer takes calls from the deck's emergency centre and sends crews and drones."),
+         R("Treatment room", 40, "Paramedics stabilise a casualty here before a teleport or carrier run to a hospital."),
+         R("Decontamination room", 30, "Showers to clean fuel, coolant and chemicals off crews and casualties."),
+         LOCKERS, WC_STAFF, F("Kit store", 30, "Breathing sets, foam, cutting gear, stretchers and spare drone batteries.")],
+        [R("Crew room", 70, "The crew eat, rest and train here between calls."),
+         R("Bunk rooms", 20, "Bunks for the crew on night shift.", 3), KITCHENETTE, R("Fitness room", 40, "Crews keep fit between calls."),
+         F("Office", 20, "Rotas, reports and inspections.")],
+    ],
+    "structure": "Concrete frame with a clear-span appliance hall; drone hatches in the roof.",
+    "look": ["A compact red-trimmed post with two big appliance doors, a row of roof drone hatches and a lit red and white emergency band.",
+             "A low graphite post with red doors, a white-and-red medical stripe and drone hatches glowing along its roof."],
+    "entrances": "Appliance doors straight onto the street; crew door at the side; drones through the roof.",
+    "capacity": "One fire appliance crew, a paramedic crew and about 24 drones; {people} crew over three shifts.",
+    "services": "Drone chargers, appliance chargers, breathing-air compressor, decontamination showers, a direct line to the Rescue Coordination Centre.",
+    "m2_per_person": 40,
+}
+
+DRONE_DEPOT = {
+    "mode": "hall",
+    "floors": [("Drone hall", 14.0, 1), ("Control gallery", 5.0, 1)],
+    "support": 24,
+    "halls": [{"name": "Drone hall", "span": 1,
+               "about": "The deck's main drone depot (canon Sheet S5): builder, cleaner, medical responder, fire and rescue, and hauler drones are parked, charged and sent out from here to every district.",
+               "bays": {"name": "Drone bay", "width": 20, "max": 12,
+                        "about": "One bay of drone racks on chargers, under a roof hatch the drones fly in and out of."}}],
+    "rooms": [
+        [R("Drone repair bay", 600, "The repair bay (canon): technicians and builder drones fix broken drones, swap motors and test them before they go back out."),
+         R("Battery store", 200, "Spare drone batteries charging in fire-safe cabinets."),
+         R("Parts store", 200, "Motors, rotors, arms and sensors for the repair bay."),
+         R("Hauler loading dock", 300, "Where hauler drones pick up parcels and stores for shops, kiosks and homes across the deck."),
+         LOCKERS, WC_STAFF, F("Workshop", 80, "Benches for drone repairs and tests.")],
+        [R("Drone control room", 200, "Controllers and the city assistant Vector watch every drone on the deck and send them where they are needed."),
+         R("Crew room", 80, "Technicians rest between shifts."), KITCHENETTE, WC_STAFF,
+         F("Office", 25, "Depot offices.")],
+    ],
+    "structure": "Steel portal-frame hall on a heavy slab with roof hatches over every bay.",
+    "look": ["A long yellow-trimmed hall with a roof of drone hatches that open in rows, and a glass control gallery along one side.",
+             "A ribbed graphite drone hall with lit bay numbers and a constant traffic of drones lifting off its roof."],
+    "entrances": "Vehicle doors at each end, a crew door by the control room, and drone hatches in the roof.",
+    "capacity": "Racks for the deck's working drones; about {people} technicians and controllers on a shift.",
+    "services": "Drone chargers, battery cooling, fire suppression, a data link to every drone.",
+    "m2_per_person": 200,
+}
+
 SYSTEMS_PROGRAMS = [
+    (r" Pod Stop \d+$", WORK_POD_STOP),
+    (r"Emergency Post( \d+)?$", EMERGENCY_POST),
+    (r"^Aerion Drone Depot$", DRONE_DEPOT),
     (r"Neighbourhood Hub( \d+)?$", NEIGHBOURHOOD_HUB),
     (r"Neighbourhood School( \d+)?$", NEIGHBOURHOOD_SCHOOL),
     (r"Crew Towers( \d+)?$", CREW_TOWERS),

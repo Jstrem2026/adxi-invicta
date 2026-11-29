@@ -109,6 +109,9 @@ Streets: Keelway, 328 ft (100 m); F57 Street, 98 ft (30 m).
 | Beacon Garden 6 | 246 × 886 ft (75 × 270 m) | **Canon** · garden by the Beacon · shape: rounded corners | D5F5P3B5A3 |
 | Beacon Garden 7 | 1,493 × 1,480 ft (455 × 451 m) | **Canon** · garden by the Beacon · shape: rounded corners | D5F5P3B6A3 |
 | Beacon Service Shaft | 197 × 164 ft (60 × 50 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · service shaft and water risers (systems build) |  |
+| Beacon Pod Stop 1 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Beacon Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
+| Beacon Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Proposed** by the systems build · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) |  |
 
 ## P4 · Dispatch — F55 to F58.6, lanes O–S
 
@@ -247,6 +250,9 @@ Each building's purpose (Jordan asked for one for every building, 27 Nov 2026). 
 - **P3-13 Beacon Garden 6**: A garden in the Beacon around the Beacon tower, where controllers and visitors can sit outside.
 - **P3-14 Beacon Garden 7**: A garden in the Beacon around the Beacon tower, where controllers and visitors can sit outside.
 - **P3-15 Beacon Service Shaft**: The Beacon's service shaft: goods and crew lifts down 197 ft (60 m) to the service layer, and the risers that carry its water, recycled greywater and waste down to the treatment plants on Decks 6 and 8.
+- **P3-16 Beacon Pod Stop 1**: A pod stop for the workplaces of Beacon: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P3-17 Beacon Pod Stop 2**: A pod stop for the workplaces of Beacon: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
+- **P3-18 Beacon Pod Stop 3**: A pod stop for the workplaces of Beacon: a covered platform on the deck's pod network (canon errata D11), a drone-stocked kiosk selling hot meals and drinks round the clock, a first aid point whose call button sends the nearest medical responder drone, and parcel lockers. It puts transit, food and first aid within a 5-minute walk of the buildings around it.
 
 ### P4 Dispatch
 
