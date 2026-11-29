@@ -10,7 +10,7 @@ Made by `Invicta/tools/shared_designs.py` from the rules in `Invicta/data/shared
 | Using a shared design | 1,107, in 52 shared designs |
 | One-off designs (landmarks and special buildings) | 72 |
 | **Designs in all** | **124** |
-| Designs that still need a concept image | 43 (15 shared, 28 one-off) |
+| Designs that still need a concept image | 41 (15 shared, 26 one-off) |
 
 A design "has art" when any building that uses it has a concept image. The site then shows that image on every building with the same design.
 
@@ -103,8 +103,8 @@ Landmarks and special buildings keep a design of their own. Repeats with the sam
 | Pilots' Quarter | Flight School Main Hall | P1-01 | needs art |
 | Pilots' Quarter | Navigation School | P1-04 | needs art |
 | Pilots' Quarter | Pilots' Quarter Town Hall | P3-01 | needs art |
-| Pilots' Quarter | Quarter Deck Teleport Hall | P5-03 | needs art |
-| Pilots' Quarter | Quarter Hospital | P3-08 | needs art |
+| Pilots' Quarter | Quarter Deck Teleport Hall | P5-03 | ✅ |
+| Pilots' Quarter | Quarter Hospital | P3-08 | ✅ |
 | Pilots' Quarter | Quarter Secondary School | P3-06 | ✅ |
 | Pilots' Quarter | Senior Pilots' Villas | P4-14 | ✅ |
 | Pilots' Quarter | Simulator Data Centre | P2-11 | ✅ |
