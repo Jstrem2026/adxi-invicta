@@ -24,13 +24,17 @@ def progress(model, issues):
     for d in decks:
         ds = [x for x in d["districts"] if not x["is_plaza"]]
         pa = sum(x["area_km2"] or 0 for x in ds if x.get("precinct_set"))
+        # the deck's share planned: every district with precinct plans, central plaza included, against all its districts
+        # (the plaza was left out before, so a fully planned Deck 5 showed 97.7%)
+        da = sum(x["area_km2"] or 0 for x in d["districts"])
+        pa_all = sum(x["area_km2"] or 0 for x in d["districts"] if x.get("precinct_set"))
         n_b = sum(len(p["buildings"]) for ps in psets.values() if ps["deck"] == d["n"] for p in ps["precincts"])
         n_p = sum(len(ps["precincts"]) for ps in psets.values() if ps["deck"] == d["n"])
         per_deck.append({
             "n": d["n"], "name": d["name"], "role": d.get("role", ""),
             "net_area": d.get("net_area_calc") or d.get("net_area_stated"),
             "districts": len(ds), "districts_planned": sum(1 for x in ds if x.get("precinct_set")),
-            "planned_area": pa, "precincts": n_p, "buildings": n_b,
+            "planned_area": pa, "district_area": da, "planned_area_all": pa_all, "precincts": n_p, "buildings": n_b,
             "canon_sheet": bool(d.get("key")),
             "issues": sum(1 for i in issues if i["severity"] in ("error", "warning") and not i["known"]
                           and (i.get("entity") or "").startswith("D%d" % d["n"])),
