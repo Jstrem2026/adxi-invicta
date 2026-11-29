@@ -204,3 +204,84 @@ No support beams (Jordan, 29 Nov 2026, errata C12): the ship is indestructible v
 ## Drone fleet (29 Nov 2026)
 
 The Invicta carries 260,000 drones (errata D4): 120,000 worker, 60,000 maintenance, 20,000 emergency, 40,000 defensive and 20,000 offensive, in the 16 canon types of the Design Bible (Builder, Hauler, Farmer, Fabricator, Lab assistant, Residential and consumer, Hull crawler, Systems technician, Cleaner, Medical responder, Fire and rescue, Sentry, Shield guardian, Intercept, Strike, Boarding). Jordan's 16 full-size drone images (29 Nov 2026) are the same pictures as the canon Blueprints and are kept in `Invicta/data/concepts/drones/`. Every deck has Builder, Cleaner, Medical responder and Fire and rescue drones; Deck 5 Aerion adds Hauler, Intercept and Strike (sheet S5). Approved by Jordan (29 Nov 2026): each class is shared equally between its types and each type between its decks by population, which puts about 38,500 drones on Deck 5 at its 205,000-person peak (13,333 Intercept and 10,000 Strike in the Strike Hangars' drone racks, 8,454 Hauler, 2,247 Builder, 2,247 Cleaner, 1,123 Medical responder, 1,123 Fire and rescue). Sizes were read off the images, for example the Hauler at 46 × 15 × 16 ft (14 × 4.5 × 5 m). Data: `Invicta/data/drones.json`; doc: `Invicta_Drones.md`.
+
+## 9. Deck 6 Machina precincts (⏳ proposed, 29 Nov 2026, awaiting Jordan)
+
+Jordan asked (29 Nov 2026): "Lets build deck 6". Every Deck 6 district now has a precinct plan in the Deck 5 pattern, inside the locked canon district outlines (Rev C). All proposed. Canon kept: the Keelway stops Systems Yards (F16, errata C10), Waterworks (F46), Atrium Central (F52) and Reactor Halls (F65); the cross-line stops North Lock and South Lock (F52); the Governor's Hall, engineers' guild and Spine Bus control in the Core Plaza; the drone depot beside the plaza; the Hex at the centre of the Reactor Halls with the six fusion cores round it; the Void Reactor; the Dark Matter Drive; the base of the Drift Engine; the Aegis Lattice generators. Sizes of the Hex, the cores and the big halls are assumptions. Homes are mostly in the Engineers' Quarter (housing among the pipe galleries, canon), with lodges for shift crews in each district. Made by `Invicta/tools/seed_deck6_districts.py`.
+
+**Core Plaza** (4 precincts, 47 items, 3.09 sq mi (8.00 km²)). Details: `Core_Plaza_Precincts.md`.
+
+| # | Precinct | Frames | Lanes | Area | What is there |
+|---|---|---|---|---|---|
+| P1 | Governor's Quarter | F48.4–F52 | I–M | 0.77 sq mi (2.00 km²) | Governor's Hall (canon), City Council, Deck Chief Engineer, records |
+| P2 | Station Quarter | F48.4–F52 | M–Q | 0.77 sq mi (2.00 km²) | Atrium Central station (canon), interchange, transit crews |
+| P3 | Guild Quarter | F52–F55.6 | I–M | 0.77 sq mi (2.00 km²) | The engineers' guild (canon), Machina Drone Depot (canon), certification |
+| P4 | Spine Bus Quarter | F52–F55.6 | M–Q | 0.77 sq mi (2.00 km²) | Spine Bus control (canon), ring main feed, clinic, gardens |
+
+**Systems Yards** (4 precincts, 139 items, 14.98 sq mi (38.79 km²)). Details: `Systems_Yards_Precincts.md`.
+
+| # | Precinct | Frames | Lanes | Area | What is there |
+|---|---|---|---|---|---|
+| P1 | Yards Gate | F14.4–F18 | G–S | 4.03 sq mi (10.44 km²) | Systems Yards Keelway station (F16, canon), crew check-in, clinic, fire and police posts |
+| P2 | Gravity Plate Works | F18–F25 | D–K | 4.09 sq mi (10.59 km²) | Gravity plate factory halls, test beds, coil works |
+| P3 | Maintenance Depots | F18–F25 | L–N | 2.77 sq mi (7.17 km²) | Depots that send maintenance crews and drones ship-wide, along the Keelway |
+| P4 | Spare Systems Stores | F18–F25 | N–V | 4.09 sq mi (10.59 km²) | Strategic stores of spare systems and components (canon Q128) |
+
+**Waterworks** (5 precincts, 132 items, 15.44 sq mi (39.99 km²)). Details: `Waterworks_Precincts.md`.
+
+| # | Precinct | Frames | Lanes | Area | What is there |
+|---|---|---|---|---|---|
+| P1 | Intake Works | F25–F32 | A–G | 3.02 sq mi (7.81 km²) | Used water arrives from every deck; screening, settling and sludge handling |
+| P2 | Reclamation Halls | F32–F40 | A–G | 4.43 sq mi (11.48 km²) | Biological and membrane treatment halls along the hull |
+| P3 | Purification Halls | F25–F31 | H–M | 3.20 sq mi (8.29 km²) | Distillation, UV and final purification beside the Keelway |
+| P4 | Reservoir Halls | F31–F36 | H–M | 2.75 sq mi (7.11 km²) | Covered clean-water reservoirs and the main pump station to every deck |
+| P5 | Waterworks Centre | F36–F40 | H–M | 2.05 sq mi (5.30 km²) | Waterworks control centre, labs, training, clinic and homes for shift crews |
+
+**Air Plant** (5 precincts, 120 items, 13.51 sq mi (34.98 km²)). Details: `Air_Plant_Precincts.md`.
+
+| # | Precinct | Frames | Lanes | Area | What is there |
+|---|---|---|---|---|---|
+| P1 | Scrubber Halls | F25–F32 | R–Y | 3.02 sq mi (7.81 km²) | CO₂ scrubbing and filtering of the ship's air |
+| P2 | Oxygen Works | F32–F40 | R–Y | 4.43 sq mi (11.48 km²) | Oxygen make-up (bible: about 40% of the ship's oxygen), nitrogen balance, gas stores |
+| P3 | Air Intake Halls | F25–F31 | N–R | 2.42 sq mi (6.28 km²) | Return air arrives from every deck; fan and duct halls |
+| P4 | Climate Control | F31–F36 | N–R | 2.08 sq mi (5.39 km²) | Heating, cooling, humidity, and the supply fans to every deck |
+| P5 | Air Plant Centre | F36–F40 | N–R | 1.55 sq mi (4.02 km²) | Air Plant control centre, labs, training, clinic and homes for shift crews |
+
+**Grid Control** (4 precincts, 104 items, 11.59 sq mi (30.01 km²)). Details: `Grid_Control_Precincts.md`.
+
+| # | Precinct | Frames | Lanes | Area | What is there |
+|---|---|---|---|---|---|
+| P1 | Aegis Generator Halls | F40–F45.5 | A–F | 2.35 sq mi (6.08 km²) | Aegis Lattice generators (canon) along the port hull |
+| P2 | Lattice Works | F45.5–F51 | A–F | 2.24 sq mi (5.81 km²) | Shield emitter workshops, test hall, shield technicians' school |
+| P3 | Ring Main Switchyards | F40–F45.5 | G–M | 3.90 sq mi (10.10 km²) | Deck 6's 100 kV ring main switchyards, transformer halls, cable works |
+| P4 | Grid Control Centre | F45.5–F51 | G–M | 3.10 sq mi (8.02 km²) | Grid Control Centre, power planning, grid training, clinic, fire and police, homes for shift crews |
+
+**Engineers' Quarter** (4 precincts, 100 items, 11.58 sq mi (30.00 km²)). Details: `Engineers_Quarter_Precincts.md`.
+
+| # | Precinct | Frames | Lanes | Area | What is there |
+|---|---|---|---|---|---|
+| P1 | Quarter Commons | F40–F45.5 | M–R | 2.78 sq mi (7.21 km²) | Town centre: market, schools, clinic, civic hall, sports |
+| P2 | Station Homes | F45.5–F51 | M–R | 2.03 sq mi (5.26 km²) | Waterworks Keelway station (canon, F46), homes by the station, nursery |
+| P3 | Gallery Homes | F40–F45.5 | R–Y | 3.46 sq mi (8.96 km²) | Homes along covered pipe galleries (canon), parks, school |
+| P4 | Hullside Homes | F45.5–F51 | R–Y | 3.31 sq mi (8.57 km²) | Homes along the starboard hull, park, school |
+
+**Reactor Halls** (7 precincts, 152 items, 19.30 sq mi (49.99 km²)). Details: `Reactor_Halls_Precincts.md`.
+
+| # | Precinct | Frames | Lanes | Area | What is there |
+|---|---|---|---|---|---|
+| P1 | North Lock | F51–F56 | A–H | 2.99 sq mi (7.74 km²) | Cross-line stop North Lock (canon, F52), the reactor zone's port entrance: checks, decontamination, safety |
+| P2 | The Hex | F56–F62 | F–M | 3.71 sq mi (9.60 km²) | The Hex (canon landmark) and the six fusion core halls round it (canon) |
+| P3 | Void Reactor | F56–F62 | A–E | 2.40 sq mi (6.21 km²) | The Void Reactor (canon), Void Ore fuel vault and handling |
+| P4 | Drive Halls | F62–F66 | A–K | 3.08 sq mi (7.99 km²) | The Dark Matter Drive (canon) and its feeds to the five main engines |
+| P5 | Reactor Station | F62–F66 | L–Q | 2.60 sq mi (6.73 km²) | Keelway stop Reactor Halls (canon, F65), the stern lock, coolant plant |
+| P6 | Reactor Services | F51–F56 | H–Q | 1.79 sq mi (4.63 km²) | Workshops, stores, labs and lodges for the reactor crews, beside the Core Plaza |
+| P7 | Operators' Row | F56–F62 | M–Q | 2.74 sq mi (7.09 km²) | Homes, shops and a clinic for the reactor zone's operators |
+
+**Drift Root** (3 precincts, 87 items, 9.66 sq mi (25.01 km²)). Details: `Drift_Root_Precincts.md`.
+
+| # | Precinct | Frames | Lanes | Area | What is there |
+|---|---|---|---|---|---|
+| P1 | South Lock | F51–F57 | Q–Y | 4.09 sq mi (10.60 km²) | Cross-line stop South Lock (canon, F52), entry checks, services and homes for drift crews |
+| P2 | Drift Navigation | F57–F61 | Q–Y | 2.73 sq mi (7.06 km²) | Drift plotting, channel survey, navigation archives |
+| P3 | Drift Engine Root | F61–F66 | Q–Y | 2.84 sq mi (7.35 km²) | The base of the Drift Engine (canon), its field coils and control |
+
