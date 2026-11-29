@@ -24,13 +24,13 @@ def doc(dr):
          "This doc is written by `Invicta/tools/drones_doc.py`; change the data, then run it again.", "",
          "Status: the classes (the Design Bible's four kinds, with Emergency split out by errata D4), the 16 types with their jobs, main cities and pictures, the class totals (errata D4) and the "
          "drones stationed on each deck (deck sheets S1 to S8) are ✅ canon. The split of each class between its types, the "
-         "counts per deck, the sizes and the Deck 5 home bases are ⚠️ assumptions (29 Nov 2026) for Jordan to confirm.", "",
+         "counts per deck, the sizes and the Deck 5 home bases were approved by Jordan on 29 Nov 2026 (✅ canon).", "",
          "## 1. Classes (canon, errata D4)", "", "| Class | Job | Drones |", "|---|---|---|"]
     for c in dr["classes"]:
         L.append("| %s | %s | %s |" % (c["name"], c["job"], n(c["complement"])))
     L += ["| **All** | | **%s** |" % n(sum(c["complement"] for c in dr["classes"])), "",
           "## 2. The 16 types", "",
-          "Sizes are long × wide × tall, estimated from the reference images (assumption).", "",
+          "Sizes are long × wide × tall, read off the reference images (approved by Jordan, 29 Nov 2026).", "",
           "| Type | Class | Job | Main city | Moves on | Size | Ship total |", "|---|---|---|---|---|---|---|"]
     for t in dr["types"]:
         L.append("| %s | %s | %s | %s | %s | %s | %s |" % (t["name"], t["class_name"], t["job"], t["main_city"], t["moves"],

@@ -131,7 +131,7 @@ def build(model):
         class_totals[t["class"]] = class_totals.get(t["class"], 0) + t["complement"]
     return {
         "file": REL, "note": D.get("note", ""), "command": D.get("command", ""), "split_rule": D.get("split_rule", ""),
-        "size_rule": D.get("size_rule", ""), "classes": D["classes"], "class_totals": class_totals,
+        "size_rule": D.get("size_rule", ""), "counts_status": D.get("counts_status", "assumption"), "approved": D.get("approved", ""), "classes": D["classes"], "class_totals": class_totals,
         "design_population": {str(k): v for k, v in pop.items()}, "types": types,
         "per_deck": {str(k): v for k, v in per_deck.items()}, "bases": bases, "repair": repair,
         "missing_bases": missing, "by_building": building_index,

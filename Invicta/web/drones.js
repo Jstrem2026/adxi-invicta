@@ -1,5 +1,5 @@
 // The drone fleet (Jordan, 29 Nov 2026): data/drones.json, worked out by atlaslib/drones.py into D.model.drones.
-// Types, classes and stations are canon; counts, sizes and base choices are assumptions until Jordan confirms them.
+// Types, classes and stations are canon; the type split, counts, sizes and Deck 5 bases were approved by Jordan on 29 Nov 2026.
 // Uses app.js helpers (esc, badge, dims, fileSrc, fileLink, IX, D); app.js routes #/drones and #/drones/<type> here.
 const nC = v => Number(v || 0).toLocaleString("en-US");
 const DECK_ORDER = [1, 2, 3, 4, 5, 6, 7, 8];
@@ -17,7 +17,7 @@ function dronesPage() {
     <b>${esc(t.name)}</b><span>${esc(t.class_name)} · ${t.by_deck["5"] ? nC(t.by_deck["5"]) + " on Deck 5" : "Deck " + t.decks.join(", ")}</span></a>`).join("");
   return `<div class="help drones"><h1>Drones</h1>
     <p>The Invicta carries <b>${nC(total)} drones</b> in five classes (errata D4). They are the visible life of the ship: they clean, build, haul, farm, repair and guard, and each one is programmed for its one job. Tap a drone to see its job, size and where it is based.</p>
-    <p class="small">${badge("canon")} the 16 types, their jobs, classes, main cities and which decks they serve (Design Bible and deck sheets). ${badge("assumption")} the split of each class between its types, the counts per deck, the sizes and the Deck 5 home bases: they make the fleet countable and are for Jordan to confirm.</p>
+    <p class="small">${badge("canon")} the 16 types, their jobs, classes, main cities and which decks they serve (Design Bible and deck sheets). ${badge(dr.counts_status || "assumption")} the split of each class between its types, the counts per deck, the sizes and the Deck 5 home bases${dr.approved ? ` (${esc(dr.approved)})` : ": they make the fleet countable and are for Jordan to confirm"}.</p>
     <div class="dr-classes">${classes}</div>
     <div class="dr-grid">${cards}</div>
     <h2>How many on each deck</h2>
@@ -58,7 +58,7 @@ function droneView(key) {
       <div>Job</div><div>${esc(t.job)}</div>
       <div>Main city</div><div>${esc(t.main_city)}</div>
       <div>Stationed on</div><div>${decks}</div>
-      <div>Ship total</div><div>${nC(t.complement)} ${badge("assumption")}</div>
+      <div>Ship total</div><div>${nC(t.complement)} ${badge(dr.counts_status || "assumption")}</div>
       <div>Size</div><div>${dims(s[0], s[1], s[2])} <span class="small muted">long × wide × tall</span> ${badge(t.size_status)}</div>
       <div>Moves on</div><div>${esc(t.moves)}</div>
       <div>The image shows</div><div>${esc(t.image_shows)}</div></div>
@@ -74,5 +74,5 @@ function dronesHere(uid) {
   const list = dr && (dr.by_building || {})[uid];
   if (!list || !list.length) return "";
   return `<h3>Drones based here</h3><div class="kv">${list.map(x => `<div><a href="#/drones/${x.type}">${esc(x.name)}</a></div><div>${nC(x.count)} <span class="small muted">${esc(x.group)}</span></div>`).join("")}</div>
-    <div class="small muted">Counts are an assumption (see <a href="#/drones">Drones</a>).</div>`;
+    <div class="small muted">See <a href="#/drones">Drones</a> for how the counts are worked out.</div>`;
 }
