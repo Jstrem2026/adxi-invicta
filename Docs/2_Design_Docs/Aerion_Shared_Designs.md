@@ -10,7 +10,7 @@ Made by `Invicta/tools/shared_designs.py` from the rules in `Invicta/data/shared
 | Using a shared design | 1,107, in 52 shared designs |
 | One-off designs (landmarks and special buildings) | 72 |
 | **Designs in all** | **124** |
-| Designs that still need a concept image | 25 (15 shared, 10 one-off) |
+| Designs that still need a concept image | 14 (13 shared, 1 one-off) |
 
 A design "has art" when any building that uses it has a concept image. The site then shows that image on every building with the same design.
 
@@ -39,7 +39,7 @@ A design "has art" when any building that uses it has a concept image. The site 
 | Vehicle Depot | 13 | ✅ | A depot with parking bays and a workshop for ground vehicles, drones or pods. | Cruiser Docks P3-07, P3-08, P4-05, P4-09; Pilots' Quarter P5-06; Port of Arrivals P5-07, P7-07, P4-06, P4-13, P8-14, P8-16; Strike Hangars P2-11, P2-12 |
 | Sensor Hall | 5 | needs art | A hall of radar, antenna and radio equipment. | Cruiser Docks P5-03; Flight Control P1-02, P1-06, P4-06, P5-02 |
 | Catapult Plant | 2 | needs art | The power plant for a wing's launch catapults. | Strike Hangars P3-10, P4-11 |
-| Crew Lockers | 2 | needs art | Changing rooms and lockers for a wing's deck crews. | Strike Hangars P5-19, P6-20 |
+| Crew Lockers | 2 | ✅ | Changing rooms and lockers for a wing's deck crews. | Strike Hangars P5-19, P6-20 |
 | Control Building | 17 | ✅ | A control building with a control room, screens and offices. | Cruiser Docks P1-09, P2-06; Flight Control P1-01, P3-02, P3-03, P5-01, P5-03; Pilots' Quarter P2-06; Port of Arrivals P2-17, P8-02; Strike Hangars P2-06, P2-15, P3-05, P4-05, P5-08, P6-08, P8-02 |
 | Crew Hall | 23 | ✅ | A crew hall with ready rooms, briefing rooms, lockers and a canteen. | Atrium Plaza P2-04; Cruiser Docks P2-07, P3-09, P5-02, P5-06, P5-07; Flight Control P3-05, P4-01, P4-04; Port of Arrivals P2-18, P6-01, P7-01; Strike Hangars P2-08, P3-08, P4-10, P5-04, P5-13, P6-04, P6-13, P7-09, P8-01, P8-04, P8-06 |
 | Training Annex | 20 | ✅ | A small teaching building with briefing and simulator rooms. | Flight Control P2-02, P2-11, P2-13, P2-15, P2-17, P2-19, P2-21, P2-23; Pilots' Quarter P2-14, P2-16, P2-18, P2-20, P2-22, P2-24, P2-26, P2-28, P2-30, P2-32, P2-34; Strike Hangars P8-05 |
@@ -68,7 +68,7 @@ A design "has art" when any building that uses it has a concept image. The site 
 | Antenna Field | 29 | ✅ | A field of antenna masts and dishes. | Flight Control P1-09, P1-10, P1-11, P1-12, P1-13, P1-14, P1-15, P1-16, P1-17, P1-18, P1-19, P1-20, P1-21, P1-22, P1-23, P5-09, P5-10, P5-11, P5-12, P5-13, P5-14, P5-15, P5-16, P5-17, P5-18, P5-19, P5-20, P5-21, P5-22 |
 | Blast Berm | 20 | ✅ | An earth and void-ore berm that shields neighbours from a blast. | Strike Hangars P2-24, P2-26, P2-28, P2-30, P2-32, P2-34, P2-36, P2-38, P2-40, P2-42, P2-44, P2-46, P2-48, P2-50, P2-52, P2-54, P2-55, P2-56, P2-57, P2-58 |
 | Crew Airlocks | 3 | needs art | A row of crew airlocks through the hull. | Port of Arrivals P2-24, P1-15, P3-20 |
-| Guard Berth | 2 | needs art | A berth for guard craft at a hull door. | Port of Arrivals P1-13, P3-19 |
+| Guard Berth | 2 | ✅ | A berth for guard craft at a hull door. | Port of Arrivals P1-13, P3-19 |
 | Cruiser Gate | 3 | needs art | A gate in the hull for escort cruisers. | Cruiser Docks P1-02, P1-04, P1-06 |
 
 ## One-off designs
@@ -77,16 +77,16 @@ Landmarks and special buildings keep a design of their own. Repeats with the sam
 
 | District | Design | Buildings | Has art |
 |---|---|---|---|
-| Atrium Plaza | Aerion City Council Chamber | P1-02 | needs art |
-| Atrium Plaza | Aerion Drone Depot | P4-11 | needs art |
-| Atrium Plaza | Governor's Garden | P1-06 | needs art |
+| Atrium Plaza | Aerion City Council Chamber | P1-02 | ✅ |
+| Atrium Plaza | Aerion Drone Depot | P4-11 | ✅ |
+| Atrium Plaza | Governor's Garden | P1-06 | ✅ |
 | Atrium Plaza | Governor's Hall | P1-01 | needs art |
-| Atrium Plaza | Guild Archive | P3-03 | needs art |
-| Atrium Plaza | Hall of Records | P1-04 | needs art |
-| Atrium Plaza | Pilots' Guild | P3-01 | needs art |
-| Cruiser Docks | Cruiser Gate 1 Berths | P1-01 | needs art |
-| Cruiser Docks | Cruiser Gate 2 Berths | P1-03 | needs art |
-| Cruiser Docks | Cruiser Gate 3 Berths | P1-05 | needs art |
+| Atrium Plaza | Guild Archive | P3-03 | ✅ |
+| Atrium Plaza | Hall of Records | P1-04 | ✅ |
+| Atrium Plaza | Pilots' Guild | P3-01 | ✅ |
+| Cruiser Docks | Cruiser Gate 1 Berths | P1-01 | ✅ |
+| Cruiser Docks | Cruiser Gate 2 Berths | P1-03 | ✅ |
+| Cruiser Docks | Cruiser Gate 3 Berths | P1-05 | ✅ |
 | Cruiser Docks | Fleet Training Hall | P5-09 | ✅ |
 | Cruiser Docks | Freight Teleport Hall to Ferrum | P2-05 | ✅ |
 | Cruiser Docks | Gangway Hall | P1-10 | ✅ |
