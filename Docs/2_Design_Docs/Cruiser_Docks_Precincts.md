@@ -10,6 +10,8 @@ Building shapes (Jordan, 27 Nov 2026): buildings follow their blocks. Each block
 
 ## Layout
 
+![District overview blueprint](art/blueprints/cruiser-docks/cruiser-docks-precincts.png)
+
 | # | Precinct | Frames | Lanes | Size | Area | What is there |
 |---|---|---|---|---|---|---|
 | P1 | Cruiser Gates | F38–F48 | T–Y | 16,404 × 9,262 ft (5.00 × 2.82 km) | 5.45 sq mi (14.12 km²) | The three Cruiser Gates and six cruiser berths, supply quays |
@@ -22,6 +24,8 @@ Building shapes (Jordan, 27 Nov 2026): buildings follow their blocks. Each block
 Total 23.12 sq mi (59.89 km²).
 
 ## P1 · Cruiser Gates — F38 to F48, lanes T–Y
+
+![P1 Cruiser Gates blueprint](art/blueprints/cruiser-docks/p1-cruiser-gates.png)
 
 16,404 × 9,262 ft (5.00 × 2.82 km), 5.45 sq mi (14.12 km²). The three canon Cruiser Gates in the starboard hull and the six berths behind them, with supply quays between the gates. Status: canon.
 
@@ -71,6 +75,8 @@ Streets: Quay Road, 131 ft (40 m); F41 Street, 98 ft (30 m); F45 Street, 98 ft (
 
 ## P2 · Fleet Stores — F34 to F38, lanes T–Y
 
+![P2 Fleet Stores blueprint](art/blueprints/cruiser-docks/p2-fleet-stores.png)
+
 6,824 × 9,262 ft (2.08 × 2.82 km), 2.20 sq mi (5.69 km²). Fuel, ammunition, stores and repair parts for the six cruisers, shared with Ferrum (canon Q115). Status: canon.
 
 Streets: Stores Road, 98 ft (30 m); F36 Street, 98 ft (30 m).
@@ -106,6 +112,8 @@ Streets: Stores Road, 98 ft (30 m); F36 Street, 98 ft (30 m).
 | Fleet Stores Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D5F4P2B7A5 |
 
 ## P3 · Cruiser Repair Yards — F48 to F55, lanes T–Y
+
+![P3 Cruiser Repair Yards blueprint](art/blueprints/cruiser-docks/p3-cruiser-repair-yards.png)
 
 11,888 × 9,262 ft (3.62 × 2.82 km), 3.95 sq mi (10.23 km²). Cruiser modules (engines, turrets, shields) are lifted out at the berths and rebuilt here; full refits go to Drydock Prime on Deck 8 (canon). The cross-line Dockside stop (canon, F52) is here. Status: canon.
 
@@ -154,6 +162,8 @@ Streets: Yard Road, 131 ft (40 m); F50 Street, 98 ft (30 m); Cross-line, 164 ft 
 | Cruiser Repair Yards Pod Stop 6 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D5F4P3B9A4 |
 
 ## P4 · Dock Freight — F34 to F42, lanes M–S
+
+![P4 Dock Freight blueprint](art/blueprints/cruiser-docks/p4-dock-freight.png)
 
 13,386 × 10,663 ft (4.08 × 3.25 km), 5.12 sq mi (13.26 km²). Everything the cruisers take on board passes through here first, checked by the inspectors. Status: canon.
 
@@ -206,6 +216,8 @@ Streets: Keelway, 328 ft (100 m); Freight Road, 131 ft (40 m); F36 Street, 98 ft
 
 ## P5 · Fleet Quarter — F42 to F48, lanes M–S
 
+![P5 Fleet Quarter blueprint](art/blueprints/cruiser-docks/p5-fleet-quarter.png)
+
 9,843 × 10,663 ft (3.00 × 3.25 km), 3.76 sq mi (9.75 km²). The shore base of the escort fleet: six cruiser captains under the Fleet Admiral (canon), and the halls of the crews and dockworkers. Status: canon.
 
 Streets: Keelway, 328 ft (100 m); Fleet Road, 131 ft (40 m); F45 Street, 98 ft (30 m).
@@ -249,6 +261,8 @@ Streets: Keelway, 328 ft (100 m); Fleet Road, 131 ft (40 m); F45 Street, 98 ft (
 | Fleet Quarter Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D5F4P5B4A5 |
 
 ## P6 · Dockside — F48 to F55, lanes M–S
+
+![P6 Dockside blueprint](art/blueprints/cruiser-docks/p6-dockside.png)
 
 11,888 × 10,663 ft (3.62 × 3.25 km), 2.64 sq mi (6.85 km²). The dockside streets around the Atrium Plaza (canon, not part of the precinct): shops, an inn and the shipping agents' offices. Status: canon.
 

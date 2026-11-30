@@ -1,6 +1,6 @@
 # Deck 5 Aerion: systems audit
 
-Made by `Invicta/tools/systems_layers.py` on 2026-11-29 from the deck's design data and the thresholds in `Invicta/data/standards.json` (`systems`). The four layers are in `Invicta/data/systems/D5.json` and show on the map with the **Systems** button. Everything the layers place (substation reach, bridges) is **canon** (Jordan, 29 Nov 2026: "Make everything canon on deck 6 and deck 5"). Hull, deck outline, districts and the Spine Atrium are untouched.
+Made by `Invicta/tools/systems_layers.py` on 2026-11-30 from the deck's design data and the thresholds in `Invicta/data/standards.json` (`systems`). The four layers are in `Invicta/data/systems/D5.json` and show on the map with the **Systems** button. Everything the layers place (substation reach, bridges) is **canon** (Jordan, 29 Nov 2026: "Make everything canon on deck 6 and deck 5"). Hull, deck outline, districts and the Spine Atrium are untouched.
 
 **Target (Jordan, 28 Nov 2026):** 180,000 residents plus about 25,000 daily transients, 205,000 at peak. Sheet S5 lists a design population of 200,000; both stay on record.
 

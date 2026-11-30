@@ -10,6 +10,8 @@ Building shapes (Jordan, 27 Nov 2026): buildings follow their blocks. Each block
 
 ## Layout
 
+![District overview blueprint](art/blueprints/pilots-quarter/pilots-quarter-precincts.png)
+
 | # | Precinct | Frames | Lanes | Size | Area | What is there |
 |---|---|---|---|---|---|---|
 | P1 | Flight School | F58.6–F63 | A–H | 7,283 × 12,543 ft (2.22 × 3.82 km) | 3.17 sq mi (8.22 km²) | Flight school, training hangar, trainee halls |
@@ -24,6 +26,8 @@ Total 17.37 sq mi (44.98 km²).
 Frame ranges (28 Nov 2026): the Quarter's bow edge on Sheet S5 (canon) is 18.19 mi (29.28 km) from the prow, between F58 and F59, so the bow precincts run F58.6 to F63. The edge itself is unchanged.
 
 ## P1 · Flight School — F58.6 to F63, lanes A–H
+
+![P1 Flight School blueprint](art/blueprints/pilots-quarter/p1-flight-school.png)
 
 7,283 × 12,543 ft (2.22 × 3.82 km), 3.17 sq mi (8.22 km²). Aerion's flight school: classrooms, training craft and the trainees' halls. Status: canon.
 
@@ -70,6 +74,8 @@ Streets: School Road, 98 ft (30 m); F61 Street, 98 ft (30 m).
 
 ## P2 · Simulator Halls — F58.6 to F63, lanes S–Y
 
+![P2 Simulator Halls blueprint](art/blueprints/pilots-quarter/p2-simulator-halls.png)
+
 7,283 × 12,543 ft (2.22 × 3.82 km), 3.17 sq mi (8.22 km²). Simulators for every pilot and crew aboard, and a public arcade where anyone can fly. Status: canon.
 
 Streets: Simulator Road, 98 ft (30 m); F61 Street, 98 ft (30 m).
@@ -113,6 +119,8 @@ Streets: Simulator Road, 98 ft (30 m); F61 Street, 98 ft (30 m).
 | Lawn 11 | 1,444 × 1,070 ft (440 × 326 m) | **Canon** · lawn between the halls · shape: rounded corners | D5F6P2B17A3 |
 
 ## P3 · Pilots' Commons — F58.6 to F63, lanes I–Q
+
+![P3 Pilots' Commons blueprint](art/blueprints/pilots-quarter/p3-pilots-commons.png)
 
 7,283 × 14,764 ft (2.22 × 4.50 km), 3.86 sq mi (9.99 km²). The town centre of the Quarter and the deck's family services: schools, the deck hospital, the market and the main park. Status: canon.
 
@@ -167,6 +175,8 @@ Streets: Keelway, 328 ft (100 m); Port Commons Road, 131 ft (40 m); Starboard Co
 
 ## P4 · Port Homes — F63 to F67, lanes A–L
 
+![P4 Port Homes blueprint](art/blueprints/pilots-quarter/p4-port-homes.png)
+
 6,296 × 16,097 ft (1.92 × 4.91 km), 3.02 sq mi (7.83 km²). Homes on the port side of the rounded stern, from towers by the station to terraces along the hull. Status: canon.
 
 Streets: Port Homes Road, 98 ft (30 m); F65 Street, 98 ft (30 m).
@@ -216,6 +226,8 @@ Streets: Port Homes Road, 98 ft (30 m); F65 Street, 98 ft (30 m).
 
 ## P5 · Quarter Station — F63 to F67, lanes L–N
 
+![P5 Quarter Station blueprint](art/blueprints/pilots-quarter/p5-quarter-station.png)
+
 6,296 × 4,921 ft (1.92 × 1.50 km), 1.11 sq mi (2.88 km²). The end of the Keelway: the Pilots' Quarter stop (canon, F65), the deck teleport hall and the depot where Keelway trains rest. Status: canon.
 
 Streets: Keelway, 328 ft (100 m); F64 Street, 98 ft (30 m).
@@ -244,6 +256,8 @@ Streets: Keelway, 328 ft (100 m); F64 Street, 98 ft (30 m).
 | Quarter Station Pod Stop 2 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D5F6P5B3A7 |
 
 ## P6 · Starboard Homes — F63 to F67, lanes N–Y
+
+![P6 Starboard Homes blueprint](art/blueprints/pilots-quarter/p6-starboard-homes.png)
 
 6,296 × 16,097 ft (1.92 × 4.91 km), 3.02 sq mi (7.83 km²). Homes on the starboard side of the rounded stern. Status: canon.
 
