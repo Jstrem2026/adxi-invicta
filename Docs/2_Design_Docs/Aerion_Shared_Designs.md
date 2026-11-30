@@ -10,7 +10,7 @@ Made by `Invicta/tools/shared_designs.py` from the rules in `Invicta/data/shared
 | Using a shared design | 1,107, in 52 shared designs |
 | One-off designs (landmarks and special buildings) | 72 |
 | **Designs in all** | **124** |
-| Designs that still need a concept image | 3 (3 shared, 0 one-off) |
+| Designs that still need a concept image | 1 (1 shared, 0 one-off) |
 
 A design "has art" when any building that uses it has a concept image. The site then shows that image on every building with the same design.
 
@@ -37,7 +37,7 @@ A design "has art" when any building that uses it has a concept image. The site 
 | Warehouse | 19 | ✅ | A warehouse with racking, loading docks and a small office. | Cruiser Docks P2-03, P2-04, P3-05, P4-02, P4-03, P4-04; Port of Arrivals P4-01, P4-02, P4-03, P4-07, P4-08, P4-16, P8-20; Strike Hangars P5-18, P6-19, P7-07, P8-16, P9-07, P9-08 |
 | Tank Farm | 7 | ✅ | Bunded storage tanks for fuel, propellant, water or air, with a pump house. | Cruiser Docks P2-02, P4-10; Port of Arrivals P1-06, P3-07, P8-03; Strike Hangars P2-13, P2-14 |
 | Vehicle Depot | 13 | ✅ | A depot with parking bays and a workshop for ground vehicles, drones or pods. | Cruiser Docks P3-07, P3-08, P4-05, P4-09; Pilots' Quarter P5-06; Port of Arrivals P5-07, P7-07, P4-06, P4-13, P8-14, P8-16; Strike Hangars P2-11, P2-12 |
-| Sensor Hall | 5 | needs art | A hall of radar, antenna and radio equipment. | Cruiser Docks P5-03; Flight Control P1-02, P1-06, P4-06, P5-02 |
+| Sensor Hall | 5 | ✅ | A hall of radar, antenna and radio equipment. | Cruiser Docks P5-03; Flight Control P1-02, P1-06, P4-06, P5-02 |
 | Catapult Plant | 2 | ✅ | The power plant for a wing's launch catapults. | Strike Hangars P3-10, P4-11 |
 | Crew Lockers | 2 | ✅ | Changing rooms and lockers for a wing's deck crews. | Strike Hangars P5-19, P6-20 |
 | Control Building | 17 | ✅ | A control building with a control room, screens and offices. | Cruiser Docks P1-09, P2-06; Flight Control P1-01, P3-02, P3-03, P5-01, P5-03; Pilots' Quarter P2-06; Port of Arrivals P2-17, P8-02; Strike Hangars P2-06, P2-15, P3-05, P4-05, P5-08, P6-08, P8-02 |
@@ -53,7 +53,7 @@ A design "has art" when any building that uses it has a concept image. The site 
 | Hotel | 3 | ✅ | A hotel with a lobby, restaurant and guest rooms. | Pilots' Quarter P3-15; Port of Arrivals P6-11, P6-12 |
 | Neighbourhood School | 7 | ✅ | A school with classrooms round a playground. | Cruiser Docks P6-32; Pilots' Quarter P3-05, P4-10, P5-17, P5-18, P6-12; Strike Hangars P1-26 |
 | Library | 3 | ✅ | A small library with a reading room and stacks. | Flight Control P2-05; Pilots' Quarter P1-12, P3-10 |
-| Simulator Hall | 3 | needs art | A hall of flight or bridge simulators. | Pilots' Quarter P2-01, P2-02, P2-03 |
+| Simulator Hall | 3 | ✅ | A hall of flight or bridge simulators. | Pilots' Quarter P2-01, P2-02, P2-03 |
 | Corner Shops | 41 | ✅ | A row of small shops and cafés over a lit arcade. | Cruiser Docks P6-01, P6-11, P6-13, P6-15, P6-17, P6-19, P6-21, P6-23, P6-25, P6-27, P6-29, P6-30, P6-31, P6-33, P6-35; Pilots' Quarter P3-03, P3-21, P3-23, P3-25, P3-27, P3-29, P3-31, P3-33, P3-36, P3-38, P3-40, P3-42, P3-43, P3-44, P4-05, P5-04, P5-15, P5-16, P6-05; Port of Arrivals P2-26, P6-02, P6-04, P7-02, P1-03, P3-05; Strike Hangars P1-25 |
 | Canteen | 14 | ✅ | A canteen or mess hall with a servery and long tables. | Atrium Plaza P4-03; Cruiser Docks P1-12, P5-11; Flight Control P2-08, P4-07; Pilots' Quarter P1-13, P2-10, P3-04; Port of Arrivals P6-05; Strike Hangars P1-06, P5-17, P6-18, P8-11, P8-15 |
 | Lounge | 7 | ✅ | A lounge or club with seating, a bar and screens. | Flight Control P2-07; Pilots' Quarter P2-08, P3-12; Port of Arrivals P5-05, P6-03, P1-07, P3-02 |

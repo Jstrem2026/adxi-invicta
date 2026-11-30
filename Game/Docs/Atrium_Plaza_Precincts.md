@@ -10,6 +10,8 @@ Building shapes (Jordan, 27 Nov 2026): buildings follow their blocks. Each block
 
 ## Layout
 
+![District overview blueprint](art/blueprints/atrium-plaza/atrium-plaza-precincts.png)
+
 | # | Precinct | Frames | Lanes | Size | Area | What is there |
 |---|---|---|---|---|---|---|
 | P1 | Governor's Quarter | F48.4–F52 | I–M | 5,856 × 5,856 ft (1.79 × 1.78 km) | 0.77 sq mi (2.00 km²) | Governor's Hall (canon), City Council, Deck Chief, records |
@@ -22,6 +24,8 @@ Total 3.09 sq mi (7.99 km²).
 Frame ranges (28 Nov 2026): the plaza circle (canon, radius 1.11 mi (1.785 km)) starts at 15.05 mi (24.215 km) and ends at 17.26 mi (27.785 km) from the prow, between frame lines, so the bow quarters are F48.4 to F52 and the stern quarters F52 to F55.6. The circle itself is unchanged.
 
 ## P1 · Governor's Quarter — F48.4 to F52, lanes I–M
+
+![P1 Governor's Quarter blueprint](art/blueprints/atrium-plaza/p1-governors-quarter.png)
 
 5,856 × 5,856 ft (1.79 × 1.78 km), 0.77 sq mi (2.00 km²). The seat of Aerion's government: Vector's Governor's Hall (canon) and the elected City Council (errata G1). Status: canon.
 
@@ -46,6 +50,8 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Governor's Quarter Pod Stop 4 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D5F1P1B5A5 |
 
 ## P2 · Station Quarter — F48.4 to F52, lanes M–Q
+
+![P2 Station Quarter blueprint](art/blueprints/atrium-plaza/p2-station-quarter.png)
 
 5,856 × 5,856 ft (1.79 × 1.79 km), 0.77 sq mi (2.00 km²). Atrium Central (canon), where the Keelway meets the cross-line. Status: canon.
 
@@ -73,6 +79,8 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 
 ## P3 · Guild Quarter — F52 to F55.6, lanes I–M
 
+![P3 Guild Quarter blueprint](art/blueprints/atrium-plaza/p3-guild-quarter.png)
+
 5,856 × 5,856 ft (1.79 × 1.79 km), 0.77 sq mi (2.00 km²). Home of the pilots' guild (canon): licences, ratings and the guild lodge. Status: canon.
 
 Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
@@ -95,6 +103,8 @@ Streets: Keelway, 164 ft (50 m); Cross-line, 82 ft (25 m).
 | Guild Quarter Pod Stop 4 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D5F1P3B2A6 |
 
 ## P4 · Rim Gardens — F52 to F55.6, lanes M–Q
+
+![P4 Rim Gardens blueprint](art/blueprints/atrium-plaza/p4-rim-gardens.png)
 
 5,856 × 5,856 ft (1.79 × 1.79 km), 0.77 sq mi (2.00 km²). Gardens and cafés along the rim of the Spine Atrium, with a terrace looking into the shaft. Status: canon.
 

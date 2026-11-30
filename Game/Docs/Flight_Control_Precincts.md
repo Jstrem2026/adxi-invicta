@@ -10,6 +10,8 @@ Building shapes (Jordan, 27 Nov 2026): buildings follow their blocks. Each block
 
 ## Layout
 
+![District overview blueprint](art/blueprints/flight-control/flight-control-precincts.png)
+
 | # | Precinct | Frames | Lanes | Size | Area | What is there |
 |---|---|---|---|---|---|---|
 | P1 | Port Approach | F55–F58.6 | A–F | 5,435 × 9,262 ft (1.66 × 2.82 km) | 1.81 sq mi (4.68 km²) | Approach control and sensors for the port docks and the Hall of Arrivals |
@@ -23,6 +25,8 @@ Total 7.71 sq mi (19.96 km²).
 Frame ranges (28 Nov 2026): Flight Control's stern edge on Sheet S5 (canon) is 18.19 mi (29.28 km) from the prow, between F58 and F59, so the precincts run F55 to F58.6. The edge itself is unchanged.
 
 ## P1 · Port Approach — F55 to F58.6, lanes A–F
+
+![P1 Port Approach blueprint](art/blueprints/flight-control/p1-port-approach.png)
 
 5,435 × 9,262 ft (1.66 × 2.82 km), 1.81 sq mi (4.68 km²). Controllers who bring every ship into the port docks and the Hall of Arrivals. Status: canon.
 
@@ -56,6 +60,8 @@ Streets: Approach Road, 98 ft (30 m); F57 Street, 98 ft (30 m).
 
 ## P2 · Briefing Halls — F55 to F58.6, lanes G–L
 
+![P2 Briefing Halls blueprint](art/blueprints/flight-control/p2-briefing-halls.png)
+
 5,435 × 8,202 ft (1.66 × 2.50 km), 1.60 sq mi (4.14 km²). Every flight on and off the ship is briefed and filed here. Status: canon.
 
 Streets: Briefing Road, 98 ft (30 m); F57 Street, 98 ft (30 m).
@@ -88,6 +94,8 @@ Streets: Briefing Road, 98 ft (30 m); F57 Street, 98 ft (30 m).
 
 ## P3 · Beacon — F55 to F58.6, lanes L–N
 
+![P3 Beacon blueprint](art/blueprints/flight-control/p3-beacon.png)
+
 5,435 × 4,921 ft (1.66 × 1.50 km), 0.90 sq mi (2.32 km²). The Beacon (canon), the deck's control tower, stands at F57 beside the Keelway with the master traffic room next to it. Status: canon.
 
 Streets: Keelway, 328 ft (100 m); F57 Street, 98 ft (30 m).
@@ -114,6 +122,8 @@ Streets: Keelway, 328 ft (100 m); F57 Street, 98 ft (30 m).
 | Beacon Pod Stop 3 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D5F5P3B5A4 |
 
 ## P4 · Dispatch — F55 to F58.6, lanes O–S
+
+![P4 Dispatch blueprint](art/blueprints/flight-control/p4-dispatch.png)
 
 5,435 × 8,202 ft (1.66 × 2.50 km), 1.60 sq mi (4.14 km²). Dispatchers give every craft its crew, slot and route; analysts study the traffic. Status: canon.
 
@@ -146,6 +156,8 @@ Streets: Dispatch Road, 98 ft (30 m); F57 Street, 98 ft (30 m).
 | Dispatch Annex 7 | 1,932 × 2,215 ft (589 × 675 m) | **Canon** · more dispatch desks · shape: courtyard | D5F5P4B8A3 |
 
 ## P5 · Starboard Approach — F55 to F58.6, lanes T–Y
+
+![P5 Starboard Approach blueprint](art/blueprints/flight-control/p5-starboard-approach.png)
 
 5,435 × 9,262 ft (1.66 × 2.82 km), 1.81 sq mi (4.68 km²). Approach control for the three Cruiser Gates and the starboard side, and the rescue centre. Status: canon.
 

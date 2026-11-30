@@ -923,7 +923,7 @@ function districtView(id) {
     <div>Centre address</div><div>${esc(x.centre)}</div>
     <div>Who works here</div><div>${esc(x.workers)}</div></div>`;
   if (ps) {
-    body += `<h3>Precincts (${ps.precincts.length}) ${badge(ps.status)}</h3><div class="small muted">${esc(ps.note || "")} ${fileLink(ps.doc, "design doc")} ${ps.overview_blueprint ? "· " + fileLink(ps.overview_blueprint, "blueprint") : ""}</div>
+    body += `<h3>Precincts (${ps.precincts.length}) ${badge(ps.status)}</h3><div class="small muted">${esc(ps.note || "")} ${fileLink(ps.doc, "design doc")} ${ps.overview_blueprint ? "· " + fileLink(ps.overview_blueprint, "blueprint") : ""}</div>${blueprintFig(ps.overview_blueprint, `${ps.district} blueprint`)}
       <ul class="list">${ps.precincts.map(p => `<li onclick="go('#/precinct/${p.uid}')"><span><b>${p.id} ${esc(p.name)}</b><br><span class="small muted">${esc(p.role)}</span></span><span class="small" style="text-align:right">${esc(p.frames)} · ${esc(p.lanes)}<br>${area(p.area_km2_stated)}</span></li>`).join("")}</ul>`;
   } else if (x.is_plaza) {
     body += `<div class="note" style="margin-top:10px">Central plaza around the Spine Atrium (canon). Its buildings are named on the sheet (${esc(x.what)}) but have no plan yet: not designed yet.</div>`;
@@ -1014,7 +1014,7 @@ function precinctView(uid) {
     <div>Blocks</div><div>${(p.blocks || []).length} (${used} with something in them)</div>
     <div>Build order</div><div>${p.build_order || "—"}</div>
     <div>Sources</div><div>${fileLink(ps.doc, "precinct plans doc")} · ${fileLink(p.blueprint, "blueprint PNG")} · ${fileLink(p.blueprint_svg, "SVG")} · ${fileLink(ps.file, "app data")}</div></div>
-    ${bl}${issueBlock(uid, "Issues in this precinct")}`;
+    ${blueprintFig(p.blueprint, `${p.id} ${p.name} blueprint`)}${bl}${issueBlock(uid, "Issues in this precinct")}`;
   return layout([["Invicta", "#/ship"], deckCrumb(d), [x.name, `#/district/${x.id}`], [`${p.id} ${p.name}`, ""]],
     mapShell(g, vb, tools, legend, "Click a block (blocks are bounded by streets and never cut through a building)"), panel);
 }
@@ -1054,6 +1054,11 @@ function blockView(puid, bid) {
 }
 
 // ---- building
+// Blueprint images (Jordan, 30 Nov 2026: "full documentation, blueprints, blueprint images"): shown on the precinct
+// and district pages; click to open the full-size sheet.
+function blueprintFig(rel, title) {
+  return rel ? `<figure class="concept"><a href="${fileSrc(rel)}" target="_blank" rel="noopener"><img src="${fileSrc(rel)}" alt="${esc(title)}" loading="lazy"></a><figcaption class="small muted">${esc(title)} (click for full size)</figcaption></figure>` : "";
+}
 function fileSrc(rel) {
   return window.ADXI_STATIC ? "file/" + rel.split("/").map(encodeURIComponent).join("/") : "/file?path=" + encodeURIComponent(rel);
 }

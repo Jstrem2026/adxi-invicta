@@ -10,6 +10,8 @@ Building shapes (Jordan, 27 Nov 2026): buildings follow their blocks. Each block
 
 ## Layout
 
+![District overview blueprint](art/blueprints/strike-hangars/strike-hangars-precincts.png)
+
 | # | Precinct | Frames | Lanes | Size | Area | What is there |
 |---|---|---|---|---|---|---|
 | P1 | Keelway Gate | F5–F8 | K–O | 4,642 × 10,283 ft (1.42 × 3.13 km) | 1.39 sq mi (3.59 km²) | Strike Hangars Keelway station (F7), crew check-in, lifts, clinic |
@@ -25,6 +27,8 @@ Building shapes (Jordan, 27 Nov 2026): buildings follow their blocks. Each block
 Total 41.38 sq mi (107.17 km²).
 
 ## P1 · Keelway Gate — F5 to F8, lanes K–O
+
+![P1 Keelway Gate blueprint](art/blueprints/strike-hangars/p1-keelway-gate.png)
 
 4,642 × 10,283 ft (1.42 × 3.13 km), 1.39 sq mi (3.59 km²). Where the 60,000 hangar crews arrive for their shifts. The Strike Hangars Keelway stop (F7, moved from canon F3 by errata C10) sits beside the Keelway. Cut back 28 Nov 2026 (errata C10): the deck now starts at 1.61 mi (2.59 km) from the prow, so the seven buildings that stood in the cut moved into the space left, with the same shapes and rooms, and 13 filler yards and gardens were taken out to make room. Status: canon.
 
@@ -59,6 +63,8 @@ Streets: Keelway, 197 ft (60 m); F6 Street, 98 ft (30 m).
 | Keelway Gate Pod Stop 5 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D5F2P1B5A10 |
 
 ## P2 · Ordnance Yards — F8 to F16, lanes G–S
+
+![P2 Ordnance Yards blueprint](art/blueprints/strike-hangars/p2-ordnance-yards.png)
 
 13,123 × 21,351 ft (4.00 × 6.51 km), 7.45 sq mi (19.28 km²). Every round, missile and fuel cell for the strike wings. The magazines sit in blast berms, well away from the crews' way in and the Keelway. Status: canon.
 
@@ -132,6 +138,8 @@ Streets: Keelway, 197 ft (60 m); Magazine Road, 131 ft (40 m); Armory Road, 131 
 
 ## P3 · Port Launch Wing — F16 to F28, lanes A–F
 
+![P3 Port Launch Wing blueprint](art/blueprints/strike-hangars/p3-port-launch-wing.png)
+
 19,685 × 6,262 ft (6.00 × 1.91 km), 2.57 sq mi (6.66 km²). A strip along the port hull shoulder. Shafts 1–16 (canon) lift craft straight up to the port Forward Grid. Status: canon.
 
 Streets: Port Launch Road, 131 ft (40 m); F20 Street, 98 ft (30 m); F24 Street, 98 ft (30 m).
@@ -182,6 +190,8 @@ Streets: Port Launch Road, 131 ft (40 m); F20 Street, 98 ft (30 m); F24 Street, 
 | Port Launch Wing Pod Stop 15 | 79 × 157 ft (24 × 48 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D5F2P3B1A3 |
 
 ## P4 · Starboard Launch Wing — F16 to F28, lanes T–Y
+
+![P4 Starboard Launch Wing blueprint](art/blueprints/strike-hangars/p4-starboard-launch-wing.png)
 
 19,685 × 6,262 ft (6.00 × 1.91 km), 2.57 sq mi (6.66 km²). The starboard shoulder strip. Shafts 17–32 (canon) serve the starboard Forward Grid; craft coming home are checked here first. Status: canon.
 
@@ -234,6 +244,8 @@ Streets: Starboard Launch Road, 131 ft (40 m); F20 Street, 98 ft (30 m); F24 Str
 | Starboard Launch Wing Pod Stop 17 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D5F2P4B2A5 |
 
 ## P5 · Port Rack Halls — F16 to F28, lanes G–M
+
+![P5 Port Rack Halls blueprint](art/blueprints/strike-hangars/p5-port-rack-halls.png)
 
 19,685 × 10,663 ft (6.00 × 3.25 km), 7.53 sq mi (19.50 km²). Twelve squadron rack halls for the 1st and 2nd Wings, each holding 150 craft in tiers under the 1,969 ft (600 m) ceiling, with the wings' ready halls and stores. Status: canon.
 
@@ -298,6 +310,8 @@ Streets: Keelway, 164 ft (50 m); Port Hangar Road, 131 ft (40 m); F20 Street, 98
 | Port Rack Halls Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D5F2P5B25A6 |
 
 ## P6 · Starboard Rack Halls — F16 to F28, lanes M–S
+
+![P6 Starboard Rack Halls blueprint](art/blueprints/strike-hangars/p6-starboard-rack-halls.png)
 
 19,685 × 10,663 ft (6.00 × 3.25 km), 7.53 sq mi (19.50 km²). Twelve squadron rack halls for the 3rd and 4th Wings, mirroring the port side, plus the craft wash. Status: canon.
 
@@ -367,6 +381,8 @@ Streets: Keelway, 164 ft (50 m); Starboard Hangar Road, 131 ft (40 m); F20 Stree
 
 ## P7 · Port Repair Yards — F28 to F34, lanes A–F
 
+![P7 Port Repair Yards blueprint](art/blueprints/strike-hangars/p7-port-repair-yards.png)
+
 9,580 × 8,336 ft (2.92 × 2.54 km), 2.51 sq mi (6.50 km²). Where damaged craft are stripped down and rebuilt. Engine run-ups happen behind blast fences. Status: canon.
 
 Streets: Port Yard Road, 98 ft (30 m); F31 Street, 98 ft (30 m).
@@ -396,6 +412,8 @@ Streets: Port Yard Road, 98 ft (30 m); F31 Street, 98 ft (30 m).
 | Parts Shed 7 | 3,146 × 682 ft (959 × 208 m) | **Canon** · systems build (Jordan, 29 Nov 2026) · covered parts store (fills empty D5-F29-A, Jordan, 29 Nov 2026) | D5F2P7B4A1 |
 
 ## P8 · Wing Command — F28 to F34, lanes G–S
+
+![P8 Wing Command blueprint](art/blueprints/strike-hangars/p8-wing-command.png)
 
 9,580 × 21,325 ft (2.92 × 6.50 km), 7.33 sq mi (18.98 km²). The headquarters of the four strike wings. Vector coordinates flight operations and living squadron leaders command the pilots (canon Q106). Status: canon.
 
@@ -460,6 +478,8 @@ Streets: Keelway, 328 ft (100 m); Command Road, 131 ft (40 m); Ready Road, 131 f
 | Wing Command Pod Stop 4 | 157 × 79 ft (48 × 24 m) | **Canon** · city review (Jordan, 29 Nov 2026) · workplace pod stop (city review: transit, food and first aid within a 5-minute walk of work) | D5F2P8B28A7 |
 
 ## P9 · Starboard Repair Yards — F28 to F34, lanes T–Y
+
+![P9 Starboard Repair Yards blueprint](art/blueprints/strike-hangars/p9-starboard-repair-yards.png)
 
 9,580 × 8,336 ft (2.92 × 2.54 km), 2.51 sq mi (6.50 km²). The starboard repair yards: rebuilds, weapons and shields fitted and tuned, and the drone repair bay. Status: canon.
 

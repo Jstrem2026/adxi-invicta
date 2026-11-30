@@ -137,6 +137,11 @@ to keep in sync and no build step.
   into standard designs (fire station, works shed, garden, apartment block ...); landmarks stay one-off. `python tools/shared_designs.py 5 --write`
   tags each building with `shared_design` and writes `Game/Docs/Aerion_Shared_Designs.md`. Buildings keep their own footprint, storeys and
   rooms; the site shows the shared design and reuses one concept image for every building with it. Re-run it after adding Deck 5 buildings.
+- Blueprints (Jordan, 30 Nov 2026: "complete deck 5 with full documentation, blueprints, blueprint images"): `python tools/blueprints.py 5 --write`
+  draws one true-scale blueprint per precinct and one overview per district (SVG + PNG in `Game/Docs/art/blueprints/<district>/`) from the
+  data: frames, lanes, streets, blocks, every building outline with its code, a building schedule (storeys, height) and a title block. It links
+  them from the precinct data (`blueprint`, `blueprint_svg`, `overview_blueprint`) and the design docs; the site shows them on precinct and
+  district pages. Hand-made blueprints (Port of Arrivals) are left alone. Re-run it after any layout change.
 - Label everything. Anything without its own name gets a generic one: Street A, Warehouse 3,
   Berth 2. Real names always win.
 - Keep game data separate from website data.
