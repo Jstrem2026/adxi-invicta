@@ -10,7 +10,7 @@ Made by `Invicta/tools/shared_designs.py` from the rules in `Invicta/data/shared
 | Using a shared design | 1,107, in 52 shared designs |
 | One-off designs (landmarks and special buildings) | 72 |
 | **Designs in all** | **124** |
-| Designs that still need a concept image | 1 (1 shared, 0 one-off) |
+| Designs that still need a concept image | 0 (0 shared, 0 one-off) |
 
 A design "has art" when any building that uses it has a concept image. The site then shows that image on every building with the same design.
 
@@ -46,7 +46,7 @@ A design "has art" when any building that uses it has a concept image. The site 
 | Office Block | 51 | ✅ | An office block with open offices, meeting rooms and a lobby. | Atrium Plaza P1-03, P3-02; Cruiser Docks P1-11, P4-07, P5-01, P5-14, P5-16, P5-18, P5-20, P5-22, P5-25, P5-27, P5-29, P5-31, P6-03; Flight Control P2-03, P2-04, P2-06, P4-02, P4-03, P4-11, P4-13, P4-15, P4-17, P4-19, P4-21, P4-23; Port of Arrivals P5-06, P5-10, P5-11, P7-05, P3-09, P4-14, P8-09; Strike Hangars P1-05, P8-07, P8-23, P8-25, P8-27, P8-29, P8-31, P8-33, P8-35, P8-37, P8-39, P8-41, P8-43, P8-45, P8-47, P8-49, P8-51 |
 | Cadet House | 13 | ✅ | A residential hall for trainees, with bunk rooms, study rooms and a common room. | Pilots' Quarter P1-08, P1-09, P1-10, P1-18, P1-20, P1-22, P1-24, P1-26, P1-28, P1-30, P1-32, P1-34, P1-36 |
 | Apartment Block | 20 | ✅ | A block of flats round a courtyard garden. | Pilots' Quarter P1-11, P4-03, P4-04, P4-07, P4-18, P4-22, P4-26, P4-30, P4-34, P4-38, P6-03, P6-04, P6-07, P6-08, P6-09, P6-18, P6-22, P6-26, P6-30, P6-34 |
-| Apartment Tower | 4 | needs art | A slim apartment tower with lit balconies. | Pilots' Quarter P4-01, P4-02, P6-01, P6-02 |
+| Apartment Tower | 4 | ✅ | A slim apartment tower with lit balconies. | Pilots' Quarter P4-01, P4-02, P6-01, P6-02 |
 | Courtyard Homes | 15 | ✅ | Two-storey homes round a shared garden court. | Pilots' Quarter P4-08, P4-09, P4-19, P4-23, P4-27, P4-31, P4-35, P4-39, P6-10, P6-11, P6-19, P6-23, P6-27, P6-31, P6-35 |
 | Terraced Houses | 15 | ✅ | A row of two-storey houses with small gardens. | Pilots' Quarter P4-11, P4-12, P4-13, P4-21, P4-25, P4-29, P4-33, P4-37, P6-13, P6-14, P6-21, P6-25, P6-29, P6-33, P6-37 |
 | Crew Lodge | 15 | ✅ | A lodge of bunk rooms for crews between shifts, with a canteen. | Atrium Plaza P3-04; Cruiser Docks P5-08, P6-02, P6-05; Flight Control P1-04, P5-06; Pilots' Quarter P5-07; Port of Arrivals P2-19, P6-13, P3-14, P8-12; Strike Hangars P1-04, P2-17, P8-09, P8-10 |

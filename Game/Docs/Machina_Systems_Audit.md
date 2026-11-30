@@ -1,6 +1,6 @@
 # Deck 6 Machina: systems audit
 
-Made by `Invicta/tools/systems_layers.py` on 2026-11-29 from the deck's design data and the thresholds in `Invicta/data/standards.json` (`systems`). The four layers are in `Invicta/data/systems/D6.json` and show on the map with the **Systems** button. Everything the layers place (substation reach, bridges) is **canon** (Jordan, 29 Nov 2026: "Make everything canon on deck 6 and deck 5"). Hull, deck outline, districts and the Spine Atrium are untouched.
+Made by `Invicta/tools/systems_layers.py` on 2026-11-30 from the deck's design data and the thresholds in `Invicta/data/standards.json` (`systems`). The four layers are in `Invicta/data/systems/D6.json` and show on the map with the **Systems** button. Everything the layers place (substation reach, bridges) is **canon** (Jordan, 29 Nov 2026: "Make everything canon on deck 6 and deck 5"). Hull, deck outline, districts and the Spine Atrium are untouched.
 
 **Target (Jordan, 29 Nov 2026 (canon with the Deck 6 plans)):** 160,000 residents plus about 10,000 daily transients, 170,000 at peak. Sheet S6 lists a design population of 160,000; both stay on record.
 
@@ -8,8 +8,8 @@ Made by `Invicta/tools/systems_layers.py` on 2026-11-29 from the deck's design d
 
 | Check | Target | Now | |
 |---|---|---|---|
-| Beds for residents | 155,200 to 160,000 (canon full capacity) | 157,017 | ✅ |
-| Home floor area | 60,277,902 sq ft (5,600,000 m²) (35 m² each) | 201,676,148 sq ft (18,736,326 m²) (119.3 m² each) | ✅ |
+| Beds for residents | 155,200 to 160,000 (canon full capacity) | 157,014 | ✅ |
+| Home floor area | 60,277,902 sq ft (5,600,000 m²) (35 m² each) | 201,675,405 sq ft (18,736,257 m²) (119.3 m² each) | ✅ |
 | Arrivals | none on this deck | no arrivals hall (checks do not apply) | ✅ |
 | Buildings with a height | all | 0 missing (0 roads stay at deck level) | ✅ |
 | Nothing in a berth or within 197 ft (60 m) of the ceiling | none | 0 in berths, 0 too high | ✅ |
@@ -18,15 +18,15 @@ Made by `Invicta/tools/systems_layers.py` on 2026-11-29 from the deck's design d
 | A second substation within 1.24 mi (2 km) (N+1) | all | nothing on one feed | ✅ |
 | Service shaft (water, waste risers) in every precinct | all | 0 missing | ✅ |
 | Street mains clear of berths and launch aprons | all | all clear | ✅ |
-| Homes with every need in a 5 and 10 minute walk | all | 100 of 100 buildings (157,017 of 157,017 residents) | ✅ |
+| Homes with every need in a 5 and 10 minute walk | all | 99 of 99 buildings (157,014 of 157,014 residents) | ✅ |
 
 ## 1. Capacity
 
 Beds are counted room by room from the plans with the occupancy rules in `standards.json` (`capacity.occupancy`): 1.5 people in a one-bedroom flat, 2.5 in two bedrooms, 3.5 in three, 4 to 5 in a house; a bunk room holds the bunks its description names, otherwise one per 91 sq ft (8.5 m²). Rooms repeated on several floors are counted on every floor. Hotel and hostel rooms are visitor beds. Bunks in fire stations, police posts, clinics, offices, hangars and plants are on-duty beds for crews on shift, not homes (440 of them).
 
-- Residents' beds: **157,017** of 160,000.
+- Residents' beds: **157,014** of 160,000.
 - Visitor beds (hotels, hostels, crew cabins): 0.
-- Home floor area: 201,676,148 sq ft (18,736,326 m²), 119.3 m² (1,284 sq ft) per resident against 35 m² (377 sq ft).
+- Home floor area: 201,675,405 sq ft (18,736,257 m²), 119.3 m² (1,284 sq ft) per resident against 35 m² (377 sq ft).
 - Arrivals: 0 sq ft (0.0 m²) of processing halls plus 0 sq ft (0.0 m²) of visitor rooms. Health screening and border control have room for about 0 booths, desks and lanes (one per 323 sq ft, 30 m², of screening and passport floor); at one person a minute each that is about 0 an hour, far over the 3,200 needed, so arrivals are not the limit.
 
 | Precinct | District | Residents | Visitor beds | Floor area |
@@ -44,7 +44,7 @@ Beds are counted room by room from the plans with the occupancy rules in `standa
 | P2 Drift Navigation | Drift Root | 0 | 0 | 42,198,439 sq ft (3,920,363 m²) |
 | P3 Drift Engine Root | Drift Root | 0 | 0 | 64,511,661 sq ft (5,993,329 m²) |
 | P1 Quarter Commons | Engineers' Quarter | 10,162 | 0 | 38,840,604 sq ft (3,608,410 m²) |
-| P2 Station Homes | Engineers' Quarter | 15,453 | 0 | 27,910,434 sq ft (2,592,964 m²) |
+| P2 Station Homes | Engineers' Quarter | 15,450 | 0 | 27,910,434 sq ft (2,592,964 m²) |
 | P3 Gallery Homes | Engineers' Quarter | 24,426 | 0 | 43,592,957 sq ft (4,049,918 m²) |
 | P4 Hullside Homes | Engineers' Quarter | 23,704 | 0 | 46,302,277 sq ft (4,301,622 m²) |
 | P1 Aegis Generator Halls | Grid Control | 0 | 0 | 29,047,846 sq ft (2,698,633 m²) |

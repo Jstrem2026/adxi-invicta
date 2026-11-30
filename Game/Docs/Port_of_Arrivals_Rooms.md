@@ -193,7 +193,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The port's health checkpoint. Arrivals who need it are screened here for disease and contamination, and anyone who must be kept apart is cared for in its quarantine ward before entering the ship.
 
-46 ft (14 m) tall, 3 above deck, 1 below. Room plan canon.
+46 ft (14 m) tall, 3 above deck, 1 below, 709,800 sq ft (65,940 m²) of rooms. Room plan canon.
 
 **Look:** A clean white building of frosted glass and pale ceramic panels in a U around a healing garden, with a soft green light line marking the screening entrance.
 
@@ -234,7 +234,7 @@ Floor at 16 ft (5 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The fire and rescue station for the shuttle gates. Its crash crews stand ready for a fire, fuel spill or hard landing on the aprons and reach any gate within minutes.
 
-43 ft (13 m) tall, 3 above deck. Room plan canon.
+43 ft (13 m) tall, 3 above deck, 388,100 sq ft (36,060 m²) of rooms. Room plan canon.
 
 **Look:** A compact station of red-framed glass bay doors under a dark crew block with a single lit red stripe, facing the arrival gates.
 
@@ -283,7 +283,7 @@ Floor at 30 ft (9 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** Where arrivals collect their luggage from the reclaim belts. It also runs the lost-luggage desk and hands bags on to the baggage system in the Freight precinct.
 
-44 ft (13.5 m) tall, 2 above deck, 1 below. Room plan canon.
+44 ft (13.5 m) tall, 2 above deck, 1 below, 984,600 sq ft (91,470 m²) of rooms. Room plan canon.
 
 **Look:** A bright hall under a white folded roof with long rooflights, glass walls on the forecourt side so arrivals can see their way out.
 
@@ -328,7 +328,7 @@ Floor at 30 ft (9 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The welcome desk for newcomers. Guides hand out maps, explain how the ship works, book tours and help visitors find where they are staying.
 
-49 ft (15 m) tall, 3 above deck. Room plan canon.
+49 ft (15 m) tall, 3 above deck, 601,900 sq ft (55,920 m²) of rooms. Room plan canon.
 
 **Look:** A welcoming glass pavilion under a wide wave-shaped timber roof, with a giant lit model of the Invicta inside visible from the forecourt.
 
@@ -372,7 +372,7 @@ Floor at 36 ft (11 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The police and security post for the arrivals area. Officers here patrol the Hall and gates, handle lost people and trouble on arrival, and work with customs and port health.
 
-28 ft (8.4 m) tall, 2 above deck. Room plan canon.
+28 ft (8.4 m) tall, 2 above deck, 139,400 sq ft (12,950 m²) of rooms. Room plan canon.
 
 **Look:** A small two-storey block in charcoal panels with a blue light band, tucked beside the gate road.
 
@@ -404,7 +404,7 @@ Floor at 14 ft (4.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** The control room for the sixteen shuttle gates. Staff here assign gates, schedule docking and departures, and dispatch the ground crews that serve each shuttle.
 
-66 ft (20 m) tall, 4 above deck. Room plan canon.
+66 ft (20 m) tall, 4 above deck, 1,000,600 sq ft (92,960 m²) of rooms. Room plan canon.
 
 **Look:** A four-storey block of dark glass and gunmetal fins topped by a glass gate control floor that looks out over all sixteen shuttle gates, with a ground equipment hall behind.
 
@@ -463,7 +463,7 @@ Floor at 46 ft (14 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The staff building for everyone who works in Arrivals: canteen, locker rooms and rest areas where gate, baggage and hall staff take their breaks and change shifts.
 
-43 ft (13 m) tall, 3 above deck. Room plan canon.
+43 ft (13 m) tall, 3 above deck, 665,100 sq ft (61,790 m²) of rooms. Room plan canon.
 
 **Look:** A three-sided staff building in warm grey metal and timber around a green garden, with big canteen windows facing it.
 
@@ -515,7 +515,7 @@ Floor at 30 ft (9 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** Rooms for shuttle crews between flights. Pilots and cabin crew sleep and rest here close to the gates instead of travelling to homes elsewhere in the ship.
 
-125 ft (38 m) tall, level −1 (below deck); levels 1–3 in the main block, 79 ft (24 m); levels 4–5 in the towers, to 125 ft (38 m). Room plan canon.
+125 ft (38 m) tall, level −1 (below deck); levels 1–3 in the main block, 79 ft (24 m); levels 4–5 in the towers, to 125 ft (38 m), 3,058,000 sq ft (284,100 m²) of rooms. Room plan canon.
 
 **Look:** Graphite and gunmetal metal cladding, titanium composite, smart glass and silver structural accents; ice-blue and white exterior lighting; warm amber and soft-white interiors; polished stone composite in public areas, warm wood-tone and acoustic finishes in residential areas.
 
@@ -631,7 +631,7 @@ Floor at 79 ft (24 m) above the deck; 23 ft (7 m) floor to floor.
 
 **What it is for:** The local utility plant for the arrivals precinct. It steps down power, moves fresh air and supplies water and cooling to the Hall, the gates and the buildings around them.
 
-46 ft (14 m) tall, 2 above deck. Room plan canon.
+46 ft (14 m) tall, 2 above deck, 488,700 sq ft (45,400 m²) of rooms. Room plan canon.
 
 **Look:** A plain graphite plant house with three louvred chiller boxes beside it.
 
@@ -662,7 +662,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A lift shaft down to the service layer under the deck at the bow end of the precinct. Maintenance crews and goods move up and down here without using the streets.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
+43 ft (13 m) tall, 2 above deck, 1 below, 168,700 sq ft (15,680 m²) of rooms. Room plan canon.
 
 **Look:** A narrow graphite head house with yellow-striped lift doors beside Street 1.
 
@@ -700,7 +700,7 @@ Floor at 23 ft (7 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The stern-end shaft to the service layer under the precinct. Its vehicle and goods lifts let crews bring heavy equipment up to Arrivals and take waste down.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
+43 ft (13 m) tall, 2 above deck, 1 below, 436,400 sq ft (40,540 m²) of rooms. Room plan canon.
 
 **Look:** A tall graphite head house with big louvres and yellow-striped lift doors.
 
@@ -920,7 +920,7 @@ Departure and arrival halls, check-in, customs, security
 
 **What it is for:** The hall for travellers changing between the shuttles and the rest of the ship. People arriving from other decks or going on to another shuttle check bookings and wait here.
 
-105 ft (32 m) tall, 4 above deck, 1 below. Room plan canon.
+105 ft (32 m) tall, 4 above deck, 1 below, 3,475,700 sq ft (322,900 m²) of rooms. Room plan canon.
 
 **Look:** A cross-shaped terminal with a great shallow dome of triangulated glass and titanium at its centre, glowing amber at night like a beacon for travellers from other decks; the four arms are low and dark.
 
@@ -986,7 +986,7 @@ Floor at 49 ft (15 m) above the deck; 23 ft (7 m) floor to floor.
 
 **What it is for:** Where arriving passengers go through passport and customs control and collect checked baggage before entering the ship proper.
 
-49 ft (15 m) tall, 2 above deck, 1 below. Room plan canon.
+49 ft (15 m) tall, 2 above deck, 1 below, 6,098,200 sq ft (566,540 m²) of rooms. Room plan canon.
 
 **Look:** A long, calm terminal under a rippling white roof held up by branching steel columns; glass walls along the kerb, warm timber ceilings and a lit wall of welcome messages in many languages.
 
@@ -1045,7 +1045,7 @@ Floor at 30 ft (9 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Where travellers leaving the Invicta check in, pass security screening and wait in lounges until their shuttle is called at the gates.
 
-72 ft (22 m) tall, 3 above deck, 1 below. Room plan canon.
+72 ft (22 m) tall, 3 above deck, 1 below, 10,163,900 sq ft (944,260 m²) of rooms. Room plan canon.
 
 **Look:** A soaring wave-shaped roof that rises over the check-in hall and dips toward the gates, clad in titanium with a sawtooth of rooflights; the kerb front is a 760 m (2,493 ft) glass wall.
 
@@ -1117,7 +1117,7 @@ Floor at 52 ft (16 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The customs post for cargo. Incoming freight is inspected, scanned and held in bond here until its declarations are cleared and duties are paid.
 
-62 ft (19 m) tall, 3 above deck. Room plan canon.
+62 ft (19 m) tall, 3 above deck, 3,852,700 sq ft (357,930 m²) of rooms. Room plan canon.
 
 **Look:** A long low inspection shed in customs-blue metal with numbered lanes lit above each door, a heavy concrete scanner hall at one end and a three-storey office block along the landside.
 
@@ -1160,7 +1160,7 @@ Floor at 33 ft (10 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** A private lounge for passengers of private and charter flights docking at the Stern Docks, with its own quiet check-in away from the main terminals.
 
-48 ft (14.5 m) tall, 3 above deck. Room plan canon.
+48 ft (14.5 m) tall, 3 above deck, 470,800 sq ft (43,740 m²) of rooms. Room plan canon.
 
 **Look:** A long low house of honey-coloured stone and bronze-framed glass between a garden court and a car court, with a roof bar under a light canopy.
 
@@ -1202,7 +1202,7 @@ Floor at 34 ft (10.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The ticket and information office for travel to, from and around the ship. Travellers book shuttles, change bookings and ask for help here.
 
-43 ft (13 m) tall, 3 above deck. Room plan canon.
+43 ft (13 m) tall, 3 above deck, 453,400 sq ft (42,120 m²) of rooms. Room plan canon.
 
 **Look:** A three-storey block of cream panels with a glass-roofed arcade running through it and big departure boards visible from the street.
 
@@ -1271,7 +1271,7 @@ Floor at 15 ft (4.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** Headquarters for customs and border control in the port and the main police station for the terminals. Officers who staff passport desks and cargo inspection are based here.
 
-82 ft (25 m) tall, 6 above deck. Room plan canon.
+82 ft (25 m) tall, 6 above deck, 3,042,000 sq ft (282,610 m²) of rooms. Room plan canon.
 
 **Look:** An H-shaped six-storey headquarters in dark granite-coloured panels with deep narrow windows, the link block glowing behind a glass front with the border service crest.
 
@@ -1356,7 +1356,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The permits office. Pilots, shipping firms and travellers come here to apply for flight licences, cargo permits and travel papers.
 
-59 ft (18 m) tall, 4 above deck. Room plan canon.
+59 ft (18 m) tall, 4 above deck, 1,707,600 sq ft (158,640 m²) of rooms. Room plan canon.
 
 **Look:** A four-storey ring of pale terracotta-coloured panels around a courtyard, fronted by a single-storey public hall with a sweeping timber roof and a clear queue display wall.
 
@@ -1392,7 +1392,7 @@ Floor at 20 ft (6 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The port authority's offices. The people who run the Port of Arrivals, from planning to finance and staffing, work here.
 
-171 ft (52 m) tall, 12 above deck. Room plan canon.
+171 ft (52 m) tall, 12 above deck, 1,268,800 sq ft (117,880 m²) of rooms. Room plan canon.
 
 **Look:** A slim 12-storey tower of pale glass with vertical bronze ribs rising from a stone podium, its top floor ringed with a gold light band; the port authority seal over the entrance.
 
@@ -1443,7 +1443,7 @@ Floor at 154 ft (47 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** The terminals' own utility plant, supplying power, fresh air, cooling and water to the passenger halls around it.
 
-46 ft (14 m) tall, 2 above deck. Room plan canon.
+46 ft (14 m) tall, 2 above deck, 686,700 sq ft (63,800 m²) of rooms. Room plan canon.
 
 **Look:** A plain graphite plant house with louvred walls.
 
@@ -1474,7 +1474,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A service shaft from the terminals to the layer under the deck, with a lift for vehicles, one for goods and one dedicated to moving baggage.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
+43 ft (13 m) tall, 2 above deck, 1 below, 305,200 sq ft (28,350 m²) of rooms. Room plan canon.
 
 **Look:** A narrow graphite head house with yellow-striped lift doors.
 
@@ -1515,7 +1515,7 @@ Floor at 23 ft (7 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The main medical centre for the terminals, with a clinic, beds and operating theatres for travellers and port staff who fall ill or are hurt.
 
-84 ft (25.5 m) tall, 6 above deck, 1 below. Room plan canon.
+84 ft (25.5 m) tall, 6 above deck, 1 below, 1,253,200 sq ft (116,430 m²) of rooms. Room plan canon.
 
 **Look:** A white clinic podium with a slim ward slab above it, its windows shaded by pale vertical fins; a red-and-white lit emergency canopy facing the ambulance court.
 
@@ -1775,7 +1775,7 @@ Transit lounges, travellers' hotels, shops, greeters
 
 **What it is for:** The meeting place where friends and family wait for arriving travellers, with welcome desks and a big arrivals board.
 
-69 ft (21 m) tall, 3 above deck. Room plan canon.
+69 ft (21 m) tall, 3 above deck, 1,628,800 sq ft (151,320 m²) of rooms. Room plan canon.
 
 **Look:** A tall, airy hall under a glowing white space-frame roof with big arrival boards, glass on all sides; meeting crowds are visible from the street.
 
@@ -1818,7 +1818,7 @@ Floor at 43 ft (13 m) above the deck; 26 ft (8 m) floor to floor.
 
 **What it is for:** A covered shopping street for travellers selling travel goods, souvenirs and duty-free items between the terminals and the hotels.
 
-51 ft (15.5 m) tall, 3 above deck. Room plan canon.
+51 ft (15.5 m) tall, 3 above deck, 4,068,800 sq ft (378,000 m²) of rooms. Room plan canon.
 
 **Look:** Two three-storey shop bars with glass barrel roofs over their arcades, warm shopfront light spilling out, linked by bridges across an open middle court.
 
@@ -1871,7 +1871,7 @@ Floor at 34 ft (10.5 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** Rest areas for travellers between connections, with seating, sleep pods and showers so long waits are comfortable.
 
-43 ft (13 m) tall, 3 above deck. Room plan canon.
+43 ft (13 m) tall, 3 above deck, 3,398,100 sq ft (315,690 m²) of rooms. Room plan canon.
 
 **Look:** A long building that steps back in three planted terraces toward the garden courts, with timber screens and soft lighting; quiet and calm after the terminals.
 
@@ -1917,7 +1917,7 @@ Floor at 30 ft (9 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The concourse's indoor market and food court, where travellers and port workers buy meals, groceries and everyday goods.
 
-69 ft (21 m) tall, 3 above deck. Room plan canon.
+69 ft (21 m) tall, 3 above deck, 3,197,300 sq ft (297,040 m²) of rooms. Room plan canon.
 
 **Look:** A great vaulted market hall of arched steel ribs and timber panels with a long glass roof, flanked by two lines of small shops; busy, warm and noisy.
 
@@ -1977,7 +1977,7 @@ Floor at 43 ft (13 m) above the deck; 26 ft (8 m) floor to floor.
 
 **What it is for:** A street of restaurants and cafés serving travellers, hotel guests and port staff.
 
-44 ft (13.5 m) tall, 3 above deck. Room plan canon.
+44 ft (13.5 m) tall, 3 above deck, 3,175,600 sq ft (295,020 m²) of rooms. Room plan canon.
 
 **Look:** Two long rows of restaurants facing each other across a terrace and a lit water channel, each with its own coloured awning and roof garden bar.
 
@@ -2020,7 +2020,7 @@ Floor at 31 ft (9.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A clinic for travellers staying in the concourse hotels, treating illness and minor injuries without a trip to the terminals' medical centre.
 
-46 ft (14 m) tall, 3 above deck. Room plan canon.
+46 ft (14 m) tall, 3 above deck, 723,300 sq ft (67,200 m²) of rooms. Room plan canon.
 
 **Look:** An L-shaped white clinic with green-tinted glass and a small healing garden in its corner.
 
@@ -2064,7 +2064,7 @@ Floor at 31 ft (9.5 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The police post for the hotels, shops and lounges of the concourse, keeping the busy public areas safe day and night.
 
-28 ft (8.4 m) tall, 2 above deck. Room plan canon.
+28 ft (8.4 m) tall, 2 above deck, 307,000 sq ft (28,520 m²) of rooms. Room plan canon.
 
 **Look:** A long two-storey charcoal block with a blue light band and a glass front desk facing the concourse.
 
@@ -2138,7 +2138,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** The port's flagship hotel, where important visitors, officials and wealthy travellers stay when they arrive aboard.
 
-263 ft (80.2 m) tall, 20 above deck. Room plan canon.
+263 ft (80.2 m) tall, 20 above deck, 3,815,100 sq ft (354,430 m²) of rooms. Room plan canon.
 
 **Look:** The port's flagship: two slim 80 m (263 ft) towers of champagne-tinted glass with bronze fins rising from a long white stone podium, joined at the top by lit sky lounges; a grand entrance court with a fountain on Hotel Row.
 
@@ -2194,7 +2194,7 @@ Floor at 243 ft (74.2 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A mid-range hotel for ordinary travellers staying a few nights near the port.
 
-100 ft (30.5 m) tall, 8 above deck. Room plan canon.
+100 ft (30.5 m) tall, 8 above deck, 3,450,700 sq ft (320,580 m²) of rooms. Room plan canon.
 
 **Look:** A mid-range courtyard hotel in white render and blue-grey metal balconies, wrapped around a big garden with a pool; striped awnings on the ground-floor restaurant.
 
@@ -2234,7 +2234,7 @@ Floor at 77 ft (23.5 m) above the deck; 11 ft (3.5 m) floor to floor.
 
 **What it is for:** A large hotel for shuttle and ship crews on layover, close to the gates and docks.
 
-117 ft (35.6 m) tall, 10 above deck. Room plan canon.
+117 ft (35.6 m) tall, 10 above deck, 1,593,600 sq ft (148,050 m²) of rooms. Room plan canon.
 
 **Look:** Two plain, neat ten-storey slabs in pale grey with coloured window panels for each airline crew floor, joined by a glass link.
 
@@ -2277,7 +2277,7 @@ Floor at 28 ft (8.4 m) above the deck; 11 ft (3.4 m) floor to floor.
 
 **What it is for:** A budget hostel with capsule rooms for travellers on a tight budget or a short stopover.
 
-69 ft (21 m) tall, 6 above deck. Room plan canon.
+69 ft (21 m) tall, 6 above deck, 1,012,700 sq ft (94,080 m²) of rooms. Room plan canon.
 
 **Look:** A bright, cheerful six-storey block in orange and white panels with a lit roof deck and a courtyard full of tables.
 
@@ -2317,7 +2317,7 @@ Floor at 56 ft (17 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The utility plant for the concourse, supplying power, air, water and cooling to its hotels, shops and halls.
 
-46 ft (14 m) tall, 2 above deck. Room plan canon.
+46 ft (14 m) tall, 2 above deck, 799,100 sq ft (74,240 m²) of rooms. Room plan canon.
 
 **Look:** Plain graphite sheds with tall louvres and a round-topped water tank.
 
@@ -2350,7 +2350,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The concourse's shaft down to the service layer, used to bring in supplies for the hotels and shops and take waste away.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
+43 ft (13 m) tall, 2 above deck, 1 below, 398,900 sq ft (37,060 m²) of rooms. Room plan canon.
 
 **Look:** A tall graphite head house with yellow-striped lift doors.
 
@@ -2397,7 +2397,7 @@ Keelway Port station (F46), interchange, deck teleport hall
 
 **What it is for:** The porters' base at the Keelway station. Porters carry luggage for travellers between the station and the port, and the lost and found office is here.
 
-49 ft (15 m) tall, 3 above deck. Room plan canon.
+49 ft (15 m) tall, 3 above deck, 1,755,200 sq ft (163,060 m²) of rooms. Room plan canon.
 
 **Look:** A three-storey brick-red building with a wide glazed trolley street through the middle and a windowless luggage tower behind, its sides lit with a moving light strip.
 
@@ -2449,7 +2449,7 @@ Floor at 34 ft (10.5 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** Everyday shops at the station, such as a grocery and a pharmacy, for travellers and commuters passing through.
 
-31 ft (9.5 m) tall, 2 above deck. Room plan canon.
+31 ft (9.5 m) tall, 2 above deck, 1,773,000 sq ft (164,720 m²) of rooms. Room plan canon.
 
 **Look:** A square two-storey shop hall with a long rooflight over its shop street and a bright supermarket front onto the Station Road.
 
@@ -2486,7 +2486,7 @@ Floor at 16 ft (5 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The hall where travellers change from the Keelway to pods, taxis and other ground transport across the port.
 
-66 ft (20 m) tall, 3 above deck. Room plan canon.
+66 ft (20 m) tall, 3 above deck, 3,599,900 sq ft (334,440 m²) of rooms. Room plan canon.
 
 **Look:** A long concourse under a sawtooth roof of white steel and glass, opening onto twelve drive-through bays where pods and buses pull up under lit bay numbers.
 
@@ -2562,7 +2562,7 @@ Floor at 46 ft (14 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A clinic at the station for travellers and commuters who are taken ill or hurt on their journey.
 
-31 ft (9.5 m) tall, 2 above deck. Room plan canon.
+31 ft (9.5 m) tall, 2 above deck, 349,600 sq ft (32,480 m²) of rooms. Room plan canon.
 
 **Look:** A low white clinic with a green cross lit over the door and a garden behind.
 
@@ -2593,7 +2593,7 @@ Floor at 16 ft (5 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The station's offices and transit control room, which run the Keelway Port station, its platforms and lifts.
 
-82 ft (25 m) tall, 6 above deck. Room plan canon.
+82 ft (25 m) tall, 6 above deck, 923,500 sq ft (85,800 m²) of rooms. Room plan canon.
 
 **Look:** A six-storey L of graphite glass with a glass-walled transit control room on level 2 showing the live Keelway map.
 
@@ -2761,7 +2761,7 @@ Floor at deck level; 16 ft (5 m) floor to floor.
 
 **What it is for:** The station's utility plant, supplying power, fresh air and cooling to the platforms and halls.
 
-46 ft (14 m) tall, 2 above deck. Room plan canon.
+46 ft (14 m) tall, 2 above deck, 825,800 sq ft (76,720 m²) of rooms. Room plan canon.
 
 **Look:** Plain graphite sheds with tall louvres and a heavy cable gallery running to the Keelway.
 
@@ -2794,7 +2794,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The station's shaft to the service layer, used by maintenance crews and for deliveries.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
+43 ft (13 m) tall, 2 above deck, 1 below, 578,000 sq ft (53,700 m²) of rooms. Room plan canon.
 
 **Look:** A wide graphite head house with yellow-striped lift doors.
 
@@ -3035,7 +3035,7 @@ Flank berths for civilian and private ships
 
 **What it is for:** The control office for the bow docks. Harbourmaster staff assign berths, guide ships in and out, and keep the docks running safely.
 
-154 ft (47 m) tall, 11 above deck. Room plan canon.
+154 ft (47 m) tall, 11 above deck, 1,132,400 sq ft (105,200 m²) of rooms. Room plan canon.
 
 **Look:** A four-storey horseshoe of pale stone-coloured panels and tall windows, open toward the docks, with a slim 154 ft (47 m) harbour tower standing in front; the tower cab is ringed with green and red navigation lights.
 
@@ -3119,7 +3119,7 @@ Floor at 135 ft (41 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The fire and rescue station for the bow docks, ready for ship fires, fuel spills and accidents at the berths.
 
-64 ft (19.5 m) tall, 4 above deck. Room plan canon.
+64 ft (19.5 m) tall, 4 above deck, 443,200 sq ft (41,180 m²) of rooms. Room plan canon.
 
 **Look:** An L of red-framed glass bay doors along the dock with a taller graphite crew wing turning inland; a lattice drill tower stands in the yard.
 
@@ -3185,7 +3185,7 @@ Floor at 44 ft (13.5 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A ship supply store where crews of docked ships buy spare parts, tools and supplies.
 
-36 ft (11 m) tall, 2 above deck. Room plan canon.
+36 ft (11 m) tall, 2 above deck, 1,094,000 sq ft (101,640 m²) of rooms. Room plan canon.
 
 **Look:** A tall trade hall with a saw-tooth roof of north lights and a glazed front full of goods on display, in weathered bronze and dark metal; the warehouse behind is plain ribbed steel.
 
@@ -3228,7 +3228,7 @@ Floor at 20 ft (6 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** The security post for the bow docks, patrolling the berths and checking people and goods coming off the ships.
 
-28 ft (8.4 m) tall, 2 above deck. Room plan canon.
+28 ft (8.4 m) tall, 2 above deck, 285,200 sq ft (26,500 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey T in dark basalt panels with a long ribbon window over the dock and a blue light band at the entrance.
 
@@ -3267,7 +3267,7 @@ Floor at 14 ft (4.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A repair yard with covered dry bays and open cradles where small ships are lifted out of their berths for repairs.
 
-98 ft (30 m) tall, 5 above deck. Room plan canon.
+98 ft (30 m) tall, 5 above deck, 2,254,500 sq ft (209,450 m²) of rooms. Room plan canon.
 
 **Look:** Two big pitched sheds in rust-red and graphite ribbed steel with giant doors toward the berths and crane rails running out over the open cradles; the workshop row behind has a long line of yellow-lit windows.
 
@@ -3323,7 +3323,7 @@ Floor at 39 ft (12 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The fuel depot that fills the tanks of ships berthed at the bow docks.
 
-59 ft (18 m) tall, 2 above deck. Room plan canon.
+59 ft (18 m) tall, 2 above deck, 417,000 sq ft (38,740 m²) of rooms. Room plan canon.
 
 **Look:** Two rows of tall grey tanks with orange hazard bands, a pipe bridge running out to the berths, and small dark pump and control houses.
 
@@ -3374,7 +3374,7 @@ Floor at 30 ft (9 m) above the deck; 30 ft (9 m) floor to floor.
 
 **What it is for:** A rest stop for ship pilots and crews at the bow docks, with rooms and a canteen.
 
-26 ft (7.9 m) tall, 2 above deck. Room plan canon.
+26 ft (7.9 m) tall, 2 above deck, 578,700 sq ft (53,760 m²) of rooms. Room plan canon.
 
 **Look:** A long, low timber-and-glass lounge with a planted roof and deep overhangs, warmly lit inside; a calm place on the edge of the docks.
 
@@ -3408,7 +3408,7 @@ Floor at 15 ft (4.5 m) above the deck; 11 ft (3.4 m) floor to floor.
 
 **What it is for:** The utility plant for the bow docks, supplying power, water and cooling to the berths and buildings.
 
-46 ft (14 m) tall, 2 above deck. Room plan canon.
+46 ft (14 m) tall, 2 above deck, 218,800 sq ft (20,330 m²) of rooms. Room plan canon.
 
 **Look:** A small plain graphite plant house with two louvred cooling towers that breathe white vapour.
 
@@ -3440,7 +3440,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The bow docks' shaft down to the service layer, used for vehicles and goods.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
+43 ft (13 m) tall, 2 above deck, 1 below, 127,200 sq ft (11,820 m²) of rooms. Room plan canon.
 
 **Look:** A narrow windowless head house in graphite metal with yellow-striped lift doors.
 
@@ -3922,7 +3922,7 @@ Floor at deck level; 33 ft (10 m) floor to floor.
 
 **What it is for:** A lounge with its own check-in for passengers of private flights berthed at the stern docks.
 
-34 ft (10.5 m) tall, 2 above deck. Room plan canon.
+34 ft (10.5 m) tall, 2 above deck, 639,400 sq ft (59,400 m²) of rooms. Room plan canon.
 
 **Look:** A low floating roof of brushed titanium over full-height glass, with a reflecting water garden behind; warm amber light inside and a single gold line along the roof edge.
 
@@ -3958,7 +3958,7 @@ Floor at 20 ft (6 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The main fire and rescue station for the stern docks, which also trains new port firefighters.
 
-69 ft (21 m) tall, 5 above deck. Room plan canon.
+69 ft (21 m) tall, 5 above deck, 497,300 sq ft (46,200 m²) of rooms. Room plan canon.
 
 **Look:** A long glass-doored appliance hall on the Dock Road, red-framed, with a slim five-storey crew tower at its bow end; a burnt-black training rig shaped like a corvette stands in the yard.
 
@@ -4020,7 +4020,7 @@ Floor at 43 ft (13 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The security post for the stern docks, with patrol teams covering the corvette and frigate berths.
 
-41 ft (12.6 m) tall, 3 above deck. Room plan canon.
+41 ft (12.6 m) tall, 3 above deck, 426,300 sq ft (39,600 m²) of rooms. Room plan canon.
 
 **Look:** A three-storey block in charcoal panels with a deep-set ribbon window on every floor and a blue light band; the launch shed beside it has a big blue-striped door.
 
@@ -4066,7 +4066,7 @@ Floor at 28 ft (8.4 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A ship supply store at the stern docks selling parts and supplies to the crews of docked ships.
 
-36 ft (11 m) tall, 2 above deck. Room plan canon.
+36 ft (11 m) tall, 2 above deck, 1,372,200 sq ft (127,480 m²) of rooms. Room plan canon.
 
 **Look:** A long trade building with a deep timber canopy facing the road and, behind it, a windowless bonded store in dark blue-grey metal with a single row of red security lights.
 
@@ -4106,7 +4106,7 @@ Floor at 20 ft (6 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** A covered yard where corvettes are repaired and refitted.
 
-105 ft (32 m) tall, 5 above deck. Room plan canon.
+105 ft (32 m) tall, 5 above deck, 1,904,800 sq ft (176,960 m²) of rooms. Room plan canon.
 
 **Look:** A broad shed in navy-grey ribbed steel with one huge sliding door toward the berths, crowned with a strip of white light; secure systems shop on the stern side with no windows at all.
 
@@ -4157,7 +4157,7 @@ Floor at 39 ft (12 m) above the deck; 23 ft (7 m) floor to floor.
 
 **What it is for:** The fuel depot that refuels ships berthed at the stern docks.
 
-59 ft (18 m) tall, 2 above deck. Room plan canon.
+59 ft (18 m) tall, 2 above deck, 496,000 sq ft (46,080 m²) of rooms. Room plan canon.
 
 **Look:** A square grid of nine tall tanks banded in grey and orange, linked by silver pipe bridges to the berths; a small dark pump house with red safety lights.
 
@@ -4204,7 +4204,7 @@ Floor at 30 ft (9 m) above the deck; 30 ft (9 m) floor to floor.
 
 **What it is for:** A heavy repair yard with cranes where frigates are worked on, one under cover and one in the open yard.
 
-138 ft (42 m) tall, 6 above deck. Room plan canon.
+138 ft (42 m) tall, 6 above deck, 2,356,600 sq ft (218,940 m²) of rooms. Room plan canon.
 
 **Look:** The biggest shed in the docks: a tall pitched hall in dark steel with a door the full width of a frigate, and two yellow gantry cranes striding over the open crane yard beside it.
 
@@ -4250,7 +4250,7 @@ Floor at 39 ft (12 m) above the deck; 26 ft (8 m) floor to floor.
 
 **What it is for:** Offices for the shipping companies that lease berths at the stern docks, where berth rights and contracts are handled.
 
-141 ft (43 m) tall, 10 above deck. Room plan canon.
+141 ft (43 m) tall, 10 above deck, 1,595,200 sq ft (148,200 m²) of rooms. Room plan canon.
 
 **Look:** Three slim towers of dark mirrored glass rising in steps (10, 8 and 6 storeys) from a stone-clad podium, each with a company crest lit in gold at the top; the plaza in front faces the Dock Road.
 
@@ -4315,7 +4315,7 @@ Floor at 115 ft (35 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The control office for the stern docks, assigning berths and guiding ships in and out.
 
-167 ft (51 m) tall, 12 above deck. Room plan canon.
+167 ft (51 m) tall, 12 above deck, 1,232,100 sq ft (114,470 m²) of rooms. Room plan canon.
 
 **Look:** A long, low three-storey building of pale stone and dark glass running along the docks, ending in a 167 ft (51 m) tower at the stern end with a ringed glass cab; it mirrors the Bow Docks harbourmaster from the other end of the port.
 
@@ -4422,7 +4422,7 @@ Floor at deck level; 13 ft (4 m) floor to floor.
 
 **What it is for:** The utility plant for the stern docks, supplying power, cooling and water to the berths and yards.
 
-46 ft (14 m) tall, 2 above deck. Room plan canon.
+46 ft (14 m) tall, 2 above deck, 579,100 sq ft (53,800 m²) of rooms. Room plan canon.
 
 **Look:** Plain graphite sheds with tall louvres and a single long water tank, lit only by small amber lights.
 
@@ -4456,7 +4456,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The stern docks' shaft to the service layer, with one lift strong enough for heavy loads.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
+43 ft (13 m) tall, 2 above deck, 1 below, 376,100 sq ft (34,940 m²) of rooms. Room plan canon.
 
 **Look:** A tall windowless head house in graphite metal with big louvres and yellow-striped lift doors.
 
@@ -4500,7 +4500,7 @@ Floor at 23 ft (7 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Rest rooms, a canteen and lockers for corvette and frigate crews while their ships are berthed.
 
-71 ft (21.5 m) tall, 6 above deck. Room plan canon.
+71 ft (21.5 m) tall, 6 above deck, 1,953,000 sq ft (181,440 m²) of rooms. Room plan canon.
 
 **Look:** A six-storey ring of rest rooms in pale timber and copper-coloured metal around one big quiet garden, with lit window boxes facing inward.
 
@@ -4686,7 +4686,7 @@ Cargo, baggage, ground-vehicle depots, warehouses
 
 **What it is for:** A secure warehouse where imported goods are stored in bond until customs clears them.
 
-59 ft (18 m) tall, 3 above deck. Room plan canon.
+59 ft (18 m) tall, 3 above deck, 3,691,600 sq ft (342,960 m²) of rooms. Room plan canon.
 
 **Look:** A very long sealed shed in blue-grey ribbed steel with customs seals painted at every dock door and a lit band of numbers along the stern side.
 
@@ -4743,7 +4743,7 @@ Floor at 39 ft (12 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A second bonded warehouse split into many bays, rented to different importers to store their goods until they are cleared.
 
-52 ft (16 m) tall, 2 above deck. Room plan canon.
+52 ft (16 m) tall, 2 above deck, 6,474,100 sq ft (601,460 m²) of rooms. Room plan canon.
 
 **Look:** A two-storey concrete warehouse with long horizontal bands of louvres and a sweeping truck ramp on the stern side; numbered bay doors on both decks.
 
@@ -4778,7 +4778,7 @@ Floor at 26 ft (8 m) above the deck; 26 ft (8 m) floor to floor.
 
 **What it is for:** The hub where all incoming and outgoing freight is sorted and sent on to its destination.
 
-66 ft (20 m) tall, 3 above deck. Room plan canon.
+66 ft (20 m) tall, 3 above deck, 5,759,500 sq ft (535,080 m²) of rooms. Room plan canon.
 
 **Look:** A huge square hall in white and grey panels, ringed by dock doors on both long sides, with a glass control room at the top of the office block looking down into the sorting floor.
 
@@ -4823,7 +4823,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The baggage system behind the terminals. It moves, sorts and stores every passenger's luggage between the shuttles, Arrivals and the Terminals.
 
-62 ft (19 m) tall, 3 above deck. Room plan canon.
+62 ft (19 m) tall, 3 above deck, 7,806,800 sq ft (725,280 m²) of rooms. Room plan canon.
 
 **Look:** A long low hall of graphite panels with a lit strip showing the sorter loops inside, a taller windowless block for the early bag store, and tunnel mouths at the starboard end.
 
@@ -4886,7 +4886,7 @@ Floor at 43 ft (13 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The fire station for the freight precinct, with crews trained to deal with chemical and hazardous cargo fires.
 
-44 ft (13.5 m) tall, 3 above deck. Room plan canon.
+44 ft (13.5 m) tall, 3 above deck, 721,400 sq ft (67,020 m²) of rooms. Room plan canon.
 
 **Look:** A square station of red-trimmed graphite wings around a drill courtyard, with yellow hazmat markings on the decontamination wing.
 
@@ -4973,7 +4973,7 @@ Floor at 33 ft (10 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** A refrigerated warehouse for food and medical supplies that must be kept frozen or chilled.
 
-59 ft (18 m) tall, 3 above deck. Room plan canon.
+59 ft (18 m) tall, 3 above deck, 4,572,100 sq ft (424,760 m²) of rooms. Room plan canon.
 
 **Look:** A white, almost windowless block with a frosted blue light line along the top, and a long chilled dock with sealed doors on the starboard side.
 
@@ -5029,7 +5029,7 @@ Floor at 39 ft (12 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A general warehouse split into units rented by businesses that need storage near the port.
 
-39 ft (12 m) tall, 2 above deck. Room plan canon.
+39 ft (12 m) tall, 2 above deck, 5,514,700 sq ft (512,330 m²) of rooms. Room plan canon.
 
 **Look:** Six warehouse units under one long roof in alternating light and dark grey bands, each with its own lit unit number and office front.
 
@@ -5073,7 +5073,7 @@ Floor at 23 ft (7 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** Where the district's waste is collected, sorted and recycled before being sent on.
 
-46 ft (14 m) tall, 2 above deck. Room plan canon.
+46 ft (14 m) tall, 2 above deck, 2,922,600 sq ft (271,520 m²) of rooms. Room plan canon.
 
 **Look:** A long green-grey shed with two round digester tanks and a short exhaust stack; trucks run down a lane along its stern side.
 
@@ -5115,7 +5115,7 @@ Floor at 23 ft (7 m) above the deck; 23 ft (7 m) floor to floor.
 
 **What it is for:** The utility plant for the freight precinct, supplying power, cooling and heat.
 
-46 ft (14 m) tall, 2 above deck. Room plan canon.
+46 ft (14 m) tall, 2 above deck, 1,010,300 sq ft (93,860 m²) of rooms. Room plan canon.
 
 **Look:** Plain graphite sheds with tall louvres and two water tanks, lit by small amber lights.
 
@@ -5150,7 +5150,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The freight precinct's shaft to the service layer, with lifts big enough for containers and heavy freight.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
+43 ft (13 m) tall, 2 above deck, 1 below, 500,300 sq ft (46,480 m²) of rooms. Room plan canon.
 
 **Look:** A tall graphite head house with heavy louvres and yellow-striped lift doors big enough for containers.
 
@@ -5194,7 +5194,7 @@ Floor at 23 ft (7 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A plant that pumps water and handles air for the service layer under the whole Port of Arrivals.
 
-79 ft (24 m) tall, 3 above deck, 1 below. Room plan canon.
+79 ft (24 m) tall, 3 above deck, 1 below, 7,306,100 sq ft (678,760 m²) of rooms. Room plan canon.
 
 **Look:** Four tall plant halls with giant louvred walls that breathe air for the service layer below, beside a lower water treatment hall; the whole block is graphite with slow-pulsing white light bands.
 
@@ -5258,7 +5258,7 @@ Floor at 52 ft (16 m) above the deck; 26 ft (8 m) floor to floor.
 
 **What it is for:** The depot for the port's own vehicles: trucks, ground pods and service vehicles are parked and dispatched from here.
 
-66 ft (20 m) tall, 4 above deck. Room plan canon.
+66 ft (20 m) tall, 4 above deck, 5,860,300 sq ft (544,440 m²) of rooms. Room plan canon.
 
 **Look:** A low truck hall and a four-deck pod garage side by side, wrapped in perforated gunmetal screens with green charging lights showing through.
 
@@ -5307,7 +5307,7 @@ Floor at 39 ft (12 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** Offices for freight forwarding firms that book and arrange cargo shipments through the port.
 
-54 ft (16.5 m) tall, 4 above deck. Room plan canon.
+54 ft (16.5 m) tall, 4 above deck, 1,888,000 sq ft (175,400 m²) of rooms. Room plan canon.
 
 **Look:** A small campus of four office blocks in brick-red metal and glass around a shared garden, each with a forwarder's sign lit on its gable.
 
@@ -5356,7 +5356,7 @@ Floor at 41 ft (12.5 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A workshop where the port's trucks, pods and service vehicles are maintained and repaired.
 
-39 ft (12 m) tall, 2 above deck. Room plan canon.
+39 ft (12 m) tall, 2 above deck, 3,216,700 sq ft (298,840 m²) of rooms. Room plan canon.
 
 **Look:** A wide gunmetal workshop with a row of roller doors, each numbered and lit, and a red-painted heavy truck hall at the stern end.
 
@@ -5415,7 +5415,7 @@ Floor at 20 ft (6 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** A container yard beside the Keelway freight siding, where containers are stacked and loaded on and off trains.
 
-82 ft (25 m) tall, 2 above deck. Room plan canon.
+82 ft (25 m) tall, 2 above deck, 2,737,900 sq ft (254,360 m²) of rooms. Room plan canon.
 
 **Look:** Rows of containers stacked five high in every colour, with two tall yellow gantry cranes straddling the Keelway siding at the starboard end; a small glass gate house at the front.
 
@@ -5670,7 +5670,7 @@ Public small-craft hangars, shuttle depot, maintenance, fuel
 
 **What it is for:** Workshops where shuttles and small craft have their engines, avionics and safety inspections done.
 
-79 ft (24 m) tall, 4 above deck. Room plan canon.
+79 ft (24 m) tall, 4 above deck, 6,141,000 sq ft (570,520 m²) of rooms. Room plan canon.
 
 **Look:** Four barrel-vaulted halls in ribbed gunmetal steel, each with a 300 m glazed folding door facing the taxiway that glows amber at night; behind them a low dark workshop spine with a continuous strip of high windows.
 
@@ -5740,7 +5740,7 @@ Floor at 39 ft (12 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The operations centre for the shuttle service, setting schedules and dispatching shuttles.
 
-139 ft (42.5 m) tall, 9 above deck. Room plan canon.
+139 ft (42.5 m) tall, 9 above deck, 1,674,400 sq ft (155,560 m²) of rooms. Room plan canon.
 
 **Look:** A three-storey ring of smoked glass and brushed titanium around a planted courtyard, with a slim 42 m (138 ft) tower rising on the airside edge; the tower ends in a faceted glass cab that is lit blue-white so pilots can find it from anywhere in the yards.
 
@@ -5811,7 +5811,7 @@ Floor at 120 ft (36.5 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The fuel depot for the shuttle yards, refuelling shuttles and small craft.
 
-52 ft (16 m) tall, 2 above deck. Room plan canon.
+52 ft (16 m) tall, 2 above deck, 331,400 sq ft (30,790 m²) of rooms. Room plan canon.
 
 **Look:** Twelve squat white-banded steel tanks in a neat grid behind a low concrete wall, with a pipe rack running out to the apron; small graphite pump and control houses with red safety lighting.
 
@@ -5869,7 +5869,7 @@ Floor at 26 ft (8 m) above the deck; 26 ft (8 m) floor to floor.
 
 **What it is for:** Rows of hangar bays leased to private owners who keep their small craft aboard.
 
-56 ft (17 m) tall, 2 above deck. Room plan canon.
+56 ft (17 m) tall, 2 above deck, 4,720,200 sq ft (438,520 m²) of rooms. Room plan canon.
 
 **Look:** Long low rows of gunmetal hangars with numbered roller doors, each lit by its own white door light; the clubhouse is warm timber and glass with a deep roof terrace looking over the taxilanes.
 
@@ -6164,7 +6164,7 @@ Floor at 39 ft (12 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** The fire and rescue station for the shuttle yards, with crash tenders ready for craft accidents.
 
-59 ft (18 m) tall, 4 above deck. Room plan canon.
+59 ft (18 m) tall, 4 above deck, 431,700 sq ft (40,110 m²) of rooms. Room plan canon.
 
 **Look:** A long low hall of glass bay doors framed in red-trimmed graphite panels, with a slim 18 m (59 ft) watch tower at one end lit red at the top; the crew block above has deep-set windows.
 
@@ -6238,7 +6238,7 @@ Floor at 44 ft (13.5 m) above the deck; 15 ft (4.5 m) floor to floor.
 
 **What it is for:** The security post for the shuttle yards, guarding the hangars and checking who comes and goes.
 
-28 ft (8.4 m) tall, 2 above deck. Room plan canon.
+28 ft (8.4 m) tall, 2 above deck, 194,000 sq ft (18,020 m²) of rooms. Room plan canon.
 
 **Look:** A compact two-storey block of dark basalt-grey panels with narrow vertical windows and a lit blue band over the glass entrance.
 
@@ -6277,7 +6277,7 @@ Floor at 14 ft (4.2 m) above the deck; 14 ft (4.2 m) floor to floor.
 
 **What it is for:** A store for craft spare parts and avionics, kept in robot-served aisles for the yard's workshops.
 
-66 ft (20 m) tall, 4 above deck. Room plan canon.
+66 ft (20 m) tall, 4 above deck, 1,800,300 sq ft (167,250 m²) of rooms. Room plan canon.
 
 **Look:** A tall, almost windowless box in silver-grey ribbed metal with a band of white light around the top; beside it a glass-fronted lab wing showing the benches inside.
 
@@ -6353,7 +6353,7 @@ Floor at 49 ft (15 m) above the deck; 16 ft (5 m) floor to floor.
 
 **What it is for:** Halls where small craft are repainted and refitted.
 
-72 ft (22 m) tall, 4 above deck. Room plan canon.
+72 ft (22 m) tall, 4 above deck, 1,603,200 sq ft (148,940 m²) of rooms. Room plan canon.
 
 **Look:** Two smooth white sealed paint halls and a darker refit hangar side by side, their doors striped with colour test panels; filter stacks and the air treatment plant behind.
 
@@ -6416,7 +6416,7 @@ Floor at 36 ft (11 m) above the deck; 18 ft (5.5 m) floor to floor.
 
 **What it is for:** Offices for the staff who run the shuttle yards.
 
-69 ft (21 m) tall, 5 above deck. Room plan canon.
+69 ft (21 m) tall, 5 above deck, 1,059,200 sq ft (98,400 m²) of rooms. Room plan canon.
 
 **Look:** An L-shaped five-storey office with full-height smart glass behind slim bronze-coloured fins, wrapped around a sunken garden; the top floor steps back for a roof terrace.
 
@@ -6467,7 +6467,7 @@ Floor at 56 ft (17 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** The utility plant for the shuttle yards, supplying power, cooling and water.
 
-46 ft (14 m) tall, 2 above deck. Room plan canon.
+46 ft (14 m) tall, 2 above deck, 530,000 sq ft (49,240 m²) of rooms. Room plan canon.
 
 **Look:** Plain graphite metal sheds with louvred walls and two round-topped water tanks, lit only by small amber service lights.
 
@@ -6504,7 +6504,7 @@ Floor at 26 ft (8 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The shuttle yards' shaft to the service layer for vehicles and goods.
 
-43 ft (13 m) tall, 2 above deck, 1 below. Room plan canon.
+43 ft (13 m) tall, 2 above deck, 1 below, 223,700 sq ft (20,780 m²) of rooms. Room plan canon.
 
 **Look:** A tall windowless head house in graphite metal with big louvres and yellow-striped lift doors.
 
@@ -6548,7 +6548,7 @@ Floor at 23 ft (7 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** Rest rooms for yard crews between shifts.
 
-48 ft (14.7 m) tall, 4 above deck. Room plan canon.
+48 ft (14.7 m) tall, 4 above deck, 1,442,000 sq ft (133,970 m²) of rooms. Room plan canon.
 
 **Look:** Three timber-clad sleeping wings reaching toward the taxiway with planted gardens between them, joined by a glazed road-side block; deep window reveals and blackout shutters for day sleepers.
 
@@ -6823,7 +6823,7 @@ Floor at deck level; 33 ft (10 m) floor to floor.
 
 **What it is for:** A training centre for shuttle pilots and ground crews, with simulators and classrooms.
 
-52 ft (16 m) tall, 3 above deck. Room plan canon.
+52 ft (16 m) tall, 3 above deck, 839,600 sq ft (78,000 m²) of rooms. Room plan canon.
 
 **Look:** A crisp white box for the simulators with a glass classroom block in front, its stair towers lit blue; the training hangar behind has a full-glass door so the practice craft can be seen.
 
@@ -6883,7 +6883,7 @@ Floor at 39 ft (12 m) above the deck; 13 ft (4 m) floor to floor.
 
 **What it is for:** A hall with test cells where repaired engines are run and checked before going back into a craft.
 
-59 ft (18 m) tall, 3 above deck. Room plan canon.
+59 ft (18 m) tall, 3 above deck, 1,196,900 sq ft (111,200 m²) of rooms. Room plan canon.
 
 **Look:** Three heavy concrete blocks with tall square exhaust stacks, their sides lined with acoustic louvres; a slim glass control block at the end where engineers watch the runs.
 
@@ -6930,7 +6930,7 @@ Floor at 39 ft (12 m) above the deck; 20 ft (6 m) floor to floor.
 
 **What it is for:** The stores building that keeps the yards supplied with spares and consumables.
 
-59 ft (18 m) tall, 3 above deck. Room plan canon.
+59 ft (18 m) tall, 3 above deck, 1,307,900 sq ft (121,510 m²) of rooms. Room plan canon.
 
 **Look:** A long ribbed gunmetal store with one band of high windows and a yellow-lit receiving canopy at the end.
 

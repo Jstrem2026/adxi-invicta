@@ -8,9 +8,9 @@ Made by `Invicta/tools/systems_layers.py` on 2026-11-30 from the deck's design d
 
 | Check | Target | Now | |
 |---|---|---|---|
-| Beds for residents | 180,000 | 291,372 | ✅ |
-| Home floor area | 67,812,640 sq ft (6,300,000 m²) (35 m² each) | 182,479,056 sq ft (16,952,858 m²) (58.2 m² each) | ✅ |
-| Arrivals floor area | 3,229,173 sq ft (300,000 m²) to 4,036,467 sq ft (375,000 m²) | 74,290,189 sq ft (6,901,784 m²) | ✅ |
+| Beds for residents | 180,000 | 267,669 | ✅ |
+| Home floor area | 67,812,640 sq ft (6,300,000 m²) (35 m² each) | 175,392,313 sq ft (16,294,478 m²) (60.9 m² each) | ✅ |
+| Arrivals floor area | 3,229,173 sq ft (300,000 m²) to 4,036,467 sq ft (375,000 m²) | 42,195,080 sq ft (3,920,051 m²) | ✅ |
 | Arrivals cleared per hour | 2,500 to 3,200 | 287,520 (4,792 booths and lanes) | ✅ |
 | Buildings with a height | all | 0 missing (11 roads stay at deck level) | ✅ |
 | Nothing in a berth or within 197 ft (60 m) of the ceiling | none | 0 in berths, 0 too high | ✅ |
@@ -19,16 +19,16 @@ Made by `Invicta/tools/systems_layers.py` on 2026-11-30 from the deck's design d
 | A second substation within 1.24 mi (2 km) (N+1) | all | nothing on one feed | ✅ |
 | Service shaft (water, waste risers) in every precinct | all | 0 missing | ✅ |
 | Street mains clear of berths and launch aprons | all | all clear | ✅ |
-| Homes with every need in a 5 and 10 minute walk | all | 99 of 99 buildings (291,372 of 291,372 residents) | ✅ |
+| Homes with every need in a 5 and 10 minute walk | all | 97 of 97 buildings (267,669 of 267,669 residents) | ✅ |
 
 ## 1. Capacity
 
 Beds are counted room by room from the plans with the occupancy rules in `standards.json` (`capacity.occupancy`): 1.5 people in a one-bedroom flat, 2.5 in two bedrooms, 3.5 in three, 4 to 5 in a house; a bunk room holds the bunks its description names, otherwise one per 91 sq ft (8.5 m²). Rooms repeated on several floors are counted on every floor. Hotel and hostel rooms are visitor beds. Bunks in fire stations, police posts, clinics, offices, hangars and plants are on-duty beds for crews on shift, not homes (4,236 of them).
 
-- Residents' beds: **291,372** of 180,000.
-- Visitor beds (hotels, hostels, crew cabins): 37,358.
-- Home floor area: 182,479,056 sq ft (16,952,858 m²), 58.2 m² (626 sq ft) per resident against 35 m² (377 sq ft).
-- Arrivals: 38,683,107 sq ft (3,593,778 m²) of processing halls plus 35,607,083 sq ft (3,308,006 m²) of visitor rooms. Health screening and border control have room for about 4,792 booths, desks and lanes (one per 323 sq ft, 30 m², of screening and passport floor); at one person a minute each that is about 287,520 an hour, far over the 3,200 needed, so arrivals are not the limit.
+- Residents' beds: **267,669** of 180,000.
+- Visitor beds (hotels, hostels, crew cabins): 61,058.
+- Home floor area: 175,392,313 sq ft (16,294,478 m²), 60.9 m² (656 sq ft) per resident against 35 m² (377 sq ft).
+- Arrivals: 22,452,830 sq ft (2,085,936 m²) of processing halls plus 19,742,251 sq ft (1,834,115 m²) of visitor rooms. Health screening and border control have room for about 4,792 booths, desks and lanes (one per 323 sq ft, 30 m², of screening and passport floor); at one person a minute each that is about 287,520 an hour, far over the 3,200 needed, so arrivals are not the limit.
 
 | Precinct | District | Residents | Visitor beds | Floor area |
 |---|---|---|---|---|
@@ -40,7 +40,7 @@ Beds are counted room by room from the plans with the occupancy rules in `standa
 | P2 Fleet Stores | Cruiser Docks | 0 | 0 | 31,639,021 sq ft (2,939,361 m²) |
 | P3 Cruiser Repair Yards | Cruiser Docks | 0 | 0 | 50,176,208 sq ft (4,661,522 m²) |
 | P4 Dock Freight | Cruiser Docks | 0 | 0 | 65,574,231 sq ft (6,092,045 m²) |
-| P5 Fleet Quarter | Cruiser Docks | 23,700 | 8 | 46,737,160 sq ft (4,342,024 m²) |
+| P5 Fleet Quarter | Cruiser Docks | 0 | 23,708 | 46,737,160 sq ft (4,342,024 m²) |
 | P6 Dockside | Cruiser Docks | 1,847 | 7,736 | 14,941,525 sq ft (1,388,113 m²) |
 | P1 Port Approach | Flight Control | 0 | 0 | 6,033,936 sq ft (560,571 m²) |
 | P2 Briefing Halls | Flight Control | 0 | 156 | 38,623,873 sq ft (3,588,275 m²) |
@@ -49,18 +49,18 @@ Beds are counted room by room from the plans with the occupancy rules in `standa
 | P5 Starboard Approach | Flight Control | 0 | 0 | 9,441,403 sq ft (877,135 m²) |
 | P1 Flight School | Pilots' Quarter | 98,039 | 0 | 91,305,683 sq ft (8,482,575 m²) |
 | P2 Simulator Halls | Pilots' Quarter | 0 | 0 | 64,748,413 sq ft (6,015,324 m²) |
-| P3 Pilots' Commons | Pilots' Quarter | 21,091 | 6,648 | 54,757,824 sq ft (5,087,168 m²) |
+| P3 Pilots' Commons | Pilots' Quarter | 21,088 | 6,648 | 54,757,824 sq ft (5,087,168 m²) |
 | P4 Port Homes | Pilots' Quarter | 62,606 | 0 | 62,800,317 sq ft (5,834,340 m²) |
 | P5 Quarter Station | Pilots' Quarter | 0 | 1,916 | 5,694,292 sq ft (529,017 m²) |
 | P6 Starboard Homes | Pilots' Quarter | 57,843 | 0 | 61,840,962 sq ft (5,745,213 m²) |
-| P2 Arrivals | Port of Arrivals | 160 | 756 | 19,280,920 sq ft (1,791,256 m²) |
-| P5 Terminals | Port of Arrivals | 0 | 0 | 60,419,232 sq ft (5,613,130 m²) |
-| P6 Concourse | Port of Arrivals | 0 | 18,581 | 52,425,489 sq ft (4,870,487 m²) |
-| P7 Station | Port of Arrivals | 0 | 0 | 68,810,336 sq ft (6,392,689 m²) |
-| P1 Bow Docks | Port of Arrivals | 0 | 149 | 26,244,719 sq ft (2,438,214 m²) |
-| P3 Stern Docks | Port of Arrivals | 0 | 0 | 51,669,292 sq ft (4,800,234 m²) |
-| P4 Freight | Port of Arrivals | 0 | 0 | 141,867,864 sq ft (13,179,955 m²) |
-| P8 Shuttle Yards | Port of Arrivals | 0 | 0 | 74,883,356 sq ft (6,956,891 m²) |
+| P2 Arrivals | Port of Arrivals | 160 | 756 | 12,915,811 sq ft (1,199,918 m²) |
+| P5 Terminals | Port of Arrivals | 0 | 0 | 40,010,717 sq ft (3,717,117 m²) |
+| P6 Concourse | Port of Arrivals | 0 | 18,581 | 27,882,050 sq ft (2,590,327 m²) |
+| P7 Station | Port of Arrivals | 0 | 0 | 57,753,001 sq ft (5,365,429 m²) |
+| P1 Bow Docks | Port of Arrivals | 0 | 149 | 11,473,533 sq ft (1,065,926 m²) |
+| P3 Stern Docks | Port of Arrivals | 0 | 0 | 23,818,845 sq ft (2,212,843 m²) |
+| P4 Freight | Port of Arrivals | 0 | 0 | 63,999,363 sq ft (5,945,735 m²) |
+| P8 Shuttle Yards | Port of Arrivals | 0 | 0 | 32,301,970 sq ft (3,000,951 m²) |
 | P1 Keelway Gate | Strike Hangars | 3,534 | 0 | 11,245,758 sq ft (1,044,765 m²) |
 | P2 Ordnance Yards | Strike Hangars | 11,004 | 0 | 210,460,091 sq ft (19,552,381 m²) |
 | P3 Port Launch Wing | Strike Hangars | 0 | 0 | 5,144,482 sq ft (477,938 m²) |
