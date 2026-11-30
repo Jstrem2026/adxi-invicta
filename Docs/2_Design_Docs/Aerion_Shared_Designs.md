@@ -10,7 +10,7 @@ Made by `Invicta/tools/shared_designs.py` from the rules in `Invicta/data/shared
 | Using a shared design | 1,107, in 52 shared designs |
 | One-off designs (landmarks and special buildings) | 72 |
 | **Designs in all** | **124** |
-| Designs that still need a concept image | 4 (3 shared, 1 one-off) |
+| Designs that still need a concept image | 3 (3 shared, 0 one-off) |
 
 A design "has art" when any building that uses it has a concept image. The site then shows that image on every building with the same design.
 
@@ -80,7 +80,7 @@ Landmarks and special buildings keep a design of their own. Repeats with the sam
 | Atrium Plaza | Aerion City Council Chamber | P1-02 | ✅ |
 | Atrium Plaza | Aerion Drone Depot | P4-11 | ✅ |
 | Atrium Plaza | Governor's Garden | P1-06 | ✅ |
-| Atrium Plaza | Governor's Hall | P1-01 | needs art |
+| Atrium Plaza | Governor's Hall | P1-01 | ✅ |
 | Atrium Plaza | Guild Archive | P3-03 | ✅ |
 | Atrium Plaza | Hall of Records | P1-04 | ✅ |
 | Atrium Plaza | Pilots' Guild | P3-01 | ✅ |
