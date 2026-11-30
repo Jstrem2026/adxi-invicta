@@ -293,6 +293,14 @@ def shed(hall, hall_about, bay, bay_about, bay_w, support, upper, looks, h=16.0,
                    "bays": {"name": bay, "width": bay_w, "max": 14, "about": bay_about}}] + list(extra_halls),
         "rooms": [support, upper],
         "look": looks,
+        # default text (Deck 5 audit, 30 Nov 2026): taken from this helper's own layout, so every hall building has
+        # its structure, doors, capacity and services filled in; a program's own text (kw) still wins
+        "structure": "Steel portal-frame %s, %s ft (%s m) clear under the roof trusses, on a heavy-duty deck floor; "
+                     "a concrete support wing along one side with a gallery floor above it." % (
+                         hall[0].lower() + hall[1:], "{:,}".format(int(round(h * 3.28084))), ("%.1f" % h).rstrip("0").rstrip(".")),
+        "entrances": "A wide sliding door at each bay for loads and vehicles; staff entrance and offices in the support wing.",
+        "capacity": "About {people} staff on a shift.",
+        "services": "Power, lighting and data at every bay; heating, cooling and fresh air in the hall and support wing.",
         "m2_per_person": 300,
     }
     p.update(kw)

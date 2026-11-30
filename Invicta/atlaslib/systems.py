@@ -176,6 +176,7 @@ def beds(D):
     C = D.S["capacity"]
     rules = [(rx(r[0]), r[1], r[2], r[3] if len(r) > 3 else None) for r in C["occupancy"]]
     transient_bld = rx(C["transient_buildings"])
+    nap_bld = rx(C["nap_room_buildings"]) if C.get("nap_room_buildings") else None
     duty_cat = set(C.get("duty_bed_categories", []))
     D.load_rooms()
     for x in D.buildings:
@@ -191,6 +192,8 @@ def beds(D):
                 if m:
                     hit = (m, per, who, k)
                     break
+            if hit and nap_bld is not None and nap_bld.search(x["name"]) and re.match(r"sleep room", nm, re.I):
+                hit = None   # a nursery's sleep room is a nap room for small children, not a bed
             if hit:
                 m, per, who, k = hit
                 said = BUNKS_SAID.search(about or "") if per == "per_area" else None
