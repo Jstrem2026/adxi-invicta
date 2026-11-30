@@ -2,7 +2,7 @@
 
 Laid out 27 Nov 2026 following the Port of Arrivals pattern (`Port_of_Arrivals_Precincts.md`). Flight Control is the band across the whole deck from F55 to F58.6, between the Port of Arrivals and Cruiser Docks (bow) and the Pilots' Quarter (stern). Canon (Sheet S5): 7.7 sq mi (20.0 km²), the Beacon tower, traffic control, briefing halls, 15,000 people (controllers, flight officers, dispatchers, analysts), centre address D5-F57-M. The Keelway runs through the middle; the Atrium Plaza (canon) just touches the bow edge. Jordan approved this plan as canon. Plans are true top views: **bow right, port up**.
 
-Layout rule: approach control and sensors at both hull ends, where the docks and gates are; briefings on the port side, dispatch on the starboard side, and the Beacon with the master traffic room in the middle beside the Keelway. The Beacon's height is not designed yet (errata D1 allows one landmark per city up to 1,181 ft / 360 m).
+Layout rule: approach control and sensors at both hull ends, where the docks and gates are; briefings on the port side, dispatch on the starboard side, and the Beacon with the master traffic room in the middle beside the Keelway. The Beacon's height (Jordan, 30 Nov 2026): 11 floors to the roof at 197 ft (60 m), with a steel beacon mast on the roof to 262 ft (80 m), well under the 1,181 ft (360 m) errata D1 allows one landmark per city.
 
 Common sizes (proposed, as in the Port of Arrivals): main roads 131 ft (40 m), streets 98 ft (30 m), the Keelway corridor 328 ft (100 m). Every building is kept 98 ft (30 m) clear of the streets, so no block edge ever cuts a building. Building heights, floors and interiors are not designed yet.
 
@@ -102,7 +102,7 @@ Streets: Keelway, 328 ft (100 m); F57 Street, 98 ft (30 m).
 
 | Item | Size | Notes | Code |
 |---|---|---|---|
-| The Beacon | 787 × 787 ft (240 × 240 m) | Canon landmark: the deck's control tower. Footprint and place proposed; height not designed yet | D5F5P3B3A1 |
+| The Beacon | 787 × 787 ft (240 × 240 m) | Canon landmark: the deck's control tower. 11 floors to 197 ft (60 m), beacon mast to 262 ft (80 m) (Jordan, 30 Nov 2026) | D5F5P3B3A1 |
 | Traffic Control Centre | 1,083 × 2,100 ft (330 × 640 m) | **Canon** · the deck's master traffic room: every craft from launch to landing · shape: L-shape | D5F5P3B3A2 |
 | Backup Control Room | 581 × 735 ft (177 × 224 m) | **Canon** · hardened standby for the Traffic Control Centre · shape: courtyard | D5F5P3B2A1 |
 | Beacon Plaza | 1,135 × 1,394 ft (346 × 425 m) | **Canon** · square at the foot of the Beacon · shape: rounded corners | D5F5P3B4A1 |
