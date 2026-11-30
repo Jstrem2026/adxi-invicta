@@ -1545,7 +1545,7 @@ The Beacon tower (canon), master traffic control room, Keelway
 
 262 ft (80 m) tall, 11 above deck, 2,659,700 sq ft (247,090 m²) of rooms. Room plan canon.
 
-**Look:** Aerion's landmark: the tallest block in Flight Control, eleven storeys of dark glass ribs, its top floor a band of lit blue glass where the controllers sit looking out over the deck; a red beacon light pulses on the roof.
+**Look:** Aerion's landmark: the tallest block in Flight Control, eleven storeys of dark glass ribs, its top floor a band of lit blue glass where the controllers sit looking out over the deck; a slim steel mast on the roof, 66 ft (20 m) tall, carries the red beacon light that pulses at the top.
 
 #### Level 1 · Base hall
 
