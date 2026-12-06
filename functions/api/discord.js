@@ -30,6 +30,10 @@ import { geminiAsk, geminiModels, useGemini } from "../_lib/gemini.js";
 
 const BUDGET_MS = 25_000;          // Cloudflare keeps work going about 30 s after the reply to Discord
 const RELAY_BUDGET_MS = 85_000;    // named in a message: the gateway waits for the answer, so there is more time
+// A change request named in a message (with a blueprint image, say) can take Gemini several minutes: reading files,
+// then writing the change. The gateway keeps waiting, so it gets longer (Jordan, 6 Dec 2026: Mira was cut off at 85 s).
+const RELAY_CHANGE_BUDGET_MS = 6 * 60_000;
+const MIN_CALL_MS = 45_000;        // one model call is never cut shorter than this
 const MAX_ROUNDS = 8;
 const MAX_FILE_CHARS = 20_000;
 const MAX_SUBMIT_BYTES = 2_000_000;
@@ -164,11 +168,16 @@ async function relayed(env, request, body) {
     draft = await speakAs(env, channel, speaker, "*Looking that up...*");
   }
   const who = String(m.author || "someone").replace(/[\u0000-\u001f@]/g, "").slice(0, 40);
-  const context = m.reply_to ? `[Replying to ${m.reply_to.name}: "${String(m.reply_to.content || "").slice(0, 800)}"]\n` : "";
   // The full message: who sent it (changes are for Jordan and Kylee only), all of its text (the gateway passes
   // only the first 2,000 characters) and any images.
   const full = await discord(env, "GET", `channels/${m.channel_id}/messages/${m.message_id}`).catch(() => ({}));
   const said = String(full.content || m.content || "").slice(0, 6000);
+  // What it replies to, in full (the gateway passes only 1,500 characters), and the thread so far, so "this one"
+  // and "repeat that last request" make sense (Jordan, 6 Dec 2026: Mira said she couldn't see earlier messages).
+  const ref = full.referenced_message;
+  const refText = String(ref?.content || m.reply_to?.content || "").slice(0, 6000);
+  const context = (await threadSoFar(env, m)) + (m.reply_to || ref
+    ? `[Replying to ${ref?.author?.global_name || ref?.author?.username || m.reply_to?.name || "someone"}: "${refText}"]\n` : "");
   // Images the assistant can see (Jordan, 28 Nov 2026: Mira couldn't see Kylee's blueprint): those on this message,
   // else on the message it replies to, else the newest ones posted in this channel or post just before it.
   const images = await gatherImages(env, m, full);
@@ -178,9 +187,13 @@ async function relayed(env, request, body) {
   ctx.imageBlocks = await imageBlocks(images);
   let answer;
   try {
-    answer = await ask(env, request, context + said + note, who, speaker, RELAY_BUDGET_MS, ctx, changing);
+    answer = await ask(env, request, context + said + note, who, speaker, changing ? RELAY_CHANGE_BUDGET_MS : RELAY_BUDGET_MS, ctx, changing);
   } catch (e) {
-    answer = `Sorry, I couldn't answer that just now (${e.message}).`;
+    const timedOut = e.name === "AbortError" || e.name === "TimeoutError" || /abort|timed? ?out/i.test(String(e.message));
+    const made = ctx.prs.length ? ` I did open pull request #${ctx.prs[0].number}: <${ctx.prs[0].url}>` : "";
+    answer = timedOut
+      ? `Sorry, that took longer than I'm allowed here, so I stopped.${made} Try asking for it in smaller steps (for example one area of the blueprint at a time), or use the chat on the site.`
+      : `Sorry, I couldn't answer that just now (${e.message}).${made}`;
   }
   if (typing) clearInterval(typing);
   // A long answer goes out as several messages (Discord allows 2,000 characters in one). Maps and concept art
@@ -283,7 +296,7 @@ async function ask(env, request, question, who, speaker, budget = BUDGET_MS, ctx
     }
     const m = gemini ? await geminiAsk({
       env, model: changing ? gm.design : gm.question, system, tools, messages,
-      maxTokens: changing ? 8000 : 3000, noTools: late, timeoutMs: Math.max(8_000, budget - (Date.now() - start)),
+      maxTokens: changing ? 8000 : 3000, noTools: late, timeoutMs: Math.max(Math.min(MIN_CALL_MS, budget / 3), budget - (Date.now() - start)),
     }) : await client.messages.create({
       model: changing ? env.CHANGE_MODEL || "claude-sonnet-5-5" : env.QUESTION_MODEL || "claude-haiku-5-5",
       max_tokens: changing ? 8000 : 3000,
@@ -291,7 +304,7 @@ async function ask(env, request, question, who, speaker, budget = BUDGET_MS, ctx
       tools,
       tool_choice: late ? { type: "none" } : { type: "auto" },
       messages,
-    }, { timeout: Math.max(8_000, budget - (Date.now() - start)) });
+    }, { timeout: Math.max(Math.min(MIN_CALL_MS, budget / 3), budget - (Date.now() - start)) });
     const uses = m.content.filter((c) => c.type === "tool_use");
     const text = m.content.filter((c) => c.type === "text").map((c) => c.text).join("\n").trim();
     if (!uses.length || late) {
@@ -415,6 +428,23 @@ async function runTool(gh, name, input, request, ctx) {
 // ---------- images, maps, changes and concept art (named in a message) ----------
 
 const isImage = (a) => IMAGE_TYPES.test(a.filename || "") || /^image\/(jpeg|png|webp|gif)/.test(a.content_type || "");
+// The last messages in this channel or forum post before this one, oldest first, as plain text for the model.
+async function threadSoFar(env, m) {
+  const before = await discord(env, "GET", `channels/${m.channel_id}/messages?before=${m.message_id}&limit=20`).catch(() => []);
+  const lines = [];
+  let total = 0;
+  for (const x of before || []) {  // newest first
+    const text = String(x.content || "").trim();
+    const pics = (x.attachments || []).filter(isImage).map((a) => a.filename);
+    if ((!text && !pics.length) || /^\*Looking that up\.\.\.\*$/.test(text)) continue;
+    const line = `${x.author?.global_name || x.author?.username || "someone"}: ${text.slice(0, 1500)}${pics.length ? ` [image: ${pics.join(", ")}]` : ""}`;
+    if (total + line.length > 12_000) break;
+    total += line.length;
+    lines.unshift(line);
+  }
+  return lines.length ? `[Earlier in this thread, oldest first]\n${lines.join("\n")}\n[End of earlier messages]\n\n` : "";
+}
+
 async function gatherImages(env, m, full) {
   const pick = (msgObj, where) => (msgObj?.attachments || []).filter(isImage).map((a) => ({ ...a, where }));
   let found = pick(full, "on this message");
