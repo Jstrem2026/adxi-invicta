@@ -6,11 +6,11 @@
 //
 // Settings (Cloudflare Pages > Settings > Variables and secrets):
 //   GEMINI_API_KEY         secret  Google AI Studio key. When it is set, the chat helper uses Gemini.
-//   GEMINI_MODEL           text    optional, default gemini-4-argon (the Gemini 4 model id)
+//   GEMINI_MODEL           text    optional, default gemini-4-carbon (the Gemini 4 model id)
 //   GEMINI_QUESTION_MODEL  text    optional, a lighter Gemini model for plain questions (default: GEMINI_MODEL)
 //   CHAT_PROVIDER          text    optional, "claude" switches the chat back to Claude without removing the key
 
-export const GEMINI_DEFAULT_MODEL = "gemini-4-argon";
+export const GEMINI_DEFAULT_MODEL = "gemini-4-carbon";
 const API = "https://generativelanguage.googleapis.com/v1beta/models";
 // Gemini asks for the "thought signature" it gave each tool call to come back with that call. A call that has
 // none (for example one Claude made earlier in the same chat) gets this documented placeholder instead.
