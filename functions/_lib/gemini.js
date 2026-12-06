@@ -93,14 +93,17 @@ const REFUSALS = new Set(["SAFETY", "PROHIBITED_CONTENT", "BLOCKLIST", "SPII", "
 // Streams one Gemini answer. onText(delta) is called for visible text, onToolStart(name) when a tool call
 // arrives (return true to stop early, like the Claude path's hand-over). Returns a Claude-shaped message,
 // or null when onToolStart stopped it.
-export async function geminiAsk({ env, model, system, tools, messages, maxTokens, onText, onToolStart }) {
+// noTools: answer in words only (like Claude's tool_choice none). timeoutMs: give up after that long.
+export async function geminiAsk({ env, model, system, tools, messages, maxTokens, onText, onToolStart, noTools = false, timeoutMs = 0 }) {
   const body = {
     systemInstruction: { parts: [{ text: systemText(system) }] },
     contents: toContents(messages),
     tools: toolsFor(tools),
     generationConfig: { maxOutputTokens: maxTokens },
+    ...(noTools ? { toolConfig: { functionCallingConfig: { mode: "NONE" } } } : {}),
   };
   const ctrl = new AbortController();
+  const timer = timeoutMs ? setTimeout(() => ctrl.abort(), timeoutMs) : null;
   const r = await fetch(`${API}/${encodeURIComponent(model)}:streamGenerateContent?alt=sse`, {
     method: "POST",
     headers: { "Content-Type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
@@ -155,6 +158,8 @@ export async function geminiAsk({ env, model, system, tools, messages, maxTokens
   } catch (err) {
     if (err instanceof GeminiError) throw err;
     throw new GeminiError(String(err.message || err), 0, streamed);
+  } finally {
+    if (timer) clearTimeout(timer);
   }
   flushText();
   const usedTool = content.some((c) => c.type === "tool_use");

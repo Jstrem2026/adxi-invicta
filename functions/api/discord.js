@@ -19,12 +19,14 @@
 //
 // Settings: DISCORD_PUBLIC_KEY, DISCORD_APP_ID and DISCORD_GUILD_ID in wrangler.toml [vars] (none are secret).
 // Secret DISCORD_BOT_TOKEN (Cloudflare Pages) lets it find a forum's deck and post as a city assistant; without it
-// every answer comes from Avalon. Reuses the chat's ANTHROPIC_API_KEY, GITHUB_TOKEN and GITHUB_REPO.
+// every answer comes from Avalon. Reuses the chat's GITHUB_TOKEN and GITHUB_REPO, and its AI key:
+// GEMINI_API_KEY (Gemini 4, Jordan 6 Dec 2026; settings in functions/_lib/gemini.js) or else ANTHROPIC_API_KEY.
 // Commands are registered by .github/workflows/discord-commands.yml from .github/discord/commands.json.
 
 import Anthropic from "@anthropic-ai/sdk";
 import AVATARS from "../../Invicta/web/npc/avatars.json";
 import { addConcept, UID_RE } from "../_lib/concepts.js";
+import { geminiAsk, geminiModels, useGemini } from "../_lib/gemini.js";
 
 const BUDGET_MS = 25_000;          // Cloudflare keeps work going about 30 s after the reply to Discord
 const RELAY_BUDGET_MS = 85_000;    // named in a message: the gateway waits for the answer, so there is more time
@@ -52,7 +54,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   if (!env.DISCORD_GUILD_ID || i.guild_id !== String(env.DISCORD_GUILD_ID)) {
     return json({ type: 4, data: { ...msg("This bot only works in the ADXI: Invicta server."), flags: 64 } });
   }
-  if (!env.ANTHROPIC_API_KEY || !env.GITHUB_TOKEN || !env.GITHUB_REPO) {
+  if (!(env.ANTHROPIC_API_KEY || useGemini(env)) || !env.GITHUB_TOKEN || !env.GITHUB_REPO) {
     return json({ type: 4, data: msg("The bot isn't set up on the site yet.") });
   }
   const user = i.member?.user || i.user || {};
@@ -135,7 +137,7 @@ async function relayed(env, request, body) {
     }
   }
   if (speaker === CAST.sentinel && deck === "4") speaker = GOVERNORS[4];
-  if (!env.ANTHROPIC_API_KEY || !env.GITHUB_TOKEN) return new Response("Not set up.", { status: 503 });
+  if (!(env.ANTHROPIC_API_KEY || useGemini(env)) || !env.GITHUB_TOKEN) return new Response("Not set up.", { status: 503 });
 
   // "Mira, add this": the pasted text goes to Jordan as a pull request, like /submit.
   if (ADD_THIS.test(String(m.content || ""))) {
@@ -266,7 +268,9 @@ async function ask(env, request, question, who, speaker, budget = BUDGET_MS, ctx
   const gh = github(env);
   const tools = ctx ? ASK_TOOLS : READ_TOOLS;
   const rounds = changing ? MAX_ROUNDS + 4 : MAX_ROUNDS;
-  const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
+  const gemini = useGemini(env);
+  const client = gemini ? null : new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
+  const gm = geminiModels(env);
   const system = [{ type: "text", text: ASK_RULES + (await guide(gh)) + (await deckBrief(request)) }, { type: "text", text: `\n\nYou are ${speaker.who}.` }];
   const asked = `[From ${who}]\n\n${question}`;
   const messages = [{ role: "user", content: ctx?.imageBlocks?.length ? [{ type: "text", text: asked }, ...ctx.imageBlocks] : asked }];
@@ -277,7 +281,10 @@ async function ask(env, request, question, who, speaker, budget = BUDGET_MS, ctx
       const last = messages[messages.length - 1];
       if (Array.isArray(last.content)) last.content.push({ type: "text", text: "Time is up: no more files. Write your complete answer now from what you have read and the deck list, covering every item asked for." });
     }
-    const m = await client.messages.create({
+    const m = gemini ? await geminiAsk({
+      env, model: changing ? gm.design : gm.question, system, tools, messages,
+      maxTokens: changing ? 8000 : 3000, noTools: late, timeoutMs: Math.max(8_000, budget - (Date.now() - start)),
+    }) : await client.messages.create({
       model: changing ? env.CHANGE_MODEL || "claude-sonnet-5-5" : env.QUESTION_MODEL || "claude-haiku-5-5",
       max_tokens: changing ? 8000 : 3000,
       system,
