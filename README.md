@@ -53,6 +53,7 @@ Cloudflare Pages settings:
 | Build command | `bash Invicta/tools/cloudflare_build.sh` |
 | Build output folder | `Invicta/site` |
 | Secret `ANTHROPIC_API_KEY` | the Anthropic API key that pays for the chat |
+| Secret `GEMINI_API_KEY` | optional: a Google AI Studio key. When set, the chat helper runs on Gemini 4 (`gemini-4-argon`), with Claude as backup. Optional `GEMINI_MODEL` changes the model; `CHAT_PROVIDER` = `claude` switches back to Claude |
 | Secret `GITHUB_TOKEN` | fine-grained token for this repo only: Contents and Pull requests, read and write |
 | Variable `GITHUB_REPO` | `Jstrem2026/adxi-invicta` |
 | Optional `CLAUDE_MODEL`, `DAILY_LIMIT_PER_VISITOR` (40), `DAILY_LIMIT_TOTAL` (600) | |
