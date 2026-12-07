@@ -33,7 +33,10 @@ const RELAY_BUDGET_MS = 85_000;    // named in a message: the gateway waits for 
 // A change request named in a message (with a blueprint image, say) can take Gemini several minutes: reading files,
 // then writing the change. The gateway keeps waiting, so it gets longer (Jordan, 6 Dec 2026: Mira was cut off at 85 s).
 const RELAY_CHANGE_BUDGET_MS = 6 * 60_000;
-const MIN_CALL_MS = 45_000;        // one model call is never cut shorter than this
+const MIN_CALL_MS = 45_000;
+// What the timer on "Looking that up..." says each tool is doing.
+const STAGES = { list_files: "reading files", read_file: "reading files", search_file: "searching files", find_place: "finding the place",
+  lookup_code: "finding the place", show_map: "making the map", propose_change: "writing the change", add_concept: "saving the image" };        // one model call is never cut shorter than this
 const MAX_ROUNDS = 8;
 const MAX_FILE_CHARS = 20_000;
 const MAX_SUBMIT_BYTES = 2_000_000;
@@ -168,7 +171,18 @@ async function relayed(env, request, body) {
     draft = await speakAs(env, channel, speaker, "*Looking that up...*");
   }
   const who = String(m.author || "someone").replace(/[\u0000-\u001f@]/g, "").slice(0, 40);
-  const ctx = { env, request, deck, speaker, who, said: "", images: [], embeds: [], prs: [], author: null };
+  const ctx = { env, request, deck, speaker, who, said: "", images: [], embeds: [], prs: [], author: null, budget: 0, stage: "" };
+  // A live timer on the "Looking that up..." line (Jordan, 6 Dec 2026). Gemini doesn't report progress, so this
+  // shows the time used, the time allowed and the current step, never a made-up percentage.
+  const started = Date.now();
+  const clock = (ms) => `${Math.floor(ms / 60_000)}:${String(Math.floor(ms / 1000) % 60).padStart(2, "0")}`;
+  let ticking = !!draft, tickEdit = Promise.resolve();
+  const ticker = draft ? setInterval(() => {
+    if (!ticking) return;
+    const used = Date.now() - started;
+    const text = `*Looking that up... ${clock(used)}${ctx.budget ? ` (up to ${clock(ctx.budget)})` : ""}${ctx.stage ? `, ${ctx.stage}` : ""}*`;
+    tickEdit = tickEdit.then(() => (ticking ? editAs(draft, text) : null)).catch(() => {});
+  }, 10_000) : null;
   let answer;
   try {
     answer = await prepareAndAsk(env, request, m, ctx, speaker, who);
@@ -179,6 +193,9 @@ async function relayed(env, request, body) {
       ? `Sorry, that took longer than I'm allowed here, so I stopped.${made} Try asking for it in smaller steps (for example one area of the blueprint at a time), or use the chat on the site.`
       : `Sorry, I couldn't answer that just now (${e.message}).${made}`;
   }
+  ticking = false;
+  clearInterval(ticker);
+  await tickEdit;  // let a timer edit already on its way land first, so it can't overwrite the answer
   return deliver(env, m, channel, speaker, ctx, answer, typing, draft);
 }
 
@@ -204,7 +221,9 @@ async function prepareAndAsk(env, request, m, ctx, speaker, who) {
     const note = images.length ? `\n[You can see ${images.length} image${images.length > 1 ? "s" : ""}, shown below in order: ${images.map((a, n) => `${n + 1}. ${a.filename} (${a.where})`).join("; ")}]` : "";
     const changing = images.length > 0 || CHANGE_WORDS.test(said.replace(new RegExp(`^\\W*${speaker.name}\\W*`, "i"), "").split(/[.?!\n]/)[0]);
     ctx.imageBlocks = await imageBlocks(images);
-    return ask(env, request, context + said + note, who, speaker, changing ? RELAY_CHANGE_BUDGET_MS : RELAY_BUDGET_MS, ctx, changing);
+    ctx.budget = changing ? RELAY_CHANGE_BUDGET_MS : RELAY_BUDGET_MS;
+    ctx.stage = "thinking";
+    return ask(env, request, context + said + note, who, speaker, ctx.budget, ctx, changing);
   })();
   const limit = new Promise((_, no) => { timer = setTimeout(() => no(new Error("took too long")), RELAY_CHANGE_BUDGET_MS + 30_000); });
   try {
@@ -336,10 +355,12 @@ async function ask(env, request, question, who, speaker, budget = BUDGET_MS, ctx
     messages.push({ role: "assistant", content: m.content });
     const results = [];
     for (const u of uses) {
+      if (ctx) ctx.stage = STAGES[u.name] || "checking the ship's data";
       let out;
       try { out = await runTool(gh, u.name, u.input || {}, request, ctx); } catch (e) { out = "Error: " + e.message; }
       results.push({ type: "tool_result", tool_use_id: u.id, content: String(out) });
     }
+    if (ctx) ctx.stage = "thinking";
     messages.push({ role: "user", content: results });
   }
   if (ctx?.prs.length) return `I opened pull request #${ctx.prs[0].number}: <${ctx.prs[0].url}>\nMerge it with \`/merge pr:${ctx.prs[0].number}\` once the checks pass.`;
@@ -456,7 +477,7 @@ async function threadSoFar(env, m) {
   for (const x of before || []) {  // newest first
     const text = String(x.content || "").trim();
     const pics = (x.attachments || []).filter(isImage).map((a) => a.filename);
-    if ((!text && !pics.length) || /^\*Looking that up\.\.\.\*$/.test(text)) continue;
+    if ((!text && !pics.length) || /^\*Looking that up\.\.\./.test(text)) continue;
     const line = `${x.author?.global_name || x.author?.username || "someone"}: ${text.slice(0, 1500)}${pics.length ? ` [image: ${pics.join(", ")}]` : ""}`;
     if (total + line.length > 12_000) break;
     total += line.length;
@@ -868,7 +889,7 @@ async function speakAs(env, channel, speaker, text, embeds = []) {
 async function editAs(posted, text, embeds = []) {
   if (!posted?.url || /\/messages\/undefined/.test(posted.url)) return false;
   try {
-    const r = await fetch(posted.url, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...msg(text), embeds }) });
+    const r = await fetch(posted.url, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...msg(text), embeds }), signal: AbortSignal.timeout(10_000) });
     return r.ok;
   } catch {
     return false;
