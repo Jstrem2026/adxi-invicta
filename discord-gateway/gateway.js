@@ -155,7 +155,7 @@ export class Gateway {
   // apology. If it was Avalon (no line) or the line can't be found, reply to the message instead.
   async giveUp(j) {
     const after = await this.discord("GET", `channels/${j.channel_id}/messages?after=${j.message_id}&limit=20`).catch(() => []);
-    const draft = (after || []).find((x) => x.webhook_id && /^\*Looking that up\.\.\.\*$/.test(String(x.content || "").trim()));
+    const draft = (after || []).find((x) => x.webhook_id && /^\*Looking that up\.\.\./.test(String(x.content || "").trim()));
     if (draft) {
       const channel = await this.discord("GET", `channels/${j.channel_id}`);
       const inThread = [10, 11, 12].includes(channel.type) && channel.parent_id;
