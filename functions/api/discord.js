@@ -168,33 +168,53 @@ async function relayed(env, request, body) {
     draft = await speakAs(env, channel, speaker, "*Looking that up...*");
   }
   const who = String(m.author || "someone").replace(/[\u0000-\u001f@]/g, "").slice(0, 40);
-  // The full message: who sent it (changes are for Jordan and Kylee only), all of its text (the gateway passes
-  // only the first 2,000 characters) and any images.
-  const full = await discord(env, "GET", `channels/${m.channel_id}/messages/${m.message_id}`).catch(() => ({}));
-  const said = String(full.content || m.content || "").slice(0, 6000);
-  // What it replies to, in full (the gateway passes only 1,500 characters), and the thread so far, so "this one"
-  // and "repeat that last request" make sense (Jordan, 6 Dec 2026: Mira said she couldn't see earlier messages).
-  const ref = full.referenced_message;
-  const refText = String(ref?.content || m.reply_to?.content || "").slice(0, 6000);
-  const context = (await threadSoFar(env, m)) + (m.reply_to || ref
-    ? `[Replying to ${ref?.author?.global_name || ref?.author?.username || m.reply_to?.name || "someone"}: "${refText}"]\n` : "");
-  // Images the assistant can see (Jordan, 28 Nov 2026: Mira couldn't see Kylee's blueprint): those on this message,
-  // else on the message it replies to, else the newest ones posted in this channel or post just before it.
-  const images = await gatherImages(env, m, full);
-  const ctx = { env, request, deck, speaker, who, said, images, embeds: [], prs: [], author: full.author || null };
-  const note = images.length ? `\n[You can see ${images.length} image${images.length > 1 ? "s" : ""}, shown below in order: ${images.map((a, n) => `${n + 1}. ${a.filename} (${a.where})`).join("; ")}]` : "";
-  const changing = images.length > 0 || CHANGE_WORDS.test(said.replace(new RegExp(`^\\W*${speaker.name}\\W*`, "i"), "").split(/[.?!\n]/)[0]);
-  ctx.imageBlocks = await imageBlocks(images);
+  const ctx = { env, request, deck, speaker, who, said: "", images: [], embeds: [], prs: [], author: null };
   let answer;
   try {
-    answer = await ask(env, request, context + said + note, who, speaker, changing ? RELAY_CHANGE_BUDGET_MS : RELAY_BUDGET_MS, ctx, changing);
+    answer = await prepareAndAsk(env, request, m, ctx, speaker, who);
   } catch (e) {
-    const timedOut = e.name === "AbortError" || e.name === "TimeoutError" || /abort|timed? ?out/i.test(String(e.message));
+    const timedOut = e.name === "AbortError" || e.name === "TimeoutError" || /abort|timed? ?out|took too long/i.test(String(e.message));
     const made = ctx.prs.length ? ` I did open pull request #${ctx.prs[0].number}: <${ctx.prs[0].url}>` : "";
     answer = timedOut
       ? `Sorry, that took longer than I'm allowed here, so I stopped.${made} Try asking for it in smaller steps (for example one area of the blueprint at a time), or use the chat on the site.`
       : `Sorry, I couldn't answer that just now (${e.message}).${made}`;
   }
+  return deliver(env, m, channel, speaker, ctx, answer, typing, draft);
+}
+
+// Reads the message, the thread and any images, then asks the model. Never runs longer than the budget plus a
+// short margin: if anything inside hangs, this gives up so the "Looking that up..." line is always replaced.
+async function prepareAndAsk(env, request, m, ctx, speaker, who) {
+  let timer;
+  const work = (async () => {
+    // The full message: who sent it (changes are for Jordan and Kylee only), all of its text (the gateway passes
+    // only the first 2,000 characters) and any images.
+    const full = await discord(env, "GET", `channels/${m.channel_id}/messages/${m.message_id}`).catch(() => ({}));
+    const said = String(full.content || m.content || "").slice(0, 6000);
+    // What it replies to, in full (the gateway passes only 1,500 characters), and the thread so far, so "this one"
+    // and "repeat that last request" make sense (Jordan, 6 Dec 2026: Mira said she couldn't see earlier messages).
+    const ref = full.referenced_message;
+    const refText = String(ref?.content || m.reply_to?.content || "").slice(0, 6000);
+    const context = (await threadSoFar(env, m)) + (m.reply_to || ref
+      ? `[Replying to ${ref?.author?.global_name || ref?.author?.username || m.reply_to?.name || "someone"}: "${refText}"]\n` : "");
+    // Images the assistant can see (Jordan, 28 Nov 2026: Mira couldn't see Kylee's blueprint): those on this message,
+    // else on the message it replies to, else the newest ones posted in this channel or post just before it.
+    const images = await gatherImages(env, m, full);
+    Object.assign(ctx, { said, images, author: full.author || null });
+    const note = images.length ? `\n[You can see ${images.length} image${images.length > 1 ? "s" : ""}, shown below in order: ${images.map((a, n) => `${n + 1}. ${a.filename} (${a.where})`).join("; ")}]` : "";
+    const changing = images.length > 0 || CHANGE_WORDS.test(said.replace(new RegExp(`^\\W*${speaker.name}\\W*`, "i"), "").split(/[.?!\n]/)[0]);
+    ctx.imageBlocks = await imageBlocks(images);
+    return ask(env, request, context + said + note, who, speaker, changing ? RELAY_CHANGE_BUDGET_MS : RELAY_BUDGET_MS, ctx, changing);
+  })();
+  const limit = new Promise((_, no) => { timer = setTimeout(() => no(new Error("took too long")), RELAY_CHANGE_BUDGET_MS + 30_000); });
+  try {
+    return await Promise.race([work, limit]);
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function deliver(env, m, channel, speaker, ctx, answer, typing, draft) {
   if (typing) clearInterval(typing);
   // A long answer goes out as several messages (Discord allows 2,000 characters in one). Maps and concept art
   // (show_map) go with the first one.
