@@ -45,24 +45,27 @@
 
   function login(error) {
     app.innerHTML = `<div class="login card"><h2>Owner review</h2>
-      <p class="muted">Jordan or Kylee: enter your password. It stays in this browser only.</p>
+      <p class="muted">Jordan or Kylee: enter your password. This device remembers it, so you only type it once.</p>
       ${error ? `<div class="msg err">${esc(error)}</div>` : ""}
       <form id="f"><input id="k" type="password" autocomplete="current-password" placeholder="Password"><button class="ok">Open</button></form></div>`;
     document.getElementById("f").onsubmit = (e) => {
       e.preventDefault();
       localStorage.setItem(KEY, document.getElementById("k").value.trim());
-      load();
+      // whoami sets the "remember me" cookie when the password is right, then the list loads.
+      fetch("/api/whoami", { headers: { "X-Admin-Key": localStorage.getItem(KEY) || "" } }).catch(() => {}).then(() => load());
     };
   }
 
   async function api(method, body) {
     const r = await fetch("/api/review", {
       method,
-      headers: { "Content-Type": "application/json", "X-Admin-Key": localStorage.getItem(KEY) || "" },
+      // The password typed here or in the chat's Name / password box; the server also accepts the
+      // "remember me" cookie, so a device that was signed in once is never asked again.
+      headers: { "Content-Type": "application/json", "X-Admin-Key": localStorage.getItem(KEY) || "", "X-Helper-Key": localStorage.getItem("adxi.helperKey") || "" },
       body: body ? JSON.stringify(body) : undefined,
     });
     const d = await r.json().catch(() => ({}));
-    if (r.status === 403) { localStorage.removeItem(KEY); login("That key didn't work."); throw new Error("auth"); }
+    if (r.status === 403) { const typed = localStorage.getItem(KEY); localStorage.removeItem(KEY); login(typed ? "That password didn't work." : ""); throw new Error("auth"); }
     if (!r.ok) throw new Error(d.error || "Something went wrong.");
     return d;
   }
@@ -75,7 +78,6 @@
   }
 
   async function load(flash) {
-    if (!localStorage.getItem(KEY)) return login();
     app.innerHTML = `<p class="muted">Loading proposals…</p>`;
     let d;
     try { d = await api("GET"); } catch (e) { if (e.message !== "auth") app.innerHTML = `<div class="msg err">${esc(e.message)}</div>`; return; }
@@ -93,7 +95,11 @@
         <div class="actions"><input placeholder="Optional note to the helper" maxlength="2000">
           <button class="ok" data-a="approve">Approve and publish</button><button class="no" data-a="reject">Reject</button></div>
       </div>`).join("")}`;
-    document.getElementById("out").onclick = () => { localStorage.removeItem(KEY); login(); };
+    document.getElementById("out").onclick = () => {
+      localStorage.removeItem(KEY);
+      localStorage.removeItem("adxi.helperKey");
+      fetch("/api/whoami", { method: "DELETE" }).catch(() => {}).then(() => login());
+    };
     app.querySelectorAll("button[data-a]").forEach((b) => {
       b.onclick = async () => {
         const card = b.closest(".card");

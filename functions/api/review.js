@@ -1,17 +1,18 @@
 // ADXI: Invicta owner review. A Cloudflare Pages Function at /api/review.
-// Only Jordan can use it: every request must carry header X-Admin-Key equal to the
-// ADMIN_KEY secret (set in Cloudflare Pages > Settings > Variables and secrets).
+// Only Jordan and trusted helpers can use it: the request carries their password (X-Admin-Key or
+// X-Helper-Key) or the "remember me" cookie (see functions/_lib/trusted.js).
 //
 //   GET  /api/review                       open proposals with their changed files
 //   POST /api/review {number, action, note}  action = "approve" (merge) or "reject" (close)
 
 import { announce } from "../_lib/announce.js";
-import { trustedHelper } from "../_lib/trusted.js";
+import { trustedFrom } from "../_lib/trusted.js";
 
 export async function onRequest({ request, env }) {
   if (!env.GITHUB_TOKEN || !env.GITHUB_REPO) return json({ error: "Review isn't set up yet." }, 503);
-  // Jordan's key or a trusted helper's (Kylee) opens the review page.
-  const reviewer = await trustedHelper(env, request.headers.get("X-Admin-Key") || "");
+  // Jordan's key or a trusted helper's (Kylee) opens the review page: typed here, typed in the chat's
+  // Name / password box, or remembered on this device.
+  const reviewer = await trustedFrom(env, request);
   if (!reviewer) return json({ error: "Wrong key." }, 403);
   const gh = github(env);
   try {

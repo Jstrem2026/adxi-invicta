@@ -143,6 +143,7 @@
   document.body.classList.toggle("chat-open", localStorage.getItem(KEY_OPEN) !== "0" && window.innerWidth >= 1400);
 
   // ---------- name pop-up ----------
+  let signedIn = "";   // who /api/whoami last said this browser is (password typed now, or remembered)
   function askName() {
     return new Promise((resolve) => {
       const back = el("div", "chat-modal");
@@ -161,8 +162,20 @@
       const keyIn = el("input");
       keyIn.type = "password";
       keyIn.autocomplete = "off";
-      keyIn.placeholder = "Password (Jordan and Kylee only)";
+      keyIn.placeholder = signedIn ? `Remembered on this device as ${signedIn}` : "Password (Jordan and Kylee only)";
       keyIn.value = localStorage.getItem(KEY_HELPER) || "";
+      if (signedIn) {   // already recognised: offer a way to sign out on this device (a shared computer)
+        const out = el("button", "chat-btn", "Sign out");
+        out.type = "button";
+        out.onclick = () => {
+          localStorage.removeItem(KEY_HELPER);
+          localStorage.removeItem("adxi.adminKey");
+          back.remove();
+          resolve();
+          fetch("/api/whoami", { method: "DELETE" }).catch(() => {}).then(whoami);
+        };
+        row.prepend(out);
+      }
       box.append(nameIn, keyIn, row);
       back.append(box);
       document.body.append(back);
@@ -170,7 +183,8 @@
       const done = (save) => {
         if (save) {
           localStorage.setItem(KEY_NAME, nameIn.value.trim());
-          if (keyIn.value.trim()) localStorage.setItem(KEY_HELPER, keyIn.value.trim()); else localStorage.removeItem(KEY_HELPER);
+          // A new password replaces the old one. Left empty, whatever this device remembers stays.
+          if (keyIn.value.trim()) localStorage.setItem(KEY_HELPER, keyIn.value.trim());
           setTimeout(whoami, 100);
         }
         localStorage.setItem(KEY_ASKED, "1");
@@ -195,6 +209,7 @@
     try {
       const r = await fetch("/api/whoami", { headers: { "X-Helper-Key": localStorage.getItem("adxi.helperKey") || "", "X-Admin-Key": localStorage.getItem("adxi.adminKey") || "" } });
       const d = await r.json();
+      signedIn = d.name || "";
       who.textContent = d.name ? `✓ Recognised as ${d.name}: your changes go live right away` : "For the design team only: Jordan or Kylee, click Name / password to sign in.";
       input.disabled = send.disabled = attach.disabled = !d.name;
       btnTeam.hidden = !d.name;
