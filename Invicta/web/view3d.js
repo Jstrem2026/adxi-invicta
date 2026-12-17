@@ -289,6 +289,10 @@
     const matLiftCab = new THREE.MeshStandardMaterial({ color: 0x9aa2ab, roughness: 0.35, metalness: 0.7, side: THREE.DoubleSide });
     const matLiftPanel = new THREE.MeshStandardMaterial({ color: 0x1d2630, emissive: 0x3fa9ff, emissiveIntensity: 0.8, roughness: 0.4 });
     matRoom.opacity = 0.85;
+    // Material names (Unreal export, 17 Dec 2026): the Unreal importer swaps each one for a real material by this name.
+    for (const [n, m] of Object.entries({ Wall: matWall, Room: matRoom, Glass: matGlass, Core: matCore, Slab: matSlab, Door: matDoor, Frame: matFrame,
+      Entrance: matEntrance, Lift: matLift, Fixture: matFix, Roof: matRoof, Yard: matYard, Green: matGreen, Rail: matRail,
+      LiftShaft: matLiftShaft, LiftDoor: matLiftDoor, LiftCab: matLiftCab, LiftPanel: matLiftPanel })) if (m && !m.name) m.name = n;
     // Realistic and Balanced looks: textured, physically based versions of the same materials (web/look3d.js)
     if (LOOK()) LOOK().dress(THREE, { wall: matWall, room: matRoom, glass: matGlass, core: matCore, slab: matSlab, frame: matFrame, entrance: matEntrance,
       lift: matLift, fix: matFix, roof: matRoof, yard: matYard, green: matGreen, rail: matRail,
@@ -827,5 +831,13 @@
     tools.prepend(bt);
   }
   new MutationObserver(addButton).observe(document.documentElement, { childList: true, subtree: true });
-  window.adxi3D = { open, close, walker: () => state && state.walker && state.walker(), scene: () => state && state.scene, camera: () => state && state.camera, controls: () => state && state.orbit, orbit: () => state && state.orbit, renderer: () => state && state.renderer };
+  // Export one building as a three.js group in the Simple look, with no viewer open (tools/unreal/export_unreal.mjs).
+  // origin is [x_km, y_km]; furniture adds the furnished rooms. The 3D view itself is unchanged.
+  async function buildForExport(b, model, origin, furniture) {
+    await lib();
+    const keepT = T, keepF = FURN;
+    T = { simple: true }; FURN = !!furniture;
+    try { return { THREE, ...buildBuilding(b, model, origin) }; } finally { T = keepT; FURN = keepF; }
+  }
+  window.adxi3D = { buildForExport, open, close, walker: () => state && state.walker && state.walker(), scene: () => state && state.scene, camera: () => state && state.camera, controls: () => state && state.orbit, orbit: () => state && state.orbit, renderer: () => state && state.renderer };
 })();
